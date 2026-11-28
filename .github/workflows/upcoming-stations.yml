@@ -11,6 +11,13 @@ name: Upcoming Stations Auto-Updater
 #   var UPCOMING_AUTO_MERGE=1
 #     -> auto-merge the PR when every station it adds is confirmed open.
 #   var UPCOMING_BATCH_SIZE (default 20)
+#   var UPCOMING_TIME_BUDGET_MIN (default 85)
+#     -> stop starting new cities after this many minutes so the job never
+#        hits its 120-minute timeout and loses the day's work.
+#
+# Opening the PR needs Settings -> Actions -> General -> Workflow permissions ->
+# "Allow GitHub Actions to create and approve pull requests". Without it the
+# branch is still pushed and the run says how to open the PR by hand.
 
 on:
   schedule:
@@ -56,7 +63,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+          # Remember where the remote branch was, so the push below can safely
+          # replace it when we have to start over from main.
+          remote_sha=$(git ls-remote --heads origin "refs/heads/$BRANCH" | cut -f1)
+          echo "REMOTE_SHA=$remote_sha" >> "$GITHUB_ENV"
+          if [ -n "$remote_sha" ]; then
             git fetch origin "$BRANCH"
             git checkout -B "$BRANCH" "origin/$BRANCH"
             if ! git merge --no-edit origin/main; then
@@ -74,12 +85,13 @@ jobs:
           INPUT_CITIES: ${{ inputs.cities }}
           INPUT_ALL: ${{ inputs.all }}
           BATCH: ${{ vars.UPCOMING_BATCH_SIZE || '20' }}
+          TIME_BUDGET: ${{ vars.UPCOMING_TIME_BUDGET_MIN || '85' }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           AUTOMATION_LLM_API_KEY: ${{ secrets.AUTOMATION_LLM_API_KEY }}
           AUTOMATION_LLM_MODEL: ${{ vars.AUTOMATION_LLM_MODEL }}
           AUTOMATION_LLM_BASE_URL: ${{ vars.AUTOMATION_LLM_BASE_URL }}
         run: |
-          args=(--report=/tmp/upcoming-report.md --batch="$BATCH")
+          args=(--report=/tmp/upcoming-report.md --batch="$BATCH" --time-budget-min="$TIME_BUDGET")
           if [ -n "$INPUT_CITIES" ]; then args+=(--cities="$INPUT_CITIES"); fi
           if [ "$INPUT_ALL" = "true" ]; then args+=(--all); fi
           node scripts/upcoming/run.js "${args[@]}"
@@ -103,14 +115,20 @@ jobs:
             echo "Nothing to propose."
             exit 0
           fi
-          git push origin "HEAD:$BRANCH"
+          # When the old branch conflicted with main we rebuilt it from main, so
+          # this is not a fast-forward. The lease only lets the push replace the
+          # exact commit we started from, never anything pushed since.
+          git push --force-with-lease="refs/heads/$BRANCH:$REMOTE_SHA" origin "HEAD:refs/heads/$BRANCH"
 
           title="Upcoming stations: automated update"
           pr=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
           if [ -n "$pr" ]; then
             gh pr comment "$pr" --body-file /tmp/upcoming-report.md
-          else
-            gh pr create --base main --head "$BRANCH" --title "$title" --body-file /tmp/upcoming-report.md
+          elif ! gh pr create --base main --head "$BRANCH" --title "$title" --body-file /tmp/upcoming-report.md; then
+            url="https://github.com/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+            echo "::warning::Could not open the PR. Turn on Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests', or open it by hand: $url"
+            echo "**PR not opened automatically.** Open it here: $url" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
 
           # Only auto-merge when nothing on the branch was added on a scheduled
