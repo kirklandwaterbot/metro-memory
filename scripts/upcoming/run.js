@@ -20,6 +20,7 @@
  *   --fixtures=DIR       read <slug>.overpass.json / <slug>.wikidata.json from DIR instead of the network
  *   --report=FILE        write the markdown report here
  *   --delay-ms=N         pause between cities (default 3000; 0 with fixtures)
+ *   --osm-city-min=N     max minutes of OpenStreetMap queries per city (default 12)
  *   --time-budget-min=N  stop starting new cities after N minutes, so the run
  *                        always finishes and its results get saved (default: none)
  */
@@ -100,13 +101,19 @@ async function researchCity(slug, ctx) {
     let osm = []
     let checkedRefs = new Set()
     try {
-      const json = args.fixtures
-        ? readFixture(args.fixtures, slug, 'overpass')
-        : await overpass.queryOverpass(
-            overpass.buildQuery(city.bbox, { knownIds: trackedOsm.map((r) => r.slice(4)), today }),
-          )
-      if (json) {
-        osm = overpass.parseResponse(json, { today, keepRefs })
+      if (args.fixtures) {
+        const json = readFixture(args.fixtures, slug, 'overpass')
+        if (json) {
+          osm = overpass.parseResponse(json, { today, keepRefs })
+          checkedRefs = keepRefs
+        }
+      } else {
+        osm = await overpass.queryArea(city.bbox, {
+          knownIds: trackedOsm.map((r) => r.slice(4)),
+          today,
+          keepRefs,
+          deadline: Date.now() + ctx.osmCityMs,
+        })
         checkedRefs = keepRefs
       }
     } catch (error) {
@@ -205,7 +212,14 @@ async function main() {
   slugs = slugs.filter((s) => available.has(s))
 
   const webEnabled = !args['no-web'] && !args.fixtures && isWebCheckEnabled()
-  const ctx = { args, today, cityPathMap, webEnabled, webBudget: Number(args['web-limit']) || 15 }
+  const ctx = {
+    args,
+    today,
+    cityPathMap,
+    webEnabled,
+    webBudget: Number(args['web-limit']) || 15,
+    osmCityMs: (Number(args['osm-city-min']) || 12) * 60_000,
+  }
   const delay = args['delay-ms'] !== undefined ? Number(args['delay-ms']) : args.fixtures ? 0 : 3000
 
   const budgetMin = Number(args['time-budget-min']) || 0
