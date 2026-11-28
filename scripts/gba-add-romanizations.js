@@ -2,7 +2,8 @@
 
 /**
  * Auto-generates Traditional Chinese, Pinyin, and Jyutping aliases for every
- * GBA station that has a Chinese name. Existing alternates are preserved and
+ * GBA station that has a Chinese name. Jyutping is added with and without tone
+ * numbers, and with and without the trailing 站 ("zaam6"). Existing alternates are preserved and
  * deduplicated; stations lacking a Chinese name are left untouched.
  */
 
@@ -193,6 +194,11 @@ const restoreQuestionMarkPlaceholders = (value, chinese) => {
   return value.replace(/\?+/g, chinese)
 }
 
+// "haa6 lei5 long5" -> "haa lei long". Only touches Jyutping syllables
+// (letters followed by a tone digit 1-6), never other text.
+const stripJyutpingTones = (value) =>
+  value.replace(/\b([a-z]+)[1-6]\b/g, '$1')
+
 const addIfMissing = (set, list, value) => {
   const normalized = normalize(value)
   if (!normalized || set.has(normalized)) {
@@ -339,9 +345,22 @@ for (const feature of data.features) {
     .join(' ')
     .replace(/\s+/g, ' ')
     .trim()
-  const jyutpingValue = getJyutpingText(trad)
-    .replace(/\s+/g, ' ')
-    .trim()
+  const toJyutping = (value) =>
+    getJyutpingText(value)
+      .replace(/\s+/g, ' ')
+      .trim()
+  const jyutpingValue = toJyutping(trad)
+  // Players rarely type tone numbers or the trailing 站 ("zaam6"), and the
+  // game only accepts exact aliases, so also accept every combination:
+  // "haa6 lei5 long5 zaam6", "haa lei long zaam", "haa6 lei5 long5", "haa lei long".
+  const tradWithoutStation =
+    trad.length > 1 && trad.endsWith('站') ? trad.slice(0, -1) : ''
+  const jyutpingVariants = [
+    jyutpingValue,
+    tradWithoutStation ? toJyutping(tradWithoutStation) : '',
+  ]
+    .filter(Boolean)
+    .flatMap((value) => [value, stripJyutpingTones(value)])
 
   let updated = false
   if (addIfMissing(altSet, alternates, trad)) {
@@ -352,9 +371,11 @@ for (const feature of data.features) {
     pinyinAdded++
     updated = true
   }
-  if (jyutpingValue && addIfMissing(altSet, alternates, jyutpingValue)) {
-    jyutpingAdded++
-    updated = true
+  for (const variant of jyutpingVariants) {
+    if (addIfMissing(altSet, alternates, variant)) {
+      jyutpingAdded++
+      updated = true
+    }
   }
 
   if (updated) {
