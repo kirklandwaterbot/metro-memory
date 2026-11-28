@@ -15,7 +15,12 @@ const { normalizeStationName } = lib('names.js')
 const { buildLineIndex, scoreLines } = lib('lines.js')
 const { refreshEntry } = lib('discover.js')
 const { promotionDecision } = lib('promote.js')
-const { buildQuery: buildOverpassQuery } = lib('overpass.js')
+const {
+  buildQuery: buildOverpassQuery,
+  queryArea,
+  splitBbox,
+  mergeCandidates,
+} = lib('overpass.js')
 
 // ---------------------------------------------------------------- helpers
 
@@ -168,6 +173,101 @@ test('overpass query includes tracked ids and the bbox', () => {
   assert.match(q, /node\(id:101\);/)
   assert.match(q, /way\(id:7\);/)
   assert.match(q, /start_date"~"\^\(2025\|2026\)"/)
+})
+
+test('splitBbox makes four overlapping quadrants covering the area', () => {
+  const parts = splitBbox([48, 8, 49, 10], 0.01)
+  assert.equal(parts.length, 4)
+  assert.deepEqual(parts[0], [48, 8, 48.51, 9.01])
+  assert.deepEqual(parts[3], [48.49, 8.99, 49, 10])
+  assert.equal(Math.min(...parts.map((p: number[]) => p[0])), 48)
+  assert.equal(Math.max(...parts.map((p: number[]) => p[3])), 10)
+})
+
+test('mergeCandidates keeps one copy per element, the one with more evidence', () => {
+  const merged = mergeCandidates([
+    { ref: 'osm:node/1', lineEvidence: [] },
+    { ref: 'osm:node/2', lineEvidence: [{}] },
+    { ref: 'osm:node/1', lineEvidence: [{}, {}] },
+  ])
+  assert.equal(merged.length, 2)
+  assert.equal(merged.find((c: { ref: string }) => c.ref === 'osm:node/1').lineEvidence.length, 2)
+})
+
+function stationElements(id: number, lat: number, lon: number) {
+  return [
+    { type: 'mm_sep', tags: { part: 'candidate' } },
+    { type: 'node', id, lat, lon, tags: { railway: 'construction', 'construction:railway': 'station', name: `S${id}` } },
+    { type: 'mm_sep', tags: { part: 'stops' } },
+    { type: 'mm_sep', tags: { part: 'ways' } },
+  ]
+}
+
+async function withFakeOverpass(handler: (bbox: number[]) => unknown, fn: () => Promise<void>) {
+  const realFetch = globalThis.fetch
+  const calls: number[][] = []
+  globalThis.fetch = (async (_url: string, init: { body: string }) => {
+    const query = decodeURIComponent(String(init.body).replace(/^data=/, ''))
+    const bbox = query.match(/\[bbox:([^\]]+)\]/)![1].split(',').map(Number)
+    calls.push(bbox)
+    const body = handler(bbox)
+    return new Response(JSON.stringify(body), { status: 200 })
+  }) as typeof fetch
+  try {
+    await fn()
+  } finally {
+    globalThis.fetch = realFetch
+  }
+  return calls
+}
+
+test('queryArea splits an area that times out and merges the pieces', async () => {
+  // Pretend the server only copes with areas up to 0.6 degrees wide.
+  const stations = [
+    [1, 48.6, 8.3],
+    [2, 49.2, 9.4],
+    [3, 48.75, 8.8], // close to the middle: seen by more than one piece
+  ]
+  let osm: { ref: string }[] = []
+  const calls = await withFakeOverpass(
+    ([s, w, n, e]) => {
+      if (n - s > 0.6 || e - w > 0.6) return { remark: 'runtime error: Query timed out in "query" at line 3 after 180 seconds.', elements: [] }
+      return {
+        elements: stations
+          .filter(([, lat, lon]) => lat >= s && lat <= n && lon >= w && lon <= e)
+          .flatMap(([id, lat, lon]) => stationElements(id, lat, lon)),
+      }
+    },
+    async () => {
+      osm = await queryArea([48.44, 8.07, 49.35, 9.53], { today: '2026-11-28' })
+    },
+  )
+  assert.deepEqual(osm.map((c) => c.ref).sort(), ['osm:node/1', 'osm:node/2', 'osm:node/3'])
+  assert.equal(calls[0][3] - calls[0][1] > 1, true) // tried the whole area first
+  assert.ok(calls.length > 5)
+})
+
+test('queryArea does not split an area that answers', async () => {
+  const calls = await withFakeOverpass(
+    () => ({ elements: stationElements(9, 40, -75) }),
+    async () => {
+      const osm = await queryArea([39.9, -75.1, 40.1, -74.9], { today: '2026-11-28' })
+      assert.equal(osm.length, 1)
+    },
+  )
+  assert.equal(calls.length, 1)
+})
+
+test('queryArea fails the city when a smallest piece still fails', async () => {
+  await withFakeOverpass(
+    () => ({ remark: 'runtime error: Query timed out', elements: [] }),
+    async () => {
+      await assert.rejects(
+        queryArea([48, 8, 49, 9], { today: '2026-11-28', maxDepth: 1, deadline: Date.now() + 120000 }),
+        /timed out/,
+      )
+    },
+  )
 })
 
 // ---------------------------------------------------------------- end to end

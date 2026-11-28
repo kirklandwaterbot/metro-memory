@@ -215,12 +215,24 @@ function collectNames(tags) {
   return names
 }
 
-// One attempt per mirror: each attempt can wait up to ~200 s, so cycling the
-// mirrors twice let a single slow city eat 20 minutes of the job.
-async function queryOverpass(query, { retries = ENDPOINTS.length } = {}) {
+const ATTEMPT_TIMEOUT_MS = 200000
+let nextEndpoint = 0 // rotates across calls so retries spread over the mirrors
+
+/**
+ * Runs one Overpass query, trying up to `retries` mirrors. Never waits past
+ * `deadline` (ms since epoch). A reply that ran out of server time is an
+ * error, not data: Overpass still answers 200 with whatever it had, and a
+ * partial answer would make tracked stations look deleted.
+ */
+async function queryOverpass(query, { retries = ENDPOINTS.length, deadline = Infinity } = {}) {
   let lastError = null
   for (let attempt = 0; attempt < retries; attempt += 1) {
-    const endpoint = ENDPOINTS[attempt % ENDPOINTS.length]
+    const left = deadline - Date.now()
+    if (left < 30000) {
+      lastError = lastError || new Error('Overpass: out of time for this city')
+      break
+    }
+    const endpoint = ENDPOINTS[nextEndpoint++ % ENDPOINTS.length]
     try {
       const res = await fetchWithTimeout(
         endpoint,
@@ -229,22 +241,97 @@ async function queryOverpass(query, { retries = ENDPOINTS.length } = {}) {
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
           body: `data=${encodeURIComponent(query)}`,
         },
-        200000,
+        Math.min(ATTEMPT_TIMEOUT_MS, left),
       )
-      if (res.ok) return await res.json()
+      if (res.ok) {
+        const json = await res.json()
+        if (json?.remark && /error|timed out|out of memory/i.test(json.remark)) {
+          throw new Error(`Overpass ${endpoint}: ${String(json.remark).trim().slice(0, 200)}`)
+        }
+        return json
+      }
       lastError = new Error(`Overpass ${endpoint} HTTP ${res.status}`)
       if (res.status === 400) {
         const body = await res.text().catch(() => '')
         throw new Error(`Overpass rejected query: ${body.slice(0, 400)}`)
       }
-      await sleep(res.status === 429 || res.status === 504 ? 15000 : 4000)
+      if (attempt < retries - 1) await sleep(res.status === 429 || res.status === 504 ? 15000 : 4000)
     } catch (error) {
-      if (String(error?.message || '').startsWith('Overpass rejected')) throw error
-      lastError = error
-      await sleep(4000)
+      if (isRejected(error)) throw error
+      lastError =
+        error?.name === 'AbortError' || /aborted/i.test(error?.message || '')
+          ? new Error(`Overpass ${endpoint} timed out`)
+          : error
+      if (attempt < retries - 1) await sleep(4000)
     }
   }
   throw lastError || new Error('Overpass failed')
 }
 
-module.exports = { buildQuery, parseResponse, queryOverpass, stateOf, kindOf }
+const isRejected = (error) => String(error?.message || '').startsWith('Overpass rejected')
+
+/**
+ * Splits a bbox into four quadrants that overlap by `overlap` degrees, so a
+ * station near a seam still sees the stops and tracks around it.
+ */
+function splitBbox([s, w, n, e], overlap = 0.01) {
+  const midLat = (s + n) / 2
+  const midLon = (w + e) / 2
+  return [
+    [s, w, midLat + overlap, midLon + overlap],
+    [s, midLon - overlap, midLat + overlap, e],
+    [midLat - overlap, w, n, midLon + overlap],
+    [midLat - overlap, midLon - overlap, n, e],
+  ]
+}
+
+/** Keeps one record per OSM element, preferring the copy with more line evidence. */
+function mergeCandidates(list) {
+  const byRef = new Map()
+  for (const c of list) {
+    const prev = byRef.get(c.ref)
+    if (!prev || c.lineEvidence.length > prev.lineEvidence.length) byRef.set(c.ref, c)
+  }
+  return [...byRef.values()]
+}
+
+/**
+ * Researches a city's bbox. Big, rail-dense areas (Karlsruhe's tram-train
+ * network is ~100 x 110 km) can make the whole-area query too slow for the
+ * public servers, so when an area fails it is split into quadrants and each is
+ * queried on its own, down to `maxDepth` levels. Areas that answer quickly stay
+ * in one request. Any piece that still fails fails the whole city, so a
+ * partial result is never mistaken for a complete one.
+ *
+ * @returns {Promise<object[]>} parsed candidates, as parseResponse returns them
+ */
+async function queryArea(bbox, { knownIds = [], today, keepRefs = new Set(), deadline = Infinity, maxDepth = 2 }, depth = 0) {
+  const leaf = depth >= maxDepth
+  try {
+    const json = await queryOverpass(buildQuery(bbox, { knownIds, today }), {
+      // Splitting is cheaper than retrying a query that is simply too big;
+      // only the smallest pieces get the full set of mirrors.
+      retries: leaf ? ENDPOINTS.length : 1,
+      deadline,
+    })
+    return parseResponse(json, { today, keepRefs })
+  } catch (error) {
+    if (leaf || isRejected(error) || deadline - Date.now() < 30000) throw error
+    const results = []
+    for (const part of splitBbox(bbox)) {
+      results.push(...(await queryArea(part, { knownIds, today, keepRefs, deadline, maxDepth }, depth + 1)))
+    }
+    return mergeCandidates(results)
+  }
+}
+
+module.exports = {
+  buildQuery,
+  parseResponse,
+  queryOverpass,
+  queryArea,
+  splitBbox,
+  mergeCandidates,
+  stateOf,
+  kindOf,
+}
