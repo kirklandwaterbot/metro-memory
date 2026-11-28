@@ -1,0 +1,219 @@
+{
+  "city": "kyiv",
+  "entries": [
+    {
+      "id": "osm:node/3489940106",
+      "refs": [
+        "osm:node/3489940106"
+      ],
+      "name": "Lvivska Brama",
+      "alternateNames": [
+        "Львівська брама"
+      ],
+      "coordinates": [
+        30.503038,
+        50.454297
+      ],
+      "line": "KYIVM3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KYIVM3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/3489940106"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4454221",
+      "refs": [
+        "wd:Q4454221"
+      ],
+      "name": "Telychka",
+      "alternateNames": [],
+      "coordinates": [
+        30.571667,
+        50.396389
+      ],
+      "line": "KYIVM3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KYIVM3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4454221"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4464588",
+      "refs": [
+        "wd:Q4464588"
+      ],
+      "name": "Trukhaniv Ostriv",
+      "alternateNames": [],
+      "coordinates": [
+        30.5445,
+        50.471153
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4464588"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q6710570",
+      "refs": [
+        "wd:Q6710570"
+      ],
+      "name": "Novobilychi",
+      "alternateNames": [],
+      "coordinates": [
+        30.357989,
+        50.474728
+      ],
+      "line": "KYIVM1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KYIVM1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6710570"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q54754110",
+      "refs": [
+        "wd:Q54754110"
+      ],
+      "name": "Varshavska",
+      "alternateNames": [],
+      "coordinates": [
+        30.429056,
+        50.504361
+      ],
+      "line": "KYIVM3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KYIVM3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2026-12-30",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54754110"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-28",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
