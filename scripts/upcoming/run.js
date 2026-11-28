@@ -20,6 +20,8 @@
  *   --fixtures=DIR       read <slug>.overpass.json / <slug>.wikidata.json from DIR instead of the network
  *   --report=FILE        write the markdown report here
  *   --delay-ms=N         pause between cities (default 3000; 0 with fixtures)
+ *   --time-budget-min=N  stop starting new cities after N minutes, so the run
+ *                        always finishes and its results get saved (default: none)
  */
 
 const fs = require('fs')
@@ -206,9 +208,18 @@ async function main() {
   const ctx = { args, today, cityPathMap, webEnabled, webBudget: Number(args['web-limit']) || 15 }
   const delay = args['delay-ms'] !== undefined ? Number(args['delay-ms']) : args.fixtures ? 0 : 3000
 
+  const budgetMin = Number(args['time-budget-min']) || 0
+  const deadline = budgetMin > 0 ? Date.now() + budgetMin * 60_000 : Infinity
+
   const results = []
   const errors = unknown.map((s) => `${s}: unknown city or no data/features.json`)
   for (const [i, slug] of slugs.entries()) {
+    if (Date.now() >= deadline) {
+      const skipped = slugs.slice(i)
+      errors.push(`time budget of ${budgetMin} min reached; skipped ${skipped.length} city(ies): ${skipped.join(', ')}`)
+      console.error(`[upcoming] time budget reached; skipping ${skipped.join(', ')}`)
+      break
+    }
     try {
       const r = await researchCity(slug, ctx)
       results.push(r)

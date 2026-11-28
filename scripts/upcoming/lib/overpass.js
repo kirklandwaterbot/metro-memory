@@ -215,7 +215,9 @@ function collectNames(tags) {
   return names
 }
 
-async function queryOverpass(query, { retries = ENDPOINTS.length * 2 } = {}) {
+// One attempt per mirror: each attempt can wait up to ~200 s, so cycling the
+// mirrors twice let a single slow city eat 20 minutes of the job.
+async function queryOverpass(query, { retries = ENDPOINTS.length } = {}) {
   let lastError = null
   for (let attempt = 0; attempt < retries; attempt += 1) {
     const endpoint = ENDPOINTS[attempt % ENDPOINTS.length]
