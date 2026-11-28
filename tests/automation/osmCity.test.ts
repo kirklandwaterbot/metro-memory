@@ -23,6 +23,19 @@ test('relation matching uses every rule plus exclude', () => {
   assert.ok(!matches({ name: 'mandurah', exclude: '→ Mandurah' }, tags))
 })
 
+test('a list of match rules accepts a relation that fits any one of them', () => {
+  const northern = { route: 'train', operator: 'Northern Trains', name: 'Leeds → Ilkley', '@id': '999' }
+  const swr = { route: 'train', operator: 'South Western Railway', name: 'Island Line: Ryde → Shanklin', '@id': '5' }
+  const rule = [{ '@id': '^(1|2|3)$' }, { operator: '^Northern' }]
+  assert.ok(matches(rule, northern))
+  assert.ok(matches(rule, { ...swr, '@id': '2' }))
+  assert.ok(!matches(rule, swr))
+  // exclude applies to its own rule only
+  assert.ok(!matches([{ operator: '^South Western Railway', exclude: 'Island Line' }], swr))
+  assert.ok(matches([{ operator: '^South Western Railway', exclude: 'Island Line' }, { name: '^Island Line' }], swr))
+  assert.ok(!matches([], northern))
+})
+
 test('builds one ordered line from two direction relations, snapping to station names', () => {
   const node = (id: number, lon: number, lat: number, tags = {}) => ({ type: 'node', id, lon, lat, tags })
   const osm = {

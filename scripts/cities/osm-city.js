@@ -116,7 +116,10 @@ async function fetchOverpass(query) {
 
 const lower = (v) => String(v ?? '').toLowerCase()
 
+// A line's "match" is one rule (every key must match) or a list of rules
+// (any one may match), e.g. a curated id list plus an operator tag.
 function matches(rule, tags) {
+  if (Array.isArray(rule)) return rule.some((r) => matches(r, tags))
   for (const [key, pattern] of Object.entries(rule || {})) {
     if (key === 'exclude') continue
     const re = new RegExp(pattern, 'i')
