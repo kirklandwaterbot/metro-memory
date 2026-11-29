@@ -1,0 +1,123 @@
+{
+  "city": "mexico-city",
+  "entries": [
+    {
+      "id": "wd:Q6824552",
+      "refs": [
+        "wd:Q6824552"
+      ],
+      "name": "Metro Del Paso",
+      "alternateNames": [],
+      "coordinates": [
+        -99.101315,
+        19.356134
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6824552"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q43856924",
+      "refs": [
+        "wd:Q43856924"
+      ],
+      "name": "Álvaro Obregón",
+      "alternateNames": [],
+      "coordinates": [
+        -99.201034,
+        19.389774
+      ],
+      "line": "DFMetro12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DFMetro12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q43856924"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q43857030",
+      "refs": [
+        "wd:Q43857030"
+      ],
+      "name": "Valentín Campa",
+      "alternateNames": [],
+      "coordinates": [
+        -99.20009,
+        19.38211
+      ],
+      "line": "DFMetro12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DFMetro12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q43857030"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
