@@ -5,7 +5,7 @@ import path from 'node:path'
 
 const require = createRequire(import.meta.url)
 const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..')
-const { cleanStationName, matches, buildLine, indexOsm } = require(path.join(REPO, 'scripts', 'cities', 'osm-city.js'))
+const { cleanStationName, matches, buildLine, indexOsm, keepStableIds } = require(path.join(REPO, 'scripts', 'cities', 'osm-city.js'))
 
 test('station names lose platform and "station" suffixes', () => {
   assert.equal(cleanStationName('Central Station, Platform 3'), 'Central')
@@ -83,4 +83,31 @@ test('derives stations from the track when a route only lists its terminals, and
   const built = buildLine({ id: 'O', name: 'Outer' }, idx.rels, idx, spec)
   assert.deepEqual(built.stations.map((s: any) => s.name), ['Adelaide', 'Bowden', 'Croydon', 'Kilkenny', 'Woodville'])
   for (const line of built.strings) for (const [lon] of line) assert.ok(lon <= 138.64)
+})
+
+test('a rebuild keeps every station id and gives new stations the next free one', () => {
+  const st = (id: number, line: string, name: string, lon = 0, lat = 0) => ({
+    type: 'Feature',
+    id,
+    geometry: { type: 'Point', coordinates: [lon, lat] },
+    properties: { id, name, line, order: 0 },
+  })
+  const previous = [st(0, 'A', 'Alpha'), st(1, 'A', 'Charlie'), st(2, 'B', 'Delta', 1, 1), st(7, 'B', 'Echo', 2, 2)]
+  // Rebuild: "Bravo" is new and sorts between Alpha and Charlie; Delta was
+  // renamed in place; Echo moved to line A; every id would shift by position.
+  const rebuilt = [
+    st(0, 'A', 'Alpha'),
+    st(1, 'A', 'Bravo'),
+    st(2, 'A', 'Charlie'),
+    st(3, 'A', 'Echo', 2, 2),
+    st(4, 'B', 'Delta Parkway', 1.001, 1),
+  ]
+  const out = keepStableIds(rebuilt, previous)
+  const idOf = (name: string) => out.find((f: { properties: { name: string } }) => f.properties.name === name).id
+  assert.equal(idOf('Alpha'), 0)
+  assert.equal(idOf('Charlie'), 1)
+  assert.equal(idOf('Delta Parkway'), 2)
+  assert.equal(idOf('Echo'), 7)
+  assert.equal(idOf('Bravo'), 8)
+  for (const f of out) assert.equal(f.properties.id, f.id)
 })

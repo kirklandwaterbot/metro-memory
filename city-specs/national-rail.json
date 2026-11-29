@@ -60,6 +60,9 @@
         },
         {
           "operator": "^Northern"
+        },
+        {
+          "operator": "^(Arriva Rail North|Northern Rail)"
         }
       ],
       "color": "#262262",
@@ -98,6 +101,9 @@
         },
         {
           "operator": "^(Transport for Wales|TfW|Trafnidiaeth Cymru)"
+        },
+        {
+          "operator": "^Arriva Trains Wales"
         }
       ],
       "color": "#E50000",
@@ -118,6 +124,10 @@
         {
           "operator": "^South Western Railway",
           "exclude": "Island Line"
+        },
+        {
+          "operator": "^(South West Trains|Stagecoach South Western)",
+          "exclude": "Island Line"
         }
       ],
       "color": "#24398C",
@@ -137,6 +147,9 @@
         },
         {
           "operator": "^(Great Western Railway|GWR)"
+        },
+        {
+          "operator": "^(First Great Western|Great Western Trains)"
         }
       ],
       "color": "#0A493E",
@@ -156,6 +169,9 @@
         },
         {
           "operator": "^Southeastern"
+        },
+        {
+          "operator": "^(London & South Eastern|LSER)"
         }
       ],
       "color": "#00AFE8",
@@ -253,6 +269,9 @@
         },
         {
           "operator": "^(Abellio )?Greater Anglia"
+        },
+        {
+          "operator": "^(National Express East Anglia|One Railway)"
         }
       ],
       "color": "#D70428",
@@ -272,6 +291,10 @@
         },
         {
           "operator": "^West Midlands Railway"
+        },
+        {
+          "operator": "^London Midland",
+          "name": "^(?!.*(Euston|Northampton|Crewe|Tring|Bletchley|Milton Keynes))"
         }
       ],
       "color": "#FF8300",
@@ -291,6 +314,10 @@
         },
         {
           "operator": "^London Northwestern"
+        },
+        {
+          "operator": "^London Midland",
+          "name": "Euston|Northampton|Crewe|Tring|Bletchley|Milton Keynes"
         }
       ],
       "color": "#00BF6F",
@@ -310,6 +337,9 @@
         },
         {
           "operator": "^East Midlands Railway"
+        },
+        {
+          "operator": "^East Midlands Trains"
         }
       ],
       "color": "#713563",
@@ -325,7 +355,7 @@
       "name": "Merseyrail",
       "match": [
         {
-          "operator": "^Merseyrail"
+          "operator": "Merseyrail"
         }
       ],
       "color": "#FFF200",
@@ -379,7 +409,7 @@
       "name": "TransPennine Express",
       "match": [
         {
-          "operator": "^(First )?TransPennine"
+          "operator": "TransPennine"
         }
       ],
       "color": "#09A4EC",
@@ -399,6 +429,9 @@
         },
         {
           "operator": "^Avanti"
+        },
+        {
+          "operator": "^Virgin Trains( West Coast)?$"
         }
       ],
       "color": "#004354",
@@ -418,6 +451,9 @@
         },
         {
           "operator": "^(London North Eastern Railway|LNER)"
+        },
+        {
+          "operator": "^(Virgin Trains East Coast|East Coast|National Express East Coast|GNER)"
         }
       ],
       "color": "#CE0E2D",
@@ -471,7 +507,10 @@
       "name": "Island Line",
       "match": [
         {
-          "name": "^Island Line"
+          "name": "Island Line"
+        },
+        {
+          "operator": "Island Line"
         }
       ],
       "color": "#1C3F94",
@@ -487,7 +526,10 @@
       "name": "Heathrow Express",
       "match": [
         {
-          "operator": "^Heathrow Express"
+          "operator": "Heathrow Express|^HEx"
+        },
+        {
+          "name": "Heathrow Express"
         }
       ],
       "color": "#532E63",

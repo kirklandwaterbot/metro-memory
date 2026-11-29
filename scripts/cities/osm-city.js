@@ -1418,6 +1418,65 @@ export default function ${component}Page() {
   )
 }
 
+// Saved progress is a list of found station ids, so a rebuild must keep each
+// station's id. Without this, one new station shifted every id after it (one
+// added GWR station renumbered 1,241 National Rail stations). Matches the
+// previous build by line + name, then by name alone, then by the nearest
+// station on the same line within 300 m (a renamed stop); new stations get
+// ids after the highest one ever used.
+function keepStableIds(features, previous) {
+  if (!Array.isArray(previous) || !previous.length) return features
+  const prev = previous
+    .filter((f) => Number.isFinite(Number(f.id)) && f.properties?.name)
+    .map((f) => ({
+      id: Number(f.id),
+      line: f.properties.line,
+      name: normName(f.properties.name),
+      coordinates: f.geometry?.coordinates,
+    }))
+  const taken = new Set()
+  const pick = (candidates) => {
+    const c = candidates.find((x) => !taken.has(x.id))
+    if (c) taken.add(c.id)
+    return c?.id
+  }
+  const assigned = new Map()
+  const passes = [
+    (f, n) => prev.filter((p) => p.line === f.properties.line && p.name === n),
+    (f, n) => {
+      const same = prev.filter((p) => p.name === n)
+      return same.length === 1 ? same : []
+    },
+    (f) =>
+      prev
+        .filter(
+          (p) =>
+            p.line === f.properties.line &&
+            p.coordinates &&
+            haversine(p.coordinates, f.geometry.coordinates) < 300,
+        )
+        .sort(
+          (a, b) =>
+            haversine(a.coordinates, f.geometry.coordinates) -
+            haversine(b.coordinates, f.geometry.coordinates),
+        ),
+  ]
+  for (const pass of passes) {
+    for (const f of features) {
+      if (assigned.has(f)) continue
+      const id = pick(pass(f, normName(f.properties.name)))
+      if (id !== undefined) assigned.set(f, id)
+    }
+  }
+  let next = Math.max(...prev.map((p) => p.id), -1) + 1
+  for (const f of features) {
+    const id = assigned.has(f) ? assigned.get(f) : next++
+    f.id = id
+    f.properties.id = id
+  }
+  return features.sort((a, b) => a.id - b.id)
+}
+
 // ------------------------------------------------------------------ main
 
 async function buildCity(spec, args, osmCache) {
@@ -1575,10 +1634,19 @@ async function buildCity(spec, args, osmCache) {
     for (const u of uniqueUnused.slice(0, 80)) report.push(`  - ${u}`)
   }
 
+  const featuresFile = path.join(dataDir, 'features.json')
+  if (fs.existsSync(featuresFile)) {
+    try {
+      keepStableIds(features, JSON.parse(fs.readFileSync(featuresFile, 'utf8')).features)
+    } catch (error) {
+      report.push(`- ⚠️ could not read the previous features.json to keep ids: ${error.message}`)
+    }
+  }
+
   if (!args['dry-run']) {
     fs.mkdirSync(dataDir, { recursive: true })
     fs.writeFileSync(
-      path.join(dataDir, 'features.json'),
+      featuresFile,
       `${JSON.stringify({ type: 'FeatureCollection', features }, null, 2)}\n`,
     )
     fs.writeFileSync(
@@ -1642,4 +1710,5 @@ module.exports = {
   buildLine,
   indexOsm,
   relationStops,
+  keepStableIds,
 }
