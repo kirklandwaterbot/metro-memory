@@ -310,7 +310,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "nantong": 45,
   "naples": 28,
   "nashville": 7,
-  "national-rail": 2525,
+  "national-rail": 2526,
   "newcastle": 6,
   "neworleans": 145,
   "ningbo": 210,
