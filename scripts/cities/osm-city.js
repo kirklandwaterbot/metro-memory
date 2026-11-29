@@ -1418,6 +1418,51 @@ export default function ${component}Page() {
   )
 }
 
+// Rough distance in metres from a point to the nearest point of a line's track.
+function distanceToStrings(point, strings) {
+  const [lon, lat] = point
+  const kx = 111320 * Math.cos((lat * Math.PI) / 180)
+  const ky = 110540
+  let best = Infinity
+  for (const str of strings) {
+    for (let i = 1; i < str.length; i += 1) {
+      const ax = (str[i - 1][0] - lon) * kx
+      const ay = (str[i - 1][1] - lat) * ky
+      const bx = (str[i][0] - lon) * kx
+      const by = (str[i][1] - lat) * ky
+      const dx = bx - ax
+      const dy = by - ay
+      const len = dx * dx + dy * dy
+      const t = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0
+      best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy))
+    }
+  }
+  return best
+}
+
+// For lines whose stations come from station tags (UK operators), some
+// stations can end up with no track drawn through them, because the routes
+// that serve them carry an old, missing or unexpected operator tag. With
+// "adoptUnclaimedRoutes": true in the spec, a route relation that no line
+// claimed and that stops at two or more of this line's unconnected stations
+// is drawn as part of this line.
+function adoptUnclaimedRoutes(built, idx, spec, claimed) {
+  const orphanNames = new Set(
+    built.stations
+      .filter((st) => distanceToStrings(st.coordinates, built.strings) > (spec.orphanM ?? 300))
+      .map((st) => normName(st.name)),
+  )
+  if (orphanNames.size < 2) return []
+  const adopted = []
+  for (const r of idx.rels) {
+    if (claimed.has(r.id)) continue
+    const stops = relationStops(r, idx, spec, r.tags?.route)
+    const hits = new Set(stops.map((x) => normName(x.name)).filter((n) => orphanNames.has(n)))
+    if (hits.size >= 2) adopted.push(r)
+  }
+  return adopted
+}
+
 // Saved progress is a list of found station ids, so a rebuild must keep each
 // station's id. Without this, one new station shifted every id after it (one
 // added GWR station renumbered 1,241 National Rail stations). Matches the
@@ -1532,12 +1577,38 @@ async function buildCity(spec, args, osmCache) {
   const lines = {}
   const used = new Set()
   let id = 0
+  const claimed = new Set(
+    spec.adoptUnclaimedRoutes
+      ? idx.rels
+          .filter((r) =>
+            spec.lines.some((line) =>
+              matches(line.match, { ...(r.tags || {}), '@id': String(r.id) }),
+            ),
+          )
+          .map((r) => r.id)
+      : [],
+  )
   spec.lines.forEach((line, order) => {
     const rels = idx.rels.filter((r) =>
       matches(line.match, { ...(r.tags || {}), '@id': String(r.id) }),
     )
+    let built = buildLine(line, rels, idx, spec)
+    if (spec.adoptUnclaimedRoutes && line.stationTags) {
+      const adopted = adoptUnclaimedRoutes(built, idx, spec, claimed)
+      if (adopted.length) {
+        adopted.forEach((r) => claimed.add(r.id))
+        rels.push(...adopted)
+        built = buildLine(line, rels, idx, spec)
+        report.push(
+          `- ${line.id}: drew ${adopted.length} unclaimed route(s) through its unconnected stations: ${[
+            ...new Set(adopted.map((r) => r.tags?.name || `relation ${r.id}`)),
+          ]
+            .slice(0, 8)
+            .join(' / ')}`,
+        )
+      }
+    }
     rels.forEach((r) => used.add(r.id))
-    const built = buildLine(line, rels, idx, spec)
     const color =
       line.color || osmColour(rels) || PALETTE[order % PALETTE.length]
     lines[line.id] = {
@@ -1711,4 +1782,5 @@ module.exports = {
   indexOsm,
   relationStops,
   keepStableIds,
+  adoptUnclaimedRoutes,
 }

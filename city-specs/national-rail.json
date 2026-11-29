@@ -15,6 +15,7 @@
     "name:gd"
   ],
   "simplifyM": 50,
+  "adoptUnclaimedRoutes": true,
   "minZoom": 4.5,
   "stationTagsInclude": {
     "network": "National Rail"
@@ -63,6 +64,9 @@
         },
         {
           "operator": "^(Arriva Rail North|Northern Rail)"
+        },
+        {
+          "name": "^Train NR\\d"
         }
       ],
       "color": "#262262",
