@@ -131,6 +131,9 @@ test('unclaimed routes through a line\'s unconnected stations are adopted', () =
       // no operator tag: only found by its stops
       { type: 'relation', id: 1001, tags: { type: 'route', route: 'train', name: 'Calder Valley' }, members: [
         { type: 'node', ref: 3, role: 'stop' }, { type: 'node', ref: 4, role: 'stop' }, { type: 'way', ref: 101, role: '' }] },
+      // a Tube line stopping at the same-named stations: never adopted
+      { type: 'relation', id: 1003, tags: { type: 'route', route: 'subway', name: 'Piccadilly line' }, members: [
+        { type: 'node', ref: 3, role: 'stop' }, { type: 'node', ref: 4, role: 'stop' }, { type: 'way', ref: 101, role: '' }] },
       // serves none of this line's stations: left alone
       { type: 'relation', id: 1002, tags: { type: 'route', route: 'train', name: 'Elsewhere' }, members: [
         { type: 'node', ref: 5, role: 'stop' }, { type: 'node', ref: 6, role: 'stop' }, { type: 'way', ref: 102, role: '' }] },

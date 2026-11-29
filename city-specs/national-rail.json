@@ -16,6 +16,7 @@
   ],
   "simplifyM": 50,
   "adoptUnclaimedRoutes": true,
+  "adoptRouteTypes": "^train$",
   "minZoom": 4.5,
   "stationTagsInclude": {
     "network": "National Rail"

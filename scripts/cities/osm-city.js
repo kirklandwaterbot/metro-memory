@@ -1445,7 +1445,8 @@ function distanceToStrings(point, strings) {
 // that serve them carry an old, missing or unexpected operator tag. With
 // "adoptUnclaimedRoutes": true in the spec, a route relation that no line
 // claimed and that stops at two or more of this line's unconnected stations
-// is drawn as part of this line.
+// is drawn as part of this line. Only route types matching "adoptRouteTypes"
+// (default "^train$") are considered.
 function adoptUnclaimedRoutes(built, idx, spec, claimed) {
   const orphanNames = new Set(
     built.stations
@@ -1453,9 +1454,12 @@ function adoptUnclaimedRoutes(built, idx, spec, claimed) {
       .map((st) => normName(st.name)),
   )
   if (orphanNames.size < 2) return []
+  // Only the kind of service this line is (heavy rail for UK operators): a
+  // Tube or tram route stopping at a same-named station must not be drawn.
+  const routeTypes = new RegExp(spec.adoptRouteTypes ?? '^train$', 'i')
   const adopted = []
   for (const r of idx.rels) {
-    if (claimed.has(r.id)) continue
+    if (claimed.has(r.id) || !routeTypes.test(String(r.tags?.route ?? ''))) continue
     const stops = relationStops(r, idx, spec, r.tags?.route)
     const hits = new Set(stops.map((x) => normName(x.name)).filter((n) => orphanNames.has(n)))
     if (hits.size >= 2) adopted.push(r)
