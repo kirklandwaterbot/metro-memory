@@ -116,7 +116,10 @@ async function fetchOverpass(query) {
 
 const lower = (v) => String(v ?? '').toLowerCase()
 
+// A line's "match" is one rule (every key must match) or a list of rules
+// (any one may match), e.g. a curated id list plus an operator tag.
 function matches(rule, tags) {
+  if (Array.isArray(rule)) return rule.some((r) => matches(r, tags))
   for (const [key, pattern] of Object.entries(rule || {})) {
     if (key === 'exclude') continue
     const re = new RegExp(pattern, 'i')
@@ -1415,6 +1418,114 @@ export default function ${component}Page() {
   )
 }
 
+// Rough distance in metres from a point to the nearest point of a line's track.
+function distanceToStrings(point, strings) {
+  const [lon, lat] = point
+  const kx = 111320 * Math.cos((lat * Math.PI) / 180)
+  const ky = 110540
+  let best = Infinity
+  for (const str of strings) {
+    for (let i = 1; i < str.length; i += 1) {
+      const ax = (str[i - 1][0] - lon) * kx
+      const ay = (str[i - 1][1] - lat) * ky
+      const bx = (str[i][0] - lon) * kx
+      const by = (str[i][1] - lat) * ky
+      const dx = bx - ax
+      const dy = by - ay
+      const len = dx * dx + dy * dy
+      const t = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0
+      best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy))
+    }
+  }
+  return best
+}
+
+// For lines whose stations come from station tags (UK operators), some
+// stations can end up with no track drawn through them, because the routes
+// that serve them carry an old, missing or unexpected operator tag. With
+// "adoptUnclaimedRoutes": true in the spec, a route relation that no line
+// claimed and that stops at two or more of this line's unconnected stations
+// is drawn as part of this line. Only route types matching "adoptRouteTypes"
+// (default "^train$") are considered.
+function adoptUnclaimedRoutes(built, idx, spec, claimed) {
+  const orphanNames = new Set(
+    built.stations
+      .filter((st) => distanceToStrings(st.coordinates, built.strings) > (spec.orphanM ?? 300))
+      .map((st) => normName(st.name)),
+  )
+  if (orphanNames.size < 2) return []
+  // Only the kind of service this line is (heavy rail for UK operators): a
+  // Tube or tram route stopping at a same-named station must not be drawn.
+  const routeTypes = new RegExp(spec.adoptRouteTypes ?? '^train$', 'i')
+  const adopted = []
+  for (const r of idx.rels) {
+    if (claimed.has(r.id) || !routeTypes.test(String(r.tags?.route ?? ''))) continue
+    const stops = relationStops(r, idx, spec, r.tags?.route)
+    const hits = new Set(stops.map((x) => normName(x.name)).filter((n) => orphanNames.has(n)))
+    if (hits.size >= 2) adopted.push(r)
+  }
+  return adopted
+}
+
+// Saved progress is a list of found station ids, so a rebuild must keep each
+// station's id. Without this, one new station shifted every id after it (one
+// added GWR station renumbered 1,241 National Rail stations). Matches the
+// previous build by line + name, then by name alone, then by the nearest
+// station on the same line within 300 m (a renamed stop); new stations get
+// ids after the highest one ever used.
+function keepStableIds(features, previous) {
+  if (!Array.isArray(previous) || !previous.length) return features
+  const prev = previous
+    .filter((f) => Number.isFinite(Number(f.id)) && f.properties?.name)
+    .map((f) => ({
+      id: Number(f.id),
+      line: f.properties.line,
+      name: normName(f.properties.name),
+      coordinates: f.geometry?.coordinates,
+    }))
+  const taken = new Set()
+  const pick = (candidates) => {
+    const c = candidates.find((x) => !taken.has(x.id))
+    if (c) taken.add(c.id)
+    return c?.id
+  }
+  const assigned = new Map()
+  const passes = [
+    (f, n) => prev.filter((p) => p.line === f.properties.line && p.name === n),
+    (f, n) => {
+      const same = prev.filter((p) => p.name === n)
+      return same.length === 1 ? same : []
+    },
+    (f) =>
+      prev
+        .filter(
+          (p) =>
+            p.line === f.properties.line &&
+            p.coordinates &&
+            haversine(p.coordinates, f.geometry.coordinates) < 300,
+        )
+        .sort(
+          (a, b) =>
+            haversine(a.coordinates, f.geometry.coordinates) -
+            haversine(b.coordinates, f.geometry.coordinates),
+        ),
+  ]
+  for (const pass of passes) {
+    for (const f of features) {
+      if (assigned.has(f)) continue
+      const id = pick(pass(f, normName(f.properties.name)))
+      if (id !== undefined) assigned.set(f, id)
+    }
+  }
+  let next = Math.max(...prev.map((p) => p.id), -1) + 1
+  for (const f of features) {
+    const id = assigned.has(f) ? assigned.get(f) : next++
+    f.id = id
+    f.properties.id = id
+  }
+  return features.sort((a, b) => a.id - b.id)
+}
+
 // ------------------------------------------------------------------ main
 
 async function buildCity(spec, args, osmCache) {
@@ -1470,12 +1581,38 @@ async function buildCity(spec, args, osmCache) {
   const lines = {}
   const used = new Set()
   let id = 0
+  const claimed = new Set(
+    spec.adoptUnclaimedRoutes
+      ? idx.rels
+          .filter((r) =>
+            spec.lines.some((line) =>
+              matches(line.match, { ...(r.tags || {}), '@id': String(r.id) }),
+            ),
+          )
+          .map((r) => r.id)
+      : [],
+  )
   spec.lines.forEach((line, order) => {
     const rels = idx.rels.filter((r) =>
       matches(line.match, { ...(r.tags || {}), '@id': String(r.id) }),
     )
+    let built = buildLine(line, rels, idx, spec)
+    if (spec.adoptUnclaimedRoutes && line.stationTags) {
+      const adopted = adoptUnclaimedRoutes(built, idx, spec, claimed)
+      if (adopted.length) {
+        adopted.forEach((r) => claimed.add(r.id))
+        rels.push(...adopted)
+        built = buildLine(line, rels, idx, spec)
+        report.push(
+          `- ${line.id}: drew ${adopted.length} unclaimed route(s) through its unconnected stations: ${[
+            ...new Set(adopted.map((r) => r.tags?.name || `relation ${r.id}`)),
+          ]
+            .slice(0, 8)
+            .join(' / ')}`,
+        )
+      }
+    }
     rels.forEach((r) => used.add(r.id))
-    const built = buildLine(line, rels, idx, spec)
     const color =
       line.color || osmColour(rels) || PALETTE[order % PALETTE.length]
     lines[line.id] = {
@@ -1572,10 +1709,19 @@ async function buildCity(spec, args, osmCache) {
     for (const u of uniqueUnused.slice(0, 80)) report.push(`  - ${u}`)
   }
 
+  const featuresFile = path.join(dataDir, 'features.json')
+  if (fs.existsSync(featuresFile)) {
+    try {
+      keepStableIds(features, JSON.parse(fs.readFileSync(featuresFile, 'utf8')).features)
+    } catch (error) {
+      report.push(`- ⚠️ could not read the previous features.json to keep ids: ${error.message}`)
+    }
+  }
+
   if (!args['dry-run']) {
     fs.mkdirSync(dataDir, { recursive: true })
     fs.writeFileSync(
-      path.join(dataDir, 'features.json'),
+      featuresFile,
       `${JSON.stringify({ type: 'FeatureCollection', features }, null, 2)}\n`,
     )
     fs.writeFileSync(
@@ -1639,4 +1785,6 @@ module.exports = {
   buildLine,
   indexOsm,
   relationStops,
+  keepStableIds,
+  adoptUnclaimedRoutes,
 }
