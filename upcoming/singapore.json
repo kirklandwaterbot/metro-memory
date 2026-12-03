@@ -1,0 +1,705 @@
+{
+  "city": "singapore",
+  "entries": [
+    {
+      "id": "wd:Q18209229",
+      "refs": [
+        "wd:Q18209229"
+      ],
+      "name": "Bedok South MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.948276,
+        1.316613
+      ],
+      "line": "SingaporeTEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeTEL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18209229"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q18386327",
+      "refs": [
+        "wd:Q18386327"
+      ],
+      "name": "Sungei Bedok MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.964722,
+        1.328889
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeDTL",
+          "score": 3
+        },
+        {
+          "line": "SingaporeTEL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18386327"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q18395717",
+      "refs": [
+        "wd:Q18395717"
+      ],
+      "name": "Xilin MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.964722,
+        1.328889
+      ],
+      "line": "SingaporeDTL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeDTL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18395717"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q19580291",
+      "refs": [
+        "wd:Q19580291"
+      ],
+      "name": "Cantonment MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.836659,
+        1.272814
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19580291"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-03",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html",
+        "tier": 1,
+        "quote": "Latest Updates: The Circle Line Stage 6 (CCL6) opened for passenger service on 12 July 2026."
+      },
+      "firstSeen": "2026-12-03",
+      "promotedOn": "2026-12-03",
+      "featureId": 247,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q20983869",
+      "refs": [
+        "wd:Q20983869"
+      ],
+      "name": "Keppel MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.830385,
+        1.269988
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20983869"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-03",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html",
+        "tier": 1,
+        "quote": "The Circle Line Stage 6 (CCL6) opened for passenger service on 12 July 2026."
+      },
+      "firstSeen": "2026-12-03",
+      "promotedOn": "2026-12-03",
+      "featureId": 248,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q22082862",
+      "refs": [
+        "wd:Q22082862"
+      ],
+      "name": "Prince Edward Road MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.847298,
+        1.273254
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "wikidata",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-07-12; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q22082862"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-03",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.straitstimes.com/singapore/transport/keppel-cantonment-prince-edward-road-mrt-stations-on-circle-line-to-open-on-july-12",
+        "tier": 3,
+        "quote": "Keppel, Cantonment, Prince Edward Road MRT stations on Circle Line to open on July 12"
+      },
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q54086765",
+      "refs": [
+        "wd:Q54086765"
+      ],
+      "name": "Jurong Town Hall MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.746,
+        1.326
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54086765"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q54086819",
+      "refs": [
+        "wd:Q54086819"
+      ],
+      "name": "Choa Chu Kang West MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.740796,
+        1.379755
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54086819"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q55426686",
+      "refs": [
+        "wd:Q55426686"
+      ],
+      "name": "Gek Poh MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.698099,
+        1.348315
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55426686"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q55628510",
+      "refs": [
+        "wd:Q55628510"
+      ],
+      "name": "Pandan Reservoir MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.745,
+        1.32
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55628510"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q60569486",
+      "refs": [
+        "wd:Q60569486"
+      ],
+      "name": "Founders' Memorial MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.8687,
+        1.2912
+      ],
+      "line": "SingaporeTEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeTEL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60569486"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q64038085",
+      "refs": [
+        "wd:Q64038085"
+      ],
+      "name": "Brickland MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.7479,
+        1.3697
+      ],
+      "line": "SingaporeNSL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeNSL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q64038085"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q96377155",
+      "refs": [
+        "wd:Q96377155"
+      ],
+      "name": "Elias MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.938,
+        1.384
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96377155"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q114152838",
+      "refs": [
+        "wd:Q114152838"
+      ],
+      "name": "West Coast MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.757828,
+        1.31079
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114152838"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q114237640",
+      "refs": [
+        "wd:Q114237640"
+      ],
+      "name": "Turf City MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.794444,
+        1.340833
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114237640"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q114237660",
+      "refs": [
+        "wd:Q114237660"
+      ],
+      "name": "Maju MRT",
+      "alternateNames": [],
+      "coordinates": [
+        103.776944,
+        1.328333
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114237660"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

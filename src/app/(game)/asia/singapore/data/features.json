@@ -5406,6 +5406,40 @@
         ]
       },
       "id": 246
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.836659,
+          1.272814
+        ]
+      },
+      "properties": {
+        "id": 247,
+        "name": "Cantonment MRT",
+        "line": "SingaporeCCL",
+        "order": 34
+      },
+      "id": 247
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.830385,
+          1.269988
+        ]
+      },
+      "properties": {
+        "id": 248,
+        "name": "Keppel MRT",
+        "line": "SingaporeCCL",
+        "order": 35
+      },
+      "id": 248
     }
   ],
   "properties": {
