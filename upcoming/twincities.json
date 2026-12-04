@@ -1,0 +1,41 @@
+{
+  "city": "twincities",
+  "entries": [
+    {
+      "id": "wd:Q140753416",
+      "refs": [
+        "wd:Q140753416"
+      ],
+      "name": "Shady Oak",
+      "alternateNames": [],
+      "coordinates": [
+        -93.42082,
+        44.91777
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140753416"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

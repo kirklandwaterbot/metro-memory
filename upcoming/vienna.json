@@ -1,0 +1,176 @@
+{
+  "city": "vienna",
+  "entries": [
+    {
+      "id": "wd:Q17644548",
+      "refs": [
+        "wd:Q17644548"
+      ],
+      "name": "Lina-Loos-Platz",
+      "alternateNames": [],
+      "coordinates": [
+        16.4786,
+        48.2285
+      ],
+      "line": "ViennaUBahnU2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ViennaUBahnU2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-19",
+        "source": "wikidata",
+        "date": "2026-01-19",
+        "latest": "2026-01-19",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-19",
+        "source": "wikidata",
+        "date": "2026-01-19",
+        "latest": "2026-01-19",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-01-19; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17644548"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q18028832",
+      "refs": [
+        "wd:Q18028832"
+      ],
+      "name": "Reinprechtsdorfer Straße",
+      "alternateNames": [],
+      "coordinates": [
+        16.3545,
+        48.1867
+      ],
+      "line": "ViennaUBahnU2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ViennaUBahnU2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18028832"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q18028834",
+      "refs": [
+        "wd:Q18028834"
+      ],
+      "name": "Frankhplatz",
+      "alternateNames": [],
+      "coordinates": [
+        16.3561,
+        48.2156
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18028834"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116047405",
+      "refs": [
+        "wd:Q116047405"
+      ],
+      "name": "Matzleinsdorfer Platz",
+      "alternateNames": [],
+      "coordinates": [
+        16.3584,
+        48.1802
+      ],
+      "line": "ViennaUBahnU2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ViennaUBahnU2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116047405"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
