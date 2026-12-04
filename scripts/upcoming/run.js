@@ -14,7 +14,9 @@
  *   --skip-discover      don't query OSM/Wikidata; just re-evaluate tracked entries
  *   --skip-promote       track only; never write into game data
  *   --no-web             skip the optional web/LLM check
- *   --web-limit=N        max web checks per run (default 15)
+ *   --web-limit=N        max web checks per run (default 15; each uses up to 2 SerpApi
+ *                        searches, and all searches stay under the 250/month hard cap
+ *                        in lib/serpBudget.js)
  *   --no-route-stubs     don't draw connector segments to new stations
  *   --today=YYYY-MM-DD   pretend it's this date (testing)
  *   --fixtures=DIR       read <slug>.overpass.json / <slug>.wikidata.json from DIR instead of the network
@@ -32,7 +34,7 @@ const overpass = require('./lib/overpass')
 const wikidata = require('./lib/wikidata')
 const { mergeIntoStore, refreshEntry } = require('./lib/discover')
 const { promotionDecision, applyEntry } = require('./lib/promote')
-const { webCheck, isWebCheckEnabled } = require('./lib/web')
+const { webCheck, isWebCheckEnabled, isSerpBudgetExhausted, serpBudgetSummary } = require('./lib/web')
 const { buildReport } = require('./lib/report')
 const { todayIso, addDays, parseLooseDate } = require('./lib/dates')
 const { sleep } = require('./lib/http')
@@ -135,7 +137,7 @@ async function researchCity(slug, ctx) {
     const soon = addDays(today, 45)
     const lastWeek = addDays(today, -7)
     for (const e of store.entries) {
-      if (ctx.webBudget <= 0) break
+      if (ctx.webBudget <= 0 || isSerpBudgetExhausted()) break
       const relevant =
         e.status === 'due' ||
         e.status === 'overdue' ||
@@ -232,7 +234,9 @@ async function main() {
     if (totals.status !== 0) errors.push('generate-station-totals.js failed')
   }
 
-  const report = buildReport({ today, results, errors, webEnabled })
+  const serpUsage = webEnabled ? serpBudgetSummary() : null
+  if (serpUsage) console.error(`[upcoming] ${serpUsage}`)
+  const report = buildReport({ today, results, errors, webEnabled, serpUsage })
   if (typeof args.report === 'string') fs.writeFileSync(args.report, `${report}\n`)
 
   const allConfirmed = results.every((r) => r.promoted.every((p) => p.decision.confidence === 'confirmed'))
@@ -245,6 +249,7 @@ async function main() {
     promoted: promotedCount,
     allPromotionsConfirmed: allConfirmed,
     webChecks: webEnabled,
+    serpUsage,
     errors,
   }
   if (process.env.GITHUB_OUTPUT) {

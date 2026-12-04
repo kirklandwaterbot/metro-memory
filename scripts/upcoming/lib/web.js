@@ -5,6 +5,7 @@
 // set, this module does nothing and the updater relies on OSM + Wikidata only.
 
 const { fetchWithTimeout } = require('./http')
+const { getSerpBudget } = require('./serpBudget')
 
 function config() {
   const serp = process.env.SERPAPI_API_KEY?.trim() || ''
@@ -37,7 +38,9 @@ function tierOf(url) {
   return 3
 }
 
+// Every SerpApi call must pass the monthly budget check first (hard cap: 250).
 async function search(query, cfg) {
+  if (!(await getSerpBudget(cfg.serp).allowSearch())) return []
   const params = new URLSearchParams({ engine: 'google', q: query, api_key: cfg.serp, num: '6' })
   const res = await fetchWithTimeout(`https://serpapi.com/search.json?${params}`, {}, 20000)
   if (!res.ok) return []
@@ -98,6 +101,7 @@ async function askModel(system, user, cfg) {
 async function webCheck(entry, cityLabel, today) {
   const cfg = config()
   if (!cfg.enabled) return null
+  if (getSerpBudget(cfg.serp).exhausted) return null
   const queries = [
     `"${entry.name}" station ${cityLabel} opening date`,
     `"${entry.name}" station ${cityLabel} opened`,
@@ -140,4 +144,14 @@ Answer ONLY from the provided sources. Return JSON:
   }
 }
 
-module.exports = { webCheck, isWebCheckEnabled, tierOf }
+function isSerpBudgetExhausted() {
+  const cfg = config()
+  return Boolean(cfg.serp) && getSerpBudget(cfg.serp).exhausted
+}
+
+function serpBudgetSummary() {
+  const cfg = config()
+  return cfg.serp ? getSerpBudget(cfg.serp).summary() : null
+}
+
+module.exports = { webCheck, isWebCheckEnabled, isSerpBudgetExhausted, serpBudgetSummary, tierOf }

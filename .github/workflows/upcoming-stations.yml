@@ -8,6 +8,10 @@ name: Upcoming Stations Auto-Updater
 # Optional:
 #   secrets SERPAPI_API_KEY + AUTOMATION_LLM_API_KEY, var AUTOMATION_LLM_MODEL
 #     -> also web-checks stations whose opening is due (exact dates, delays).
+#     SerpApi use is hard-capped at 250 searches per billing month
+#     (scripts/upcoming/lib/serpBudget.js): usage is checked with SerpApi's free
+#     Account API before every search, and searching stops at the cap.
+#     var SERPAPI_MONTHLY_CAP can lower the cap (never raise it).
 #   var UPCOMING_AUTO_MERGE=1
 #     -> auto-merge the PR when every station it adds is confirmed open.
 #   var UPCOMING_BATCH_SIZE (default 20)
@@ -75,6 +79,7 @@ jobs:
           INPUT_ALL: ${{ inputs.all }}
           BATCH: ${{ vars.UPCOMING_BATCH_SIZE || '20' }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          SERPAPI_MONTHLY_CAP: ${{ vars.SERPAPI_MONTHLY_CAP }}
           AUTOMATION_LLM_API_KEY: ${{ secrets.AUTOMATION_LLM_API_KEY }}
           AUTOMATION_LLM_MODEL: ${{ vars.AUTOMATION_LLM_MODEL }}
           AUTOMATION_LLM_BASE_URL: ${{ vars.AUTOMATION_LLM_BASE_URL }}
