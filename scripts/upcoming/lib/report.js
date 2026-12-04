@@ -23,7 +23,7 @@ function link(entry) {
   return parts.length ? ` — ${parts.join(' · ')}` : ''
 }
 
-function buildReport({ today, results, errors, webEnabled }) {
+function buildReport({ today, results, errors, webEnabled, serpUsage }) {
   const out = []
   out.push(`# Upcoming stations update — ${today}`)
   out.push('')
@@ -31,6 +31,10 @@ function buildReport({ today, results, errors, webEnabled }) {
     `Cities researched: ${results.length}. Sources: OpenStreetMap, Wikidata${webEnabled ? ', web search + LLM check' : ''}.`,
   )
   out.push('')
+  if (serpUsage) {
+    out.push(`_${serpUsage}._`)
+    out.push('')
+  }
 
   const section = (title, rows) => {
     if (!rows.length) return
