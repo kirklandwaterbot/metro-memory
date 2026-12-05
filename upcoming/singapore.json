@@ -58,11 +58,11 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "SingaporeTEL",
+          "line": "SingaporeDTL",
           "score": 3
         },
         {
-          "line": "SingaporeDTL",
+          "line": "SingaporeTEL",
           "score": 3
         }
       ],
@@ -370,20 +370,21 @@
     {
       "id": "wd:Q54086819",
       "refs": [
-        "wd:Q54086819"
+        "wd:Q54086819",
+        "osm:node/5629904494"
       ],
-      "name": "Choa Chu Kang West MRT",
+      "name": "Choa Chu Kang West",
       "alternateNames": [],
       "coordinates": [
-        103.740796,
-        1.379755
+        103.74,
+        1.379215
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -396,6 +397,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54086819"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904494"
         }
       ],
       "webCheck": null,
@@ -698,6 +703,886 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629903986",
+      "refs": [
+        "osm:node/5629903986"
+      ],
+      "name": "Nanyang Crescent",
+      "alternateNames": [],
+      "coordinates": [
+        103.680976,
+        1.348531
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629903986"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629903991",
+      "refs": [
+        "osm:node/5629903991"
+      ],
+      "name": "Nanyang Gateway",
+      "alternateNames": [],
+      "coordinates": [
+        103.686601,
+        1.353701
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629903991"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904201",
+      "refs": [
+        "osm:node/5629904201"
+      ],
+      "name": "Jurong Hill",
+      "alternateNames": [],
+      "coordinates": [
+        103.710216,
+        1.318591
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904201"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904220",
+      "refs": [
+        "osm:node/5629904220"
+      ],
+      "name": "Tukang",
+      "alternateNames": [],
+      "coordinates": [
+        103.709247,
+        1.325406
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904220"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629903715",
+      "refs": [
+        "osm:node/5629903715"
+      ],
+      "name": "Pandan Reservoir",
+      "alternateNames": [],
+      "coordinates": [
+        103.744836,
+        1.320528
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629903715"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904028",
+      "refs": [
+        "osm:node/5629904028"
+      ],
+      "name": "Jurong Town Hall",
+      "alternateNames": [],
+      "coordinates": [
+        103.745188,
+        1.326348
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904028"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904462",
+      "refs": [
+        "osm:node/5629904462"
+      ],
+      "name": "Jurong West",
+      "alternateNames": [],
+      "coordinates": [
+        103.708289,
+        1.34919
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904462"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904470",
+      "refs": [
+        "osm:node/5629904470"
+      ],
+      "name": "Corporation",
+      "alternateNames": [],
+      "coordinates": [
+        103.713846,
+        1.352998
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904470"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904070",
+      "refs": [
+        "osm:node/5629904070"
+      ],
+      "name": "Toh Guan",
+      "alternateNames": [],
+      "coordinates": [
+        103.742527,
+        1.33995
+      ],
+      "line": "SingaporeNSL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeNSL",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904070"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629901679",
+      "refs": [
+        "osm:node/5629901679"
+      ],
+      "name": "Bukit Batok West",
+      "alternateNames": [],
+      "coordinates": [
+        103.739547,
+        1.345641
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629901679"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629901713",
+      "refs": [
+        "osm:node/5629901713"
+      ],
+      "name": "Tengah Park",
+      "alternateNames": [],
+      "coordinates": [
+        103.736805,
+        1.352294
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629901713"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629904474",
+      "refs": [
+        "osm:node/5629904474"
+      ],
+      "name": "Hong Kah",
+      "alternateNames": [],
+      "coordinates": [
+        103.726118,
+        1.358065
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629904474"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5629901708",
+      "refs": [
+        "osm:node/5629901708"
+      ],
+      "name": "Tengah Plantation",
+      "alternateNames": [],
+      "coordinates": [
+        103.733454,
+        1.357338
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5629901708"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1008913156",
+      "refs": [
+        "osm:way/1008913156"
+      ],
+      "name": "Keppel",
+      "alternateNames": [],
+      "coordinates": [
+        103.830708,
+        1.270462
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 24
+        },
+        {
+          "line": "SingaporeNEL",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1008913156"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html",
+        "tier": 1,
+        "quote": "The Circle Line Stage 6 (CCL6) opened for passenger service on 12 July 2026."
+      },
+      "firstSeen": "2026-12-05",
+      "promotedOn": "2026-12-05",
+      "featureId": 249,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/1008913158",
+      "refs": [
+        "osm:way/1008913158"
+      ],
+      "name": "Prince Edward Road",
+      "alternateNames": [],
+      "coordinates": [
+        103.8471,
+        1.273286
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 20
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1008913158"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html",
+        "tier": 1,
+        "quote": "The Circle Line Stage 6 (CCL6) opened for passenger service on 12 July 2026."
+      },
+      "firstSeen": "2026-12-05",
+      "promotedOn": "2026-12-05",
+      "featureId": 250,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/1008913157",
+      "refs": [
+        "osm:way/1008913157"
+      ],
+      "name": "Cantonment",
+      "alternateNames": [],
+      "coordinates": [
+        103.837062,
+        1.273107
+      ],
+      "line": "SingaporeCCL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeCCL",
+          "score": 18
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-07-12",
+        "source": "web",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-07-12",
+        "source": "osm:start_date",
+        "date": "2026-07-12",
+        "latest": "2026-07-12",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1008913157"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-07-12",
+        "announcedDate": "2026-07-12",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/circle_line_6.html",
+        "tier": 1,
+        "quote": "The Circle Line Stage 6 (CCL6) opened for passenger service on 12 July 2026."
+      },
+      "firstSeen": "2026-12-05",
+      "promotedOn": "2026-12-05",
+      "featureId": 251,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/589568939",
+      "refs": [
+        "osm:way/589568939"
+      ],
+      "name": "Tawas",
+      "alternateNames": [],
+      "coordinates": [
+        103.691889,
+        1.350659
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/589568939"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/298087544",
+      "refs": [
+        "osm:way/298087544"
+      ],
+      "name": "Bedok South",
+      "alternateNames": [],
+      "coordinates": [
+        103.949051,
+        1.316441
+      ],
+      "line": "SingaporeTEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeTEL",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087544"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/298087598",
+      "refs": [
+        "osm:way/298087598"
+      ],
+      "name": "Sungei Bedok",
+      "alternateNames": [],
+      "coordinates": [
+        103.95726,
+        1.320392
+      ],
+      "line": "SingaporeTEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeTEL",
+          "score": 10
+        },
+        {
+          "line": "SingaporeDTL",
+          "score": 8
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087598"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/715734164",
+      "refs": [
+        "osm:way/715734164"
+      ],
+      "name": "Tampines North",
+      "alternateNames": [],
+      "coordinates": [
+        103.938121,
+        1.369364
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/715734164"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:relation/21185135",
+      "refs": [
+        "osm:relation/21185135"
+      ],
+      "name": "Xilin",
+      "alternateNames": [],
+      "coordinates": [
+        103.9649,
+        1.328656
+      ],
+      "line": "SingaporeDTL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SingaporeDTL",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/relation/21185135"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
       "promotedOn": null,
       "featureId": null
     }

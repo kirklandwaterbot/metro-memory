@@ -1,0 +1,209 @@
+{
+  "city": "warsaw",
+  "entries": [
+    {
+      "id": "wd:Q638861",
+      "refs": [
+        "wd:Q638861"
+      ],
+      "name": "Plac Konstytucji",
+      "alternateNames": [],
+      "coordinates": [
+        21.014167,
+        52.225278
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q638861"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q638876",
+      "refs": [
+        "wd:Q638876"
+      ],
+      "name": "Muranów",
+      "alternateNames": [],
+      "coordinates": [
+        20.998889,
+        52.25
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q638876"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q104817294",
+      "refs": [
+        "wd:Q104817294"
+      ],
+      "name": "Lazurowa",
+      "alternateNames": [],
+      "coordinates": [
+        20.89587,
+        52.23838
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104817294"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q105105518",
+      "refs": [
+        "wd:Q105105518"
+      ],
+      "name": "Karolin",
+      "alternateNames": [],
+      "coordinates": [
+        20.88634,
+        52.21649
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105105518"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q110491404",
+      "refs": [
+        "wd:Q110491404"
+      ],
+      "name": "Chrzanów",
+      "alternateNames": [],
+      "coordinates": [
+        20.889444,
+        52.226944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110491404"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

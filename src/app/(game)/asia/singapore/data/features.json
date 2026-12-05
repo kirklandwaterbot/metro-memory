@@ -5440,6 +5440,57 @@
         "order": 35
       },
       "id": 248
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.830708,
+          1.270462
+        ]
+      },
+      "properties": {
+        "id": 249,
+        "name": "Keppel",
+        "line": "SingaporeCCL",
+        "order": 36
+      },
+      "id": 249
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8471,
+          1.273286
+        ]
+      },
+      "properties": {
+        "id": 250,
+        "name": "Prince Edward Road",
+        "line": "SingaporeCCL",
+        "order": 37
+      },
+      "id": 250
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.837062,
+          1.273107
+        ]
+      },
+      "properties": {
+        "id": 251,
+        "name": "Cantonment",
+        "line": "SingaporeCCL",
+        "order": 38
+      },
+      "id": 251
     }
   ],
   "properties": {

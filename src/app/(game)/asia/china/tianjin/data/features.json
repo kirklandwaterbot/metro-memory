@@ -6737,6 +6737,48 @@
         ]
       },
       "id": 279
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.11576,
+          39.12711
+        ]
+      },
+      "properties": {
+        "id": 280,
+        "name": "Leshandao",
+        "display_name": "Leshandao",
+        "line": "tianjin8",
+        "order": 13,
+        "alternate_names": [
+          "乐山道"
+        ]
+      },
+      "id": 280
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22616,
+          39.09572
+        ]
+      },
+      "properties": {
+        "id": 281,
+        "name": "Xiangjiangdao",
+        "display_name": "Xiangjiangdao",
+        "line": "tianjin8",
+        "order": 14,
+        "alternate_names": [
+          "湘江道"
+        ]
+      },
+      "id": 281
     }
   ]
 }

@@ -2354,6 +2354,40 @@
         "order": 116
       },
       "id": 147
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.478568,
+          48.228439
+        ]
+      },
+      "properties": {
+        "id": 405,
+        "name": "Lina-Loos-Platz",
+        "line": "ViennaUBahnU2",
+        "order": 148
+      },
+      "id": 405
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.503301,
+          48.235149
+        ]
+      },
+      "properties": {
+        "id": 406,
+        "name": "Aspern Nord Mayrederbrücke",
+        "line": "ViennaUBahnU2",
+        "order": 149
+      },
+      "id": 406
     }
   ],
   "properties": {

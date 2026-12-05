@@ -19,11 +19,11 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "tianjin4",
+          "line": "tianjin7",
           "score": 3
         },
         {
-          "line": "tianjin7",
+          "line": "tianjin4",
           "score": 3
         }
       ],
@@ -290,7 +290,13 @@
         "latest": "2026-11-28",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-11-28",
         "source": "wikidata",
@@ -299,18 +305,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q142309742"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide",
+        "tier": 1,
+        "quote": "Opened November 28, 2026"
+      },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-05",
+      "featureId": 280,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309743",
@@ -345,7 +360,13 @@
         "latest": "2026-11-28",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-11-28",
         "source": "wikidata",
@@ -362,7 +383,15 @@
           "url": "https://www.wikidata.org/wiki/Q142309743"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/L%C3%BCshui%20Park%20Station/8078154",
+        "tier": 3,
+        "quote": "On November 28, 2026, the connection to Tianjin Metro Line 8 opened for operation."
+      },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
       "featureId": null
@@ -469,7 +498,13 @@
         "latest": "2026-11-28",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-11-28",
         "source": "wikidata",
@@ -486,7 +521,15 @@
           "url": "https://www.wikidata.org/wiki/Q142309745"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/Nanfenglu%20Station/8078149",
+        "tier": 3,
+        "quote": "On November 28, 2026, the Phase I Project and Extension Line of Tianjin Metro Line 8 opened, and Nanfenglu Station was put into operation."
+      },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
       "featureId": null
@@ -726,7 +769,13 @@
         "latest": "2026-11-28",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-11-28",
         "source": "wikidata",
@@ -735,18 +784,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q142309749"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
+      },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-05",
+      "featureId": 281,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309750",
