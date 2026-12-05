@@ -1,0 +1,785 @@
+{
+  "city": "suzhou",
+  "entries": [
+    {
+      "id": "osm:node/8581515317",
+      "refs": [
+        "osm:node/8581515317"
+      ],
+      "name": "春丰路",
+      "alternateNames": [],
+      "coordinates": [
+        120.552027,
+        31.432249
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8581515317"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9778895233",
+      "refs": [
+        "osm:node/9778895233"
+      ],
+      "name": "春光路",
+      "alternateNames": [],
+      "coordinates": [
+        120.557213,
+        31.439907
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9778895233"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9778895215",
+      "refs": [
+        "osm:node/9778895215"
+      ],
+      "name": "永昌路",
+      "alternateNames": [],
+      "coordinates": [
+        120.570414,
+        31.443246
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9778895215"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9778895214",
+      "refs": [
+        "osm:node/9778895214"
+      ],
+      "name": "石港路",
+      "alternateNames": [],
+      "coordinates": [
+        120.585078,
+        31.438099
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9778895214"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/6172569943",
+      "refs": [
+        "osm:node/6172569943"
+      ],
+      "name": "华云",
+      "alternateNames": [],
+      "coordinates": [
+        120.786739,
+        31.27533
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6172569943"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13971777221",
+      "refs": [
+        "osm:node/13971777221"
+      ],
+      "name": "七星",
+      "alternateNames": [],
+      "coordinates": [
+        120.842235,
+        30.811026
+      ],
+      "line": "suzhou2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou2",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13971777221"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13533424940",
+      "refs": [
+        "osm:node/13533424940"
+      ],
+      "name": "Guigu",
+      "alternateNames": [
+        "归谷"
+      ],
+      "coordinates": [
+        120.881787,
+        30.835602
+      ],
+      "line": "suzhou2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou2",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13533424940"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516002826",
+      "refs": [
+        "osm:node/13516002826"
+      ],
+      "name": "Jiashan",
+      "alternateNames": [
+        "嘉善火车"
+      ],
+      "coordinates": [
+        120.91191,
+        30.852477
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 1
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516002826"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516002825",
+      "refs": [
+        "osm:node/13516002825"
+      ],
+      "name": "Sino-Singapore Industrial Park",
+      "alternateNames": [
+        "中新产业园"
+      ],
+      "coordinates": [
+        120.932346,
+        30.893548
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516002825"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516041043",
+      "refs": [
+        "osm:node/13516041043"
+      ],
+      "name": "Fengnan",
+      "alternateNames": [
+        "枫南"
+      ],
+      "coordinates": [
+        120.995648,
+        30.8797
+      ],
+      "line": "suzhou2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou2",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516041043"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516002824",
+      "refs": [
+        "osm:node/13516002824"
+      ],
+      "name": "Yaozhuang",
+      "alternateNames": [
+        "姚庄"
+      ],
+      "coordinates": [
+        120.93487,
+        30.916427
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516002824"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516002823",
+      "refs": [
+        "osm:node/13516002823"
+      ],
+      "name": "Xitang",
+      "alternateNames": [
+        "西塘"
+      ],
+      "coordinates": [
+        120.911248,
+        30.949284
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516002823"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516002822",
+      "refs": [
+        "osm:node/13516002822"
+      ],
+      "name": "Xiangfudang",
+      "alternateNames": [
+        "祥符荡"
+      ],
+      "coordinates": [
+        120.90513,
+        30.981177
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516002822"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12326998465",
+      "refs": [
+        "osm:node/12326998465"
+      ],
+      "name": "Water Town Living Room",
+      "alternateNames": [
+        "水乡客厅"
+      ],
+      "coordinates": [
+        120.912963,
+        31.042805
+      ],
+      "line": "suzhou1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou1",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12326998465"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516041044",
+      "refs": [
+        "osm:node/13516041044"
+      ],
+      "name": "Fengjing",
+      "alternateNames": [
+        "枫泾"
+      ],
+      "coordinates": [
+        121.031702,
+        30.896177
+      ],
+      "line": "suzhou2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou2",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516041044"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q19852367",
+      "refs": [
+        "wd:Q19852367"
+      ],
+      "name": "Anzhen",
+      "alternateNames": [
+        "安镇"
+      ],
+      "coordinates": [
+        120.464039,
+        31.607331
+      ],
+      "line": "suzhou2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19852367"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130265271",
+      "refs": [
+        "wd:Q130265271"
+      ],
+      "name": "Moyang",
+      "alternateNames": [
+        "莫阳"
+      ],
+      "coordinates": [
+        120.612727,
+        31.432871
+      ],
+      "line": "suzhou7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130265271"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130265272",
+      "refs": [
+        "wd:Q130265272"
+      ],
+      "name": "Zhujing",
+      "alternateNames": [
+        "朱泾"
+      ],
+      "coordinates": [
+        120.628423,
+        31.432951
+      ],
+      "line": "suzhou7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130265272"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130269878",
+      "refs": [
+        "wd:Q130269878"
+      ],
+      "name": "Xuenan",
+      "alternateNames": [
+        "雪南"
+      ],
+      "coordinates": [
+        120.648906,
+        31.423049
+      ],
+      "line": "suzhou7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "suzhou7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130269878"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

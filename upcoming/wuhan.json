@@ -1,0 +1,41 @@
+{
+  "city": "wuhan",
+  "entries": [
+    {
+      "id": "wd:Q141488911",
+      "refs": [
+        "wd:Q141488911"
+      ],
+      "name": "工业路",
+      "alternateNames": [],
+      "coordinates": [
+        114.382778,
+        30.621667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141488911"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

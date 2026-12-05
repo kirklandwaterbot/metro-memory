@@ -1,0 +1,173 @@
+{
+  "city": "rome",
+  "entries": [
+    {
+      "id": "wd:Q4009607",
+      "refs": [
+        "wd:Q4009607"
+      ],
+      "name": "Venezia",
+      "alternateNames": [],
+      "coordinates": [
+        12.482778,
+        41.895528
+      ],
+      "line": "Metro C",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Metro C",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4009607"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q5097164",
+      "refs": [
+        "wd:Q5097164"
+      ],
+      "name": "Chiesa Nuova",
+      "alternateNames": [],
+      "coordinates": [
+        12.468889,
+        41.897778
+      ],
+      "line": "Metro C",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Metro C",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5097164"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124424015",
+      "refs": [
+        "wd:Q124424015"
+      ],
+      "name": "Roma Pigneto",
+      "alternateNames": [
+        "Stazione di Roma Pigneto"
+      ],
+      "coordinates": [
+        12.527478,
+        41.888783
+      ],
+      "line": "Roma-Viterbo",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Roma-Viterbo",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124424015"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q132559393",
+      "refs": [
+        "wd:Q132559393"
+      ],
+      "name": "Torrino-Mezzocammino",
+      "alternateNames": [
+        "stazione di Torrino-Mezzocammino"
+      ],
+      "coordinates": [
+        12.419928,
+        41.804525
+      ],
+      "line": "Roma-Lido",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Roma-Lido",
+          "score": 6
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132559393"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

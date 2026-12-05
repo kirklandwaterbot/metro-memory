@@ -1,0 +1,242 @@
+{
+  "city": "shiraz",
+  "entries": [
+    {
+      "id": "osm:node/7724682270",
+      "refs": [
+        "osm:node/7724682270"
+      ],
+      "name": "Aryan",
+      "alternateNames": [
+        "آرین"
+      ],
+      "coordinates": [
+        52.450352,
+        29.715161
+      ],
+      "line": "SHIR2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SHIR2",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7724682270"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7724682281",
+      "refs": [
+        "osm:node/7724682281"
+      ],
+      "name": "Sanaye'",
+      "alternateNames": [
+        "صنایع"
+      ],
+      "coordinates": [
+        52.458493,
+        29.702295
+      ],
+      "line": "SHIR2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SHIR2",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7724682281"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7724682282",
+      "refs": [
+        "osm:node/7724682282"
+      ],
+      "name": "Shahid Beheshti",
+      "alternateNames": [
+        "شهید بهشتی"
+      ],
+      "coordinates": [
+        52.442655,
+        29.726023
+      ],
+      "line": "SHIR2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SHIR2",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7724682282"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109994782",
+      "refs": [
+        "wd:Q109994782"
+      ],
+      "name": "Saadiyeh",
+      "alternateNames": [],
+      "coordinates": [
+        52.56992,
+        29.61411
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109994782"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109994859",
+      "refs": [
+        "wd:Q109994859"
+      ],
+      "name": "Panzdah-e Khordad Metro Station (Shiraz)",
+      "alternateNames": [],
+      "coordinates": [
+        52.52838,
+        29.61967
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109994859"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109994917",
+      "refs": [
+        "wd:Q109994917"
+      ],
+      "name": "Hafezieh",
+      "alternateNames": [],
+      "coordinates": [
+        52.55648,
+        29.62618
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109994917"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

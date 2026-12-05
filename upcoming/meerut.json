@@ -1,0 +1,291 @@
+{
+  "city": "meerut",
+  "entries": [
+    {
+      "id": "osm:way/1465676447",
+      "refs": [
+        "osm:way/1465676447",
+        "wd:Q138755324"
+      ],
+      "name": "Modipuram Depot",
+      "alternateNames": [],
+      "coordinates": [
+        77.702485,
+        29.084772
+      ],
+      "line": "MEER1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MEER1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1465676447"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138755324"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124749455",
+      "refs": [
+        "wd:Q124749455"
+      ],
+      "name": "Meerut South RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.63203,
+        28.90388
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124749455"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131374961",
+      "refs": [
+        "wd:Q131374961"
+      ],
+      "name": "Shatabdi Nagar RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.67359,
+        28.94761
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131374961"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498901",
+      "refs": [
+        "wd:Q138498901"
+      ],
+      "name": "Modipuram RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.708842,
+        29.072326
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498901"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498937",
+      "refs": [
+        "wd:Q138498937"
+      ],
+      "name": "Begumpul RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.70571,
+        28.99672
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498937"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498988",
+      "refs": [
+        "wd:Q138498988"
+      ],
+      "name": "Bhaisali",
+      "alternateNames": [],
+      "coordinates": [
+        77.700344,
+        28.988057
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498988"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-11-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

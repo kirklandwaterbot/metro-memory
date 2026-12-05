@@ -5406,6 +5406,91 @@
         ]
       },
       "id": 246
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.836659,
+          1.272814
+        ]
+      },
+      "properties": {
+        "id": 247,
+        "name": "Cantonment MRT",
+        "line": "SingaporeCCL",
+        "order": 34
+      },
+      "id": 247
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.830385,
+          1.269988
+        ]
+      },
+      "properties": {
+        "id": 248,
+        "name": "Keppel MRT",
+        "line": "SingaporeCCL",
+        "order": 35
+      },
+      "id": 248
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.830708,
+          1.270462
+        ]
+      },
+      "properties": {
+        "id": 249,
+        "name": "Keppel",
+        "line": "SingaporeCCL",
+        "order": 36
+      },
+      "id": 249
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8471,
+          1.273286
+        ]
+      },
+      "properties": {
+        "id": 250,
+        "name": "Prince Edward Road",
+        "line": "SingaporeCCL",
+        "order": 37
+      },
+      "id": 250
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.837062,
+          1.273107
+        ]
+      },
+      "properties": {
+        "id": 251,
+        "name": "Cantonment",
+        "line": "SingaporeCCL",
+        "order": 38
+      },
+      "id": 251
     }
   ],
   "properties": {
