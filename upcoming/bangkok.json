@@ -1,0 +1,113 @@
+{
+  "city": "bangkok",
+  "entries": [
+    {
+      "id": "wd:Q16307650",
+      "refs": [
+        "wd:Q16307650"
+      ],
+      "name": "Siriraj (สถานีศิริราช)",
+      "alternateNames": [
+        "Siriraj",
+        "สถานีศิริราช"
+      ],
+      "coordinates": [
+        100.485056,
+        13.760694
+      ],
+      "line": "BangkokSRTLightRed",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BangkokSRTLightRed",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16307650"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q23925684",
+      "refs": [
+        "wd:Q23925684"
+      ],
+      "name": "Krung Thep Aphiwat Central Terminal (สถานีกลางกรุงเทพอภิวัฒน์)",
+      "alternateNames": [
+        "Krung Thep Aphiwat Central Terminal",
+        "สถานีกลางกรุงเทพอภิวัฒน์"
+      ],
+      "coordinates": [
+        100.541667,
+        13.805
+      ],
+      "line": "BangkokMRTBlue",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BangkokMRTBlue",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-10-29",
+        "source": "wikidata",
+        "date": "2026-10-29",
+        "latest": "2026-10-29",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-10-29",
+        "source": "wikidata",
+        "date": "2026-10-29",
+        "latest": "2026-10-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-10-29; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q23925684"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-06",
+        "opened": true,
+        "openedOn": "2023-01-19",
+        "announcedDate": null,
+        "url": "https://www.facebook.com/thaitrainguide/videos/pov-arriving-by-taxi-at-krung-thep-aphiwat-station/358582523293077/",
+        "tier": 3,
+        "quote": "Krung Thep Aphiwat Central Terminal (สถานีกลางกรุงเทพอภิวัฒน์) in Bangkok, Thailand. Filmed ..."
+      },
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

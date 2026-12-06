@@ -1,0 +1,79 @@
+{
+  "city": "almaty",
+  "entries": [
+    {
+      "id": "wd:Q48988288",
+      "refs": [
+        "wd:Q48988288"
+      ],
+      "name": "Kalkaman",
+      "alternateNames": [],
+      "coordinates": [
+        76.810571,
+        43.210005
+      ],
+      "line": "ALA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ALA1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-30",
+        "source": "wikidata",
+        "date": "2026-11-30",
+        "latest": "2026-11-30",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-01",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-01",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-06",
+          "from": "2026-11-30",
+          "to": "2026-12-01",
+          "source": "web"
+        }
+      ],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-01",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48988288"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-06",
+        "opened": true,
+        "openedOn": "2026-12-01",
+        "announcedDate": "2026-12-01",
+        "url": "https://en.tengrinews.kz/news_overview/new-metro-station-opens-in-almaty-photo-report-275169/",
+        "tier": 3,
+        "quote": "The long-awaited \"Kalkaman\" metro station has finally opened in Almaty following several delays."
+      },
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

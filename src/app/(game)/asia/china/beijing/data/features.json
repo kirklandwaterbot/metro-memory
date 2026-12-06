@@ -14355,6 +14355,27 @@
         "order": 6
       },
       "id": 572
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7001,
+          39.9079
+        ]
+      },
+      "properties": {
+        "id": 573,
+        "name": "Beijing Tongzhou",
+        "display_name": "Beijing Tongzhou",
+        "line": "beijingdaxing",
+        "order": 11,
+        "alternate_names": [
+          "北京通州"
+        ]
+      },
+      "id": 573
     }
   ]
 }

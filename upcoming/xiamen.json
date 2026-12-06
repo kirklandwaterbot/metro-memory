@@ -1049,18 +1049,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-09-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/xiamen/stations/chengchang)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q141474198"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-06",
+        "opened": true,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": "https://www.metroman.cn/en/cities/xiamen/stations/chengchang",
+        "tier": 1,
+        "quote": "First – Last Weekdays 08:00 – 20:18"
+      },
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-06",
+      "featureId": 89,
+      "promotionConfidence": "confirmed"
     }
   ]
 }
