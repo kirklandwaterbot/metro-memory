@@ -470,7 +470,13 @@
         "latest": "2025-12-27",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-27",
+        "source": "web",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-27",
         "source": "wikidata",
@@ -487,7 +493,15 @@
           "url": "https://www.wikidata.org/wiki/Q111802257"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-27",
+        "announcedDate": "2025-12-27",
+        "url": "https://baike.baidu.com/en/item/Dongbeiwang%20Station/889170",
+        "tier": 3,
+        "quote": "On December 27, Dongbeiwang Station opened for operation and began serving Beijing Subway Line 18."
+      },
       "firstSeen": "2026-12-06",
       "promotedOn": null,
       "featureId": null
@@ -525,7 +539,13 @@
         "latest": "2025-12-27",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-27",
+        "source": "web",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-27",
         "source": "wikidata",
@@ -534,18 +554,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-27; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://english.beijing.gov.cn/latest/news/202512/t20251227_4368231.html)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q111812996"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-27",
+        "announcedDate": "2025-12-27",
+        "url": "https://english.beijing.gov.cn/latest/news/202512/t20251227_4368231.html",
+        "tier": 1,
+        "quote": "Starting with the first trains today (December 27), three new urban rail transit lines and sections have entered trial operation in Beijing... Huilongguan Xidajie Station on Subway Line 18"
+      },
       "firstSeen": "2026-12-06",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-08",
+      "featureId": 574,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q112284157",

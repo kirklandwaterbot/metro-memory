@@ -12260,6 +12260,48 @@
         "order": 18
       },
       "id": 502
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.057962,
+          30.591088
+        ]
+      },
+      "properties": {
+        "id": 503,
+        "name": "Yizhou Avenue",
+        "display_name": "Yizhou Avenue",
+        "line": "chengdu30",
+        "order": 18,
+        "alternate_names": [
+          "益州大道"
+        ]
+      },
+      "id": 503
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.037287,
+          30.590497
+        ]
+      },
+      "properties": {
+        "id": 504,
+        "name": "Xinyuan Avenue",
+        "display_name": "Xinyuan Avenue",
+        "line": "chengdu30",
+        "order": 19,
+        "alternate_names": [
+          "新园大道"
+        ]
+      },
+      "id": 504
     }
   ]
 }

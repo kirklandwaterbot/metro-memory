@@ -1,0 +1,682 @@
+{
+  "city": "chennai",
+  "entries": [
+    {
+      "id": "wd:Q63442600",
+      "refs": [
+        "wd:Q63442600"
+      ],
+      "name": "Lighthouse",
+      "alternateNames": [],
+      "coordinates": [
+        80.27972,
+        13.04187
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q63442600"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q110269544",
+      "refs": [
+        "wd:Q110269544"
+      ],
+      "name": "Royapettah",
+      "alternateNames": [],
+      "coordinates": [
+        80.2641,
+        13.0544
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110269544"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q110324121",
+      "refs": [
+        "wd:Q110324121"
+      ],
+      "name": "Madhavaram Depot",
+      "alternateNames": [],
+      "coordinates": [
+        80.2374,
+        13.1568
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110324121"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q112683269",
+      "refs": [
+        "wd:Q112683269"
+      ],
+      "name": "Thirumayilai",
+      "alternateNames": [],
+      "coordinates": [
+        80.2676,
+        13.0368
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112683269"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044448",
+      "refs": [
+        "wd:Q134044448"
+      ],
+      "name": "Kutchery Road",
+      "alternateNames": [],
+      "coordinates": [
+        80.27276,
+        13.03451
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044448"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044463",
+      "refs": [
+        "wd:Q134044463"
+      ],
+      "name": "Alwarpet",
+      "alternateNames": [],
+      "coordinates": [
+        80.2599,
+        13.0381
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044463"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044480",
+      "refs": [
+        "wd:Q134044480"
+      ],
+      "name": "Bharathidasan Road",
+      "alternateNames": [],
+      "coordinates": [
+        80.2547,
+        13.0354
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044480"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044489",
+      "refs": [
+        "wd:Q134044489"
+      ],
+      "name": "Boat Club",
+      "alternateNames": [],
+      "coordinates": [
+        80.2481,
+        13.0291
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044489"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044498",
+      "refs": [
+        "wd:Q134044498"
+      ],
+      "name": "Panagal Park",
+      "alternateNames": [],
+      "coordinates": [
+        80.23336,
+        13.04076
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044498"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134044507",
+      "refs": [
+        "wd:Q134044507"
+      ],
+      "name": "Kodambakkam",
+      "alternateNames": [],
+      "coordinates": [
+        80.23121,
+        13.05251
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134044507"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134238773",
+      "refs": [
+        "wd:Q134238773"
+      ],
+      "name": "Porur",
+      "alternateNames": [],
+      "coordinates": [
+        80.15683,
+        13.03587
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134238773"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134376216",
+      "refs": [
+        "wd:Q134376216"
+      ],
+      "name": "Madhavaram Milk Colony",
+      "alternateNames": [],
+      "coordinates": [
+        80.2415,
+        13.1497
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134376216"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141763763",
+      "refs": [
+        "wd:Q141763763"
+      ],
+      "name": "Alapakkam",
+      "alternateNames": [],
+      "coordinates": [
+        80.16359,
+        13.038181
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141763763"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141763938",
+      "refs": [
+        "wd:Q141763938"
+      ],
+      "name": "Karambakkam",
+      "alternateNames": [],
+      "coordinates": [
+        80.170238,
+        13.039565
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141763938"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141800323",
+      "refs": [
+        "wd:Q141800323"
+      ],
+      "name": "Valasaravakkam",
+      "alternateNames": [],
+      "coordinates": [
+        80.180389,
+        13.042217
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141800323"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141801052",
+      "refs": [
+        "wd:Q141801052"
+      ],
+      "name": "Mugalivakkam",
+      "alternateNames": [],
+      "coordinates": [
+        80.163797,
+        13.032113
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141801052"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141801694",
+      "refs": [
+        "wd:Q141801694"
+      ],
+      "name": "Alwarthirunagar",
+      "alternateNames": [],
+      "coordinates": [
+        80.18869,
+        13.046289
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141801694"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

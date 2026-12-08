@@ -1,0 +1,46 @@
+{
+  "city": "chicago",
+  "entries": [
+    {
+      "id": "osm:node/1325605366",
+      "refs": [
+        "osm:node/1325605366"
+      ],
+      "name": "87th Street (Woodruff)",
+      "alternateNames": [],
+      "coordinates": [
+        -87.600297,
+        41.737335
+      ],
+      "line": "CTAMetroBlueLine",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CTAMetroBlueLine",
+          "score": 6
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1325605366"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

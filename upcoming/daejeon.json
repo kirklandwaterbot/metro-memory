@@ -1,0 +1,684 @@
+{
+  "city": "daejeon",
+  "entries": [
+    {
+      "id": "osm:node/13461089263",
+      "refs": [
+        "osm:node/13461089263"
+      ],
+      "name": "Jinjamnegeori (진잠네거리)",
+      "alternateNames": [
+        "진잠네거리",
+        "Jinjamnegeori"
+      ],
+      "coordinates": [
+        127.323973,
+        36.299093
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089263"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089251",
+      "refs": [
+        "osm:node/13461089251",
+        "osm:node/13503884327"
+      ],
+      "name": "Doan (도안)",
+      "alternateNames": [
+        "도안",
+        "Doan"
+      ],
+      "coordinates": [
+        127.332856,
+        36.3297
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089251"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884327"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089257",
+      "refs": [
+        "osm:node/13461089257",
+        "osm:node/13503884479"
+      ],
+      "name": "Gasuwonnegeori (가수원네거리)",
+      "alternateNames": [
+        "가수원네거리",
+        "Gasuwonnegeori"
+      ],
+      "coordinates": [
+        127.351015,
+        36.304584
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089257"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884479"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089258",
+      "refs": [
+        "osm:node/13461089258",
+        "osm:node/13503884502"
+      ],
+      "name": "Jeongnimsamgeori (정림삼거리)",
+      "alternateNames": [
+        "정림삼거리",
+        "Jeongnimsamgeori"
+      ],
+      "coordinates": [
+        127.364905,
+        36.30783
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089258"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884502"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089259",
+      "refs": [
+        "osm:node/13461089259"
+      ],
+      "name": "Doma·Boksu (도마·복수)",
+      "alternateNames": [
+        "도마·복수",
+        "Doma·Boksu"
+      ],
+      "coordinates": [
+        127.375168,
+        36.310868
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089259"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089260",
+      "refs": [
+        "osm:node/13461089260",
+        "osm:node/13503884541"
+      ],
+      "name": "Domanegeori (도마네거리)",
+      "alternateNames": [
+        "도마네거리",
+        "Domanegeori"
+      ],
+      "coordinates": [
+        127.382064,
+        36.313998
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089260"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884541"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089261",
+      "refs": [
+        "osm:node/13461089261",
+        "osm:node/13503884562"
+      ],
+      "name": "Beodeunaenegeori (버드내네거리)",
+      "alternateNames": [
+        "버드내네거리",
+        "Beodeunaenegeori"
+      ],
+      "coordinates": [
+        127.38987,
+        36.316468
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089261"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884562"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11115459432",
+      "refs": [
+        "osm:node/11115459432"
+      ],
+      "name": "Yongdu (용두)",
+      "alternateNames": [
+        "용두",
+        "Yongdu"
+      ],
+      "coordinates": [
+        127.399794,
+        36.33291
+      ],
+      "line": "daejeon1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon1",
+          "score": 5
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11115459432"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089247",
+      "refs": [
+        "osm:node/13461089247",
+        "osm:node/13503884227"
+      ],
+      "name": "Gungdong (궁동)",
+      "alternateNames": [
+        "궁동",
+        "Gungdong"
+      ],
+      "coordinates": [
+        127.344218,
+        36.360916
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089247"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884227"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089245",
+      "refs": [
+        "osm:node/13461089245",
+        "osm:node/13503884163"
+      ],
+      "name": "Guseong (구성)",
+      "alternateNames": [
+        "구성",
+        "Guseong"
+      ],
+      "coordinates": [
+        127.364337,
+        36.365615
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089245"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884163"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089227",
+      "refs": [
+        "osm:node/13461089227",
+        "osm:node/13503884037"
+      ],
+      "name": "Saemmeori Park (샘머리공원)",
+      "alternateNames": [
+        "샘머리공원",
+        "Saemmeori Park"
+      ],
+      "coordinates": [
+        127.388487,
+        36.357656
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089227"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884037"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089244",
+      "refs": [
+        "osm:node/13461089244",
+        "osm:node/13503884115"
+      ],
+      "name": "National Science Museum (국립중앙과학관)",
+      "alternateNames": [
+        "국립중앙과학관",
+        "National Science Museum"
+      ],
+      "coordinates": [
+        127.378827,
+        36.374632
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089244"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884115"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13461089264",
+      "refs": [
+        "osm:node/13461089264",
+        "osm:node/13503884589"
+      ],
+      "name": "Dongchundang (동춘당)",
+      "alternateNames": [
+        "동춘당",
+        "Dongchundang"
+      ],
+      "coordinates": [
+        127.430291,
+        36.366037
+      ],
+      "line": "daejeon2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon2",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13461089264"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13503884589"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/593979307",
+      "refs": [
+        "osm:way/593979307"
+      ],
+      "name": "Yuseong Complex Terminal (유성복합터미널)",
+      "alternateNames": [
+        "유성복합터미널",
+        "Yuseong Complex Terminal"
+      ],
+      "coordinates": [
+        127.329535,
+        36.355507
+      ],
+      "line": "daejeon1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "daejeon1",
+          "score": 10
+        }
+      ],
+      "kind": "rail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-01-28",
+        "source": "osm",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-28",
+        "source": "osm",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/593979307"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 110,
+      "promotionConfidence": "confirmed"
+    }
+  ]
+}
