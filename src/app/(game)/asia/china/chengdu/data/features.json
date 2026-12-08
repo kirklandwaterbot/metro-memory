@@ -12302,6 +12302,69 @@
         ]
       },
       "id": 504
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.05497,
+          30.65166
+        ]
+      },
+      "properties": {
+        "id": 505,
+        "name": "Wenweng Shishi",
+        "display_name": "Wenweng Shishi",
+        "line": "chengdu10",
+        "order": 18,
+        "alternate_names": [
+          "文翁石室"
+        ]
+      },
+      "id": 505
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.940255,
+          30.664635
+        ]
+      },
+      "properties": {
+        "id": 506,
+        "name": "Wayaotan",
+        "display_name": "Wayaotan",
+        "line": "chengdu13",
+        "order": 21,
+        "alternate_names": [
+          "瓦窑滩"
+        ]
+      },
+      "id": 506
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.030556,
+          30.586389
+        ]
+      },
+      "properties": {
+        "id": 507,
+        "name": "Shiyangdong",
+        "display_name": "Shiyangdong",
+        "line": "chengdu30",
+        "order": 20,
+        "alternate_names": [
+          "石羊东"
+        ]
+      },
+      "id": 507
     }
   ]
 }

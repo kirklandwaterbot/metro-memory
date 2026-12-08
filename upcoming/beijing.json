@@ -242,15 +242,17 @@
     {
       "id": "wd:Q21246002",
       "refs": [
-        "wd:Q21246002"
+        "wd:Q21246002",
+        "osm:node/3367857706"
       ],
-      "name": "Taoran Qiao",
+      "name": "Taoranqiao(under construction)",
       "alternateNames": [
+        "陶然桥(在建)",
         "陶然桥"
       ],
       "coordinates": [
-        116.380911,
-        39.867372
+        116.38168,
+        39.867597
       ],
       "line": "beijing14",
       "lineOverride": null,
@@ -258,11 +260,11 @@
       "lineCandidates": [
         {
           "line": "beijing14",
-          "score": 6
+          "score": 10
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -275,6 +277,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q21246002"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/3367857706"
         }
       ],
       "webCheck": null,
@@ -440,15 +446,16 @@
     {
       "id": "wd:Q111802257",
       "refs": [
-        "wd:Q111802257"
+        "wd:Q111802257",
+        "osm:node/13410014897"
       ],
       "name": "Dongbeiwang",
       "alternateNames": [
         "东北旺"
       ],
       "coordinates": [
-        116.28875,
-        40.05192
+        116.288722,
+        40.051835
       ],
       "line": "beijing13",
       "lineOverride": null,
@@ -460,9 +467,15 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2025-12-27",
+        "source": "osm:start_date",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2025-12-27",
         "source": "wikidata",
@@ -485,12 +498,16 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-27; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q111802257"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410014897"
         }
       ],
       "webCheck": {
@@ -503,8 +520,9 @@
         "quote": "On December 27, Dongbeiwang Station opened for operation and began serving Beijing Subway Line 18."
       },
       "firstSeen": "2026-12-06",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-08",
+      "featureId": 575,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q111812996",
@@ -725,6 +743,47 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/891180457",
+      "refs": [
+        "osm:way/891180457"
+      ],
+      "name": "丰台",
+      "alternateNames": [],
+      "coordinates": [
+        116.295524,
+        39.849329
+      ],
+      "line": "beijingsubcenter",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijingsubcenter",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/891180457"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
       "promotedOn": null,
       "featureId": null
     }

@@ -243,7 +243,13 @@
         "latest": "2025-12-16",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -260,7 +266,15 @@
           "url": "https://www.wikidata.org/wiki/Q137431671"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://baike.baidu.com/en/item/Datong%20Station/1511306",
+        "tier": 3,
+        "quote": "the station was put into operation on December 16, 2025"
+      },
       "firstSeen": "2026-12-08",
       "promotedOn": null,
       "featureId": null
@@ -341,7 +355,13 @@
         "latest": "2025-12-16",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -350,18 +370,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_13_(Chengdu_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q111225505"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_13_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened 16 December 2025; ... The first phase of the line officially opened on 16 December 2025."
+      },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-08",
+      "featureId": 505,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q123709356",
@@ -396,7 +425,13 @@
         "latest": "2025-12-16",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -405,18 +440,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/articles/chengdu-metro-line-13-30-opening-line-2-closure)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q123709356"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://www.metroman.cn/en/articles/chengdu-metro-line-13-30-opening-line-2-closure",
+        "tier": 1,
+        "quote": "Chengdu Metro Lines 13 and 30 Now Open (Including ... Wayaotan Station: 06:10 – 23:00"
+      },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-08",
+      "featureId": 506,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q135920995",
@@ -451,7 +495,13 @@
         "latest": "2025-12-16",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -460,18 +510,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q135920995"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened 16 December 2025"
+      },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-08",
+      "featureId": 507,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q135921036",
