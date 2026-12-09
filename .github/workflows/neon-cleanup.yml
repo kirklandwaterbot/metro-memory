@@ -1,0 +1,95 @@
+name: Clean up stale Neon preview branches
+
+# Neon's free plan allows 10 branches per project. Vercel's Neon integration
+# creates a preview/<git-branch> database for each preview deployment and this
+# repo's PR workflow creates preview/pr-<number>-<branch>; neither is always
+# removed. This job deletes previews that are no longer needed.
+#
+# Never touched: any branch not starting with "preview/", the project's
+# default branch, and protected branches (so production and vercel-dev stay).
+#
+# Deleted:
+#   preview/pr-<N>-...   when pull request N is no longer open
+#   preview/<branch>     when <branch> no longer exists on GitHub, or it has
+#                        no open pull request and its database has not
+#                        changed for STALE_DAYS days
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # daily, 09:17 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would be deleted"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: neon-cleanup
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+      NEON_PROJECT_ID: ${{ vars.NEON_PROJECT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      STALE_DAYS: "7"
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+    steps:
+      - name: Install neonctl
+        run: npm i -g neonctl@2 --silent
+
+      - name: Delete stale preview branches
+        run: |
+          set -euo pipefail
+
+          branches_json=$(neonctl branches list --project-id "$NEON_PROJECT_ID" --output json)
+          # Accept either a bare array or an object wrapping one.
+          branches=$(echo "$branches_json" | jq -c '[.. | objects | select(has("id") and has("name") and has("created_at"))]')
+          echo "Neon branches: $(echo "$branches" | jq length)"
+
+          git_branches=$(gh api --paginate "repos/$REPO/branches?per_page=100" --jq '.[].name')
+          open_prs=$(gh pr list --repo "$REPO" --state open --limit 500 --json number,headRefName)
+          cutoff=$(date -u -d "-$STALE_DAYS days" +%s)
+
+          deleted=0
+          while IFS=$'\t' read -r name is_default is_protected updated; do
+            [[ "$name" == preview/* ]] || continue
+            if [[ "$is_default" == "true" || "$is_protected" == "true" ]]; then
+              echo "keep   $name (default/protected)"; continue
+            fi
+
+            reason=""
+            if [[ "$name" =~ ^preview/pr-([0-9]+)- ]]; then
+              pr="${BASH_REMATCH[1]}"
+              if ! echo "$open_prs" | jq -e --argjson n "$pr" 'any(.[]; .number == $n)' > /dev/null; then
+                reason="PR #$pr is not open"
+              fi
+            else
+              git_branch="${name#preview/}"
+              if ! grep -Fxq -- "$git_branch" <<< "$git_branches"; then
+                reason="git branch '$git_branch' no longer exists"
+              elif ! echo "$open_prs" | jq -e --arg b "$git_branch" 'any(.[]; .headRefName == $b)' > /dev/null \
+                   && [[ $(date -u -d "$updated" +%s) -lt $cutoff ]]; then
+                reason="no open PR for '$git_branch' and unchanged for $STALE_DAYS+ days"
+              fi
+            fi
+
+            if [[ -z "$reason" ]]; then
+              echo "keep   $name"
+            elif [[ "$DRY_RUN" == "true" ]]; then
+              echo "WOULD DELETE $name ($reason)"
+            else
+              echo "delete $name ($reason)"
+              neonctl branches delete "$name" --project-id "$NEON_PROJECT_ID" > /dev/null
+              deleted=$((deleted + 1))
+            fi
+          done < <(echo "$branches" | jq -r '.[] | [.name, (.default // .primary // false), (.protected // false), (.updated_at // .created_at)] | @tsv')
+
+          echo "Deleted $deleted branch(es)."
