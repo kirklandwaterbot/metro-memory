@@ -1,0 +1,166 @@
+{
+  "city": "tianshui",
+  "entries": [
+    {
+      "id": "osm:node/12630318711",
+      "refs": [
+        "osm:node/12630318711"
+      ],
+      "name": "Tianshui South",
+      "alternateNames": [
+        "天水南"
+      ],
+      "coordinates": [
+        105.853788,
+        34.552507
+      ],
+      "line": "tianshui2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianshui2",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-18",
+        "source": "osm:start_date",
+        "date": "2025-06-18",
+        "latest": "2025-06-18",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-18",
+        "source": "osm:start_date",
+        "date": "2025-06-18",
+        "latest": "2025-06-18",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12630318711"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2017-07-09",
+        "announcedDate": null,
+        "url": "https://en.wikipedia.org/wiki/Tianshui_South_railway_station",
+        "tier": 2,
+        "quote": "It started operations on 9 July 2017."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 36,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/9611172377",
+      "refs": [
+        "osm:node/9611172377"
+      ],
+      "name": "电力公司",
+      "alternateNames": [],
+      "coordinates": [
+        105.87145,
+        34.552846
+      ],
+      "line": "tianshui2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianshui2",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9611172377"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12630318682",
+      "refs": [
+        "osm:node/12630318682"
+      ],
+      "name": "Tianshui Airport",
+      "alternateNames": [
+        "天水机场"
+      ],
+      "coordinates": [
+        105.863539,
+        34.555291
+      ],
+      "line": "tianshui2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianshui2",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-18",
+        "source": "osm:start_date",
+        "date": "2025-06-18",
+        "latest": "2025-06-18",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-18",
+        "source": "osm:start_date",
+        "date": "2025-06-18",
+        "latest": "2025-06-18",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12630318682"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 37,
+      "promotionConfidence": "confirmed"
+    }
+  ]
+}

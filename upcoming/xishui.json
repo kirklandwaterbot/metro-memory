@@ -1,0 +1,43 @@
+{
+  "city": "xishui",
+  "entries": [
+    {
+      "id": "wd:Q135233193",
+      "refs": [
+        "wd:Q135233193"
+      ],
+      "name": "Shifan Daxue Zhan",
+      "alternateNames": [
+        "师范大学"
+      ],
+      "coordinates": [
+        115.065651,
+        30.229262
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135233193"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "city": "rotterdam",
+  "entries": [
+    {
+      "id": "wd:Q141567455",
+      "refs": [
+        "wd:Q141567455"
+      ],
+      "name": "Zuidpoort",
+      "alternateNames": [],
+      "coordinates": [
+        4.363906,
+        52.008167
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-10-05",
+        "source": "wikidata",
+        "date": "2026-10-05",
+        "latest": "2026-10-05",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-10-05",
+        "source": "wikidata",
+        "date": "2026-10-05",
+        "latest": "2026-10-05",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141567455"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

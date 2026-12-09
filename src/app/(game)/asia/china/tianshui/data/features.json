@@ -715,6 +715,48 @@
         "order": 5
       },
       "id": 1
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.853788,
+          34.552507
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "name": "Tianshui South",
+        "display_name": "Tianshui South",
+        "line": "tianshui2",
+        "order": 6,
+        "alternate_names": [
+          "天水南"
+        ]
+      },
+      "id": 36
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.863539,
+          34.555291
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "name": "Tianshui Airport",
+        "display_name": "Tianshui Airport",
+        "line": "tianshui2",
+        "order": 7,
+        "alternate_names": [
+          "天水机场"
+        ]
+      },
+      "id": 37
     }
   ]
 }

@@ -6653,6 +6653,132 @@
         "order": 3
       },
       "id": 275
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0987,
+          39.12781
+        ]
+      },
+      "properties": {
+        "id": 276,
+        "name": "Fujianglu",
+        "display_name": "Fujianglu",
+        "line": "tianjin8",
+        "order": 9,
+        "alternate_names": [
+          "福姜路"
+        ]
+      },
+      "id": 276
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.111,
+          39.13119
+        ]
+      },
+      "properties": {
+        "id": 277,
+        "name": "Nanniwanlu",
+        "display_name": "Nanniwanlu",
+        "line": "tianjin8",
+        "order": 10,
+        "alternate_names": [
+          "南泥湾路"
+        ]
+      },
+      "id": 277
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.19655,
+          39.1046
+        ]
+      },
+      "properties": {
+        "id": 278,
+        "name": "Machangdao",
+        "display_name": "Machangdao",
+        "line": "tianjin8",
+        "order": 11,
+        "alternate_names": [
+          "马场道"
+        ]
+      },
+      "id": 278
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22579,
+          39.06859
+        ]
+      },
+      "properties": {
+        "id": 279,
+        "name": "Meijiangdaodong",
+        "display_name": "Meijiangdaodong",
+        "line": "tianjin8",
+        "order": 12,
+        "alternate_names": [
+          "梅江道东"
+        ]
+      },
+      "id": 279
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.11576,
+          39.12711
+        ]
+      },
+      "properties": {
+        "id": 280,
+        "name": "Leshandao",
+        "display_name": "Leshandao",
+        "line": "tianjin8",
+        "order": 13,
+        "alternate_names": [
+          "乐山道"
+        ]
+      },
+      "id": 280
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22616,
+          39.09572
+        ]
+      },
+      "properties": {
+        "id": 281,
+        "name": "Xiangjiangdao",
+        "display_name": "Xiangjiangdao",
+        "line": "tianjin8",
+        "order": 14,
+        "alternate_names": [
+          "湘江道"
+        ]
+      },
+      "id": 281
     }
   ]
 }

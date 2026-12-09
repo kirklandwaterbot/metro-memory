@@ -1,0 +1,641 @@
+{
+  "city": "shenyang",
+  "entries": [
+    {
+      "id": "osm:node/14383920938",
+      "refs": [
+        "osm:node/14383920938"
+      ],
+      "name": "ZIDONGHUASUOJIQIRENZHONGXIN (自动化所机器人中心)",
+      "alternateNames": [
+        "自动化所机器人中心",
+        "ZIDONGHUASUOJIQIRENZHONGXIN"
+      ],
+      "coordinates": [
+        123.443253,
+        41.762024
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-12",
+        "source": "osm",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12",
+        "source": "osm",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14383920938"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140419834",
+      "refs": [
+        "wd:Q140419834"
+      ],
+      "name": "凌空",
+      "alternateNames": [],
+      "coordinates": [
+        123.383036,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140419834"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140420029",
+      "refs": [
+        "wd:Q140420029"
+      ],
+      "name": "Wen Fu Lu (文富路)",
+      "alternateNames": [
+        "Wen Fu Lu",
+        "文富路"
+      ],
+      "coordinates": [
+        123.456386,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140420029"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140420137",
+      "refs": [
+        "wd:Q140420137"
+      ],
+      "name": "南塔",
+      "alternateNames": [],
+      "coordinates": [
+        123.456386,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140420137"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140420166",
+      "refs": [
+        "wd:Q140420166"
+      ],
+      "name": "Fu Min Jie (富民街)",
+      "alternateNames": [
+        "Fu Min Jie",
+        "富民街"
+      ],
+      "coordinates": [
+        123.474686,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140420166"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140420173",
+      "refs": [
+        "wd:Q140420173"
+      ],
+      "name": "方家栏",
+      "alternateNames": [],
+      "coordinates": [
+        123.461411,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140420173"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140421326",
+      "refs": [
+        "wd:Q140421326"
+      ],
+      "name": "Institute of Metal Research, Chinese Academy of Sciences (中科院金属所)",
+      "alternateNames": [
+        "Institute of Metal Research, Chinese Academy of Sciences",
+        "中科院金属所"
+      ],
+      "coordinates": [
+        123.435822,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140421326"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140421327",
+      "refs": [
+        "wd:Q140421327"
+      ],
+      "name": "南八马路",
+      "alternateNames": [],
+      "coordinates": [
+        123.399078,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140421327"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140421328",
+      "refs": [
+        "wd:Q140421328"
+      ],
+      "name": "三好街",
+      "alternateNames": [],
+      "coordinates": [
+        123.4361,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140421328"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140421329",
+      "refs": [
+        "wd:Q140421329"
+      ],
+      "name": "Fangxing Square (方型广场)",
+      "alternateNames": [
+        "Fangxing Square",
+        "方型广场"
+      ],
+      "coordinates": [
+        123.413167,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140421329"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140421331",
+      "refs": [
+        "wd:Q140421331"
+      ],
+      "name": "Jiaxing Road (嘉兴街)",
+      "alternateNames": [
+        "Jiaxing Road",
+        "嘉兴街"
+      ],
+      "coordinates": [
+        123.4189,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shenyang3",
+          "score": 1.5
+        },
+        {
+          "line": "shenyangtram3",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140421331"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

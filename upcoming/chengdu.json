@@ -1,0 +1,634 @@
+{
+  "city": "chengdu",
+  "entries": [
+    {
+      "id": "wd:Q137431665",
+      "refs": [
+        "wd:Q137431665"
+      ],
+      "name": "Financial City North",
+      "alternateNames": [
+        "金融城北"
+      ],
+      "coordinates": [
+        104.067221,
+        30.591014
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137431665"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://x.com/JRUrbaneNetwork/status/2000968445857583206",
+        "tier": 3,
+        "quote": "Today, two major inner city Chengdu Metro lines opened, Line 12 Phase 1 and Line 30 Phase 1."
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137431667",
+      "refs": [
+        "wd:Q137431667"
+      ],
+      "name": "Yizhou Avenue",
+      "alternateNames": [
+        "益州大道"
+      ],
+      "coordinates": [
+        104.057962,
+        30.591088
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137431667"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "\"Opened 16 December 2025\""
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 503,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q137431669",
+      "refs": [
+        "wd:Q137431669"
+      ],
+      "name": "Xinyuan Avenue",
+      "alternateNames": [
+        "新园大道"
+      ],
+      "coordinates": [
+        104.037287,
+        30.590497
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137431669"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened 16 December 2025"
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 504,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q137431671",
+      "refs": [
+        "wd:Q137431671"
+      ],
+      "name": "Datong",
+      "alternateNames": [
+        "大同"
+      ],
+      "coordinates": [
+        104.01459,
+        30.57532
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137431671"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://baike.baidu.com/en/item/Datong%20Station/1511306",
+        "tier": 3,
+        "quote": "the station was put into operation on December 16, 2025"
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q107406425",
+      "refs": [
+        "wd:Q107406425"
+      ],
+      "name": "Terminal 3 & 4 of Tianfu International Airport",
+      "alternateNames": [
+        "天府机场3号4号航站楼"
+      ],
+      "coordinates": [
+        104.4324,
+        30.2941
+      ],
+      "line": "chengdu18",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu18",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107406425"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q111225505",
+      "refs": [
+        "wd:Q111225505"
+      ],
+      "name": "Wenweng Shishi",
+      "alternateNames": [
+        "文翁石室"
+      ],
+      "coordinates": [
+        104.05497,
+        30.65166
+      ],
+      "line": "chengdu10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu10",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_13_(Chengdu_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111225505"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_13_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened 16 December 2025; ... The first phase of the line officially opened on 16 December 2025."
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 505,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q123709356",
+      "refs": [
+        "wd:Q123709356"
+      ],
+      "name": "Wayaotan",
+      "alternateNames": [
+        "瓦窑滩"
+      ],
+      "coordinates": [
+        103.940255,
+        30.664635
+      ],
+      "line": "chengdu13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/articles/chengdu-metro-line-13-30-opening-line-2-closure)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123709356"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://www.metroman.cn/en/articles/chengdu-metro-line-13-30-opening-line-2-closure",
+        "tier": 1,
+        "quote": "Chengdu Metro Lines 13 and 30 Now Open (Including ... Wayaotan Station: 06:10 – 23:00"
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 506,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q135920995",
+      "refs": [
+        "wd:Q135920995"
+      ],
+      "name": "Shiyangdong",
+      "alternateNames": [
+        "石羊东"
+      ],
+      "coordinates": [
+        104.030556,
+        30.586389
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920995"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened 16 December 2025"
+      },
+      "firstSeen": "2026-12-08",
+      "promotedOn": "2026-12-08",
+      "featureId": 507,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q135921036",
+      "refs": [
+        "wd:Q135921036"
+      ],
+      "name": "Longquanyi",
+      "alternateNames": [
+        "龙泉驿火车"
+      ],
+      "coordinates": [
+        104.189261,
+        30.599484
+      ],
+      "line": "chengdu2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135921036"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137431663",
+      "refs": [
+        "wd:Q137431663"
+      ],
+      "name": "Fucheng Bridge",
+      "alternateNames": [
+        "府城桥"
+      ],
+      "coordinates": [
+        104.073186,
+        30.5913
+      ],
+      "line": "chengdu30",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu30",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-16",
+        "source": "wikidata",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137431663"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

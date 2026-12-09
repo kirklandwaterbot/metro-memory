@@ -1,0 +1,87 @@
+{
+  "city": "baku",
+  "entries": [
+    {
+      "id": "wd:Q25394155",
+      "refs": [
+        "wd:Q25394155"
+      ],
+      "name": "Mehemmed Hadi",
+      "alternateNames": [],
+      "coordinates": [
+        49.953889,
+        40.373611
+      ],
+      "line": "BAK2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BAK2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q25394155"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q28671178",
+      "refs": [
+        "wd:Q28671178"
+      ],
+      "name": "Ah Sheher",
+      "alternateNames": [],
+      "coordinates": [
+        49.890642,
+        40.378925
+      ],
+      "line": "BAK2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BAK2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28671178"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

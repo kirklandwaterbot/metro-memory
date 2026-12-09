@@ -2394,6 +2394,27 @@
         "order": 86
       },
       "id": 107
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.329535,
+          36.355507
+        ]
+      },
+      "properties": {
+        "id": 110,
+        "name": "Yuseong Complex Terminal (유성복합터미널)",
+        "line": "daejeon1",
+        "order": 22,
+        "alternate_names": [
+          "유성복합터미널",
+          "Yuseong Complex Terminal"
+        ]
+      },
+      "id": 110
     }
   ]
 }

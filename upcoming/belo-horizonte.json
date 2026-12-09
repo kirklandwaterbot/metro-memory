@@ -1,0 +1,41 @@
+{
+  "city": "belo-horizonte",
+  "entries": [
+    {
+      "id": "wd:Q122810816",
+      "refs": [
+        "wd:Q122810816"
+      ],
+      "name": "Nova Gameleira",
+      "alternateNames": [],
+      "coordinates": [
+        -43.987123,
+        -19.953619
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q122810816"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

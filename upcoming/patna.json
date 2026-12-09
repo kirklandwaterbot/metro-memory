@@ -1,0 +1,77 @@
+{
+  "city": "patna",
+  "entries": [
+    {
+      "id": "wd:Q124333661",
+      "refs": [
+        "wd:Q124333661"
+      ],
+      "name": "Moin-ul-Haq Stadium",
+      "alternateNames": [],
+      "coordinates": [
+        85.167778,
+        25.607778
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124333661"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124333681",
+      "refs": [
+        "wd:Q124333681"
+      ],
+      "name": "Patna Junction",
+      "alternateNames": [],
+      "coordinates": [
+        85.1375,
+        25.602781
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124333681"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-01",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

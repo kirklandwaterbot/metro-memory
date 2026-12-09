@@ -1,0 +1,46 @@
+{
+  "city": "riyadh",
+  "entries": [
+    {
+      "id": "wd:Q120410961",
+      "refs": [
+        "wd:Q120410961"
+      ],
+      "name": "M Al Washm Street",
+      "alternateNames": [],
+      "coordinates": [
+        46.710878,
+        24.653014
+      ],
+      "line": "RIYA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "RIYA1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q120410961"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1806,6 +1806,90 @@
         "order": 31
       },
       "id": 85
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.044051,
+          24.627157
+        ]
+      },
+      "properties": {
+        "id": 86,
+        "name": "Houxi (后溪)",
+        "line": "xiamen4",
+        "order": 0,
+        "alternate_names": [
+          "Houxi",
+          "后溪"
+        ]
+      },
+      "id": 86
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.031546,
+          24.620032
+        ]
+      },
+      "properties": {
+        "id": 87,
+        "name": "Jimei Software Park North (集美软件园北)",
+        "line": "xiamen4",
+        "order": 1,
+        "alternate_names": [
+          "Jimei Software Park North",
+          "集美软件园北"
+        ]
+      },
+      "id": 87
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.250023,
+          24.564562
+        ]
+      },
+      "properties": {
+        "id": 88,
+        "name": "Qianwu (前浯)",
+        "line": "xiamen4",
+        "order": 2,
+        "alternate_names": [
+          "Qianwu",
+          "前浯"
+        ]
+      },
+      "id": 88
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.205429,
+          24.634101
+        ]
+      },
+      "properties": {
+        "id": 89,
+        "name": "Chengchang (城场)",
+        "line": "xiamen4",
+        "order": 3,
+        "alternate_names": [
+          "Chengchang",
+          "城场"
+        ]
+      },
+      "id": 89
     }
   ]
 }

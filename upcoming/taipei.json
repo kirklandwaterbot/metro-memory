@@ -1,0 +1,351 @@
+{
+  "city": "taipei",
+  "entries": [
+    {
+      "id": "osm:node/4589005303",
+      "refs": [
+        "osm:node/4589005303"
+      ],
+      "name": "中壢",
+      "alternateNames": [],
+      "coordinates": [
+        121.225812,
+        24.952873
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4589005303"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/10994390050",
+      "refs": [
+        "osm:node/10994390050"
+      ],
+      "name": "環狀線Y1A",
+      "alternateNames": [],
+      "coordinates": [
+        121.577152,
+        24.988076
+      ],
+      "line": "circular",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "circular",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10994390050"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5518688575",
+      "refs": [
+        "osm:node/5518688575"
+      ],
+      "name": "Taipei Zoo (動物園)",
+      "alternateNames": [
+        "動物園(環狀線)",
+        "Taipei Zoo",
+        "動物園"
+      ],
+      "coordinates": [
+        121.578634,
+        24.997544
+      ],
+      "line": "circular",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "circular",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5518688575"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1168339047",
+      "refs": [
+        "osm:way/1168339047"
+      ],
+      "name": "LG08A莒光",
+      "alternateNames": [],
+      "coordinates": [
+        121.470091,
+        24.994322
+      ],
+      "line": "wanda",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "wanda",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2027-12-31",
+        "source": "osm",
+        "date": "2027-12-31",
+        "latest": "2027-12-31",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2027-12-31",
+        "source": "osm",
+        "date": "2027-12-31",
+        "latest": "2027-12-31",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2027-12-31",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1168339047"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q10937175",
+      "refs": [
+        "wd:Q10937175"
+      ],
+      "name": "Dadaocheng (大稻埕)",
+      "alternateNames": [
+        "Dadaocheng",
+        "大稻埕"
+      ],
+      "coordinates": [
+        121.194345,
+        25.016146
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10937175"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q11078952",
+      "refs": [
+        "wd:Q11078952"
+      ],
+      "name": "National Chengchi University (政大)",
+      "alternateNames": [
+        "National Chengchi University",
+        "政大"
+      ],
+      "coordinates": [
+        121.577056,
+        24.9885
+      ],
+      "line": "circular",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "circular",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11078952"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q15942296",
+      "refs": [
+        "wd:Q15942296"
+      ],
+      "name": "Pitang (埤塘)",
+      "alternateNames": [
+        "Pitang",
+        "埤塘"
+      ],
+      "coordinates": [
+        121.437778,
+        24.968333
+      ],
+      "line": "wanda",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "wanda",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15942296"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q63406566",
+      "refs": [
+        "wd:Q63406566"
+      ],
+      "name": "Danan (大湳)",
+      "alternateNames": [
+        "Danan",
+        "大湳"
+      ],
+      "coordinates": [
+        121.298949,
+        24.955935
+      ],
+      "line": "sanying",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "sanying",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q63406566"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-03",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

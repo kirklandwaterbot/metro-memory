@@ -1,0 +1,791 @@
+{
+  "city": "beijing",
+  "entries": [
+    {
+      "id": "wd:Q125400011",
+      "refs": [
+        "wd:Q125400011"
+      ],
+      "name": "Tongzhou",
+      "alternateNames": [
+        "通州"
+      ],
+      "coordinates": [
+        116.702417,
+        39.902722
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125400011"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125400017",
+      "refs": [
+        "wd:Q125400017"
+      ],
+      "name": "Luyuan",
+      "alternateNames": [
+        "潞源"
+      ],
+      "coordinates": [
+        116.715469,
+        39.908944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125400017"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125400045",
+      "refs": [
+        "wd:Q125400045"
+      ],
+      "name": "Luyuandong",
+      "alternateNames": [
+        "潞源东"
+      ],
+      "coordinates": [
+        116.732508,
+        39.909303
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125400045"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125937726",
+      "refs": [
+        "wd:Q125937726"
+      ],
+      "name": "Dongxiaokou",
+      "alternateNames": [
+        "东小口"
+      ],
+      "coordinates": [
+        116.378642,
+        40.062472
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125937726"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q133757964",
+      "refs": [
+        "wd:Q133757964"
+      ],
+      "name": "Baofusi",
+      "alternateNames": [
+        "保福寺"
+      ],
+      "coordinates": [
+        116.332317,
+        39.983797
+      ],
+      "line": "beijing13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijing13",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q133757964"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135471810",
+      "refs": [
+        "wd:Q135471810"
+      ],
+      "name": "Qinglonghudong",
+      "alternateNames": [
+        "青龙湖东"
+      ],
+      "coordinates": [
+        116.087,
+        39.807
+      ],
+      "line": "beijing1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijing1",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135471810"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q21246002",
+      "refs": [
+        "wd:Q21246002",
+        "osm:node/3367857706"
+      ],
+      "name": "Taoranqiao(under construction)",
+      "alternateNames": [
+        "陶然桥(在建)",
+        "陶然桥"
+      ],
+      "coordinates": [
+        116.38168,
+        39.867597
+      ],
+      "line": "beijing14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijing14",
+          "score": 10
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21246002"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/3367857706"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q52159813",
+      "refs": [
+        "wd:Q52159813"
+      ],
+      "name": "Beijing Tongzhou",
+      "alternateNames": [
+        "北京通州"
+      ],
+      "coordinates": [
+        116.7001,
+        39.9079
+      ],
+      "line": "beijingdaxing",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijingdaxing",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-30",
+        "source": "wikidata",
+        "date": "2025-12-30",
+        "latest": "2025-12-30",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-30",
+        "source": "web",
+        "date": "2025-12-30",
+        "latest": "2025-12-30",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-30",
+        "source": "wikidata",
+        "date": "2025-12-30",
+        "latest": "2025-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://english.beijing.gov.cn/livinginbeijing/transportation/railway/202512/t20251231_4381067.html)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q52159813"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-06",
+        "opened": true,
+        "openedOn": "2025-12-30",
+        "announcedDate": "2025-12-30",
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/railway/202512/t20251231_4381067.html",
+        "tier": 1,
+        "quote": "officially began operations on December 30"
+      },
+      "firstSeen": "2026-12-06",
+      "promotedOn": "2026-12-06",
+      "featureId": 573,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q107059818",
+      "refs": [
+        "wd:Q107059818"
+      ],
+      "name": "Laoguan Li",
+      "alternateNames": [
+        "老观里"
+      ],
+      "coordinates": [
+        116.50302,
+        39.70668
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijingyizhuang",
+          "score": 1.5
+        },
+        {
+          "line": "beijingyizhuangt1",
+          "score": 1.5
+        }
+      ],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107059818"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q107061513",
+      "refs": [
+        "wd:Q107061513"
+      ],
+      "name": "Dingfuzhuang",
+      "alternateNames": [
+        "定福庄"
+      ],
+      "coordinates": [
+        116.55805,
+        39.91491
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107061513"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q111802257",
+      "refs": [
+        "wd:Q111802257",
+        "osm:node/13410014897"
+      ],
+      "name": "Dongbeiwang",
+      "alternateNames": [
+        "东北旺"
+      ],
+      "coordinates": [
+        116.288722,
+        40.051835
+      ],
+      "line": "beijing13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijing13",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-27",
+        "source": "osm:start_date",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-27",
+        "source": "wikidata",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-27",
+        "source": "web",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-27",
+        "source": "wikidata",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111802257"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410014897"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-27",
+        "announcedDate": "2025-12-27",
+        "url": "https://baike.baidu.com/en/item/Dongbeiwang%20Station/889170",
+        "tier": 3,
+        "quote": "On December 27, Dongbeiwang Station opened for operation and began serving Beijing Subway Line 18."
+      },
+      "firstSeen": "2026-12-06",
+      "promotedOn": "2026-12-08",
+      "featureId": 575,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q111812996",
+      "refs": [
+        "wd:Q111812996"
+      ],
+      "name": "Huilongguan Xidajie",
+      "alternateNames": [
+        "回龙观西大街"
+      ],
+      "coordinates": [
+        116.32545,
+        40.07755
+      ],
+      "line": "beijing13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijing13",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-27",
+        "source": "wikidata",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-27",
+        "source": "web",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-27",
+        "source": "wikidata",
+        "date": "2025-12-27",
+        "latest": "2025-12-27",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://english.beijing.gov.cn/latest/news/202512/t20251227_4368231.html)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111812996"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-08",
+        "opened": true,
+        "openedOn": "2025-12-27",
+        "announcedDate": "2025-12-27",
+        "url": "https://english.beijing.gov.cn/latest/news/202512/t20251227_4368231.html",
+        "tier": 1,
+        "quote": "Starting with the first trains today (December 27), three new urban rail transit lines and sections have entered trial operation in Beijing... Huilongguan Xidajie Station on Subway Line 18"
+      },
+      "firstSeen": "2026-12-06",
+      "promotedOn": "2026-12-08",
+      "featureId": 574,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q112284157",
+      "refs": [
+        "wd:Q112284157"
+      ],
+      "name": "Yongshun",
+      "alternateNames": [
+        "永顺"
+      ],
+      "coordinates": [
+        116.6357,
+        39.91201
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112284157"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113457299",
+      "refs": [
+        "wd:Q113457299"
+      ],
+      "name": "Ciyunsi",
+      "alternateNames": [
+        "慈云寺"
+      ],
+      "coordinates": [
+        116.48381,
+        39.91426
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113457299"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113457300",
+      "refs": [
+        "wd:Q113457300"
+      ],
+      "name": "Ganluyuan",
+      "alternateNames": [
+        "甘露园"
+      ],
+      "coordinates": [
+        116.51524,
+        39.91569
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113457300"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125252069",
+      "refs": [
+        "wd:Q125252069"
+      ],
+      "name": "Furong Xilu",
+      "alternateNames": [
+        "芙蓉西路"
+      ],
+      "coordinates": [
+        116.679352,
+        39.910322
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125252069"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/891180457",
+      "refs": [
+        "osm:way/891180457"
+      ],
+      "name": "丰台",
+      "alternateNames": [],
+      "coordinates": [
+        116.295524,
+        39.849329
+      ],
+      "line": "beijingsubcenter",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "beijingsubcenter",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/891180457"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

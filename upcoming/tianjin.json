@@ -1,0 +1,1018 @@
+{
+  "city": "tianjin",
+  "entries": [
+    {
+      "id": "wd:Q117037993",
+      "refs": [
+        "wd:Q117037993"
+      ],
+      "name": "Dongbeijiao",
+      "alternateNames": [
+        "东北角"
+      ],
+      "coordinates": [
+        117.18399,
+        39.14485
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin7",
+          "score": 3
+        },
+        {
+          "line": "tianjin4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q117037993"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309738",
+      "refs": [
+        "wd:Q142309738"
+      ],
+      "name": "Zhongbei",
+      "alternateNames": [
+        "中北"
+      ],
+      "coordinates": [
+        117.084743,
+        39.124441
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309738"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/ZHONGBEI%20Station/8078224",
+        "tier": 3,
+        "quote": "it was put into operation on November 28, 2026."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309740",
+      "refs": [
+        "wd:Q142309740"
+      ],
+      "name": "Fujianglu",
+      "alternateNames": [
+        "福姜路"
+      ],
+      "coordinates": [
+        117.0987,
+        39.12781
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309740"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 276,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309741",
+      "refs": [
+        "wd:Q142309741"
+      ],
+      "name": "Nanniwanlu",
+      "alternateNames": [
+        "南泥湾路"
+      ],
+      "coordinates": [
+        117.111,
+        39.13119
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309741"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide",
+        "tier": 1,
+        "quote": "Line 8 · Line guide. 30 stations 36.7 km Opened November 28, 2026"
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 277,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309742",
+      "refs": [
+        "wd:Q142309742"
+      ],
+      "name": "Leshandao",
+      "alternateNames": [
+        "乐山道"
+      ],
+      "coordinates": [
+        117.11576,
+        39.12711
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309742"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide",
+        "tier": 1,
+        "quote": "Opened November 28, 2026"
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-05",
+      "featureId": 280,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309743",
+      "refs": [
+        "wd:Q142309743"
+      ],
+      "name": "Lüshuigongyuan",
+      "alternateNames": [
+        "绿水公园"
+      ],
+      "coordinates": [
+        117.12542,
+        39.11898
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309743"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/L%C3%BCshui%20Park%20Station/8078154",
+        "tier": 3,
+        "quote": "On November 28, 2026, the connection to Tianjin Metro Line 8 opened for operation."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309744",
+      "refs": [
+        "wd:Q142309744"
+      ],
+      "name": "Lanpinglu",
+      "alternateNames": [
+        "兰坪路"
+      ],
+      "coordinates": [
+        117.13248,
+        39.11416
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309744"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/fr/item/Station%20Lanpinglu/8078202",
+        "tier": 3,
+        "quote": "Le 28 novembre 2026, la station Lanpinglu a été mise en service."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309745",
+      "refs": [
+        "wd:Q142309745"
+      ],
+      "name": "Nanfenglu",
+      "alternateNames": [
+        "南丰路"
+      ],
+      "coordinates": [
+        117.15795,
+        39.11353
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309745"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/Nanfenglu%20Station/8078149",
+        "tier": 3,
+        "quote": "On November 28, 2026, the Phase I Project and Extension Line of Tianjin Metro Line 8 opened, and Nanfenglu Station was put into operation."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309746",
+      "refs": [
+        "wd:Q142309746"
+      ],
+      "name": "Chengdudao",
+      "alternateNames": [
+        "成都道"
+      ],
+      "coordinates": [
+        117.1844,
+        39.10641
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309746"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/CHENGDUDAO%20Station/8078189",
+        "tier": 3,
+        "quote": "On November 28, 2026, it opened for operation with the Phase I and Extension Projects of Tianjin Metro Line 8."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309747",
+      "refs": [
+        "wd:Q142309747"
+      ],
+      "name": "Machangdao",
+      "alternateNames": [
+        "马场道"
+      ],
+      "coordinates": [
+        117.19655,
+        39.1046
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309747"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 278,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309748",
+      "refs": [
+        "wd:Q142309748"
+      ],
+      "name": "Renmingongyuan",
+      "alternateNames": [
+        "人民公园"
+      ],
+      "coordinates": [
+        117.20764,
+        39.1029
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309748"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": null,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": null,
+        "tier": 3,
+        "quote": null
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309749",
+      "refs": [
+        "wd:Q142309749"
+      ],
+      "name": "Xiangjiangdao",
+      "alternateNames": [
+        "湘江道"
+      ],
+      "coordinates": [
+        117.22616,
+        39.09572
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309749"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-05",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-05",
+      "featureId": 281,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309750",
+      "refs": [
+        "wd:Q142309750"
+      ],
+      "name": "Meijiangdaodong",
+      "alternateNames": [
+        "梅江道东"
+      ],
+      "coordinates": [
+        117.22579,
+        39.06859
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309750"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://www.metroman.cn/en/cities/tianjin/lines/line-8/guide",
+        "tier": 1,
+        "quote": "Opened November 28, 2026"
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": "2026-12-04",
+      "featureId": 279,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142309751",
+      "refs": [
+        "wd:Q142309751"
+      ],
+      "name": "Yishanlu",
+      "alternateNames": [
+        "沂山路"
+      ],
+      "coordinates": [
+        117.23397,
+        39.05281
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309751"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://www.facebook.com/CRCCNews/videos/crccupdates-a-new-chapter-for-smart-urban-transit-in-tianjin-china-on-november-2/2616829525466263/",
+        "tier": 3,
+        "quote": "On November 28, Phase I and the extension of Tianjin Metro Line 8 ... officially opened to traffic."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142309752",
+      "refs": [
+        "wd:Q142309752"
+      ],
+      "name": "Changtaihedong",
+      "alternateNames": [
+        "长泰河东"
+      ],
+      "coordinates": [
+        117.24566,
+        39.05231
+      ],
+      "line": "tianjin8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-28",
+        "source": "web",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-28",
+        "source": "wikidata",
+        "date": "2026-11-28",
+        "latest": "2026-11-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-28",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142309752"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-04",
+        "opened": true,
+        "openedOn": "2026-11-28",
+        "announcedDate": "2026-11-28",
+        "url": "https://baike.baidu.com/en/item/Changtaihedong%20Station/8078054",
+        "tier": 3,
+        "quote": "On November 28, 2026, Changtaihedong Station was opened and entered service along with the opening of the Tianjin Rail Transit Line 8 Phase I Project and Extension Project."
+      },
+      "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "city": "barcelona",
+  "entries": [
+    {
+      "id": "osm:node/13670338786",
+      "refs": [
+        "osm:node/13670338786",
+        "wd:Q3824065"
+      ],
+      "name": "Aeroport Terminal de Càrrega",
+      "alternateNames": [
+        "Estación de Ciutat Aeroportuària"
+      ],
+      "coordinates": [
+        2.060676,
+        41.300206
+      ],
+      "line": "TMBMetroL9",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TMBMetroL9",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13670338786"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3824065"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13670338787",
+      "refs": [
+        "osm:node/13670338787"
+      ],
+      "name": "La Ribera",
+      "alternateNames": [],
+      "coordinates": [
+        2.092138,
+        41.336367
+      ],
+      "line": "TMBMetroL9",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TMBMetroL9",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13670338787"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13672711059",
+      "refs": [
+        "osm:node/13672711059"
+      ],
+      "name": "Motors",
+      "alternateNames": [],
+      "coordinates": [
+        2.145288,
+        41.351539
+      ],
+      "line": "TMBMetroL10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TMBMetroL10",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13672711059"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497373",
+      "refs": [
+        "osm:node/13410497373"
+      ],
+      "name": "Camp Nou",
+      "alternateNames": [],
+      "coordinates": [
+        2.115649,
+        41.380778
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TramCatT1",
+          "score": 4
+        },
+        {
+          "line": "TramCatT2",
+          "score": 4
+        },
+        {
+          "line": "TramCatT3",
+          "score": 4
+        },
+        {
+          "line": "TMBMetroL9",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497373"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497366",
+      "refs": [
+        "osm:node/13410497366",
+        "wd:Q5403570"
+      ],
+      "name": "Campus Nord",
+      "alternateNames": [
+        "Estación de Campus Nord"
+      ],
+      "coordinates": [
+        2.114267,
+        41.38921
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497366"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5403570"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497359",
+      "refs": [
+        "osm:node/13410497359",
+        "wd:Q5402728"
+      ],
+      "name": "Manuel Girona",
+      "alternateNames": [
+        "Estación de Manuel Girona"
+      ],
+      "coordinates": [
+        2.123594,
+        41.39097
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497359"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5402728"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/10793638263",
+      "refs": [
+        "osm:node/10793638263",
+        "wd:Q8841010"
+      ],
+      "name": "Mandri",
+      "alternateNames": [
+        "Estación de Mandri"
+      ],
+      "coordinates": [
+        2.13132,
+        41.405209
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10793638263"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8841010"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497384",
+      "refs": [
+        "osm:node/13410497384",
+        "wd:Q11920802"
+      ],
+      "name": "Sanllehy",
+      "alternateNames": [
+        "Estación de Sanllehy"
+      ],
+      "coordinates": [
+        2.161269,
+        41.413615
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497384"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11920802"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497390",
+      "refs": [
+        "osm:node/13410497390"
+      ],
+      "name": "Plaça de Maragall",
+      "alternateNames": [],
+      "coordinates": [
+        2.181024,
+        41.420308
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497390"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410497392",
+      "refs": [
+        "osm:node/13410497392",
+        "osm:node/13410497393"
+      ],
+      "name": "La Sagrera TAV",
+      "alternateNames": [],
+      "coordinates": [
+        2.193591,
+        41.422562
+      ],
+      "line": "TMBMetroL4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TMBMetroL4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497392"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410497393"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4889303",
+      "refs": [
+        "wd:Q4889303"
+      ],
+      "name": "Ribera",
+      "alternateNames": [
+        "Estación de Eixample Nord"
+      ],
+      "coordinates": [
+        2.092778,
+        41.336667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4889303"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-06",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
