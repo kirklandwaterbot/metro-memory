@@ -1,0 +1,46 @@
+{
+  "city": "honolulu",
+  "entries": [
+    {
+      "id": "wd:Q85773573",
+      "refs": [
+        "wd:Q85773573"
+      ],
+      "name": "Niuhelewai Honolulu Community College–Kapālama",
+      "alternateNames": [],
+      "coordinates": [
+        -157.872542,
+        21.32173
+      ],
+      "line": "SKY",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SKY",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85773573"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

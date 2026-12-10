@@ -1,0 +1,288 @@
+{
+  "city": "hefei",
+  "entries": [
+    {
+      "id": "wd:Q130146612",
+      "refs": [
+        "wd:Q130146612"
+      ],
+      "name": "Mingzhu Guangchang",
+      "alternateNames": [
+        "明珠广场"
+      ],
+      "coordinates": [
+        117.22587,
+        31.778323
+      ],
+      "line": "hefei7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hefei7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130146612"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-10",
+        "opened": true,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": "https://www.google.com/goto?url=CAESfgHEIkXXsR5pOoDz7HtWFsn_ocrP1I-gp0GZgdIWwz4eptNiAT3JsPjqDKG3tC8F-PhjdqtCwogYXRq50VLwEhAQcR3KX1eEp0By0zW3Q9LinjoTF5F2BJ1KJey2MdkU0u6pfhbHMVqz1297gTmvwIoJlevrdvL2Ag22_oXnzw",
+        "tier": 3,
+        "quote": "Mingzhu Guangchang station on Hefei Rail Transit, served by Line 7. View first/last departures by direction and service day"
+      },
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137583554",
+      "refs": [
+        "wd:Q137583554"
+      ],
+      "name": "Tangdalou",
+      "alternateNames": [
+        "唐大楼"
+      ],
+      "coordinates": [
+        117.32974,
+        31.83016
+      ],
+      "line": "hefei6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hefei6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-26",
+        "source": "wikidata",
+        "date": "2025-12-26",
+        "latest": "2025-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-12-26",
+        "source": "web",
+        "date": "2025-12-26",
+        "latest": "2025-12-26",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2025-12-26",
+        "source": "wikidata",
+        "date": "2025-12-26",
+        "latest": "2025-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-26; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137583554"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-10",
+        "opened": true,
+        "openedOn": "2025-12-26",
+        "announcedDate": "2025-12-26",
+        "url": "https://baike.baidu.com/en/item/Hefei%20Metro%20Line%206/16139",
+        "tier": 3,
+        "quote": "Hefei Metro Line 6 ... opened for operation on December 26, 2025"
+      },
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140399292",
+      "refs": [
+        "wd:Q140399292"
+      ],
+      "name": "合肥四中",
+      "alternateNames": [],
+      "coordinates": [
+        117.343321,
+        31.742748
+      ],
+      "line": "hefei7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hefei7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140399292"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140405585",
+      "refs": [
+        "wd:Q140405585"
+      ],
+      "name": "Nanyanhubei",
+      "alternateNames": [
+        "南艳湖北"
+      ],
+      "coordinates": [
+        117.24468,
+        31.77291
+      ],
+      "line": "hefei7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hefei7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140405585"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140407604",
+      "refs": [
+        "wd:Q140407604"
+      ],
+      "name": "Yiliuba Zhongxue",
+      "alternateNames": [
+        "一六八中学"
+      ],
+      "coordinates": [
+        117.24463,
+        31.77294
+      ],
+      "line": "hefei7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hefei7",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140407604"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

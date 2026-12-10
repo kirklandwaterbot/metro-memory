@@ -608,7 +608,13 @@
         "latest": "2025-12-16",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-12-16",
+        "source": "web",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -617,18 +623,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q137431663"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-10",
+        "opened": true,
+        "openedOn": "2025-12-16",
+        "announcedDate": "2025-12-16",
+        "url": "https://en.wikipedia.org/wiki/Line_30_(Chengdu_Metro)",
+        "tier": 2,
+        "quote": "Opened, 16 December 2025."
+      },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-10",
+      "featureId": 508,
+      "promotionConfidence": "confirmed"
     }
   ]
 }

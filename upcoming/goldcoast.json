@@ -1,0 +1,72 @@
+{
+  "city": "goldcoast",
+  "entries": [
+    {
+      "id": "wd:Q141036963",
+      "refs": [
+        "wd:Q141036963"
+      ],
+      "name": "Second Avenue Burleigh",
+      "alternateNames": [],
+      "coordinates": [
+        153.448389,
+        -28.084239
+      ],
+      "line": "Glink",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Glink",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-08-09",
+        "source": "web",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-08-09; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141036963"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-10",
+        "opened": true,
+        "openedOn": "2026-08-09",
+        "announcedDate": "2026-08-09",
+        "url": "https://www.google.com/goto?url=CAESewHEIkXXBV4uIPNnG2RZIXVezlC8Jsk-TnijNy-ezRoLC91c4LBVkF3Xyw_24er440gPpLuRiOLsJZajL4RV7wlT7PnyEMwb7EJSL4PyyHofpx4u4jNuYJFvFdYG2Ya4ToWoGhkMLcAFR9KKpRrYszig7SxigNkL0HaKwg",
+        "tier": 3,
+        "quote": "Opened, 9 August 2026; 4 months ago (9 August 2026)."
+      },
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
