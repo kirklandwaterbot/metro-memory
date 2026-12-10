@@ -75,7 +75,15 @@ jobs:
         env:
           DATABASE_URL: ${{ steps.create_neon_branch.outputs.db_url }}
           DIRECT_URL: ${{ steps.create_neon_branch.outputs.db_url }}
-        run: npm run db:migrate:deploy
+        # A new Neon branch can take a few seconds to accept connections
+        # (Prisma P1001), so retry before giving up.
+        run: |
+          for attempt in 1 2 3 4 5; do
+            npm run db:migrate:deploy && exit 0
+            echo "Migration attempt $attempt failed; retrying in 15 seconds..."
+            sleep 15
+          done
+          exit 1
 
       - name: Upsert PR comment with Neon preview branch info
         uses: actions/github-script@v7
