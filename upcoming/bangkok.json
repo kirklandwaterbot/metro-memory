@@ -108,6 +108,284 @@
       "firstSeen": "2026-12-06",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/270666805",
+      "refs": [
+        "osm:node/270666805"
+      ],
+      "name": "Sena Ruam (เสนาร่วม)",
+      "alternateNames": [
+        "เสนาร่วม",
+        "Sena Ruam"
+      ],
+      "coordinates": [
+        100.546865,
+        13.785936
+      ],
+      "line": "BangkokBTSSukhumvit",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BangkokBTSSukhumvit",
+          "score": 10
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/270666805"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9697484713",
+      "refs": [
+        "osm:node/9697484713"
+      ],
+      "name": "Sammakorn (สัมมากร)",
+      "alternateNames": [
+        "สัมมากร",
+        "Sammakorn"
+      ],
+      "coordinates": [
+        100.675879,
+        13.778291
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9697484713"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/6703045990",
+      "refs": [
+        "osm:node/6703045990"
+      ],
+      "name": "Nom Klao (น้อมเกล้า)",
+      "alternateNames": [
+        "น้อมเกล้า",
+        "Nom Klao"
+      ],
+      "coordinates": [
+        100.691456,
+        13.786883
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6703045990"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13410325190",
+      "refs": [
+        "osm:node/13410325190"
+      ],
+      "name": "Rat Phatthana (ราษฎร์พัฒนา)",
+      "alternateNames": [
+        "ราษฎร์พัฒนา",
+        "Rat Phatthana"
+      ],
+      "coordinates": [
+        100.70018,
+        13.791664
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13410325190"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/6703045993",
+      "refs": [
+        "osm:node/6703045993"
+      ],
+      "name": "Min Phatthana (มีนพัฒนา)",
+      "alternateNames": [
+        "มีนพัฒนา",
+        "Min Phatthana"
+      ],
+      "coordinates": [
+        100.711101,
+        13.797375
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6703045993"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7947495107",
+      "refs": [
+        "osm:node/7947495107"
+      ],
+      "name": "Keha Ramkhamhaeng (เคหะรามคำแหง)",
+      "alternateNames": [
+        "เคหะรามคำแหง",
+        "Keha Ramkhamhaeng"
+      ],
+      "coordinates": [
+        100.723483,
+        13.803544
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7947495107"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8730762307",
+      "refs": [
+        "osm:node/8730762307"
+      ],
+      "name": "Yaek Rom Klao (แยกร่มเกล้า)",
+      "alternateNames": [
+        "แยกร่มเกล้า",
+        "Yaek Rom Klao"
+      ],
+      "coordinates": [
+        100.739025,
+        13.813289
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8730762307"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

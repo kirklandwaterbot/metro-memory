@@ -1,0 +1,584 @@
+{
+  "city": "jakarta",
+  "entries": [
+    {
+      "id": "wd:Q20579482",
+      "refs": [
+        "wd:Q20579482"
+      ],
+      "name": "Rawamangun LRT",
+      "alternateNames": [
+        "Stasiun LRT Rawamangun"
+      ],
+      "coordinates": [
+        106.882584,
+        -6.193156
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-16",
+        "source": "wikidata",
+        "date": "2026-09-16",
+        "latest": "2026-09-16",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-16",
+        "source": "wikidata",
+        "date": "2026-09-16",
+        "latest": "2026-09-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20579482"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q25630167",
+      "refs": [
+        "wd:Q25630167"
+      ],
+      "name": "Matraman LRT",
+      "alternateNames": [
+        "Stasiun LRT Matraman"
+      ],
+      "coordinates": [
+        106.860037,
+        -6.195013
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q25630167"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q61368297",
+      "refs": [
+        "wd:Q61368297"
+      ],
+      "name": "Proklamasi LRT",
+      "alternateNames": [
+        "Stasiun LRT Proklamasi"
+      ],
+      "coordinates": [
+        106.850166,
+        -6.20222
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61368297"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q97210426",
+      "refs": [
+        "wd:Q97210426"
+      ],
+      "name": "Kota MRT",
+      "alternateNames": [
+        "Stasiun MRT Kota"
+      ],
+      "coordinates": [
+        106.814023,
+        -6.139299
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q97210426"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q97241234",
+      "refs": [
+        "wd:Q97241234"
+      ],
+      "name": "Pramuka LRT",
+      "alternateNames": [
+        "Stasiun LRT Pramuka"
+      ],
+      "coordinates": [
+        106.870633,
+        -6.192024
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-26",
+        "source": "wikidata",
+        "date": "2026-08-26",
+        "latest": "2026-08-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q97241234"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q112055704",
+      "refs": [
+        "wd:Q112055704"
+      ],
+      "name": "Glodok MRT",
+      "alternateNames": [
+        "Stasiun MRT Glodok"
+      ],
+      "coordinates": [
+        106.81575,
+        -6.14553
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112055704"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875339",
+      "refs": [
+        "wd:Q118875339"
+      ],
+      "name": "Mangga Besar MRT",
+      "alternateNames": [
+        "Stasiun MRT Mangga Besar"
+      ],
+      "coordinates": [
+        106.817311,
+        -6.151219
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875339"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875381",
+      "refs": [
+        "wd:Q118875381"
+      ],
+      "name": "Manggarai LRT",
+      "alternateNames": [
+        "Stasiun LRT Manggarai"
+      ],
+      "coordinates": [
+        106.844485,
+        -6.208173
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-16",
+        "source": "wikidata",
+        "date": "2026-09-16",
+        "latest": "2026-09-16",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-16",
+        "source": "wikidata",
+        "date": "2026-09-16",
+        "latest": "2026-09-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875381"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875396",
+      "refs": [
+        "wd:Q118875396"
+      ],
+      "name": "Monas MRT",
+      "alternateNames": [
+        "Stasiun MRT Monas"
+      ],
+      "coordinates": [
+        106.823409,
+        -6.17726
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875396"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875407",
+      "refs": [
+        "wd:Q118875407"
+      ],
+      "name": "Thamrin MRT",
+      "alternateNames": [
+        "Stasiun MRT Thamrin"
+      ],
+      "coordinates": [
+        106.823051,
+        -6.18335
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875407"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875850",
+      "refs": [
+        "wd:Q118875850"
+      ],
+      "name": "Harmoni MRT",
+      "alternateNames": [
+        "Stasiun MRT Harmoni"
+      ],
+      "coordinates": [
+        106.820278,
+        -6.165723
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875850"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q118875983",
+      "refs": [
+        "wd:Q118875983"
+      ],
+      "name": "Sawah Besar MRT",
+      "alternateNames": [
+        "Stasiun MRT Sawah Besar"
+      ],
+      "coordinates": [
+        106.81912,
+        -6.160576
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1.5
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118875983"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

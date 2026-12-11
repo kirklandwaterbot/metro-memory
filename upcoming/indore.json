@@ -1,0 +1,58 @@
+{
+  "city": "indore",
+  "entries": [
+    {
+      "id": "wd:Q134725701",
+      "refs": [
+        "wd:Q134725701"
+      ],
+      "name": "Bhawarshala Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.846155,
+        22.78992
+      ],
+      "line": "INDOYELLOW",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "INDOYELLOW",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-09-06; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725701"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
