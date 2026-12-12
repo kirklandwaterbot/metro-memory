@@ -3896,6 +3896,91 @@
         "order": 1
       },
       "id": 86
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.217515,
+          41.000968
+        ]
+      },
+      "properties": {
+        "id": 247,
+        "name": "Sancaktepe Şehir Hastanesi",
+        "line": "CM_Istanbulmetro_m5",
+        "order": 16
+      },
+      "id": 247
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.24,
+          40.968966
+        ]
+      },
+      "properties": {
+        "id": 248,
+        "name": "Veysel Karani",
+        "line": "CM_Istanbulmetro_m5",
+        "order": 17
+      },
+      "id": 248
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.255153,
+          40.968714
+        ]
+      },
+      "properties": {
+        "id": 249,
+        "name": "Hasanpaşa",
+        "line": "CM_Istanbulmetro_m5",
+        "order": 18
+      },
+      "id": 249
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.272563,
+          40.965935
+        ]
+      },
+      "properties": {
+        "id": 250,
+        "name": "Sultanbeyli",
+        "line": "CM_Istanbulmetro_m5",
+        "order": 19
+      },
+      "id": 250
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.857751,
+          41.019416
+        ]
+      },
+      "properties": {
+        "id": 251,
+        "name": "Yıldıztepe",
+        "line": "CM_Istanbulmetro_m3",
+        "order": 328
+      },
+      "id": 251
     }
   ]
 }

@@ -319,13 +319,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-10",
         "opened": true,
         "openedOn": "2026-07-12",
         "announcedDate": "2026-07-12",
-        "url": "https://www.straitstimes.com/singapore/transport/keppel-cantonment-prince-edward-road-mrt-stations-on-circle-line-to-open-on-july-12",
+        "url": "https://www.youtube.com/watch?v=kpLG0GFNSOM",
         "tier": 3,
-        "quote": "Keppel, Cantonment, Prince Edward Road MRT stations on Circle Line to open on July 12"
+        "quote": "Open for passenger service 12 Jul 2026."
       },
       "firstSeen": "2026-12-03",
       "promotedOn": null,
@@ -786,8 +786,8 @@
       "name": "Jurong Hill",
       "alternateNames": [],
       "coordinates": [
-        103.710216,
-        1.318591
+        103.71021,
+        1.318581
       ],
       "line": null,
       "lineOverride": null,
@@ -822,8 +822,8 @@
       "name": "Tukang",
       "alternateNames": [],
       "coordinates": [
-        103.709247,
-        1.325406
+        103.709275,
+        1.325322
       ],
       "line": null,
       "lineOverride": null,
@@ -858,8 +858,8 @@
       "name": "Pandan Reservoir",
       "alternateNames": [],
       "coordinates": [
-        103.744836,
-        1.320528
+        103.744803,
+        1.320439
       ],
       "line": null,
       "lineOverride": null,
@@ -894,8 +894,8 @@
       "name": "Jurong Town Hall",
       "alternateNames": [],
       "coordinates": [
-        103.745188,
-        1.326348
+        103.745227,
+        1.326415
       ],
       "line": null,
       "lineOverride": null,
@@ -1002,8 +1002,8 @@
       "name": "Toh Guan",
       "alternateNames": [],
       "coordinates": [
-        103.742527,
-        1.33995
+        103.742601,
+        1.340047
       ],
       "line": "SingaporeNSL",
       "lineOverride": null,
@@ -1043,8 +1043,8 @@
       "name": "Bukit Batok West",
       "alternateNames": [],
       "coordinates": [
-        103.739547,
-        1.345641
+        103.739733,
+        1.345531
       ],
       "line": null,
       "lineOverride": null,
@@ -1583,6 +1583,42 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1096259942",
+      "refs": [
+        "osm:way/1096259942"
+      ],
+      "name": "Maju",
+      "alternateNames": [],
+      "coordinates": [
+        103.776681,
+        1.328123
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1096259942"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
       "promotedOn": null,
       "featureId": null
     }

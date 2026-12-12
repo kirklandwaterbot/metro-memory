@@ -1,0 +1,73 @@
+{
+  "city": "indore",
+  "entries": [
+    {
+      "id": "wd:Q134725701",
+      "refs": [
+        "wd:Q134725701"
+      ],
+      "name": "Bhawarshala Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.846155,
+        22.78992
+      ],
+      "line": "INDOYELLOW",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "INDOYELLOW",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2025-05-31",
+        "source": "web",
+        "date": "2025-05-31",
+        "latest": "2025-05-31",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725701"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2025-05-31",
+        "announcedDate": "2025-05-31",
+        "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)",
+        "tier": 2,
+        "quote": "open\":\"{{start date and age|31 May 2025|df=yes}}\""
+      },
+      "firstSeen": "2026-12-11",
+      "promotedOn": "2026-12-12",
+      "featureId": 16,
+      "promotionConfidence": "confirmed"
+    }
+  ]
+}

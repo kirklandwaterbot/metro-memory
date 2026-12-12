@@ -1,0 +1,61 @@
+{
+  "city": "jinhua",
+  "entries": [
+    {
+      "id": "wd:Q123039238",
+      "refs": [
+        "wd:Q123039238"
+      ],
+      "name": "Yiwu (义乌高铁)",
+      "alternateNames": [
+        "Yiwu",
+        "义乌高铁"
+      ],
+      "coordinates": [
+        120.03903,
+        29.38046
+      ],
+      "line": "jinhua-jyd",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "jinhua-jyd",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-04-26",
+        "source": "wikidata",
+        "date": "2026-04-26",
+        "latest": "2026-04-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-04-26",
+        "source": "wikidata",
+        "date": "2026-04-26",
+        "latest": "2026-04-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-04-26; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123039238"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

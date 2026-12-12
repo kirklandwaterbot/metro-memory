@@ -30668,6 +30668,60 @@
         },
         "auto_filled": "station-extension"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.207982,
+            41.010443
+          ],
+          [
+            29.217515,
+            41.000968
+          ]
+        ]
+      },
+      "properties": {
+        "line": "CM_Istanbulmetro_m5",
+        "name": "M5",
+        "color": "#683064",
+        "order": 5,
+        "osm_tracks": {
+          "source": "© OpenStreetMap contributors (ODbL), route relations",
+          "built": "2026-11-19"
+        },
+        "auto_generated": "upcoming-stations"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.849064,
+            41.024152
+          ],
+          [
+            28.857751,
+            41.019416
+          ]
+        ]
+      },
+      "properties": {
+        "line": "CM_Istanbulmetro_m3",
+        "name": "M3",
+        "color": "#40A9E2",
+        "order": 3,
+        "osm_tracks": {
+          "source": "© OpenStreetMap contributors (ODbL), route relations",
+          "built": "2026-11-19"
+        },
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }

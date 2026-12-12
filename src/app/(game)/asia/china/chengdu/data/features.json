@@ -12365,6 +12365,69 @@
         ]
       },
       "id": 507
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.073186,
+          30.5913
+        ]
+      },
+      "properties": {
+        "id": 508,
+        "name": "Fucheng Bridge",
+        "display_name": "Fucheng Bridge",
+        "line": "chengdu30",
+        "order": 21,
+        "alternate_names": [
+          "府城桥"
+        ]
+      },
+      "id": 508
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.067209,
+          30.591007
+        ]
+      },
+      "properties": {
+        "id": 509,
+        "name": "Financial City North",
+        "display_name": "Financial City North",
+        "line": "chengdu30",
+        "order": 22,
+        "alternate_names": [
+          "金融城北"
+        ]
+      },
+      "id": 509
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.014621,
+          30.575252
+        ]
+      },
+      "properties": {
+        "id": 510,
+        "name": "Datong",
+        "display_name": "Datong",
+        "line": "chengdu30",
+        "order": 23,
+        "alternate_names": [
+          "大同"
+        ]
+      },
+      "id": 510
     }
   ]
 }

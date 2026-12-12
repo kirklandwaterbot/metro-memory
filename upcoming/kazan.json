@@ -1,0 +1,41 @@
+{
+  "city": "kazan",
+  "entries": [
+    {
+      "id": "wd:Q112735228",
+      "refs": [
+        "wd:Q112735228"
+      ],
+      "name": "Zilant",
+      "alternateNames": [],
+      "coordinates": [
+        49.231377,
+        55.76698
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112735228"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
