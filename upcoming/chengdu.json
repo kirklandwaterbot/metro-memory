@@ -4,15 +4,16 @@
     {
       "id": "wd:Q137431665",
       "refs": [
-        "wd:Q137431665"
+        "wd:Q137431665",
+        "osm:node/13380485918"
       ],
       "name": "Financial City North",
       "alternateNames": [
         "金融城北"
       ],
       "coordinates": [
-        104.067221,
-        30.591014
+        104.067209,
+        30.591007
       ],
       "line": "chengdu30",
       "lineOverride": null,
@@ -20,13 +21,19 @@
       "lineCandidates": [
         {
           "line": "chengdu30",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2025-12-16",
+        "source": "osm:start_date",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -49,12 +56,16 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q137431665"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13380485918"
         }
       ],
       "webCheck": {
@@ -67,8 +78,9 @@
         "quote": "Today, two major inner city Chengdu Metro lines opened, Line 12 Phase 1 and Line 30 Phase 1."
       },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 509,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q137431667",
@@ -213,15 +225,16 @@
     {
       "id": "wd:Q137431671",
       "refs": [
-        "wd:Q137431671"
+        "wd:Q137431671",
+        "osm:node/13380485925"
       ],
       "name": "Datong",
       "alternateNames": [
         "大同"
       ],
       "coordinates": [
-        104.01459,
-        30.57532
+        104.014621,
+        30.575252
       ],
       "line": "chengdu30",
       "lineOverride": null,
@@ -229,13 +242,19 @@
       "lineCandidates": [
         {
           "line": "chengdu30",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2025-12-16",
+        "source": "osm:start_date",
+        "date": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2025-12-16",
         "source": "wikidata",
@@ -258,12 +277,16 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2025-12-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q137431671"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13380485925"
         }
       ],
       "webCheck": {
@@ -276,8 +299,9 @@
         "quote": "the station was put into operation on December 16, 2025"
       },
       "firstSeen": "2026-12-08",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 510,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q107406425",
@@ -644,6 +668,157 @@
       "promotedOn": "2026-12-10",
       "featureId": 508,
       "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/11202356349",
+      "refs": [
+        "osm:node/11202356349"
+      ],
+      "name": "永丰",
+      "alternateNames": [],
+      "coordinates": [
+        103.659418,
+        30.983346
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11202356349"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11202356351",
+      "refs": [
+        "osm:node/11202356351"
+      ],
+      "name": "虹口",
+      "alternateNames": [],
+      "coordinates": [
+        103.607892,
+        31.054029
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11202356351"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11202356350",
+      "refs": [
+        "osm:node/11202356350"
+      ],
+      "name": "蒲阳",
+      "alternateNames": [],
+      "coordinates": [
+        103.662906,
+        31.022348
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11202356350"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12430686957",
+      "refs": [
+        "osm:node/12430686957"
+      ],
+      "name": "Bairendian",
+      "alternateNames": [
+        "白仁店"
+      ],
+      "coordinates": [
+        104.090377,
+        30.743229
+      ],
+      "line": "chengdu27",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "chengdu27",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12430686957"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

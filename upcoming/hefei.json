@@ -207,7 +207,13 @@
         "latest": "2026-07-01",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-07-01",
+        "source": "web",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-07-01",
         "source": "wikidata",
@@ -216,18 +222,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/hefei/lines/line-7/guide)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q140405585"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2026-07-01",
+        "announcedDate": "2026-07-01",
+        "url": "https://www.metroman.cn/en/cities/hefei/lines/line-7/guide",
+        "tier": 1,
+        "quote": "Hefei Rail Transit · Line 7 · Line guide 14 stations 18.9 km Opened June 30, 2026"
+      },
       "firstSeen": "2026-12-10",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 230,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q140407604",
@@ -262,7 +277,13 @@
         "latest": "2026-07-01",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-07-01",
+        "source": "web",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-07-01",
         "source": "wikidata",
@@ -271,18 +292,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_7_(Hefei_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q140407604"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2026-07-01",
+        "announcedDate": "2026-07-01",
+        "url": "https://en.wikipedia.org/wiki/Line_7_(Hefei_Metro)",
+        "tier": 2,
+        "quote": "Opened 1 July 2026 ; 5 months ago (2026-07-01)"
+      },
       "firstSeen": "2026-12-10",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 231,
+      "promotionConfidence": "confirmed"
     }
   ]
 }

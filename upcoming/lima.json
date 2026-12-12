@@ -1,0 +1,272 @@
+{
+  "city": "lima",
+  "entries": [
+    {
+      "id": "wd:Q28560194",
+      "refs": [
+        "wd:Q28560194"
+      ],
+      "name": "Circunvalación train station Lima",
+      "alternateNames": [],
+      "coordinates": [
+        -76.999944,
+        -12.063484
+      ],
+      "line": "LIM2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LIM2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28560194"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q28560208",
+      "refs": [
+        "wd:Q28560208"
+      ],
+      "name": "San Juan de Dios",
+      "alternateNames": [],
+      "coordinates": [
+        -76.990006,
+        -12.064322
+      ],
+      "line": "LIM2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LIM2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28560208"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q55816371",
+      "refs": [
+        "wd:Q55816371"
+      ],
+      "name": "Plaza Bolognesi",
+      "alternateNames": [],
+      "coordinates": [
+        -77.043828,
+        -12.059554
+      ],
+      "line": "LIM2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LIM2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55816371"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q99661623",
+      "refs": [
+        "wd:Q99661623"
+      ],
+      "name": "La Molina",
+      "alternateNames": [],
+      "coordinates": [
+        -76.957227,
+        -12.071789
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99661623"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q99661757",
+      "refs": [
+        "wd:Q99661757"
+      ],
+      "name": "Santa Patricia",
+      "alternateNames": [],
+      "coordinates": [
+        -76.94067,
+        -12.064836
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99661757"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q99673364",
+      "refs": [
+        "wd:Q99673364"
+      ],
+      "name": "Mayorazgo",
+      "alternateNames": [],
+      "coordinates": [
+        -76.937869,
+        -12.055737
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99673364"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125861266",
+      "refs": [
+        "wd:Q125861266"
+      ],
+      "name": "Parque Reducto",
+      "alternateNames": [],
+      "coordinates": [
+        -77.023739,
+        -12.125421
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125861266"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

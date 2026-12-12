@@ -1,0 +1,87 @@
+{
+  "city": "lisbon",
+  "entries": [
+    {
+      "id": "wd:Q61001014",
+      "refs": [
+        "wd:Q61001014"
+      ],
+      "name": "Santos",
+      "alternateNames": [],
+      "coordinates": [
+        -9.1537,
+        38.70942
+      ],
+      "line": "LISBVERDE",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LISBVERDE",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61001014"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116956863",
+      "refs": [
+        "wd:Q116956863"
+      ],
+      "name": "Estrela",
+      "alternateNames": [],
+      "coordinates": [
+        -9.15921,
+        38.71339
+      ],
+      "line": "LISBVERDE",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LISBVERDE",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116956863"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

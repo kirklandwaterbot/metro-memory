@@ -1,0 +1,48 @@
+{
+  "city": "kunming",
+  "entries": [
+    {
+      "id": "wd:Q106173671",
+      "refs": [
+        "wd:Q106173671"
+      ],
+      "name": "Deshengqiao",
+      "alternateNames": [
+        "得胜桥"
+      ],
+      "coordinates": [
+        102.71362,
+        25.03641
+      ],
+      "line": "kunming1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "kunming1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q106173671"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

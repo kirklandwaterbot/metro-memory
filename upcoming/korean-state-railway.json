@@ -1,0 +1,125 @@
+{
+  "city": "korean-state-railway",
+  "entries": [
+    {
+      "id": "wd:Q109460545",
+      "refs": [
+        "wd:Q109460545"
+      ],
+      "name": "Gwacheon Information Town",
+      "alternateNames": [],
+      "coordinates": [
+        126.97958,
+        37.412401
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109460545"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135108398",
+      "refs": [
+        "wd:Q135108398"
+      ],
+      "name": "International Theme Park",
+      "alternateNames": [],
+      "coordinates": [
+        126.786944,
+        37.281389
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135108398"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140420166",
+      "refs": [
+        "wd:Q140420166"
+      ],
+      "name": "Fu Min Jie",
+      "alternateNames": [],
+      "coordinates": [
+        123.474686,
+        41.765767
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-30",
+        "source": "wikidata",
+        "date": "2026-06-30",
+        "latest": "2026-06-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140420166"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

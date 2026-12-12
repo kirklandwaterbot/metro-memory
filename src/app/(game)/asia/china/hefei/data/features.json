@@ -5561,6 +5561,48 @@
         "order": 9
       },
       "id": 229
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.24468,
+          31.77291
+        ]
+      },
+      "properties": {
+        "id": 230,
+        "name": "Nanyanhubei",
+        "display_name": "Nanyanhubei",
+        "line": "hefei7",
+        "order": 14,
+        "alternate_names": [
+          "南艳湖北"
+        ]
+      },
+      "id": 230
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.24463,
+          31.77294
+        ]
+      },
+      "properties": {
+        "id": 231,
+        "name": "Yiliuba Zhongxue",
+        "display_name": "Yiliuba Zhongxue",
+        "line": "hefei7",
+        "order": 15,
+        "alternate_names": [
+          "一六八中学"
+        ]
+      },
+      "id": 231
     }
   ]
 }

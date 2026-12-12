@@ -1,0 +1,433 @@
+{
+  "city": "korail",
+  "entries": [
+    {
+      "id": "wd:Q56058997",
+      "refs": [
+        "wd:Q56058997"
+      ],
+      "name": "Yangsanjungan Station",
+      "alternateNames": [],
+      "coordinates": [
+        129.033699,
+        35.343766
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q56058997"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q104615110",
+      "refs": [
+        "wd:Q104615110"
+      ],
+      "name": "Sinwol",
+      "alternateNames": [],
+      "coordinates": [
+        128.768205,
+        35.227059
+      ],
+      "line": "KRGyeongjeon",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KRGyeongjeon",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2021",
+        "source": "wikidata",
+        "date": "2021-01-01",
+        "latest": "2021-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2021",
+        "source": "wikidata",
+        "date": "2021-01-01",
+        "latest": "2021-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2021-12-31; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104615110"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109460545",
+      "refs": [
+        "wd:Q109460545"
+      ],
+      "name": "Gwacheon Information Town",
+      "alternateNames": [],
+      "coordinates": [
+        126.97958,
+        37.412401
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109460545"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123398296",
+      "refs": [
+        "wd:Q123398296"
+      ],
+      "name": "City Hall Station (Gwangju)",
+      "alternateNames": [],
+      "coordinates": [
+        126.848388,
+        35.158074
+      ],
+      "line": "KRGwangju",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KRGwangju",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123398296"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125695873",
+      "refs": [
+        "wd:Q125695873"
+      ],
+      "name": "Naepo",
+      "alternateNames": [],
+      "coordinates": [
+        126.722257,
+        36.686867
+      ],
+      "line": "KRSeohae",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KRSeohae",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125695873"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135108398",
+      "refs": [
+        "wd:Q135108398"
+      ],
+      "name": "International Theme Park",
+      "alternateNames": [],
+      "coordinates": [
+        126.786944,
+        37.281389
+      ],
+      "line": "KRSeohae",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KRSeohae",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135108398"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140683245",
+      "refs": [
+        "wd:Q140683245"
+      ],
+      "name": "Yangsan City Hall",
+      "alternateNames": [],
+      "coordinates": [
+        129.035679,
+        35.334924
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140683245"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140690498",
+      "refs": [
+        "wd:Q140690498"
+      ],
+      "name": "Naesong",
+      "alternateNames": [],
+      "coordinates": [
+        129.065974,
+        35.315245
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140690498"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140690502",
+      "refs": [
+        "wd:Q140690502"
+      ],
+      "name": "Sasong",
+      "alternateNames": [],
+      "coordinates": [
+        129.078803,
+        35.303498
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140690502"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140690533",
+      "refs": [
+        "wd:Q140690533"
+      ],
+      "name": "Singi",
+      "alternateNames": [],
+      "coordinates": [
+        129.038076,
+        35.353292
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140690533"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140690557",
+      "refs": [
+        "wd:Q140690557"
+      ],
+      "name": "Bukjeong",
+      "alternateNames": [],
+      "coordinates": [
+        129.041174,
+        35.361439
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140690557"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

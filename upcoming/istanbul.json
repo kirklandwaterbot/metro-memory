@@ -4,13 +4,14 @@
     {
       "id": "wd:Q100411047",
       "refs": [
-        "wd:Q100411047"
+        "wd:Q100411047",
+        "osm:node/6931519895"
       ],
       "name": "Sancaktepe Şehir Hastanesi",
       "alternateNames": [],
       "coordinates": [
-        29.21729,
-        41.001501
+        29.217515,
+        41.000968
       ],
       "line": "CM_Istanbulmetro_m5",
       "lineOverride": null,
@@ -18,13 +19,19 @@
       "lineCandidates": [
         {
           "line": "CM_Istanbulmetro_m5",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-05-22",
+        "source": "osm:start_date",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -32,7 +39,13 @@
         "latest": "2026-05-22",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-05-22",
+        "source": "web",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -41,29 +54,43 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-05-22; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q100411047"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6931519895"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2026-05-22",
+        "announcedDate": "2026-05-22",
+        "url": "https://www.wikidata.org/wiki/Q100411047",
+        "tier": 3,
+        "quote": "state of use in use; date of official opening 22 May 2026"
+      },
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 247,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q100411219",
       "refs": [
-        "wd:Q100411219"
+        "wd:Q100411219",
+        "osm:node/6932303056"
       ],
       "name": "Veysel Karani",
       "alternateNames": [],
       "coordinates": [
-        29.239859,
-        40.969128
+        29.24,
+        40.968966
       ],
       "line": "CM_Istanbulmetro_m5",
       "lineOverride": null,
@@ -71,13 +98,19 @@
       "lineCandidates": [
         {
           "line": "CM_Istanbulmetro_m5",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-05-22",
+        "source": "osm:start_date",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -85,7 +118,13 @@
         "latest": "2026-05-22",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-05-22",
+        "source": "web",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -94,29 +133,43 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-05-22; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q100411219"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6932303056"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2026-05-22",
+        "announcedDate": "2026-05-22",
+        "url": "https://commons.wikimedia.org/wiki/Category:Veysel_Karani_Station",
+        "tier": 3,
+        "quote": "Date of official opening. 22 May 2026."
+      },
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 248,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q100411350",
       "refs": [
-        "wd:Q100411350"
+        "wd:Q100411350",
+        "osm:node/6932303048"
       ],
       "name": "Hasanpaşa",
       "alternateNames": [],
       "coordinates": [
-        29.254771,
-        40.968736
+        29.255153,
+        40.968714
       ],
       "line": "CM_Istanbulmetro_m5",
       "lineOverride": null,
@@ -124,13 +177,19 @@
       "lineCandidates": [
         {
           "line": "CM_Istanbulmetro_m5",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-05-22",
+        "source": "osm:start_date",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -147,29 +206,35 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-05-22; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q100411350"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6932303048"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 249,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q100411406",
       "refs": [
-        "wd:Q100411406"
+        "wd:Q100411406",
+        "osm:node/6932303042"
       ],
       "name": "Sultanbeyli",
       "alternateNames": [],
       "coordinates": [
-        29.272405,
-        40.966161
+        29.272563,
+        40.965935
       ],
       "line": "CM_Istanbulmetro_m5",
       "lineOverride": null,
@@ -177,13 +242,19 @@
       "lineCandidates": [
         {
           "line": "CM_Istanbulmetro_m5",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-05-22",
+        "source": "osm:start_date",
+        "date": "2026-05-22",
+        "latest": "2026-05-22",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-05-22",
         "source": "wikidata",
@@ -200,29 +271,35 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-05-22; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q100411406"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6932303042"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 250,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q107050619",
       "refs": [
-        "wd:Q107050619"
+        "wd:Q107050619",
+        "osm:node/6974703488"
       ],
       "name": "Beşiktaş",
       "alternateNames": [],
       "coordinates": [
-        29.007343,
-        41.043504
+        29.007318,
+        41.043508
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -234,7 +311,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -247,6 +324,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050619"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6974703488"
         }
       ],
       "webCheck": null,
@@ -257,20 +338,23 @@
     {
       "id": "wd:Q107050630",
       "refs": [
-        "wd:Q107050630"
+        "wd:Q107050630",
+        "osm:node/6934381106"
       ],
       "name": "60. Yıl Parkı",
-      "alternateNames": [],
+      "alternateNames": [
+        "60.Yıl Parkı"
+      ],
       "coordinates": [
-        29.056901,
-        40.969691
+        29.056761,
+        40.969582
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -283,6 +367,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050630"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934381106"
         }
       ],
       "webCheck": null,
@@ -293,20 +381,21 @@
     {
       "id": "wd:Q107050631",
       "refs": [
-        "wd:Q107050631"
+        "wd:Q107050631",
+        "osm:node/6934381130"
       ],
       "name": "Sahrayıcedit",
       "alternateNames": [],
       "coordinates": [
-        29.077025,
-        40.980094
+        29.077057,
+        40.980044
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -319,6 +408,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050631"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934381130"
         }
       ],
       "webCheck": null,
@@ -329,20 +422,21 @@
     {
       "id": "wd:Q107050632",
       "refs": [
-        "wd:Q107050632"
+        "wd:Q107050632",
+        "osm:node/8080458913"
       ],
       "name": "Ataşehir",
       "alternateNames": [],
       "coordinates": [
-        29.104179,
-        40.990595
+        29.104169,
+        40.990511
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -355,6 +449,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050632"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8080458913"
         }
       ],
       "webCheck": null,
@@ -365,20 +463,21 @@
     {
       "id": "wd:Q107050633",
       "refs": [
-        "wd:Q107050633"
+        "wd:Q107050633",
+        "osm:node/7806323909"
       ],
       "name": "Finans Merkezi",
       "alternateNames": [],
       "coordinates": [
-        29.110825,
-        40.999307
+        29.110826,
+        40.999288
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -391,6 +490,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050633"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7806323909"
         }
       ],
       "webCheck": null,
@@ -401,20 +504,21 @@
     {
       "id": "wd:Q107050634",
       "refs": [
-        "wd:Q107050634"
+        "wd:Q107050634",
+        "osm:node/6934381205"
       ],
       "name": "Site",
       "alternateNames": [],
       "coordinates": [
-        29.112793,
-        41.008363
+        29.112633,
+        41.008285
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -427,6 +531,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050634"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934381205"
         }
       ],
       "webCheck": null,
@@ -437,20 +545,21 @@
     {
       "id": "wd:Q107050635",
       "refs": [
-        "wd:Q107050635"
+        "wd:Q107050635",
+        "osm:node/6934381215"
       ],
       "name": "Atakent",
       "alternateNames": [],
       "coordinates": [
-        29.102977,
-        41.01595
+        29.102164,
+        41.015985
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -463,6 +572,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050635"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934381215"
         }
       ],
       "webCheck": null,
@@ -473,20 +586,21 @@
     {
       "id": "wd:Q107050636",
       "refs": [
-        "wd:Q107050636"
+        "wd:Q107050636",
+        "osm:node/6934381255"
       ],
       "name": "SBÜ Hastanesi",
       "alternateNames": [],
       "coordinates": [
-        29.101556,
-        41.030417
+        29.102009,
+        41.0306
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -499,6 +613,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050636"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934381255"
         }
       ],
       "webCheck": null,
@@ -509,20 +627,23 @@
     {
       "id": "wd:Q107050637",
       "refs": [
-        "wd:Q107050637"
+        "wd:Q107050637",
+        "osm:node/6934393201"
       ],
       "name": "Kâzım Karabekir",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kazım Karabekir"
+      ],
       "coordinates": [
-        29.098752,
-        41.042858
+        29.098766,
+        41.042755
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -535,6 +656,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050637"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6934393201"
         }
       ],
       "webCheck": null,
@@ -545,20 +670,21 @@
     {
       "id": "wd:Q107050643",
       "refs": [
-        "wd:Q107050643"
+        "wd:Q107050643",
+        "osm:node/7806323907"
       ],
       "name": "Tütüncü Mehmet Efendi",
       "alternateNames": [],
       "coordinates": [
-        29.066169,
-        40.978342
+        29.066289,
+        40.978296
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -571,6 +697,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050643"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7806323907"
         }
       ],
       "webCheck": null,
@@ -581,25 +711,32 @@
     {
       "id": "wd:Q107050652",
       "refs": [
-        "wd:Q107050652"
+        "wd:Q107050652",
+        "osm:node/8423489572"
       ],
       "name": "Atatürk Mahallesi (M7)",
-      "alternateNames": [],
-      "coordinates": [
-        28.797487,
-        41.051822
+      "alternateNames": [
+        "Atatürk Mahallesi"
       ],
-      "line": "CM_Istanbulmetro_m7",
+      "coordinates": [
+        28.797475,
+        41.051888
+      ],
+      "line": "CM_Istanbulmetro_m9",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m9",
+          "score": 4
+        },
         {
           "line": "CM_Istanbulmetro_m7",
           "score": 3
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -612,6 +749,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q107050652"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8423489572"
         }
       ],
       "webCheck": null,
@@ -622,25 +763,22 @@
     {
       "id": "wd:Q113155500",
       "refs": [
-        "wd:Q113155500"
+        "wd:Q113155500",
+        "osm:node/7977697184",
+        "osm:node/11503337827"
       ],
       "name": "Kaynarca Merkez",
       "alternateNames": [],
       "coordinates": [
-        29.261177,
-        40.878717
+        29.261284,
+        40.87866
       ],
       "line": "CM_Istanbulmetro_m4",
       "lineOverride": null,
       "nameOverride": null,
-      "lineCandidates": [
-        {
-          "line": "CM_Istanbulmetro_m4",
-          "score": 3
-        }
-      ],
+      "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -653,6 +791,14 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113155500"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7977697184"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11503337827"
         }
       ],
       "webCheck": null,
@@ -663,13 +809,14 @@
     {
       "id": "wd:Q113481054",
       "refs": [
-        "wd:Q113481054"
+        "wd:Q113481054",
+        "osm:node/6974703487"
       ],
       "name": "Kabataş",
       "alternateNames": [],
       "coordinates": [
-        28.990821,
-        41.033328
+        28.991231,
+        41.032656
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -681,7 +828,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -694,6 +841,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113481054"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6974703487"
         }
       ],
       "webCheck": null,
@@ -916,25 +1067,32 @@
     {
       "id": "wd:Q113518794",
       "refs": [
-        "wd:Q113518794"
+        "wd:Q113518794",
+        "osm:node/8768446674"
       ],
       "name": "Mimar Sinan (M1)",
-      "alternateNames": [],
-      "coordinates": [
-        28.816618,
-        41.025062
+      "alternateNames": [
+        "Mimar Sinan"
       ],
-      "line": "CM_Istanbulmetro_m1",
+      "coordinates": [
+        28.816432,
+        41.025191
+      ],
+      "line": "CM_Istanbulmetro_m9",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m9",
+          "score": 6
+        },
         {
           "line": "CM_Istanbulmetro_m1",
           "score": 3
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -947,6 +1105,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113518794"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446674"
         }
       ],
       "webCheck": null,
@@ -958,13 +1120,16 @@
       "id": "wd:Q113522840",
       "refs": [
         "wd:Q113522840",
-        "wd:Q113522843"
+        "wd:Q113522843",
+        "osm:node/8768446680"
       ],
       "name": "Halkalı (M1)",
-      "alternateNames": [],
+      "alternateNames": [
+        "Halkalı"
+      ],
       "coordinates": [
-        28.767678,
-        41.017035
+        28.767586,
+        41.017737
       ],
       "line": null,
       "lineOverride": null,
@@ -980,7 +1145,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "unknown",
       "osmOpening": null,
       "wikidataOpening": {
@@ -1009,6 +1174,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113522843"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446680"
         }
       ],
       "webCheck": null,
@@ -1019,13 +1188,14 @@
     {
       "id": "wd:Q113531358",
       "refs": [
-        "wd:Q113531358"
+        "wd:Q113531358",
+        "osm:node/8768446672"
       ],
       "name": "Barbaros",
       "alternateNames": [],
       "coordinates": [
-        28.83678,
-        41.023608
+        28.83659,
+        41.023534
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1037,7 +1207,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1050,6 +1220,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531358"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446672"
         }
       ],
       "webCheck": null,
@@ -1060,13 +1234,14 @@
     {
       "id": "wd:Q113531359",
       "refs": [
-        "wd:Q113531359"
+        "wd:Q113531359",
+        "osm:node/8768446673"
       ],
       "name": "Malazgirt",
       "alternateNames": [],
       "coordinates": [
-        28.828315,
-        41.022082
+        28.828231,
+        41.022103
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1078,7 +1253,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1091,6 +1266,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531359"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446673"
         }
       ],
       "webCheck": null,
@@ -1101,13 +1280,14 @@
     {
       "id": "wd:Q113531360",
       "refs": [
-        "wd:Q113531360"
+        "wd:Q113531360",
+        "osm:node/8768446675"
       ],
       "name": "Fatih",
       "alternateNames": [],
       "coordinates": [
-        28.802594,
-        41.028502
+        28.802782,
+        41.028496
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1119,7 +1299,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1132,6 +1312,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531360"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446675"
         }
       ],
       "webCheck": null,
@@ -1142,13 +1326,16 @@
     {
       "id": "wd:Q113531367",
       "refs": [
-        "wd:Q113531367"
+        "wd:Q113531367",
+        "osm:node/8768446676"
       ],
       "name": "Halkalı-Üniversite",
-      "alternateNames": [],
+      "alternateNames": [
+        "Halkalı - Üniversite"
+      ],
       "coordinates": [
-        28.789529,
-        41.034732
+        28.789603,
+        41.034681
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1160,7 +1347,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1173,6 +1360,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531367"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446676"
         }
       ],
       "webCheck": null,
@@ -1183,13 +1374,14 @@
     {
       "id": "wd:Q113531375",
       "refs": [
-        "wd:Q113531375"
+        "wd:Q113531375",
+        "osm:node/8768446677"
       ],
       "name": "Mehmet Akif Ersoy",
       "alternateNames": [],
       "coordinates": [
-        28.780104,
-        41.033849
+        28.78,
+        41.033829
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1201,7 +1393,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1214,6 +1406,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531375"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446677"
         }
       ],
       "webCheck": null,
@@ -1224,13 +1420,16 @@
     {
       "id": "wd:Q113531382",
       "refs": [
-        "wd:Q113531382"
+        "wd:Q113531382",
+        "osm:node/8768446678"
       ],
       "name": "Yenidoğan (M1)",
-      "alternateNames": [],
+      "alternateNames": [
+        "Yenidoğan"
+      ],
       "coordinates": [
-        28.770936,
-        41.033013
+        28.770885,
+        41.032924
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1242,7 +1441,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1255,6 +1454,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531382"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446678"
         }
       ],
       "webCheck": null,
@@ -1265,13 +1468,14 @@
     {
       "id": "wd:Q113531384",
       "refs": [
-        "wd:Q113531384"
+        "wd:Q113531384",
+        "osm:node/8768446679"
       ],
       "name": "Bezirganbahçe",
       "alternateNames": [],
       "coordinates": [
-        28.767879,
-        41.025055
+        28.767977,
+        41.025523
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1283,7 +1487,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1296,6 +1500,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113531384"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8768446679"
         }
       ],
       "webCheck": null,
@@ -1510,13 +1718,14 @@
     {
       "id": "wd:Q120540446",
       "refs": [
-        "wd:Q120540446"
+        "wd:Q120540446",
+        "osm:node/11039263280"
       ],
       "name": "Bölge Parkı",
       "alternateNames": [],
       "coordinates": [
-        28.813457,
-        41.056302
+        28.813652,
+        41.056308
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1528,7 +1737,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1541,6 +1750,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q120540446"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11039263280"
         }
       ],
       "webCheck": null,
@@ -1551,20 +1764,21 @@
     {
       "id": "wd:Q124159723",
       "refs": [
-        "wd:Q124159723"
+        "wd:Q124159723",
+        "osm:node/10315566792"
       ],
       "name": "Çamlıca Camii",
       "alternateNames": [],
       "coordinates": [
-        29.071165,
-        41.034202
+        29.071612,
+        41.03405
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1577,6 +1791,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q124159723"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10315566792"
         }
       ],
       "webCheck": null,
@@ -1587,20 +1805,21 @@
     {
       "id": "wd:Q124159837",
       "refs": [
-        "wd:Q124159837"
+        "wd:Q124159837",
+        "osm:node/10315566756"
       ],
       "name": "Ferah Mahallesi",
       "alternateNames": [],
       "coordinates": [
-        29.075182,
-        41.026206
+        29.07469,
+        41.025545
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1613,6 +1832,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q124159837"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10315566756"
         }
       ],
       "webCheck": null,
@@ -1623,20 +1846,21 @@
     {
       "id": "wd:Q124169932",
       "refs": [
-        "wd:Q124169932"
+        "wd:Q124169932",
+        "osm:node/11477051649"
       ],
       "name": "Bosna Bulvarı",
       "alternateNames": [],
       "coordinates": [
-        29.078847,
-        41.034524
+        29.079029,
+        41.034397
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1649,6 +1873,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q124169932"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11477051649"
         }
       ],
       "webCheck": null,
@@ -1659,15 +1887,17 @@
     {
       "id": "wd:Q130285101",
       "refs": [
-        "wd:Q130285101"
+        "wd:Q130285101",
+        "osm:node/8423489569"
       ],
       "name": "Hastane (M7, İstanbul Metrosu)",
       "alternateNames": [
+        "Hastane",
         "Hastane (M7)"
       ],
       "coordinates": [
-        28.759596,
-        41.059277
+        28.758874,
+        41.056098
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1679,7 +1909,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1692,6 +1922,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q130285101"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8423489569"
         }
       ],
       "webCheck": null,
@@ -1714,7 +1948,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -1750,7 +1984,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -1786,7 +2020,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -1840,6 +2074,183 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7974014820",
+      "refs": [
+        "osm:node/7974014820"
+      ],
+      "name": "Yıldıztepe",
+      "alternateNames": [],
+      "coordinates": [
+        28.857751,
+        41.019416
+      ],
+      "line": "CM_Istanbulmetro_m3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m3",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-10-08",
+        "source": "osm:start_date",
+        "date": "2025-10-08",
+        "latest": "2025-10-08",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-10-08",
+        "source": "osm:start_date",
+        "date": "2025-10-08",
+        "latest": "2025-10-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7974014820"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": "2026-12-12",
+      "featureId": 251,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/6932303082",
+      "refs": [
+        "osm:node/6932303082"
+      ],
+      "name": "Sarıgazi",
+      "alternateNames": [],
+      "coordinates": [
+        29.212326,
+        41.01029
+      ],
+      "line": "CM_Istanbulmetro_m5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m5",
+          "score": 8
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6932303082"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8920580044",
+      "refs": [
+        "osm:node/8920580044"
+      ],
+      "name": "Yenişehir",
+      "alternateNames": [],
+      "coordinates": [
+        29.310161,
+        40.927325
+      ],
+      "line": "CM_Istanbulmetro_m10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m10",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8920580044"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8872525888",
+      "refs": [
+        "osm:node/8872525888"
+      ],
+      "name": "Terminal 2",
+      "alternateNames": [],
+      "coordinates": [
+        28.768424,
+        41.256433
+      ],
+      "line": "CM_Istanbulmetro_m11",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m11",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8872525888"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
       "promotedOn": null,
       "featureId": null
     }

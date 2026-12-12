@@ -32,7 +32,13 @@
         "latest": "2026-09-06",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2025-05-31",
+        "source": "web",
+        "date": "2025-05-31",
+        "latest": "2025-05-31",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-09-06",
         "source": "wikidata",
@@ -41,18 +47,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-09-06; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q134725701"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-12",
+        "opened": true,
+        "openedOn": "2025-05-31",
+        "announcedDate": "2025-05-31",
+        "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Indore_Metro)",
+        "tier": 2,
+        "quote": "open\":\"{{start date and age|31 May 2025|df=yes}}\""
+      },
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-12",
+      "featureId": 16,
+      "promotionConfidence": "confirmed"
     }
   ]
 }
