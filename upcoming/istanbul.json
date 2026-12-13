@@ -298,8 +298,8 @@
       "name": "Beşiktaş",
       "alternateNames": [],
       "coordinates": [
-        29.007318,
-        41.043508
+        29.007343,
+        41.043504
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -342,12 +342,10 @@
         "osm:node/6934381106"
       ],
       "name": "60. Yıl Parkı",
-      "alternateNames": [
-        "60.Yıl Parkı"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        29.056761,
-        40.969582
+        29.056901,
+        40.969691
       ],
       "line": null,
       "lineOverride": null,
@@ -387,8 +385,8 @@
       "name": "Sahrayıcedit",
       "alternateNames": [],
       "coordinates": [
-        29.077057,
-        40.980044
+        29.077025,
+        40.980094
       ],
       "line": null,
       "lineOverride": null,
@@ -428,8 +426,8 @@
       "name": "Ataşehir",
       "alternateNames": [],
       "coordinates": [
-        29.104169,
-        40.990511
+        29.104179,
+        40.990595
       ],
       "line": null,
       "lineOverride": null,
@@ -469,8 +467,8 @@
       "name": "Finans Merkezi",
       "alternateNames": [],
       "coordinates": [
-        29.110826,
-        40.999288
+        29.110825,
+        40.999307
       ],
       "line": null,
       "lineOverride": null,
@@ -510,8 +508,8 @@
       "name": "Site",
       "alternateNames": [],
       "coordinates": [
-        29.112633,
-        41.008285
+        29.112793,
+        41.008363
       ],
       "line": null,
       "lineOverride": null,
@@ -551,8 +549,8 @@
       "name": "Atakent",
       "alternateNames": [],
       "coordinates": [
-        29.102164,
-        41.015985
+        29.102977,
+        41.01595
       ],
       "line": null,
       "lineOverride": null,
@@ -592,8 +590,8 @@
       "name": "SBÜ Hastanesi",
       "alternateNames": [],
       "coordinates": [
-        29.102009,
-        41.0306
+        29.101556,
+        41.030417
       ],
       "line": null,
       "lineOverride": null,
@@ -631,12 +629,10 @@
         "osm:node/6934393201"
       ],
       "name": "Kâzım Karabekir",
-      "alternateNames": [
-        "Kazım Karabekir"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        29.098766,
-        41.042755
+        29.098752,
+        41.042858
       ],
       "line": null,
       "lineOverride": null,
@@ -676,8 +672,8 @@
       "name": "Tütüncü Mehmet Efendi",
       "alternateNames": [],
       "coordinates": [
-        29.066289,
-        40.978296
+        29.066169,
+        40.978342
       ],
       "line": null,
       "lineOverride": null,
@@ -715,21 +711,15 @@
         "osm:node/8423489572"
       ],
       "name": "Atatürk Mahallesi (M7)",
-      "alternateNames": [
-        "Atatürk Mahallesi"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        28.797475,
-        41.051888
+        28.797487,
+        41.051822
       ],
-      "line": "CM_Istanbulmetro_m9",
+      "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
-        {
-          "line": "CM_Istanbulmetro_m9",
-          "score": 4
-        },
         {
           "line": "CM_Istanbulmetro_m7",
           "score": 3
@@ -770,13 +760,18 @@
       "name": "Kaynarca Merkez",
       "alternateNames": [],
       "coordinates": [
-        29.261284,
-        40.87866
+        29.261177,
+        40.878717
       ],
       "line": "CM_Istanbulmetro_m4",
       "lineOverride": null,
       "nameOverride": null,
-      "lineCandidates": [],
+      "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m4",
+          "score": 3
+        }
+      ],
       "kind": "subway",
       "osmState": "construction",
       "wikidataState": "construction",
@@ -815,8 +810,8 @@
       "name": "Kabataş",
       "alternateNames": [],
       "coordinates": [
-        28.991231,
-        41.032656
+        28.990821,
+        41.033328
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -883,24 +878,45 @@
         "latest": "2026-06-19",
         "precision": "day"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2026-06-19",
-        "source": "wikidata",
-        "date": "2026-06-19",
-        "latest": "2026-06-19",
+      "webAnnounced": {
+        "raw": "2026-06-21",
+        "source": "web",
+        "date": "2026-06-21",
+        "latest": "2026-06-21",
         "precision": "day"
       },
-      "dateHistory": [],
+      "expected": {
+        "raw": "2026-06-21",
+        "source": "web",
+        "date": "2026-06-21",
+        "latest": "2026-06-21",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-13",
+          "from": "2026-06-19",
+          "to": "2026-06-21",
+          "source": "web"
+        }
+      ],
       "status": "overdue",
-      "statusReason": "expected by 2026-06-19; no confirmation it opened yet",
+      "statusReason": "expected by 2026-06-21; no confirmation it opened yet",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113512351"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-13",
+        "opened": true,
+        "openedOn": "2026-06-21",
+        "announcedDate": "2026-06-21",
+        "url": "https://themedialine.org/headlines/turkey-opens-final-section-of-countrys-fastest-metro-line/",
+        "tier": 3,
+        "quote": "The newly opened section includes five stations: Ibn Haldun University, Kayaşehir, Olimpiyatköy, Halkalı Stadium, and Halkalı."
+      },
       "firstSeen": "2026-12-11",
       "promotedOn": null,
       "featureId": null
@@ -936,7 +952,13 @@
         "latest": "2026-06-19",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-06-19",
+        "source": "web",
+        "date": "2026-06-19",
+        "latest": "2026-06-19",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-06-19",
         "source": "wikidata",
@@ -953,7 +975,15 @@
           "url": "https://www.wikidata.org/wiki/Q113514959"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-13",
+        "opened": true,
+        "openedOn": "2026-06-20",
+        "announcedDate": "2026-06-19",
+        "url": "https://www.wikidata.org/wiki/Q113514959",
+        "tier": 3,
+        "quote": "state of use in use ... date of official opening 19 June 2026"
+      },
       "firstSeen": "2026-12-11",
       "promotedOn": null,
       "featureId": null
@@ -989,27 +1019,49 @@
         "latest": "2026-06-19",
         "precision": "day"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2026-06-19",
-        "source": "wikidata",
-        "date": "2026-06-19",
-        "latest": "2026-06-19",
+      "webAnnounced": {
+        "raw": "2026-06-20",
+        "source": "web",
+        "date": "2026-06-20",
+        "latest": "2026-06-20",
         "precision": "day"
       },
-      "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-06-19; no confirmation it opened yet",
+      "expected": {
+        "raw": "2026-06-20",
+        "source": "web",
+        "date": "2026-06-20",
+        "latest": "2026-06-20",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-13",
+          "from": "2026-06-19",
+          "to": "2026-06-20",
+          "source": "web"
+        }
+      ],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Olimpiyatk%C3%B6y_station)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113516923"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-13",
+        "opened": true,
+        "openedOn": "2026-06-20",
+        "announcedDate": "2026-06-20",
+        "url": "https://en.wikipedia.org/wiki/Olimpiyatk%C3%B6y_station",
+        "tier": 2,
+        "quote": "opened in 2026-06-20"
+      },
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-13",
+      "featureId": 252,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q113518000",
@@ -1071,21 +1123,15 @@
         "osm:node/8768446674"
       ],
       "name": "Mimar Sinan (M1)",
-      "alternateNames": [
-        "Mimar Sinan"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        28.816432,
-        41.025191
+        28.816618,
+        41.025062
       ],
-      "line": "CM_Istanbulmetro_m9",
+      "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
-        {
-          "line": "CM_Istanbulmetro_m9",
-          "score": 6
-        },
         {
           "line": "CM_Istanbulmetro_m1",
           "score": 3
@@ -1124,12 +1170,10 @@
         "osm:node/8768446680"
       ],
       "name": "Halkalı (M1)",
-      "alternateNames": [
-        "Halkalı"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        28.767586,
-        41.017737
+        28.767678,
+        41.017035
       ],
       "line": null,
       "lineOverride": null,
@@ -1194,8 +1238,8 @@
       "name": "Barbaros",
       "alternateNames": [],
       "coordinates": [
-        28.83659,
-        41.023534
+        28.83678,
+        41.023608
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1240,8 +1284,8 @@
       "name": "Malazgirt",
       "alternateNames": [],
       "coordinates": [
-        28.828231,
-        41.022103
+        28.828315,
+        41.022082
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1286,8 +1330,8 @@
       "name": "Fatih",
       "alternateNames": [],
       "coordinates": [
-        28.802782,
-        41.028496
+        28.802594,
+        41.028502
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1330,12 +1374,10 @@
         "osm:node/8768446676"
       ],
       "name": "Halkalı-Üniversite",
-      "alternateNames": [
-        "Halkalı - Üniversite"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        28.789603,
-        41.034681
+        28.789529,
+        41.034732
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1380,8 +1422,8 @@
       "name": "Mehmet Akif Ersoy",
       "alternateNames": [],
       "coordinates": [
-        28.78,
-        41.033829
+        28.780104,
+        41.033849
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1424,12 +1466,10 @@
         "osm:node/8768446678"
       ],
       "name": "Yenidoğan (M1)",
-      "alternateNames": [
-        "Yenidoğan"
-      ],
+      "alternateNames": [],
       "coordinates": [
-        28.770885,
-        41.032924
+        28.770936,
+        41.033013
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1474,8 +1514,8 @@
       "name": "Bezirganbahçe",
       "alternateNames": [],
       "coordinates": [
-        28.767977,
-        41.025523
+        28.767879,
+        41.025055
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1724,8 +1764,8 @@
       "name": "Bölge Parkı",
       "alternateNames": [],
       "coordinates": [
-        28.813652,
-        41.056308
+        28.813457,
+        41.056302
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1770,8 +1810,8 @@
       "name": "Çamlıca Camii",
       "alternateNames": [],
       "coordinates": [
-        29.071612,
-        41.03405
+        29.071165,
+        41.034202
       ],
       "line": null,
       "lineOverride": null,
@@ -1811,8 +1851,8 @@
       "name": "Ferah Mahallesi",
       "alternateNames": [],
       "coordinates": [
-        29.07469,
-        41.025545
+        29.075182,
+        41.026206
       ],
       "line": null,
       "lineOverride": null,
@@ -1852,8 +1892,8 @@
       "name": "Bosna Bulvarı",
       "alternateNames": [],
       "coordinates": [
-        29.079029,
-        41.034397
+        29.078847,
+        41.034524
       ],
       "line": null,
       "lineOverride": null,
@@ -1892,12 +1932,11 @@
       ],
       "name": "Hastane (M7, İstanbul Metrosu)",
       "alternateNames": [
-        "Hastane",
         "Hastane (M7)"
       ],
       "coordinates": [
-        28.758874,
-        41.056098
+        28.759596,
+        41.059277
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -2020,7 +2059,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -2056,7 +2095,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
