@@ -187,7 +187,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "ice": 398,
   "indore": 17,
   "isfahan": 20,
-  "istanbul": 231,
+  "istanbul": 232,
   "izmir": 24,
   "jaipur": 11,
   "jakarta": 157,

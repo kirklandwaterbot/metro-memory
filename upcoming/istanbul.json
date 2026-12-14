@@ -1094,27 +1094,49 @@
         "latest": "2026-06-19",
         "precision": "day"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2026-06-19",
-        "source": "wikidata",
-        "date": "2026-06-19",
-        "latest": "2026-06-19",
+      "webAnnounced": {
+        "raw": "2026-06-20",
+        "source": "web",
+        "date": "2026-06-20",
+        "latest": "2026-06-20",
         "precision": "day"
       },
-      "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-06-19; no confirmation it opened yet",
+      "expected": {
+        "raw": "2026-06-20",
+        "source": "web",
+        "date": "2026-06-20",
+        "latest": "2026-06-20",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-14",
+          "from": "2026-06-19",
+          "to": "2026-06-20",
+          "source": "web"
+        }
+      ],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Halkal%C4%B1_Stad%C4%B1_station)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q113518000"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-14",
+        "opened": true,
+        "openedOn": "2026-06-20",
+        "announcedDate": "2026-06-20",
+        "url": "https://en.wikipedia.org/wiki/Halkal%C4%B1_Stad%C4%B1_station",
+        "tier": 2,
+        "quote": "It was opened on 20 June 2026."
+      },
       "firstSeen": "2026-12-11",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-14",
+      "featureId": 253,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q113518794",

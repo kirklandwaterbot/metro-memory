@@ -1,0 +1,82 @@
+{
+  "city": "minsk",
+  "entries": [
+    {
+      "id": "wd:Q29899824",
+      "refs": [
+        "wd:Q29899824"
+      ],
+      "name": "Lahojskaja",
+      "alternateNames": [],
+      "coordinates": [
+        27.620802,
+        53.95446
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29899824"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q29899856",
+      "refs": [
+        "wd:Q29899856"
+      ],
+      "name": "Zelyony Lug",
+      "alternateNames": [],
+      "coordinates": [
+        27.606753,
+        53.949361
+      ],
+      "line": "MSQ3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MSQ3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29899856"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

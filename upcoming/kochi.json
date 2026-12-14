@@ -32,7 +32,13 @@
         "precision": "month"
       },
       "wikidataOpening": null,
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-06",
+        "source": "web",
+        "date": "2026-06-01",
+        "latest": "2026-06-30",
+        "precision": "month"
+      },
       "expected": {
         "raw": "2026-12",
         "source": "osm",
@@ -49,7 +55,15 @@
           "url": "https://www.openstreetmap.org/node/7944686345"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-14",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-06",
+        "url": "https://en.wikipedia.org/wiki/Kochi_Metro",
+        "tier": 2,
+        "quote": "\"Kochi Metro phase II: First five stations to open by June 2026\""
+      },
       "firstSeen": "2026-12-11",
       "promotedOn": null,
       "featureId": null

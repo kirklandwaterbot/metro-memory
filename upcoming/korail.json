@@ -68,24 +68,45 @@
         "latest": "2021-12-31",
         "precision": "year"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2021",
-        "source": "wikidata",
-        "date": "2021-01-01",
-        "latest": "2021-12-31",
-        "precision": "year"
+      "webAnnounced": {
+        "raw": "2027-04-01",
+        "source": "web",
+        "date": "2027-04-01",
+        "latest": "2027-04-01",
+        "precision": "day"
       },
-      "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2021-12-31; no confirmation it opened yet",
+      "expected": {
+        "raw": "2027-04-01",
+        "source": "web",
+        "date": "2027-04-01",
+        "latest": "2027-04-01",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-14",
+          "from": "2021",
+          "to": "2027-04-01",
+          "source": "web"
+        }
+      ],
+      "status": "scheduled",
+      "statusReason": "expected 2027-04-01",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q104615110"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-14",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027-04-01",
+        "url": "https://www.koreajoongangdaily.com/korea/longdelayed-railway-connecting-busan-and-masan-to-partially-open-april-1/12843689",
+        "tier": 3,
+        "quote": "will partially open on April 1 next year"
+      },
       "firstSeen": "2026-12-12",
       "promotedOn": null,
       "featureId": null
