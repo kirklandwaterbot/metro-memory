@@ -461,7 +461,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "tehran": 153,
   "thessaloniki": 29,
   "thsr": 12,
-  "tianjin": 281,
+  "tianjin": 283,
   "tianshui": 31,
   "tokyo": 292,
   "tokyo-area": 67,

@@ -6779,6 +6779,48 @@
         ]
       },
       "id": 281
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.084743,
+          39.124441
+        ]
+      },
+      "properties": {
+        "id": 282,
+        "name": "Zhongbei",
+        "display_name": "Zhongbei",
+        "line": "tianjin8",
+        "order": 15,
+        "alternate_names": [
+          "中北"
+        ]
+      },
+      "id": 282
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.12542,
+          39.11898
+        ]
+      },
+      "properties": {
+        "id": 283,
+        "name": "Lüshuigongyuan",
+        "display_name": "Lüshuigongyuan",
+        "line": "tianjin8",
+        "order": 16,
+        "alternate_names": [
+          "绿水公园"
+        ]
+      },
+      "id": 283
     }
   ]
 }

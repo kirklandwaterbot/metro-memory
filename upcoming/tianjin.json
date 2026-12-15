@@ -19,11 +19,11 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "tianjin7",
+          "line": "tianjin4",
           "score": 3
         },
         {
-          "line": "tianjin4",
+          "line": "tianjin7",
           "score": 3
         }
       ],
@@ -96,8 +96,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.railwaygazette.com/data/knowledge-hub/organisation-categories/organisation-countries/china-organisations/tianjin-rail-transit-group-trt/)",
       "sources": [
         {
           "type": "wikidata",
@@ -105,17 +105,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-15",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/ZHONGBEI%20Station/8078224",
-        "tier": 3,
-        "quote": "it was put into operation on November 28, 2026."
+        "url": "https://www.railwaygazette.com/data/knowledge-hub/organisation-categories/organisation-countries/china-organisations/tianjin-rail-transit-group-trt/",
+        "tier": 1,
+        "quote": "The Line 8 extension north and west across the city centre to Zhongbei opened on November 28 2026"
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-15",
+      "featureId": 282,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309740",
@@ -375,8 +376,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
       "sources": [
         {
           "type": "wikidata",
@@ -384,17 +385,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-15",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/L%C3%BCshui%20Park%20Station/8078154",
-        "tier": 3,
-        "quote": "On November 28, 2026, the connection to Tianjin Metro Line 8 opened for operation."
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-15",
+      "featureId": 283,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309744",

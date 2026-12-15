@@ -34,7 +34,13 @@
         "latest": "2026-09-29",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-09-29",
+        "source": "web",
+        "date": "2026-09-29",
+        "latest": "2026-09-29",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-09-29",
         "source": "wikidata",
@@ -51,7 +57,15 @@
           "url": "https://www.wikidata.org/wiki/Q132244191"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-15",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-09-29",
+        "url": "https://baike.baidu.com/en/item/Hongshan%20Xincheng%20Station/6303086",
+        "tier": 3,
+        "quote": "Opening date. September 29, 2026."
+      },
       "firstSeen": "2026-12-14",
       "promotedOn": null,
       "featureId": null

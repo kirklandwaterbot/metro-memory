@@ -196,7 +196,13 @@
         "latest": "2026-12-08",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-12-08",
+        "source": "web",
+        "date": "2026-12-08",
+        "latest": "2026-12-08",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-12-08",
         "source": "wikidata",
@@ -213,7 +219,15 @@
           "url": "https://www.wikidata.org/wiki/Q15681434"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-15",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/Tribunale_station",
+        "tier": 2,
+        "quote": "It is currently closed to the ..."
+      },
       "firstSeen": "2026-12-14",
       "promotedOn": null,
       "featureId": null

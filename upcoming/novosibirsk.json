@@ -1,0 +1,46 @@
+{
+  "city": "novosibirsk",
+  "entries": [
+    {
+      "id": "wd:Q4152826",
+      "refs": [
+        "wd:Q4152826"
+      ],
+      "name": "Gusinobrodskaya",
+      "alternateNames": [],
+      "coordinates": [
+        83.0022,
+        55.0361
+      ],
+      "line": "NSK2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "NSK2",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4152826"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-15",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
