@@ -1,0 +1,103 @@
+{
+  "city": "qingdao",
+  "entries": [
+    {
+      "id": "wd:Q108045874",
+      "refs": [
+        "wd:Q108045874"
+      ],
+      "name": "Dongnanshan",
+      "alternateNames": [
+        "曲戈庄"
+      ],
+      "coordinates": [
+        120.39552,
+        36.16231
+      ],
+      "line": "qingdao8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "qingdao8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-22",
+        "source": "wikidata",
+        "date": "2026-09-22",
+        "latest": "2026-09-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-22",
+        "source": "wikidata",
+        "date": "2026-09-22",
+        "latest": "2026-09-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-09-22; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108045874"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q111828390",
+      "refs": [
+        "wd:Q111828390"
+      ],
+      "name": "Qingdao West",
+      "alternateNames": [
+        "青岛西"
+      ],
+      "coordinates": [
+        119.9506,
+        35.9023
+      ],
+      "line": "qingdao6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "qingdao6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111828390"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

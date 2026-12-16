@@ -1,0 +1,287 @@
+{
+  "city": "pune",
+  "entries": [
+    {
+      "id": "wd:Q121139922",
+      "refs": [
+        "wd:Q121139922"
+      ],
+      "name": "Shivaji Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        73.848724,
+        18.530387
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2023-08-01; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121139922"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142010465",
+      "refs": [
+        "wd:Q142010465"
+      ],
+      "name": "Balewadi High Street",
+      "alternateNames": [],
+      "coordinates": [
+        73.774838,
+        18.570512
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-25",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142010465"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142018889",
+      "refs": [
+        "wd:Q142018889"
+      ],
+      "name": "Balewadi Phata",
+      "alternateNames": [],
+      "coordinates": [
+        73.779767,
+        18.564186
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-25",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018889"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142018998",
+      "refs": [
+        "wd:Q142018998"
+      ],
+      "name": "Baner Gaon",
+      "alternateNames": [],
+      "coordinates": [
+        73.790598,
+        18.559196
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018998"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019136",
+      "refs": [
+        "wd:Q142019136"
+      ],
+      "name": "Baner Pashan Link Road",
+      "alternateNames": [],
+      "coordinates": [
+        73.797667,
+        18.554955
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019136"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019589",
+      "refs": [
+        "wd:Q142019589"
+      ],
+      "name": "Bhosalenagar RBI",
+      "alternateNames": [],
+      "coordinates": [
+        73.836692,
+        18.536371
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019589"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -19,11 +19,11 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "tianjin4",
+          "line": "tianjin7",
           "score": 3
         },
         {
-          "line": "tianjin7",
+          "line": "tianjin4",
           "score": 3
         }
       ],
@@ -446,8 +446,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/stations/lanpinglu)",
       "sources": [
         {
           "type": "wikidata",
@@ -455,17 +455,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/fr/item/Station%20Lanpinglu/8078202",
-        "tier": 3,
-        "quote": "Le 28 novembre 2026, la station Lanpinglu a été mise en service."
+        "url": "https://www.metroman.cn/en/cities/tianjin/stations/lanpinglu",
+        "tier": 1,
+        "quote": "Data version: 2026-11-29 ... LANPINGLU Station, served by Line 8 ... First and last departures from this station are listed"
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-16",
+      "featureId": 284,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309745",
@@ -524,13 +525,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-16",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
         "url": "https://baike.baidu.com/en/item/Nanfenglu%20Station/8078149",
         "tier": 3,
-        "quote": "On November 28, 2026, the Phase I Project and Extension Line of Tianjin Metro Line 8 opened, and Nanfenglu Station was put into operation."
+        "quote": "it was put into operation on November 28, 2026."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
@@ -593,13 +594,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/CHENGDUDAO%20Station/8078189",
+        "url": "https://www.chinadaily.com.cn/a/202612/01/WS6b0e2307e4b03ebf8519f933.html",
         "tier": 3,
-        "quote": "On November 28, 2026, it opened for operation with the Phase I and Extension Projects of Tianjin Metro Line 8."
+        "quote": "Tianjin Metro Line 8 ... officially launched its trial operation on Saturday. ... Chengdudao Station obtained the first three-star green urban rail transit building pre-certification in northern China."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
@@ -726,13 +727,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": null,
         "openedOn": null,
         "announcedDate": null,
-        "url": null,
+        "url": "https://mapcarta.com/W1472898848",
         "tier": 3,
-        "quote": null
+        "quote": "Renmingongyuan is a metro station in Tianjin Municipality, Tianjin."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
