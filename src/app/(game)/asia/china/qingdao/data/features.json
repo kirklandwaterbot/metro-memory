@@ -5059,6 +5059,27 @@
         "order": 11
       },
       "id": 207
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.39552,
+          36.16231
+        ]
+      },
+      "properties": {
+        "id": 208,
+        "name": "Dongnanshan",
+        "display_name": "Dongnanshan",
+        "line": "qingdao8",
+        "order": 17,
+        "alternate_names": [
+          "曲戈庄"
+        ]
+      },
+      "id": 208
     }
   ]
 }

@@ -43,18 +43,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-09-22; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://recreation.forest.gov.tw/EN/Education/NC?typ_id=DYS)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108045874"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-16",
+        "opened": true,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": "https://recreation.forest.gov.tw/EN/Education/NC?typ_id=DYS",
+        "tier": 1,
+        "quote": "Open 24° 0 % 22° / 28°"
+      },
       "firstSeen": "2026-12-16",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-16",
+      "featureId": 208,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q111828390",

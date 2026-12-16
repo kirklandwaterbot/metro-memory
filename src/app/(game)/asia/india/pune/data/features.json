@@ -922,6 +922,40 @@
         "order": 16
       },
       "id": 45
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.849544,
+          18.532716
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "name": "Shivaji Nagar",
+        "line": "PUNE3",
+        "order": 17
+      },
+      "id": 46
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.779767,
+          18.564186
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "name": "Balewadi Phata",
+        "line": "PUNE3",
+        "order": 18
+      },
+      "id": 47
     }
   ]
 }

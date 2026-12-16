@@ -1,0 +1,607 @@
+{
+  "city": "prague",
+  "entries": [
+    {
+      "id": "osm:node/13275534335",
+      "refs": [
+        "osm:node/13275534335",
+        "wd:Q141591601",
+        "osm:node/13275534336"
+      ],
+      "name": "Hodkovičky",
+      "alternateNames": [],
+      "coordinates": [
+        14.40249,
+        50.018552
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2026-10-07",
+        "source": "osm:start_date",
+        "date": "2026-10-07",
+        "latest": "2026-10-07",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2026-10-07",
+        "source": "wikidata",
+        "date": "2026-10-07",
+        "latest": "2026-10-07",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-10-07",
+        "source": "osm:start_date",
+        "date": "2026-10-07",
+        "latest": "2026-10-07",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13275534335"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141591601"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13275534336"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9324423119",
+      "refs": [
+        "osm:node/9324423119"
+      ],
+      "name": "Ryšánka",
+      "alternateNames": [],
+      "coordinates": [
+        14.438498,
+        50.041942
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9324423119"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14143485653",
+      "refs": [
+        "osm:node/14143485653",
+        "osm:node/14143485654"
+      ],
+      "name": "Nákladové nádraží Žižkov",
+      "alternateNames": [],
+      "coordinates": [
+        14.471293,
+        50.084806
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485653"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485654"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14143485843",
+      "refs": [
+        "osm:node/14143485843",
+        "osm:node/12504638632"
+      ],
+      "name": "Bernasova",
+      "alternateNames": [],
+      "coordinates": [
+        14.477166,
+        50.08561
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485843"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504638632"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14143485751",
+      "refs": [
+        "osm:node/14143485751",
+        "osm:node/12504638636"
+      ],
+      "name": "Třebešín",
+      "alternateNames": [],
+      "coordinates": [
+        14.483821,
+        50.085568
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485751"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504638636"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14097669982",
+      "refs": [
+        "osm:node/14097669982",
+        "osm:node/14097669983"
+      ],
+      "name": "Hagibor",
+      "alternateNames": [],
+      "coordinates": [
+        14.484618,
+        50.078906
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669982"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669983"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14097669980",
+      "refs": [
+        "osm:node/14097669980",
+        "osm:node/14097669981"
+      ],
+      "name": "Na Palouku",
+      "alternateNames": [],
+      "coordinates": [
+        14.489631,
+        50.080507
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669980"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669981"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12504619484",
+      "refs": [
+        "osm:node/12504619484",
+        "osm:node/12504638613"
+      ],
+      "name": "Hostýnská",
+      "alternateNames": [],
+      "coordinates": [
+        14.494372,
+        50.081041
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504619484"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504638613"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14097669978",
+      "refs": [
+        "osm:node/14097669978",
+        "osm:node/14097717103"
+      ],
+      "name": "Plaňanská",
+      "alternateNames": [],
+      "coordinates": [
+        14.499344,
+        50.081707
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669978"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097717103"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12504619491",
+      "refs": [
+        "osm:node/12504619491",
+        "osm:node/12504638606"
+      ],
+      "name": "Sídliště Malešice",
+      "alternateNames": [],
+      "coordinates": [
+        14.508177,
+        50.083051
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504619491"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12504638606"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14097669976",
+      "refs": [
+        "osm:node/14097669976",
+        "osm:node/14097669977"
+      ],
+      "name": "Tuchorazská",
+      "alternateNames": [],
+      "coordinates": [
+        14.504308,
+        50.082408
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669976"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14097669977"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14143485692",
+      "refs": [
+        "osm:node/14143485692",
+        "osm:node/14143485700"
+      ],
+      "name": "Vackov",
+      "alternateNames": [],
+      "coordinates": [
+        14.487515,
+        50.086151
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485692"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143485700"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4935876981",
+      "refs": [
+        "osm:node/4935876981",
+        "osm:node/4935876983"
+      ],
+      "name": "Habrová",
+      "alternateNames": [],
+      "coordinates": [
+        14.492933,
+        50.087525
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4935876981"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4935876983"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14000062526",
+      "refs": [
+        "osm:node/14000062526",
+        "osm:node/14143470311",
+        "osm:node/14143470312",
+        "osm:node/14143470313"
+      ],
+      "name": "Jarov",
+      "alternateNames": [],
+      "coordinates": [
+        14.496647,
+        50.08839
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14000062526"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143470311"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143470312"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14143470313"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
