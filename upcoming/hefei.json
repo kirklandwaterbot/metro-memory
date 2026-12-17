@@ -43,8 +43,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-07-01; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/hefei/stations/mingzhu-guangchang)",
       "sources": [
         {
           "type": "wikidata",
@@ -52,17 +52,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-10",
+        "checkedOn": "2026-12-17",
         "opened": true,
         "openedOn": null,
         "announcedDate": null,
-        "url": "https://www.google.com/goto?url=CAESfgHEIkXXsR5pOoDz7HtWFsn_ocrP1I-gp0GZgdIWwz4eptNiAT3JsPjqDKG3tC8F-PhjdqtCwogYXRq50VLwEhAQcR3KX1eEp0By0zW3Q9LinjoTF5F2BJ1KJey2MdkU0u6pfhbHMVqz1297gTmvwIoJlevrdvL2Ag22_oXnzw",
-        "tier": 3,
-        "quote": "Mingzhu Guangchang station on Hefei Rail Transit, served by Line 7. View first/last departures by direction and service day"
+        "url": "https://www.metroman.cn/en/cities/hefei/stations/mingzhu-guangchang",
+        "tier": 1,
+        "quote": "Mingzhu Guangchang station on Hefei Rail Transit, served by Line 7."
       },
       "firstSeen": "2026-12-10",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-17",
+      "featureId": 232,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q137583554",
