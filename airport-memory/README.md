@@ -16,13 +16,13 @@ Open http://localhost:8080. A static web host can deploy this directory directly
 
 - Choose worldwide, continent, country/territory, or state/province/subdivision coverage.
 - Choose scheduled service (default), large airports, IATA-coded airports, or all active airfields (small, medium, large and seaplane bases; closed airports and heliports excluded).
-- Enter airport names or IATA/ICAO/other airport identifiers. Exact normalized names and dataset aliases are accepted. Ambiguous matches require a more specific guess.
+- Enter airport names or IATA/ICAO/other airport identifiers. Exact normalized names, localized names, transliterations, Pinyin and dataset aliases are accepted. Ambiguous matches require a more specific guess.
 - Unknown map markers are gray; correct answers turn teal. Hints reveal the location and municipality. Answers are available for review.
 - Progress and elapsed time are stored locally per combination of filters.
 
 ## Data
 
-OurAirports public-domain CSV releases: https://ourairports.com/data/ . The app loads airports.csv, countries.csv, and regions.csv from the public OurAirports GitHub dataset, with a direct download fallback. The dataset is community maintained; it may contain outdated identifiers and missing airports. The coverage options reflect source classifications, not a verified list of all current commercial airports. The bundled label-free country boundaries are simplified from Natural Earth 1:110m public-domain vector data (https://www.naturalearthdata.com/). Map attribution is shown in the map interface.
+OurAirports public-domain CSV releases: https://ourairports.com/data/ . The app loads airports.csv, countries.csv, and regions.csv from the public OurAirports GitHub dataset, with a direct download fallback. Multilingual airport aliases are drawn from Wikidata (CC0) labels and alternate names, supplemented by OurAirports and curated names; automatic transliteration and Simplified/Traditional Chinese conversion are included. The public GitHub alias shards are loaded by the app. The datasets are community maintained; it may contain outdated identifiers and missing airports. The coverage options reflect source classifications, not a verified list of all current commercial airports. The bundled label-free country boundaries are simplified from Natural Earth 1:110m public-domain vector data (https://www.naturalearthdata.com/). Map attribution is shown in the map interface.
 
 ## Tests
 
