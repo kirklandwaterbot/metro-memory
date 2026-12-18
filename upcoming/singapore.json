@@ -373,11 +373,11 @@
         "wd:Q54086819",
         "osm:node/5629904494"
       ],
-      "name": "Choa Chu Kang West MRT",
+      "name": "Choa Chu Kang West",
       "alternateNames": [],
       "coordinates": [
-        103.740796,
-        1.379755
+        103.74,
+        1.379215
       ],
       "line": null,
       "lineOverride": null,
@@ -714,8 +714,8 @@
       "name": "Nanyang Crescent",
       "alternateNames": [],
       "coordinates": [
-        103.680976,
-        1.348531
+        103.681125,
+        1.348543
       ],
       "line": null,
       "lineOverride": null,
@@ -750,8 +750,8 @@
       "name": "Nanyang Gateway",
       "alternateNames": [],
       "coordinates": [
-        103.686601,
-        1.353701
+        103.686677,
+        1.353781
       ],
       "line": null,
       "lineOverride": null,
@@ -966,8 +966,8 @@
       "name": "Corporation",
       "alternateNames": [],
       "coordinates": [
-        103.713846,
-        1.352998
+        103.713811,
+        1.352978
       ],
       "line": null,
       "lineOverride": null,
@@ -1115,8 +1115,8 @@
       "name": "Hong Kah",
       "alternateNames": [],
       "coordinates": [
-        103.726118,
-        1.358065
+        103.72611,
+        1.358112
       ],
       "line": null,
       "lineOverride": null,
@@ -1151,8 +1151,8 @@
       "name": "Tengah Plantation",
       "alternateNames": [],
       "coordinates": [
-        103.733454,
-        1.357338
+        103.733406,
+        1.357361
       ],
       "line": null,
       "lineOverride": null,
@@ -1517,8 +1517,8 @@
       "name": "Tampines North",
       "alternateNames": [],
       "coordinates": [
-        103.938121,
-        1.369364
+        103.938195,
+        1.369318
       ],
       "line": null,
       "lineOverride": null,
@@ -1548,7 +1548,8 @@
     {
       "id": "osm:relation/21185135",
       "refs": [
-        "osm:relation/21185135"
+        "osm:relation/21185135",
+        "osm:way/298087609"
       ],
       "name": "Xilin",
       "alternateNames": [],
@@ -1579,6 +1580,10 @@
         {
           "type": "osm",
           "url": "https://www.openstreetmap.org/relation/21185135"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087609"
         }
       ],
       "webCheck": null,

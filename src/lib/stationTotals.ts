@@ -170,7 +170,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "hangzhou-shaoxing-metro": 42,
   "hanoi": 26,
   "harbin": 78,
-  "hefei": 232,
+  "hefei": 233,
   "helsinki": 46,
   "hiroshima": 182,
   "hiroshima-astram-line": 22,
