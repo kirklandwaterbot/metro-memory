@@ -2,6 +2,8 @@ import {parseCSV,toAirport,continents,filterAirports,createIndex,checkGuess,norm
 const $=id=>document.getElementById(id);
 const base='https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/';
 const alternate='https://ourairports.com/data/';
+const aliasBase='https://raw.githubusercontent.com/kirklandwaterbot/metro-memory/61fe61534527ea974d421fddc5da49ccfd469825/airport-memory/aliases/';
+let aliasCatalog={};
 let all=[],pool=[],idx=new Map(),found=new Set(),recent=[],wrong=0,attempts=0,started=0,elapsed=0,challengeKey='',filter={},countryNames={},regionNames={},hinted=null,showUnknown=true,map=null,mapReady=false,activePopup=null,renderedPool=null;
 const controls=['continent','country','region','coverage','start','guess','submit','hint','reset','answers','fit','toggle'];
 const names=new Intl.DisplayNames(['en'],{type:'region'});
@@ -27,10 +29,28 @@ async function fetchCSV(name){
   throw error;
 }
 function loading(message){$('loading').hidden=false;$('loadingTitle').textContent='Preparing the airport catalog';$('loadingText').textContent=message;$('retry').hidden=true;}
+async function loadAliasCatalog(){
+ // Prefer a local checkout; the live static site uses the public, versioned GitHub data.
+ const roots=['./aliases/',aliasBase];let manifest,root;
+ for(const candidate of roots)try{
+  const r=await fetch(candidate+'manifest.json',{signal:AbortSignal.timeout(15000)});
+  if(r.ok){manifest=await r.json();root=candidate;break;}
+ }catch{}
+ if(!manifest)return;
+ const results=await Promise.allSettled(manifest.files.map(async file=>{
+  const response=await fetch(root+file,{signal:AbortSignal.timeout(25000)});
+  if(!response.ok)throw Error('Alias shard unavailable');
+  const packed=Uint8Array.from(atob((await response.text()).trim()),c=>c.charCodeAt(0));
+  return new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ }));
+ for(const r of results)if(r.status==='fulfilled')Object.assign(aliasCatalog,r.value);
+ const completed=results.filter(r=>r.status==='fulfilled').length;
+ const info=$('aliasInfo');if(info){info.textContent=completed===manifest.files.length?manifest.aliases.toLocaleString()+' multilingual names and romanizations ('+manifest.languages+' language codes).':Object.keys(aliasCatalog).length.toLocaleString()+' airports have loaded multilingual aliases.';}
+}
 async function getData(){
- loading('Downloading the latest airport locations and regional information.');
+ loading('Downloading airport locations, regional information, and multilingual names.');
  try{
-  const [data,c,r]=await Promise.all([fetchCSV('airports.csv'),fetchCSV('countries.csv').catch(()=>''),fetchCSV('regions.csv').catch(()=>'')]);
+  const [data,c,r]=await Promise.all([fetchCSV('airports.csv'),fetchCSV('countries.csv').catch(()=>''),fetchCSV('regions.csv').catch(()=>''),loadAliasCatalog().catch(()=>{})]);
   if(c)countryNames=Object.fromEntries(parseCSV(c).map(r=>[r.code,r.name]));
   if(r)regionNames=Object.fromEntries(parseCSV(r).map(r=>[r.code,r.name]));
   initialize(data);
@@ -118,7 +138,7 @@ function save(){if(!challengeKey)return;try{localStorage.setItem(challengeKey,JS
 function clock(){return elapsed+(started?Math.floor((Date.now()-started)/1000):0);}
 function timeText(n){const h=Math.floor(n/3600),m=Math.floor(n/60)%60,s=n%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
 function startChallenge(){
- save();filter=currentFilter();pool=filterAirports(all,filter);idx=createIndex(pool);
+ save();filter=currentFilter();pool=filterAirports(all,filter);idx=createIndex(pool,aliasCatalog);
  challengeKey='airport-memory:v1:'+JSON.stringify(filter);
  const st=saved(),ids=new Set(pool.map(a=>a.id));found=new Set((st.found||[]).filter(id=>ids.has(id)));recent=(st.recent||[]).filter(id=>found.has(id));wrong=Number(st.wrong)||0;attempts=Number(st.attempts)||0;elapsed=Number(st.elapsed)||0;started=0;hinted=null;
  $('hintCard').hidden=true;$('scope').textContent=filter.region?regionName(filter.region):filter.country?countryName(filter.country):filter.continent?continents[filter.continent]:'Worldwide';
@@ -146,7 +166,7 @@ $('guessform').addEventListener('submit',e=>{
   if(mapReady){if(!map.getBounds().contains([a.lon,a.lat]))map.easeTo({center:[a.lon,a.lat],duration:450});popup(a);} $('guess').value='';
  }else if(result.status==='ambiguous'){notice('That matches multiple airports. Enter a more specific name or airport code.','ambiguous');}
  else if(result.status==='duplicate'){notice('You already discovered that airport.','ambiguous');}
- else{wrong++;notice('Not recognized in this challenge. Try an exact airport name or code.','incorrect');$('guess').select();}
+ else{wrong++;notice('Not recognized in this challenge. Try another local name, romanization, or airport code.','incorrect');$('guess').select();}
  render();save();
 });
 $('continent').addEventListener('change',populateCountries);$('country').addEventListener('change',populateRegions);$('start').addEventListener('click',startChallenge);
