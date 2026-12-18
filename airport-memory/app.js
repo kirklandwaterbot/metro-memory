@@ -49,8 +49,10 @@ function setupMap(){
  if(!window.L){notice('Map library unavailable. The text quiz still works.');return;}
  map=L.map('map',{minZoom:2,maxZoom:13,zoomControl:false,worldCopyJump:false,maxBounds:[[-85,-180],[85,180]],maxBoundsViscosity:.8}).setView([20,0],2);
  L.control.zoom({position:'bottomright'}).addTo(map);
- const tiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',subdomains:'abcd',maxZoom:19,noWrap:true});tiles.addTo(map);
- tiles.on('tileerror',()=>{if(!map._tileErrorNotified){map._tileErrorNotified=true; /* Points and recall still work if the basemap is unavailable. */}});
+ map.attributionControl.addAttribution('Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain)');
+ fetch('./map.geojson').then(r=>{if(!r.ok)throw new Error('Map download failed');return r.json();}).then(data=>{
+  L.geoJSON(data,{renderer:L.canvas({padding:.5}),interactive:false,style:{color:'#b1c8c8',weight:.8,opacity:1,fillColor:'#f3f5ef',fillOpacity:1}}).addTo(map);
+ }).catch(()=>{notice('Geographic boundaries could not be loaded. Airport markers and guessing still work.');});
  map.on('move zoom resize',scheduleDraw);
  map.on('click',e=>{let best=null,d=11;for(const p of lastDraw){if(!p.found)continue;const dist=Math.hypot(p.x-e.containerPoint.x,p.y-e.containerPoint.y);if(dist<d){best=p.a;d=dist;}}if(best)popup(best);});
  new ResizeObserver(()=>{map.invalidateSize();scheduleDraw();}).observe($('mapwrap'));
