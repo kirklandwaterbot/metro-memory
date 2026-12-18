@@ -10,7 +10,7 @@ From this directory:
 python -m http.server 8080
 ```
 
-Open http://localhost:8080. A static web host can deploy this directory directly. No API key or build step is required. An internet connection is needed for the Leaflet CDN, live airport catalog. The geographic basemap is bundled with the app. If data downloads fail, import the public OurAirports airports.csv manually using the game controls.
+Open http://localhost:8080. A static web host can deploy this directory directly. No API key or build step is required. An internet connection is needed for the MapLibre GL JS CDN, live airport catalog. The basemap uses OpenFreeMap vector tiles with all labels removed, and falls back to the bundled Natural Earth geography if unavailable. Airport markers are native GL layers that move and zoom with the map. If data downloads fail, import the public OurAirports airports.csv manually using the game controls.
 
 ## Gameplay
 
