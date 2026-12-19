@@ -346,6 +346,57 @@
       "firstSeen": "2026-12-03",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "wd:Q11061335",
+      "refs": [
+        "wd:Q11061335"
+      ],
+      "name": "Pingzhen (平鎮車)",
+      "alternateNames": [
+        "Pingzhen",
+        "平鎮車"
+      ],
+      "coordinates": [
+        121.214722,
+        24.942778
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-10-03",
+        "source": "wikidata",
+        "date": "2026-10-03",
+        "latest": "2026-10-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-10-03",
+        "source": "wikidata",
+        "date": "2026-10-03",
+        "latest": "2026-10-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11061335"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-18",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

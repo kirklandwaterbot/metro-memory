@@ -1,0 +1,53 @@
+{
+  "city": "helsinki",
+  "entries": [
+    {
+      "id": "wd:Q136548597",
+      "refs": [
+        "wd:Q136548597"
+      ],
+      "name": "Koirasaaret",
+      "alternateNames": [],
+      "coordinates": [
+        25.017518,
+        60.163059
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-07",
+        "source": "wikidata",
+        "date": "2026-11-07",
+        "latest": "2026-11-07",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-07",
+        "source": "wikidata",
+        "date": "2026-11-07",
+        "latest": "2026-11-07",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136548597"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

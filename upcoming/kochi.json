@@ -1,0 +1,113 @@
+{
+  "city": "kochi",
+  "entries": [
+    {
+      "id": "osm:node/7944686345",
+      "refs": [
+        "osm:node/7944686345"
+      ],
+      "name": "InfoPark I",
+      "alternateNames": [],
+      "coordinates": [
+        76.362724,
+        10.008351
+      ],
+      "line": "KOCHI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KOCHI",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-12",
+        "source": "osm",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-06",
+        "source": "web",
+        "date": "2026-06-01",
+        "latest": "2026-06-30",
+        "precision": "month"
+      },
+      "expected": {
+        "raw": "2026-12",
+        "source": "osm",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-01",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7944686345"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-14",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-06",
+        "url": "https://en.wikipedia.org/wiki/Kochi_Metro",
+        "tier": 2,
+        "quote": "\"Kochi Metro phase II: First five stations to open by June 2026\""
+      },
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1288338936",
+      "refs": [
+        "osm:way/1288338936"
+      ],
+      "name": "Cochin SEZ",
+      "alternateNames": [],
+      "coordinates": [
+        76.345678,
+        10.005856
+      ],
+      "line": "KOCHI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KOCHI",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1288338936"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

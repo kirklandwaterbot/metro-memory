@@ -1,0 +1,46 @@
+{
+  "city": "montreal",
+  "entries": [
+    {
+      "id": "wd:Q52186144",
+      "refs": [
+        "wd:Q52186144"
+      ],
+      "name": "Anjou",
+      "alternateNames": [],
+      "coordinates": [
+        -73.56799,
+        45.60019
+      ],
+      "line": "STMMetroBleue",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "STMMetroBleue",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q52186144"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

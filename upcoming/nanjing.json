@@ -1,0 +1,74 @@
+{
+  "city": "nanjing",
+  "entries": [
+    {
+      "id": "wd:Q132244191",
+      "refs": [
+        "wd:Q132244191"
+      ],
+      "name": "Hongshanxincheng",
+      "alternateNames": [
+        "红山新城"
+      ],
+      "coordinates": [
+        118.812595,
+        32.095604
+      ],
+      "line": "nanjing6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "nanjing6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-29",
+        "source": "wikidata",
+        "date": "2026-09-29",
+        "latest": "2026-09-29",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-09-29",
+        "source": "web",
+        "date": "2026-09-29",
+        "latest": "2026-09-29",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-09-29",
+        "source": "wikidata",
+        "date": "2026-09-29",
+        "latest": "2026-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-09-29; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132244191"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-15",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-09-29",
+        "url": "https://baike.baidu.com/en/item/Hongshan%20Xincheng%20Station/6303086",
+        "tier": 3,
+        "quote": "Opening date. September 29, 2026."
+      },
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

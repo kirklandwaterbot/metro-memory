@@ -54,8 +54,8 @@
           "source": "web"
         }
       ],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-01",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Qalqaman,_Almaty)",
       "sources": [
         {
           "type": "wikidata",
@@ -63,17 +63,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-06",
+        "checkedOn": "2026-12-13",
         "opened": true,
         "openedOn": "2026-12-01",
         "announcedDate": "2026-12-01",
-        "url": "https://en.tengrinews.kz/news_overview/new-metro-station-opens-in-almaty-photo-report-275169/",
-        "tier": 3,
-        "quote": "The long-awaited \"Kalkaman\" metro station has finally opened in Almaty following several delays."
+        "url": "https://en.wikipedia.org/wiki/Qalqaman,_Almaty",
+        "tier": 2,
+        "quote": "it opened on 1 December 2026 as a one-station extension from Bauyrjan Momyshuly"
       },
       "firstSeen": "2026-12-06",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-13",
+      "featureId": 11,
+      "promotionConfidence": "confirmed"
     }
   ]
 }

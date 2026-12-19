@@ -1,0 +1,134 @@
+{
+  "city": "isfahan",
+  "entries": [
+    {
+      "id": "osm:node/7694352640",
+      "refs": [
+        "osm:node/7694352640"
+      ],
+      "name": "Amirkabir",
+      "alternateNames": [
+        "امیرکبیر"
+      ],
+      "coordinates": [
+        51.580926,
+        32.72774
+      ],
+      "line": "ISFA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ISFA1",
+          "score": 11
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7694352640"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7694352639",
+      "refs": [
+        "osm:node/7694352639"
+      ],
+      "name": "Resalat",
+      "alternateNames": [
+        "رسالت"
+      ],
+      "coordinates": [
+        51.591786,
+        32.71951
+      ],
+      "line": "ISFA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ISFA1",
+          "score": 11
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7694352639"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7694352641",
+      "refs": [
+        "osm:node/7694352641"
+      ],
+      "name": "Dehnow",
+      "alternateNames": [
+        "دهنو"
+      ],
+      "coordinates": [
+        51.570969,
+        32.735284
+      ],
+      "line": "ISFA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ISFA1",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7694352641"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
