@@ -4,13 +4,15 @@
     {
       "id": "wd:Q3706429",
       "refs": [
-        "wd:Q3706429"
+        "wd:Q3706429",
+        "osm:node/10249732511",
+        "osm:way/1120658157"
       ],
       "name": "Di Vittorio",
       "alternateNames": [],
       "coordinates": [
-        14.274263,
-        40.880644
+        14.274276,
+        40.880579
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -18,11 +20,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 2
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -35,6 +37,14 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3706429"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10249732511"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1120658157"
         }
       ],
       "webCheck": null,
@@ -45,13 +55,15 @@
     {
       "id": "wd:Q3856066",
       "refs": [
-        "wd:Q3856066"
+        "wd:Q3856066",
+        "osm:node/1483539620",
+        "osm:way/1062637425"
       ],
       "name": "Miano",
       "alternateNames": [],
       "coordinates": [
-        14.2514,
-        40.8898
+        14.250433,
+        40.889871
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -59,11 +71,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 2
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -76,6 +88,14 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3856066"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1483539620"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1062637425"
         }
       ],
       "webCheck": null,
@@ -86,13 +106,15 @@
     {
       "id": "wd:Q3931834",
       "refs": [
-        "wd:Q3931834"
+        "wd:Q3931834",
+        "osm:node/9431229759",
+        "osm:way/1062635556"
       ],
       "name": "Regina Margherita",
       "alternateNames": [],
       "coordinates": [
-        14.260688,
-        40.888806
+        14.260659,
+        40.888542
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -100,11 +122,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 2
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -117,6 +139,14 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3931834"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9431229759"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1062635556"
         }
       ],
       "webCheck": null,
@@ -127,13 +157,15 @@
     {
       "id": "wd:Q3954001",
       "refs": [
-        "wd:Q3954001"
+        "wd:Q3954001",
+        "osm:node/9431229760",
+        "osm:way/1062634604"
       ],
       "name": "Secondigliano",
       "alternateNames": [],
       "coordinates": [
-        14.265556,
-        40.886111
+        14.265464,
+        40.886171
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -141,11 +173,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 2
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -158,6 +190,14 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3954001"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9431229760"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1062634604"
         }
       ],
       "webCheck": null,
@@ -168,13 +208,14 @@
     {
       "id": "wd:Q15681434",
       "refs": [
-        "wd:Q15681434"
+        "wd:Q15681434",
+        "osm:node/10249732513"
       ],
       "name": "Tribunale",
       "alternateNames": [],
       "coordinates": [
-        14.28468,
-        40.862838
+        14.284148,
+        40.86255
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -182,11 +223,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 7
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": {
@@ -217,6 +258,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q15681434"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10249732513"
         }
       ],
       "webCheck": {
@@ -235,13 +280,14 @@
     {
       "id": "wd:Q16536506",
       "refs": [
-        "wd:Q16536506"
+        "wd:Q16536506",
+        "osm:node/10249732512"
       ],
       "name": "Capodichino",
       "alternateNames": [],
       "coordinates": [
-        14.284916,
-        40.875475
+        14.285051,
+        40.875564
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -249,11 +295,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 5
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -266,6 +312,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q16536506"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10249732512"
         }
       ],
       "webCheck": null,
@@ -276,13 +326,14 @@
     {
       "id": "wd:Q16591144",
       "refs": [
-        "wd:Q16591144"
+        "wd:Q16591144",
+        "osm:node/9038619467"
       ],
       "name": "Poggioreale",
       "alternateNames": [],
       "coordinates": [
-        14.291654,
-        40.866761
+        14.291818,
+        40.867007
       ],
       "line": "NAPL1",
       "lineOverride": null,
@@ -290,11 +341,11 @@
       "lineCandidates": [
         {
           "line": "NAPL1",
-          "score": 3
+          "score": 11
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -307,6 +358,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q16591144"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9038619467"
         }
       ],
       "webCheck": null,
@@ -383,6 +438,42 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8621188868",
+      "refs": [
+        "osm:node/8621188868"
+      ],
+      "name": "Melito",
+      "alternateNames": [],
+      "coordinates": [
+        14.217931,
+        40.921244
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8621188868"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-19",
       "promotedOn": null,
       "featureId": null
     }

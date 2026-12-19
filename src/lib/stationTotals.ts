@@ -500,7 +500,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "wellington-cable-car": 5,
   "wellington-metlink-trains": 56,
   "wenzhou": 38,
-  "wm": 57,
+  "wm": 58,
   "wuhan": 429,
   "wuhan-metro": 352,
   "wuhan-trams": 77,
