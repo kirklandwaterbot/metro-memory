@@ -75,6 +75,47 @@
       "promotedOn": "2026-12-13",
       "featureId": 11,
       "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q48969011",
+      "refs": [
+        "wd:Q48969011"
+      ],
+      "name": "Zapadny Bus",
+      "alternateNames": [],
+      "coordinates": [
+        76.7972,
+        43.2142
+      ],
+      "line": "ALA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ALA1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48969011"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-20",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

@@ -30776,6 +30776,33 @@
         },
         "auto_generated": "upcoming-stations"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.761108,
+            41.116914
+          ],
+          [
+            28.765741,
+            41.11749
+          ]
+        ]
+      },
+      "properties": {
+        "line": "CM_Istanbulmetro_m11",
+        "name": "M11",
+        "color": "#ac5390",
+        "order": 11,
+        "osm_tracks": {
+          "source": "© OpenStreetMap contributors (ODbL), route relations",
+          "built": "2026-11-19"
+        },
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }
