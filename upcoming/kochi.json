@@ -33,22 +33,29 @@
       },
       "wikidataOpening": null,
       "webAnnounced": {
-        "raw": "2026-06",
+        "raw": "2027-08",
         "source": "web",
-        "date": "2026-06-01",
-        "latest": "2026-06-30",
+        "date": "2027-08-01",
+        "latest": "2027-08-31",
         "precision": "month"
       },
       "expected": {
-        "raw": "2026-12",
-        "source": "osm",
-        "date": "2026-12-01",
-        "latest": "2026-12-31",
+        "raw": "2027-08",
+        "source": "web",
+        "date": "2027-08-01",
+        "latest": "2027-08-31",
         "precision": "month"
       },
-      "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-01",
+      "dateHistory": [
+        {
+          "on": "2026-12-21",
+          "from": "2026-12",
+          "to": "2027-08",
+          "source": "web"
+        }
+      ],
+      "status": "scheduled",
+      "statusReason": "expected 2027-08",
       "sources": [
         {
           "type": "osm",
@@ -56,13 +63,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-14",
+        "checkedOn": "2026-12-21",
         "opened": false,
         "openedOn": null,
-        "announcedDate": "2026-06",
-        "url": "https://en.wikipedia.org/wiki/Kochi_Metro",
-        "tier": 2,
-        "quote": "\"Kochi Metro phase II: First five stations to open by June 2026\""
+        "announcedDate": "2027-08",
+        "url": "https://beeworker.in/blog-details.php?p=117",
+        "tier": 3,
+        "quote": "Kochi Metro Rail Ltd (KMRL) is now working to an August 2027 target."
       },
       "firstSeen": "2026-12-11",
       "promotedOn": null,

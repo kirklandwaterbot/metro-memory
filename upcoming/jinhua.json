@@ -35,18 +35,12 @@
         "latest": "2026-04-26",
         "precision": "day"
       },
-      "webAnnounced": {
-        "raw": "2026-10-09",
-        "source": "web",
-        "date": "2026-10-09",
-        "latest": "2026-10-09",
-        "precision": "day"
-      },
+      "webAnnounced": null,
       "expected": {
-        "raw": "2026-10-09",
-        "source": "web",
-        "date": "2026-10-09",
-        "latest": "2026-10-09",
+        "raw": "2026-04-26",
+        "source": "wikidata",
+        "date": "2026-04-26",
+        "latest": "2026-04-26",
         "precision": "day"
       },
       "dateHistory": [
@@ -55,10 +49,16 @@
           "from": "2026-04-26",
           "to": "2026-10-09",
           "source": "web"
+        },
+        {
+          "on": "2026-12-21",
+          "from": "2026-10-09",
+          "to": "2026-04-26",
+          "source": "wikidata"
         }
       ],
       "status": "overdue",
-      "statusReason": "expected by 2026-10-09; no confirmation it opened yet",
+      "statusReason": "expected by 2026-04-26; no confirmation it opened yet",
       "sources": [
         {
           "type": "wikidata",
@@ -66,13 +66,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-14",
+        "checkedOn": "2026-12-21",
         "opened": true,
-        "openedOn": "2026-10-09",
-        "announcedDate": "2026-10-09",
-        "url": "https://www.instagram.com/reel/DeSraL-Sqga/",
+        "openedOn": "2026-10-31",
+        "announcedDate": null,
+        "url": "https://www.facebook.com/ChinaRailways/videos/yiwu-railway-station-has-a-brand-new-look-the-new-station-building-in-east-china/1694142752131553/",
         "tier": 3,
-        "quote": "The new passenger building of Yiwu Railway Station officially opened on October 9!"
+        "quote": "The new station building in East China's Zhejiang province is now open"
       },
       "firstSeen": "2026-12-11",
       "promotedOn": null,

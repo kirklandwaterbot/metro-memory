@@ -1,0 +1,516 @@
+{
+  "city": "brisbane",
+  "entries": [
+    {
+      "id": "osm:node/11072182657",
+      "refs": [
+        "osm:node/11072182657",
+        "wd:Q70902585"
+      ],
+      "name": "Merrimac",
+      "alternateNames": [],
+      "coordinates": [
+        153.363,
+        -28.049
+      ],
+      "line": "BGOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11072182657"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q70902585"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14474963221",
+      "refs": [
+        "osm:node/14474963221"
+      ],
+      "name": "Loganlea railway station (future)",
+      "alternateNames": [],
+      "coordinates": [
+        153.142435,
+        -27.6719
+      ],
+      "line": "BGOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BGOL",
+          "score": 5
+        },
+        {
+          "line": "BBEE",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14474963221"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q70902860",
+      "refs": [
+        "wd:Q70902860"
+      ],
+      "name": "Pimpama",
+      "alternateNames": [],
+      "coordinates": [
+        153.297,
+        -27.816
+      ],
+      "line": "BGOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BGOL",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q70902860"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140937251",
+      "refs": [
+        "wd:Q140937251"
+      ],
+      "name": "Burleigh Heads",
+      "alternateNames": [],
+      "coordinates": [
+        153.452911,
+        -28.089843
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140937251"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141036963",
+      "refs": [
+        "wd:Q141036963"
+      ],
+      "name": "Second Avenue Burleigh",
+      "alternateNames": [],
+      "coordinates": [
+        153.448389,
+        -28.084239
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141036963"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141036989",
+      "refs": [
+        "wd:Q141036989"
+      ],
+      "name": "Christine Avenue",
+      "alternateNames": [],
+      "coordinates": [
+        153.445315,
+        -28.076071
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141036989"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141037024",
+      "refs": [
+        "wd:Q141037024"
+      ],
+      "name": "Miami",
+      "alternateNames": [],
+      "coordinates": [
+        153.441925,
+        -28.068995
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141037024"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141037027",
+      "refs": [
+        "wd:Q141037027"
+      ],
+      "name": "Miami North",
+      "alternateNames": [],
+      "coordinates": [
+        153.438851,
+        -28.065201
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141037027"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141037031",
+      "refs": [
+        "wd:Q141037031"
+      ],
+      "name": "Nobby Beach",
+      "alternateNames": [],
+      "coordinates": [
+        153.437671,
+        -28.059811
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141037031"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141037035",
+      "refs": [
+        "wd:Q141037035"
+      ],
+      "name": "Mermaid Beach South",
+      "alternateNames": [],
+      "coordinates": [
+        153.436384,
+        -28.050697
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141037035"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141037038",
+      "refs": [
+        "wd:Q141037038"
+      ],
+      "name": "Mermaid Beach",
+      "alternateNames": [],
+      "coordinates": [
+        153.434238,
+        -28.042131
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141037038"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

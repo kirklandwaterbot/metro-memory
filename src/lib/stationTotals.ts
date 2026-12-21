@@ -364,7 +364,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "porto-alegre": 24,
   "potsdam": 182,
   "prague": 60,
-  "pune": 48,
+  "pune": 49,
   "pyongyang": 16,
   "qingdao": 208,
   "qingdao-metro": 196,
