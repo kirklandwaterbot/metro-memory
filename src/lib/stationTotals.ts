@@ -44,7 +44,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "beijing-subway-operation": 398,
   "beijing-tram": 20,
   "belo-horizonte": 23,
-  "bengaluru": 92,
+  "bengaluru": 93,
   "berlin": 627,
   "bhopal": 8,
   "bilbao": 61,

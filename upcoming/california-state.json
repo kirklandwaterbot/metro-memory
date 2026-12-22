@@ -1,0 +1,171 @@
+{
+  "city": "california-state",
+  "entries": [
+    {
+      "id": "wd:Q28197632",
+      "refs": [
+        "wd:Q28197632"
+      ],
+      "name": "Placentia",
+      "alternateNames": [],
+      "coordinates": [
+        -117.8726,
+        33.8684
+      ],
+      "line": "MetrolinkSB",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MetrolinkSB",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28197632"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q54933208",
+      "refs": [
+        "wd:Q54933208"
+      ],
+      "name": "Wilshire/Rodeo",
+      "alternateNames": [],
+      "coordinates": [
+        -118.398333,
+        34.066944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54933208"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q105560185",
+      "refs": [
+        "wd:Q105560185"
+      ],
+      "name": "Pioneer",
+      "alternateNames": [],
+      "coordinates": [
+        -118.082417,
+        33.8605
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105560185"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139562005",
+      "refs": [
+        "wd:Q139562005"
+      ],
+      "name": "7th & Railyards",
+      "alternateNames": [],
+      "coordinates": [
+        -121.494,
+        38.589667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BARTGreen",
+          "score": 0.75
+        },
+        {
+          "line": "VTAGreen",
+          "score": 0.75
+        },
+        {
+          "line": "SacRTGreen",
+          "score": 0.75
+        },
+        {
+          "line": "MTSGreen",
+          "score": 0.75
+        }
+      ],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139562005"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

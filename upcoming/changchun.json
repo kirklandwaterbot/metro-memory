@@ -1173,6 +1173,174 @@
       "firstSeen": "2026-12-08",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "wd:Q142860776",
+      "refs": [
+        "wd:Q142860776"
+      ],
+      "name": "Xingchuang Lu (Guoji Bolan Zhongxin Bei) (兴创路（国际博览中心北）)",
+      "alternateNames": [
+        "Xingchuang Lu (Guoji Bolan Zhongxin Bei)",
+        "兴创路（国际博览中心北）"
+      ],
+      "coordinates": [
+        125.32104,
+        43.76084
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-21",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860776"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860780",
+      "refs": [
+        "wd:Q142860780"
+      ],
+      "name": "Xingbo Lu (Guoji Bolan Zhongxin Nan) (兴博路（国际博览中心南）)",
+      "alternateNames": [
+        "Xingbo Lu (Guoji Bolan Zhongxin Nan)",
+        "兴博路（国际博览中心南）"
+      ],
+      "coordinates": [
+        125.32087,
+        43.75433
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-21",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860780"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860769",
+      "refs": [
+        "wd:Q142860769"
+      ],
+      "name": "Hongshi (红石)",
+      "alternateNames": [
+        "Hongshi",
+        "红石"
+      ],
+      "coordinates": [
+        125.3207,
+        43.77193
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-21",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860769"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

@@ -1276,32 +1276,44 @@
         "wd:Q113522843",
         "osm:node/8768446680"
       ],
-      "name": "Halkalı (M11)",
+      "name": "Halkalı (M1)",
       "alternateNames": [],
       "coordinates": [
-        28.768,
-        41.01976
+        28.767678,
+        41.017035
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "CM_Istanbulmetro_m11",
+          "line": "CM_Istanbulmetro_m1",
           "score": 3
         },
         {
-          "line": "CM_Istanbulmetro_m1",
+          "line": "CM_Istanbulmetro_m11",
           "score": 3
         }
       ],
       "kind": "subway",
       "osmState": "construction",
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-19",
+        "source": "wikidata",
+        "date": "2026-06-19",
+        "latest": "2026-06-19",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-06-19",
+        "source": "wikidata",
+        "date": "2026-06-19",
+        "latest": "2026-06-19",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "line evidence is ambiguous",

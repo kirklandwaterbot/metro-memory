@@ -1,0 +1,41 @@
+{
+  "city": "bursa",
+  "entries": [
+    {
+      "id": "wd:Q98124895",
+      "refs": [
+        "wd:Q98124895"
+      ],
+      "name": "Bursa high-speed",
+      "alternateNames": [],
+      "coordinates": [
+        28.923888,
+        40.273635
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q98124895"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

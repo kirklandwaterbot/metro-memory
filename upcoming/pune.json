@@ -234,7 +234,7 @@
       "lineCandidates": [
         {
           "line": "PUNE3",
-          "score": 7
+          "score": 3
         }
       ],
       "kind": "subway",
@@ -313,7 +313,7 @@
       "lineCandidates": [
         {
           "line": "PUNE3",
-          "score": 7
+          "score": 3
         }
       ],
       "kind": "subway",
@@ -392,7 +392,7 @@
       "lineCandidates": [
         {
           "line": "PUNE3",
-          "score": 7
+          "score": 3
         }
       ],
       "kind": "subway",
@@ -406,7 +406,13 @@
         "precision": "year"
       },
       "wikidataOpening": null,
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2027",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
       "expected": {
         "raw": "2027",
         "source": "osm",
@@ -427,7 +433,15 @@
           "url": "https://www.openstreetmap.org/node/7944597700"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-22",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027",
+        "url": "https://en.wikipedia.org/wiki/Pink_Line_(Pune_Metro)",
+        "tier": 2,
+        "quote": "Bhosale Nagar - RBI, भोसले नगर - आरबीआय, 2027."
+      },
       "firstSeen": "2026-12-16",
       "promotedOn": null,
       "featureId": null

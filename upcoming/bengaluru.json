@@ -500,27 +500,49 @@
         "latest": "2026-11-13",
         "precision": "day"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2026-11-13",
-        "source": "wikidata",
-        "date": "2026-11-13",
-        "latest": "2026-11-13",
+      "webAnnounced": {
+        "raw": "2026-11-14",
+        "source": "web",
+        "date": "2026-11-14",
+        "latest": "2026-11-14",
         "precision": "day"
       },
-      "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-11-13; no confirmation it opened yet",
+      "expected": {
+        "raw": "2026-11-14",
+        "source": "web",
+        "date": "2026-11-14",
+        "latest": "2026-11-14",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-22",
+          "from": "2026-11-13",
+          "to": "2026-11-14",
+          "source": "web"
+        }
+      ],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://bengalurumetro.in/stations/jp-nagar-4th-phase-metro-station.html)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q123914103"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-22",
+        "opened": true,
+        "openedOn": "2026-11-14",
+        "announcedDate": "2026-11-14",
+        "url": "https://bengalurumetro.in/stations/jp-nagar-4th-phase-metro-station.html",
+        "tier": 1,
+        "quote": "JP Nagar 4th Phase has been open to passengers since November 14, 2026."
+      },
       "firstSeen": "2026-12-21",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-22",
+      "featureId": 92,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q123914158",

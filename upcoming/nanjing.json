@@ -58,7 +58,7 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-22",
         "opened": false,
         "openedOn": null,
         "announcedDate": "2026-09-29",
@@ -67,6 +67,42 @@
         "quote": "Opening date. September 29, 2026."
       },
       "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9569942168",
+      "refs": [
+        "osm:node/9569942168"
+      ],
+      "name": "盘城",
+      "alternateNames": [],
+      "coordinates": [
+        118.647508,
+        32.196505
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9569942168"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
       "promotedOn": null,
       "featureId": null
     }
