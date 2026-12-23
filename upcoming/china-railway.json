@@ -16,7 +16,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -1458,7 +1458,7 @@
       "refs": [
         "wd:Q110897257"
       ],
-      "name": "Cangbian Lu",
+      "name": "Cangbian Road",
       "alternateNames": [],
       "coordinates": [
         113.26748,
@@ -2602,8 +2602,8 @@
       "name": "Jianggao",
       "alternateNames": [],
       "coordinates": [
-        113.219013,
-        23.280145
+        113.217791,
+        23.279204
       ],
       "line": null,
       "lineOverride": null,
@@ -2611,23 +2611,11 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "unknown",
+      "wikidataState": "construction",
       "osmOpening": null,
-      "wikidataOpening": {
-        "raw": "2026-01-28",
-        "source": "wikidata",
-        "date": "2026-01-28",
-        "latest": "2026-01-28",
-        "precision": "day"
-      },
+      "wikidataOpening": null,
       "webAnnounced": null,
-      "expected": {
-        "raw": "2026-01-28",
-        "source": "wikidata",
-        "date": "2026-01-28",
-        "latest": "2026-01-28",
-        "precision": "day"
-      },
+      "expected": null,
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -4475,7 +4463,7 @@
       "refs": [
         "wd:Q141467432"
       ],
-      "name": "Wenpu Rd",
+      "name": "Wenpu Road",
       "alternateNames": [],
       "coordinates": [
         117.894699,
@@ -5409,7 +5397,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -12489,7 +12477,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -24793,6 +24781,342 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137921526",
+      "refs": [
+        "wd:Q137921526"
+      ],
+      "name": "The Loop",
+      "alternateNames": [],
+      "coordinates": [
+        114.0777,
+        22.5213
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137921526"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211746",
+      "refs": [
+        "wd:Q142211746"
+      ],
+      "name": "Chaobaidajie",
+      "alternateNames": [],
+      "coordinates": [
+        116.805167,
+        39.990858
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211746"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211751",
+      "refs": [
+        "wd:Q142211751"
+      ],
+      "name": "Shenweidajie",
+      "alternateNames": [],
+      "coordinates": [
+        116.806523,
+        39.970904
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211751"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211759",
+      "refs": [
+        "wd:Q142211759"
+      ],
+      "name": "Yanjiao",
+      "alternateNames": [],
+      "coordinates": [
+        116.810418,
+        39.931843
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211759"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860769",
+      "refs": [
+        "wd:Q142860769"
+      ],
+      "name": "Hongshi",
+      "alternateNames": [],
+      "coordinates": [
+        125.3207,
+        43.77193
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860769"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860776",
+      "refs": [
+        "wd:Q142860776"
+      ],
+      "name": "Xingchuang Lu (Guoji Bolan Zhongxin Bei)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32104,
+        43.76084
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860776"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860780",
+      "refs": [
+        "wd:Q142860780"
+      ],
+      "name": "Xingbo Lu (Guoji Bolan Zhongxin Nan)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32087,
+        43.75433
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860780"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860790",
+      "refs": [
+        "wd:Q142860790"
+      ],
+      "name": "Xingqi Lu (Guoyi Zhongxin)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32135,
+        43.74555
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860790"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
       "promotedOn": null,
       "featureId": null
     }

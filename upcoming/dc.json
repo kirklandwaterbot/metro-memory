@@ -4,13 +4,14 @@
     {
       "id": "wd:Q54933045",
       "refs": [
-        "wd:Q54933045"
+        "wd:Q54933045",
+        "osm:node/14085837995"
       ],
       "name": "Connecticut Avenue",
       "alternateNames": [],
       "coordinates": [
-        -77.076433,
-        38.994713
+        -77.07621,
+        38.994816
       ],
       "line": "MTAPurpleLine",
       "lineOverride": null,
@@ -18,11 +19,11 @@
       "lineCandidates": [
         {
           "line": "MTAPurpleLine",
-          "score": 3
+          "score": 7
         }
       ],
-      "kind": "tram",
-      "osmState": null,
+      "kind": "light_rail",
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -35,6 +36,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54933045"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14085837995"
         }
       ],
       "webCheck": null,
@@ -62,7 +67,7 @@
           "score": 3
         }
       ],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -103,7 +108,7 @@
           "score": 3
         }
       ],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -127,13 +132,16 @@
     {
       "id": "wd:Q54933069",
       "refs": [
-        "wd:Q54933069"
+        "wd:Q54933069",
+        "osm:node/14180701675"
       ],
       "name": "Riverdale Park North–UMD",
-      "alternateNames": [],
+      "alternateNames": [
+        "Riverdale Park North-UMD"
+      ],
       "coordinates": [
-        -76.924296,
-        38.968401
+        -76.92421,
+        38.968312
       ],
       "line": "MTAPurpleLine",
       "lineOverride": null,
@@ -141,11 +149,11 @@
       "lineCandidates": [
         {
           "line": "MTAPurpleLine",
-          "score": 3
+          "score": 5
         }
       ],
-      "kind": "tram",
-      "osmState": null,
+      "kind": "light_rail",
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -158,6 +166,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54933069"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14180701675"
         }
       ],
       "webCheck": null,
@@ -168,13 +180,16 @@
     {
       "id": "wd:Q54933070",
       "refs": [
-        "wd:Q54933070"
+        "wd:Q54933070",
+        "osm:node/14180701676"
       ],
       "name": "Riverdale Park–Kenilworth",
-      "alternateNames": [],
+      "alternateNames": [
+        "Riverdale Park Kenilworth"
+      ],
       "coordinates": [
-        -76.918821,
-        38.960082
+        -76.918738,
+        38.959969
       ],
       "line": "MTAPurpleLine",
       "lineOverride": null,
@@ -182,11 +197,11 @@
       "lineCandidates": [
         {
           "line": "MTAPurpleLine",
-          "score": 3
+          "score": 5
         }
       ],
-      "kind": "tram",
-      "osmState": null,
+      "kind": "light_rail",
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -199,6 +214,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54933070"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14180701676"
         }
       ],
       "webCheck": null,
@@ -226,7 +245,7 @@
           "score": 3
         }
       ],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -250,13 +269,14 @@
     {
       "id": "wd:Q54933072",
       "refs": [
-        "wd:Q54933072"
+        "wd:Q54933072",
+        "osm:node/14180701669"
       ],
       "name": "Glenridge",
       "alternateNames": [],
       "coordinates": [
-        -76.885143,
-        38.951017
+        -76.885174,
+        38.950998
       ],
       "line": "MTAPurpleLine",
       "lineOverride": null,
@@ -264,11 +284,11 @@
       "lineCandidates": [
         {
           "line": "MTAPurpleLine",
-          "score": 3
+          "score": 5
         }
       ],
-      "kind": "tram",
-      "osmState": null,
+      "kind": "light_rail",
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -281,6 +301,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54933072"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14180701669"
         }
       ],
       "webCheck": null,
@@ -308,7 +332,7 @@
           "score": 3
         }
       ],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -326,6 +350,47 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14180701687",
+      "refs": [
+        "osm:node/14180701687"
+      ],
+      "name": "Adelphi Road UMD",
+      "alternateNames": [],
+      "coordinates": [
+        -76.953167,
+        38.985054
+      ],
+      "line": "MTAPurpleLine",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MTAPurpleLine",
+          "score": 2
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14180701687"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
       "promotedOn": null,
       "featureId": null
     }

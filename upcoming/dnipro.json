@@ -1,0 +1,123 @@
+{
+  "city": "dnipro",
+  "entries": [
+    {
+      "id": "osm:way/1252339066",
+      "refs": [
+        "osm:way/1252339066"
+      ],
+      "name": "Театральна",
+      "alternateNames": [],
+      "coordinates": [
+        35.031864,
+        48.472157
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1252339066"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4453512",
+      "refs": [
+        "wd:Q4453512"
+      ],
+      "name": "Teatralna",
+      "alternateNames": [],
+      "coordinates": [
+        35.034444,
+        48.470278
+      ],
+      "line": "DNP1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DNP1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4453512"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4504088",
+      "refs": [
+        "wd:Q4504088"
+      ],
+      "name": "Tsentralna (Dnipropetrovsk Metro)",
+      "alternateNames": [],
+      "coordinates": [
+        35.045,
+        48.465278
+      ],
+      "line": "DNP1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DNP1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4504088"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
