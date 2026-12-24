@@ -1,0 +1,115 @@
+{
+  "city": "fuzhou",
+  "entries": [
+    {
+      "id": "wd:Q142372789",
+      "refs": [
+        "wd:Q142372789"
+      ],
+      "name": "Wenwusha / Guoji Xuexiao",
+      "alternateNames": [
+        "文武砂·国际学校"
+      ],
+      "coordinates": [
+        119.600108,
+        25.874389
+      ],
+      "line": "fuzhou6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fuzhou6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-01",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142372789"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142372813",
+      "refs": [
+        "wd:Q142372813"
+      ],
+      "name": "Wansha / Sanzhong Binhai",
+      "alternateNames": [
+        "万沙·三中滨海"
+      ],
+      "coordinates": [
+        119.606196,
+        25.898268
+      ],
+      "line": "fuzhou6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fuzhou6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-01",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142372813"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

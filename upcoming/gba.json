@@ -1,0 +1,2178 @@
+{
+  "city": "gba",
+  "entries": [
+    {
+      "id": "wd:Q108429145",
+      "refs": [
+        "wd:Q108429145"
+      ],
+      "name": "Nanpu West (南浦西)",
+      "alternateNames": [
+        "Nanpu West",
+        "南浦西"
+      ],
+      "coordinates": [
+        113.25534,
+        23.04119
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108429145"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q112821556",
+      "refs": [
+        "wd:Q112821556"
+      ],
+      "name": "Baiyun City Centre (白云城市中心)",
+      "alternateNames": [
+        "Baiyun City Centre",
+        "白云城市中心"
+      ],
+      "coordinates": [
+        113.27455,
+        23.26317
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112821556"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113456913",
+      "refs": [
+        "wd:Q113456913"
+      ],
+      "name": "Dunhou (敦厚)",
+      "alternateNames": [
+        "Dunhou",
+        "敦厚"
+      ],
+      "coordinates": [
+        113.09822,
+        23.05132
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-18",
+        "source": "wikidata",
+        "date": "2026-06-18",
+        "latest": "2026-06-18",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-18",
+        "source": "wikidata",
+        "date": "2026-06-18",
+        "latest": "2026-06-18",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113456913"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113457160",
+      "refs": [
+        "wd:Q113457160"
+      ],
+      "name": "Foshan (佛山)",
+      "alternateNames": [
+        "Foshan",
+        "佛山"
+      ],
+      "coordinates": [
+        113.09037,
+        23.05338
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113457160"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121358428",
+      "refs": [
+        "wd:Q121358428"
+      ],
+      "name": "Fangshi (方石)",
+      "alternateNames": [
+        "Fangshi",
+        "方石"
+      ],
+      "coordinates": [
+        113.275795,
+        23.321164
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358428"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121358429",
+      "refs": [
+        "wd:Q121358429"
+      ],
+      "name": "Xiamao (夏茅)",
+      "alternateNames": [
+        "Xiamao",
+        "夏茅"
+      ],
+      "coordinates": [
+        113.255858,
+        23.232034
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358429"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123929833",
+      "refs": [
+        "wd:Q123929833"
+      ],
+      "name": "Nanjiao (南漖)",
+      "alternateNames": [
+        "Nanjiao",
+        "南漖"
+      ],
+      "coordinates": [
+        113.24347,
+        23.05325
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123929833"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478819",
+      "refs": [
+        "wd:Q138478819"
+      ],
+      "name": "Hualong (化龙)",
+      "alternateNames": [
+        "Hualong",
+        "化龙"
+      ],
+      "coordinates": [
+        113.453548,
+        23.0476
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478819"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478834",
+      "refs": [
+        "wd:Q138478834"
+      ],
+      "name": "展贸城",
+      "alternateNames": [],
+      "coordinates": [
+        113.448107,
+        23.061618
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478834"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138479364",
+      "refs": [
+        "wd:Q138479364"
+      ],
+      "name": "Yayao (雅瑶)",
+      "alternateNames": [
+        "Yayao",
+        "雅瑶"
+      ],
+      "coordinates": [
+        113.216634,
+        23.368333
+      ],
+      "line": "gzline24",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline24",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138479364"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127637755",
+      "refs": [
+        "wd:Q127637755"
+      ],
+      "name": "Yagang (鸦岗)",
+      "alternateNames": [
+        "Yagang",
+        "鸦岗"
+      ],
+      "coordinates": [
+        113.19493,
+        23.22772
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127637755"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127638462",
+      "refs": [
+        "wd:Q127638462"
+      ],
+      "name": "Chalong (槎龙)",
+      "alternateNames": [
+        "Chalong",
+        "槎龙"
+      ],
+      "coordinates": [
+        113.21962,
+        23.17657
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127638462"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127638481",
+      "refs": [
+        "wd:Q127638481"
+      ],
+      "name": "Songzhou (松洲)",
+      "alternateNames": [
+        "Songzhou",
+        "松洲"
+      ],
+      "coordinates": [
+        113.21804,
+        23.15788
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127638481"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138307573",
+      "refs": [
+        "wd:Q138307573",
+        "wd:Q134719190"
+      ],
+      "name": "Jianggao (江高)",
+      "alternateNames": [
+        "Jianggao",
+        "江高"
+      ],
+      "coordinates": [
+        113.217791,
+        23.279204
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-28",
+        "source": "wikidata",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-28",
+        "source": "wikidata",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-01-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138307573"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134719190"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138466030",
+      "refs": [
+        "wd:Q138466030"
+      ],
+      "name": "Fengxiang Road (凤翔路)",
+      "alternateNames": [
+        "Fengxiang Road",
+        "凤翔路"
+      ],
+      "coordinates": [
+        113.210072,
+        23.259881
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466030"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138466064",
+      "refs": [
+        "wd:Q138466064"
+      ],
+      "name": "Jiangcun (江村)",
+      "alternateNames": [
+        "Jiangcun",
+        "江村"
+      ],
+      "coordinates": [
+        113.230226,
+        23.277582
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466064"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138466140",
+      "refs": [
+        "wd:Q138466140"
+      ],
+      "name": "Jiangfu (江府)",
+      "alternateNames": [
+        "Jiangfu",
+        "江府"
+      ],
+      "coordinates": [
+        113.23591,
+        23.29606
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466140"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478746",
+      "refs": [
+        "wd:Q138478746"
+      ],
+      "name": "Lianhua (莲花)",
+      "alternateNames": [
+        "Lianhua",
+        "莲花"
+      ],
+      "coordinates": [
+        113.487965,
+        23.004279
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478746"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478792",
+      "refs": [
+        "wd:Q138478792"
+      ],
+      "name": "Longze Road (龙泽路)",
+      "alternateNames": [
+        "Longze Road",
+        "龙泽路"
+      ],
+      "coordinates": [
+        113.479555,
+        23.010237
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478792"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478802",
+      "refs": [
+        "wd:Q138478802"
+      ],
+      "name": "Mengdi (蒙地)",
+      "alternateNames": [
+        "Mengdi",
+        "蒙地"
+      ],
+      "coordinates": [
+        113.464029,
+        23.021545
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478802"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7680759",
+      "refs": [
+        "wd:Q7680759"
+      ],
+      "name": "Tamar (添馬)",
+      "alternateNames": [
+        "Tamar",
+        "添馬"
+      ],
+      "coordinates": [
+        114.166111,
+        22.281944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TCL",
+          "score": 3
+        },
+        {
+          "line": "TKL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7680759"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q8423437",
+      "refs": [
+        "wd:Q8423437"
+      ],
+      "name": "Science Park (白石角)",
+      "alternateNames": [
+        "Science Park",
+        "白石角"
+      ],
+      "coordinates": [
+        114.204833,
+        22.427667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8423437"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q10511475",
+      "refs": [
+        "wd:Q10511475"
+      ],
+      "name": "Xichong (溪涌)",
+      "alternateNames": [
+        "Xichong",
+        "溪涌"
+      ],
+      "coordinates": [
+        114.355692,
+        22.614952
+      ],
+      "line": "gzline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10511475"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q48864728",
+      "refs": [
+        "wd:Q48864728"
+      ],
+      "name": "Fulin (福邻)",
+      "alternateNames": [
+        "Fulin",
+        "福邻"
+      ],
+      "coordinates": [
+        114.090278,
+        22.537778
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline7",
+          "score": 1.5
+        },
+        {
+          "line": "szline7",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48864728"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q60994840",
+      "refs": [
+        "wd:Q60994840"
+      ],
+      "name": "Fengpu Park (凤浦公园)",
+      "alternateNames": [
+        "Fengpu Park",
+        "凤浦公园"
+      ],
+      "coordinates": [
+        113.39557,
+        23.095591
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60994840"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213907",
+      "refs": [
+        "wd:Q116213907"
+      ],
+      "name": "Hi-Tech North (高新北)",
+      "alternateNames": [
+        "Hi-Tech North",
+        "高新北"
+      ],
+      "coordinates": [
+        113.94067,
+        22.55986
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213907"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213908",
+      "refs": [
+        "wd:Q116213908"
+      ],
+      "name": "Xili High Speed (西丽高铁)",
+      "alternateNames": [
+        "Xili High Speed",
+        "西丽高铁"
+      ],
+      "coordinates": [
+        113.93788,
+        22.56809
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213908"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213909",
+      "refs": [
+        "wd:Q116213909"
+      ],
+      "name": "Shigu (石鼓)",
+      "alternateNames": [
+        "Shigu",
+        "石鼓"
+      ],
+      "coordinates": [
+        113.93925,
+        22.57805
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213909"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213976",
+      "refs": [
+        "wd:Q116213976"
+      ],
+      "name": "Baiwang (百旺)",
+      "alternateNames": [
+        "Baiwang",
+        "百旺"
+      ],
+      "coordinates": [
+        113.93418,
+        22.62513
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213976"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213977",
+      "refs": [
+        "wd:Q116213977"
+      ],
+      "name": "Yingrenshi (应人石)",
+      "alternateNames": [
+        "Yingrenshi",
+        "应人石"
+      ],
+      "coordinates": [
+        113.92151,
+        22.64705
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213977"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213978",
+      "refs": [
+        "wd:Q116213978"
+      ],
+      "name": "Luozu (罗租)",
+      "alternateNames": [
+        "Luozu",
+        "罗租"
+      ],
+      "coordinates": [
+        113.92861,
+        22.67075
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213978"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213979",
+      "refs": [
+        "wd:Q116213979"
+      ],
+      "name": "Shiyan (石岩)",
+      "alternateNames": [
+        "Shiyan",
+        "石岩"
+      ],
+      "coordinates": [
+        113.93337,
+        22.68361
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213979"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121358583",
+      "refs": [
+        "wd:Q121358583"
+      ],
+      "name": "Airport East (机场东)",
+      "alternateNames": [
+        "Airport East",
+        "机场东"
+      ],
+      "coordinates": [
+        113.313989,
+        23.367417
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358583"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124154412",
+      "refs": [
+        "wd:Q124154412"
+      ],
+      "name": "Jinan University (暨大)",
+      "alternateNames": [
+        "Jinan University",
+        "暨大"
+      ],
+      "coordinates": [
+        113.34313,
+        23.12826
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124154412"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124154445",
+      "refs": [
+        "wd:Q124154445"
+      ],
+      "name": "Yuancunshanding (员村山顶)",
+      "alternateNames": [
+        "Yuancunshanding",
+        "员村山顶"
+      ],
+      "coordinates": [
+        113.3496,
+        23.12704
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124154445"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127626369",
+      "refs": [
+        "wd:Q127626369"
+      ],
+      "name": "Zhixin (执信)",
+      "alternateNames": [
+        "Zhixin",
+        "执信"
+      ],
+      "coordinates": [
+        113.28894,
+        23.13362
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127626369"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920910",
+      "refs": [
+        "wd:Q135920910"
+      ],
+      "name": "Dongmen (东门)",
+      "alternateNames": [
+        "Dongmen",
+        "东门"
+      ],
+      "coordinates": [
+        114.11188,
+        22.5456
+      ],
+      "line": "gzline5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline5",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920910"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920973",
+      "refs": [
+        "wd:Q135920973"
+      ],
+      "name": "Yueliang Road (月亮路)",
+      "alternateNames": [
+        "Yueliang Road",
+        "月亮路"
+      ],
+      "coordinates": [
+        113.90601,
+        22.7495
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920973"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920991",
+      "refs": [
+        "wd:Q135920991"
+      ],
+      "name": "Lisonglang (李松蓢)",
+      "alternateNames": [
+        "Lisonglang",
+        "李松蓢"
+      ],
+      "coordinates": [
+        113.88936,
+        22.8084
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920991"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373069",
+      "refs": [
+        "wd:Q140373069"
+      ],
+      "name": "Jiangwei (将围)",
+      "alternateNames": [
+        "Jiangwei",
+        "将围"
+      ],
+      "coordinates": [
+        113.90087,
+        22.76009
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373069"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373108",
+      "refs": [
+        "wd:Q140373108"
+      ],
+      "name": "Xinzhuang (新庄)",
+      "alternateNames": [
+        "Xinzhuang",
+        "新庄"
+      ],
+      "coordinates": [
+        113.89792,
+        22.76885
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373108"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373140",
+      "refs": [
+        "wd:Q140373140"
+      ],
+      "name": "Shangcun (上村)",
+      "alternateNames": [
+        "Shangcun",
+        "上村"
+      ],
+      "coordinates": [
+        113.8894,
+        22.78753
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373140"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373146",
+      "refs": [
+        "wd:Q140373146"
+      ],
+      "name": "Xiacun (下村)",
+      "alternateNames": [
+        "Xiacun",
+        "下村"
+      ],
+      "coordinates": [
+        113.88967,
+        22.79637
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373146"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373248",
+      "refs": [
+        "wd:Q140373248"
+      ],
+      "name": "Deya Road (德雅路)",
+      "alternateNames": [
+        "Deya Road",
+        "德雅路"
+      ],
+      "coordinates": [
+        113.94263,
+        22.74167
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373248"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373285",
+      "refs": [
+        "wd:Q140373285"
+      ],
+      "name": "Hong'ao Park (红坳公园)",
+      "alternateNames": [
+        "Hong'ao Park",
+        "红坳公园"
+      ],
+      "coordinates": [
+        113.94145,
+        22.72656
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373285"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "city": "genoa",
+  "entries": [
+    {
+      "id": "wd:Q113768823",
+      "refs": [
+        "wd:Q113768823"
+      ],
+      "name": "Canepari",
+      "alternateNames": [],
+      "coordinates": [
+        8.893704,
+        44.432503
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "GENOMETROPOL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113768823"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q114358437",
+      "refs": [
+        "wd:Q114358437"
+      ],
+      "name": "Corvetto",
+      "alternateNames": [],
+      "coordinates": [
+        8.9397,
+        44.41
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "GENOMETROPOL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114358437"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138333293",
+      "refs": [
+        "wd:Q138333293"
+      ],
+      "name": "Martinez",
+      "alternateNames": [],
+      "coordinates": [
+        8.956,
+        44.405694
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "GENOMETROPOL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138333293"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

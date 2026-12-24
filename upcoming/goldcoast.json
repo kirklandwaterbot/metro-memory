@@ -32,13 +32,7 @@
         "latest": "2026-08-09",
         "precision": "day"
       },
-      "webAnnounced": {
-        "raw": "2026-08-09",
-        "source": "web",
-        "date": "2026-08-09",
-        "latest": "2026-08-09",
-        "precision": "day"
-      },
+      "webAnnounced": null,
       "expected": {
         "raw": "2026-08-09",
         "source": "wikidata",
@@ -56,13 +50,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-17",
-        "opened": false,
+        "checkedOn": "2026-12-24",
+        "opened": null,
         "openedOn": null,
-        "announcedDate": "2026-08-09",
-        "url": "https://en.wikipedia.org/wiki/G:link",
-        "tier": 2,
-        "quote": "Second Avenue Burleigh ... 9 August 2026 (Stage 3)"
+        "announcedDate": null,
+        "url": null,
+        "tier": 3,
+        "quote": null
       },
       "firstSeen": "2026-12-10",
       "promotedOn": null,

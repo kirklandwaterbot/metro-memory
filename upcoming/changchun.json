@@ -1279,7 +1279,13 @@
         "latest": "2026-12-21",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-12-21",
+        "source": "web",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-12-21",
         "source": "wikidata",
@@ -1288,18 +1294,27 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-21",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_1_(Changchun_Rail_Transit))",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q142860780"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-24",
+        "opened": true,
+        "openedOn": "2026-12-21",
+        "announcedDate": "2026-12-21",
+        "url": "https://en.wikipedia.org/wiki/Line_1_(Changchun_Rail_Transit)",
+        "tier": 2,
+        "quote": "In this phase, 4 out of 6 stations commenced operations on 21 December 2026."
+      },
       "firstSeen": "2026-12-22",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-24",
+      "featureId": 240,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142860769",

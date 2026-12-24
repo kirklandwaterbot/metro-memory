@@ -298,8 +298,8 @@
       "name": "Beşiktaş",
       "alternateNames": [],
       "coordinates": [
-        29.007343,
-        41.043504
+        29.007318,
+        41.043508
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -342,19 +342,27 @@
         "osm:node/6934381106"
       ],
       "name": "60. Yıl Parkı",
-      "alternateNames": [],
+      "alternateNames": [
+        "60.Yıl Parkı"
+      ],
       "coordinates": [
-        29.056901,
-        40.969691
+        29.056761,
+        40.969582
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -397,17 +405,23 @@
       "name": "Sahrayıcedit",
       "alternateNames": [],
       "coordinates": [
-        29.077025,
-        40.980094
+        29.076985,
+        40.980055
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -450,17 +464,23 @@
       "name": "Ataşehir",
       "alternateNames": [],
       "coordinates": [
-        29.104179,
-        40.990595
+        29.104169,
+        40.990511
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -503,17 +523,23 @@
       "name": "Finans Merkezi",
       "alternateNames": [],
       "coordinates": [
-        29.110825,
-        40.999307
+        29.110826,
+        40.999288
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -556,17 +582,23 @@
       "name": "Site",
       "alternateNames": [],
       "coordinates": [
-        29.112793,
-        41.008363
+        29.112851,
+        41.008407
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -609,8 +641,8 @@
       "name": "Atakent",
       "alternateNames": [],
       "coordinates": [
-        29.102977,
-        41.01595
+        29.102164,
+        41.015985
       ],
       "line": null,
       "lineOverride": null,
@@ -650,8 +682,8 @@
       "name": "SBÜ Hastanesi",
       "alternateNames": [],
       "coordinates": [
-        29.101556,
-        41.030417
+        29.102028,
+        41.030572
       ],
       "line": null,
       "lineOverride": null,
@@ -689,19 +721,27 @@
         "osm:node/6934393201"
       ],
       "name": "Kâzım Karabekir",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kazım Karabekir"
+      ],
       "coordinates": [
-        29.098752,
-        41.042858
+        29.098766,
+        41.042755
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -744,17 +784,23 @@
       "name": "Tütüncü Mehmet Efendi",
       "alternateNames": [],
       "coordinates": [
-        29.066169,
-        40.978342
+        29.066286,
+        40.978349
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": "unknown",
-      "osmOpening": null,
+      "osmOpening": {
+        "raw": "2026-12-19",
+        "source": "osm:start_date",
+        "date": "2026-12-19",
+        "latest": "2026-12-19",
+        "precision": "day"
+      },
       "wikidataOpening": {
         "raw": "2026-12-19",
         "source": "wikidata",
@@ -795,15 +841,21 @@
         "osm:node/8423489572"
       ],
       "name": "Atatürk Mahallesi (M7)",
-      "alternateNames": [],
-      "coordinates": [
-        28.797487,
-        41.051822
+      "alternateNames": [
+        "Atatürk Mahallesi"
       ],
-      "line": "CM_Istanbulmetro_m7",
+      "coordinates": [
+        28.797475,
+        41.051888
+      ],
+      "line": "CM_Istanbulmetro_m9",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m9",
+          "score": 4
+        },
         {
           "line": "CM_Istanbulmetro_m7",
           "score": 3
@@ -844,18 +896,13 @@
       "name": "Kaynarca Merkez",
       "alternateNames": [],
       "coordinates": [
-        29.261177,
-        40.878717
+        29.261284,
+        40.87866
       ],
       "line": "CM_Istanbulmetro_m4",
       "lineOverride": null,
       "nameOverride": null,
-      "lineCandidates": [
-        {
-          "line": "CM_Istanbulmetro_m4",
-          "score": 3
-        }
-      ],
+      "lineCandidates": [],
       "kind": "subway",
       "osmState": "construction",
       "wikidataState": "construction",
@@ -894,8 +941,8 @@
       "name": "Kabataş",
       "alternateNames": [],
       "coordinates": [
-        28.990821,
-        41.033328
+        28.991231,
+        41.032656
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1230,15 +1277,21 @@
         "osm:node/8768446674"
       ],
       "name": "Mimar Sinan (M1)",
-      "alternateNames": [],
-      "coordinates": [
-        28.816618,
-        41.025062
+      "alternateNames": [
+        "Mimar Sinan"
       ],
-      "line": "CM_Istanbulmetro_m1",
+      "coordinates": [
+        28.816432,
+        41.025191
+      ],
+      "line": "CM_Istanbulmetro_m9",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
+        {
+          "line": "CM_Istanbulmetro_m9",
+          "score": 6
+        },
         {
           "line": "CM_Istanbulmetro_m1",
           "score": 3
@@ -1276,32 +1329,46 @@
         "wd:Q113522843",
         "osm:node/8768446680"
       ],
-      "name": "Halkalı (M11)",
-      "alternateNames": [],
+      "name": "Halkalı (M1)",
+      "alternateNames": [
+        "Halkalı"
+      ],
       "coordinates": [
-        28.768,
-        41.01976
+        28.767586,
+        41.017737
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "CM_Istanbulmetro_m11",
+          "line": "CM_Istanbulmetro_m1",
           "score": 3
         },
         {
-          "line": "CM_Istanbulmetro_m1",
+          "line": "CM_Istanbulmetro_m11",
           "score": 3
         }
       ],
       "kind": "subway",
       "osmState": "construction",
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-19",
+        "source": "wikidata",
+        "date": "2026-06-19",
+        "latest": "2026-06-19",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-06-19",
+        "source": "wikidata",
+        "date": "2026-06-19",
+        "latest": "2026-06-19",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "line evidence is ambiguous",
@@ -1333,8 +1400,8 @@
       "name": "Barbaros",
       "alternateNames": [],
       "coordinates": [
-        28.83678,
-        41.023608
+        28.83659,
+        41.023534
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1379,8 +1446,8 @@
       "name": "Malazgirt",
       "alternateNames": [],
       "coordinates": [
-        28.828315,
-        41.022082
+        28.828231,
+        41.022103
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1425,8 +1492,8 @@
       "name": "Fatih",
       "alternateNames": [],
       "coordinates": [
-        28.802594,
-        41.028502
+        28.802782,
+        41.028496
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1469,10 +1536,12 @@
         "osm:node/8768446676"
       ],
       "name": "Halkalı-Üniversite",
-      "alternateNames": [],
+      "alternateNames": [
+        "Halkalı - Üniversite"
+      ],
       "coordinates": [
-        28.789529,
-        41.034732
+        28.789603,
+        41.034681
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1517,8 +1586,8 @@
       "name": "Mehmet Akif Ersoy",
       "alternateNames": [],
       "coordinates": [
-        28.780104,
-        41.033849
+        28.78,
+        41.033829
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1561,10 +1630,12 @@
         "osm:node/8768446678"
       ],
       "name": "Yenidoğan (M1)",
-      "alternateNames": [],
+      "alternateNames": [
+        "Yenidoğan"
+      ],
       "coordinates": [
-        28.770936,
-        41.033013
+        28.770885,
+        41.032924
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1609,8 +1680,8 @@
       "name": "Bezirganbahçe",
       "alternateNames": [],
       "coordinates": [
-        28.767879,
-        41.025055
+        28.767977,
+        41.025523
       ],
       "line": "CM_Istanbulmetro_m1",
       "lineOverride": null,
@@ -1772,15 +1843,17 @@
     {
       "id": "wd:Q117038057",
       "refs": [
-        "wd:Q117038057"
+        "wd:Q117038057",
+        "osm:node/14338925739"
       ],
       "name": "Atakent Mahallesi (İstanbul Metrosu)",
       "alternateNames": [
+        "Atakent Mahallesi",
         "Atakent Mahallesi (M7)"
       ],
       "coordinates": [
-        28.772953,
-        41.05852
+        28.772005,
+        41.058153
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1792,7 +1865,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -1805,6 +1878,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q117038057"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14338925739"
         }
       ],
       "webCheck": null,
@@ -1859,8 +1936,8 @@
       "name": "Bölge Parkı",
       "alternateNames": [],
       "coordinates": [
-        28.813457,
-        41.056302
+        28.813652,
+        41.056308
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -1905,8 +1982,8 @@
       "name": "Çamlıca Camii",
       "alternateNames": [],
       "coordinates": [
-        29.071165,
-        41.034202
+        29.071612,
+        41.03405
       ],
       "line": null,
       "lineOverride": null,
@@ -1946,8 +2023,8 @@
       "name": "Ferah Mahallesi",
       "alternateNames": [],
       "coordinates": [
-        29.075182,
-        41.026206
+        29.07469,
+        41.025545
       ],
       "line": null,
       "lineOverride": null,
@@ -1987,8 +2064,8 @@
       "name": "Bosna Bulvarı",
       "alternateNames": [],
       "coordinates": [
-        29.078847,
-        41.034524
+        29.079029,
+        41.034397
       ],
       "line": null,
       "lineOverride": null,
@@ -2027,11 +2104,12 @@
       ],
       "name": "Hastane (M7, İstanbul Metrosu)",
       "alternateNames": [
+        "Hastane",
         "Hastane (M7)"
       ],
       "coordinates": [
-        28.759596,
-        41.059277
+        28.758874,
+        41.056098
       ],
       "line": "CM_Istanbulmetro_m7",
       "lineOverride": null,
@@ -2082,7 +2160,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -2118,7 +2196,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -2190,7 +2268,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,

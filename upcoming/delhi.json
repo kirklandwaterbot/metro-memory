@@ -368,7 +368,13 @@
         "latest": "2026-03-08",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-03-08",
+        "source": "web",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-03-08",
         "source": "wikidata",
@@ -377,18 +383,198 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-03-08; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://yometro.com/prashant-vihar-metro-station-110337)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q138573160"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-24",
+        "opened": true,
+        "openedOn": "2026-03-08",
+        "announcedDate": "2026-03-08",
+        "url": "https://yometro.com/prashant-vihar-metro-station-110337",
+        "tier": 1,
+        "quote": "Opened. 08 Mar 2026"
+      },
       "firstSeen": "2026-12-23",
+      "promotedOn": "2026-12-24",
+      "featureId": 306,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13450074181",
+      "refs": [
+        "osm:node/13450074181"
+      ],
+      "name": "Junpat Village",
+      "alternateNames": [],
+      "coordinates": [
+        77.554843,
+        28.495234
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "proposed",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2028",
+        "source": "osm",
+        "date": "2028-01-01",
+        "latest": "2028-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2028",
+        "source": "osm",
+        "date": "2028-01-01",
+        "latest": "2028-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13450074181"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/13450074182",
+      "refs": [
+        "osm:node/13450074182"
+      ],
+      "name": "Bodaki",
+      "alternateNames": [],
+      "coordinates": [
+        77.563528,
+        28.507591
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "proposed",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2028",
+        "source": "osm",
+        "date": "2028-01-01",
+        "latest": "2028-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2028",
+        "source": "osm",
+        "date": "2028-01-01",
+        "latest": "2028-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13450074182"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1465368133",
+      "refs": [
+        "osm:way/1465368133"
+      ],
+      "name": "Sarai Kale Khan",
+      "alternateNames": [],
+      "coordinates": [
+        77.258151,
+        28.588903
+      ],
+      "line": "DELH7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DELH7",
+          "score": 5
+        }
+      ],
+      "kind": "rail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026",
+        "source": "osm",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-02-22",
+        "source": "web",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "web",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-24",
+          "from": "2026",
+          "to": "2026-02-22",
+          "source": "web"
+        }
+      ],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Sarai_Kale_Khan_RRTS_station)",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1465368133"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-24",
+        "opened": true,
+        "openedOn": "2026-02-22",
+        "announcedDate": "2026-02-22",
+        "url": "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_RRTS_station",
+        "tier": 2,
+        "quote": "Opening, 22 February 2026; ... \"Sarai Kale Khan RRTS station commenced operations on 22 February 2026.\""
+      },
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-24",
+      "featureId": 307,
+      "promotionConfidence": "confirmed"
     }
   ]
 }
