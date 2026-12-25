@@ -1622,6 +1622,8 @@ async function buildCity(spec, args, osmCache) {
       textColor: line.textColor || '#FFFFFF',
       order,
       ...(line.icon ? { icon: line.icon } : {}),
+      ...(line.badgeShape ? { badgeShape: line.badgeShape } : {}),
+      ...(line.badgeFit ? { badgeFit: line.badgeFit } : {}),
     }
     built.stations.forEach((s, i) => {
       features.push({

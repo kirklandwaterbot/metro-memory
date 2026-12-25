@@ -4,63 +4,72 @@
     "color": "#E5171F",
     "backgroundColor": "#E5171F",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "icon": "asia/japan/osaka-kobe/OSM.png"
   },
   "OST": {
     "name": "Tanimachi Line",
     "color": "#522886",
     "backgroundColor": "#522886",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "icon": "asia/japan/osaka-kobe/OST.svg"
   },
   "OSY": {
     "name": "Yotsubashi Line",
     "color": "#0078BE",
     "backgroundColor": "#0078BE",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "icon": "asia/japan/osaka-kobe/OSY.svg"
   },
   "OSC": {
     "name": "Chūō Line",
     "color": "#019A66",
     "backgroundColor": "#019A66",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "icon": "asia/japan/osaka-kobe/OSC.svg"
   },
   "OSS": {
     "name": "Sennichimae Line",
     "color": "#E44D93",
     "backgroundColor": "#E44D93",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "icon": "asia/japan/osaka-kobe/OSS.png"
   },
   "OSK": {
     "name": "Sakaisuji Line",
     "color": "#814721",
     "backgroundColor": "#814721",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "icon": "asia/japan/osaka-kobe/OSK.svg"
   },
   "OSN": {
     "name": "Nagahori Tsurumi-ryokuchi Line",
     "color": "#A9CC51",
     "backgroundColor": "#A9CC51",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "icon": "asia/japan/osaka-kobe/OSN.png"
   },
   "OSI": {
     "name": "Imazatosuji Line",
     "color": "#EE7B1A",
     "backgroundColor": "#EE7B1A",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "icon": "asia/japan/osaka-kobe/OSI.png"
   },
   "OSP": {
     "name": "Nankō Port Town Line (New Tram)",
     "color": "#00A0DE",
     "backgroundColor": "#00A0DE",
     "textColor": "#FFFFFF",
-    "order": 8
+    "order": 8,
+    "icon": "asia/japan/osaka-kobe/OSP.png"
   },
   "KQ": {
     "name": "Kita-Osaka Kyuko Line",
@@ -102,14 +111,20 @@
     "color": "#00AE8E",
     "backgroundColor": "#00AE8E",
     "textColor": "#FFFFFF",
-    "order": 14
+    "order": 14,
+    "icon": "asia/japan/osaka-kobe/KBS.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "KBK": {
     "name": "Kaigan Line",
     "color": "#267DCE",
     "backgroundColor": "#267DCE",
     "textColor": "#FFFFFF",
-    "order": 15
+    "order": 15,
+    "icon": "asia/japan/osaka-kobe/KBK.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "KBP": {
     "name": "Port Liner",

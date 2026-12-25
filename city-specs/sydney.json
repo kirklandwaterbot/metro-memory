@@ -49,7 +49,10 @@
         "route": "train",
         "ref": "^T1$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T1.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T2",
@@ -58,7 +61,10 @@
         "route": "train",
         "ref": "^T2$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T2.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T3",
@@ -67,7 +73,10 @@
         "route": "train",
         "ref": "^T3$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T3.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T4",
@@ -76,7 +85,10 @@
         "route": "train",
         "ref": "^T4$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T4.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T5",
@@ -85,7 +97,10 @@
         "route": "train",
         "ref": "^T5$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T5.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T6",
@@ -94,7 +109,10 @@
         "route": "train",
         "ref": "^T6$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T6.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T7",
@@ -103,7 +121,10 @@
         "route": "train",
         "ref": "^T7$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T7.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T8",
@@ -112,7 +133,10 @@
         "route": "train",
         "ref": "^T8$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T8.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "T9",
@@ -121,7 +145,10 @@
         "route": "train",
         "ref": "^T9$",
         "network": "Sydney Trains|^$"
-      }
+      },
+      "icon": "oceania/australia/sydney/T9.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "M1",
@@ -175,7 +202,10 @@
       "extraTrack": {
         "route": "railway",
         "name": "^Bankstown railway line$"
-      }
+      },
+      "icon": "oceania/australia/sydney/M1.svg",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "L1",
@@ -183,7 +213,10 @@
       "match": {
         "route": "light_rail|tram",
         "ref": "^L1$"
-      }
+      },
+      "icon": "oceania/australia/sydney/L1.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "L2",
@@ -191,7 +224,10 @@
       "match": {
         "route": "light_rail|tram",
         "ref": "^L2$"
-      }
+      },
+      "icon": "oceania/australia/sydney/L2.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "L3",
@@ -199,7 +235,10 @@
       "match": {
         "route": "light_rail|tram",
         "ref": "^L3$"
-      }
+      },
+      "icon": "oceania/australia/sydney/L3.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "L4",
@@ -207,7 +246,10 @@
       "match": {
         "route": "light_rail|tram",
         "ref": "^L4$"
-      }
+      },
+      "icon": "oceania/australia/sydney/L4.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     }
   ],
   "register": {

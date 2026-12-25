@@ -83,7 +83,8 @@
         "ref": "^M$",
         "name": "御堂筋"
       },
-      "color": "#E5171F"
+      "color": "#E5171F",
+      "icon": "asia/japan/osaka-kobe/OSM.png"
     },
     {
       "id": "OST",
@@ -94,7 +95,8 @@
         "ref": "^T$",
         "name": "谷町"
       },
-      "color": "#522886"
+      "color": "#522886",
+      "icon": "asia/japan/osaka-kobe/OST.svg"
     },
     {
       "id": "OSY",
@@ -105,7 +107,8 @@
         "ref": "^Y$",
         "name": "四つ橋"
       },
-      "color": "#0078BE"
+      "color": "#0078BE",
+      "icon": "asia/japan/osaka-kobe/OSY.svg"
     },
     {
       "id": "OSC",
@@ -116,7 +119,8 @@
         "ref": "^C$",
         "name": "中央線"
       },
-      "color": "#019A66"
+      "color": "#019A66",
+      "icon": "asia/japan/osaka-kobe/OSC.svg"
     },
     {
       "id": "OSS",
@@ -127,7 +131,8 @@
         "ref": "^S$",
         "name": "千日前"
       },
-      "color": "#E44D93"
+      "color": "#E44D93",
+      "icon": "asia/japan/osaka-kobe/OSS.png"
     },
     {
       "id": "OSK",
@@ -138,7 +143,8 @@
         "ref": "^K$",
         "name": "堺筋"
       },
-      "color": "#814721"
+      "color": "#814721",
+      "icon": "asia/japan/osaka-kobe/OSK.svg"
     },
     {
       "id": "OSN",
@@ -149,7 +155,8 @@
         "ref": "^N$",
         "name": "長堀"
       },
-      "color": "#A9CC51"
+      "color": "#A9CC51",
+      "icon": "asia/japan/osaka-kobe/OSN.png"
     },
     {
       "id": "OSI",
@@ -160,7 +167,8 @@
         "ref": "^I$",
         "name": "今里筋"
       },
-      "color": "#EE7B1A"
+      "color": "#EE7B1A",
+      "icon": "asia/japan/osaka-kobe/OSI.png"
     },
     {
       "id": "OSP",
@@ -169,7 +177,8 @@
         "route": "light_rail",
         "name": "南港ポートタウン"
       },
-      "color": "#00A0DE"
+      "color": "#00A0DE",
+      "icon": "asia/japan/osaka-kobe/OSP.png"
     },
     {
       "id": "KQ",
@@ -225,7 +234,10 @@
         "network": "神戸市営",
         "ref": "^S$"
       },
-      "color": "#00AE8E"
+      "color": "#00AE8E",
+      "icon": "asia/japan/osaka-kobe/KBS.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "KBK",
@@ -235,7 +247,10 @@
         "network": "神戸市営",
         "ref": "^K$"
       },
-      "color": "#267DCE"
+      "color": "#267DCE",
+      "icon": "asia/japan/osaka-kobe/KBK.png",
+      "badgeShape": "square",
+      "badgeFit": "contain"
     },
     {
       "id": "KBP",

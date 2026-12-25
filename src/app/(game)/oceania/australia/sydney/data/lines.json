@@ -4,97 +4,139 @@
     "color": "#F99D1C",
     "backgroundColor": "#F99D1C",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "icon": "oceania/australia/sydney/T1.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T2": {
     "name": "Leppington & Inner West Line",
     "color": "#0098CD",
     "backgroundColor": "#0098CD",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "icon": "oceania/australia/sydney/T2.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T3": {
     "name": "Liverpool & Inner West Line",
     "color": "#F37021",
     "backgroundColor": "#F37021",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "icon": "oceania/australia/sydney/T3.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T4": {
     "name": "Eastern Suburbs & Illawarra Line",
     "color": "#005AA3",
     "backgroundColor": "#005AA3",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "icon": "oceania/australia/sydney/T4.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T5": {
     "name": "Cumberland Line",
     "color": "#C4258F",
     "backgroundColor": "#C4258F",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "icon": "oceania/australia/sydney/T5.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T6": {
     "name": "Lidcombe & Bankstown Line",
     "color": "#783D1D",
     "backgroundColor": "#783D1D",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "icon": "oceania/australia/sydney/T6.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T7": {
     "name": "Olympic Park Line",
     "color": "#6F818E",
     "backgroundColor": "#6F818E",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "icon": "oceania/australia/sydney/T7.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T8": {
     "name": "Airport & South Line",
     "color": "#00954C",
     "backgroundColor": "#00954C",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "icon": "oceania/australia/sydney/T8.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "T9": {
     "name": "Northern Line",
     "color": "#D11F2F",
     "backgroundColor": "#D11F2F",
     "textColor": "#FFFFFF",
-    "order": 8
+    "order": 8,
+    "icon": "oceania/australia/sydney/T9.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "M1": {
     "name": "Metro North West & Bankstown Line",
     "color": "#168388",
     "backgroundColor": "#168388",
     "textColor": "#FFFFFF",
-    "order": 9
+    "order": 9,
+    "icon": "oceania/australia/sydney/M1.svg",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "L1": {
     "name": "Dulwich Hill Line",
     "color": "#BE1622",
     "backgroundColor": "#BE1622",
     "textColor": "#FFFFFF",
-    "order": 10
+    "order": 10,
+    "icon": "oceania/australia/sydney/L1.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "L2": {
     "name": "Randwick Line",
     "color": "#DD1E25",
     "backgroundColor": "#DD1E25",
     "textColor": "#FFFFFF",
-    "order": 11
+    "order": 11,
+    "icon": "oceania/australia/sydney/L2.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "L3": {
     "name": "Kingsford Line",
     "color": "#781140",
     "backgroundColor": "#781140",
     "textColor": "#FFFFFF",
-    "order": 12
+    "order": 12,
+    "icon": "oceania/australia/sydney/L3.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   },
   "L4": {
     "name": "Westmead & Carlingford Line",
     "color": "#BB2043",
     "backgroundColor": "#BB2043",
     "textColor": "#FFFFFF",
-    "order": 13
+    "order": 13,
+    "icon": "oceania/australia/sydney/L4.png",
+    "badgeShape": "square",
+    "badgeFit": "contain"
   }
 }
