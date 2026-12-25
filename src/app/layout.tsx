@@ -101,7 +101,8 @@ export default async function RootLayout({
   children: React.ReactNode
 }) {
   const isMobileAppBuild = process.env.NEXT_PUBLIC_METRO_MOBILE_APP === '1'
-  const headersList = isMobileAppBuild ? null : await headers()
+  const isCloudflareWeb = process.env.NEXT_PUBLIC_CLOUDFLARE_WEB === '1'
+  const headersList = isMobileAppBuild || isCloudflareWeb ? null : await headers()
   const requestLocaleDefaults = getRequestLocaleDefaults(
     headersList ?? { get: () => null },
   )
@@ -156,8 +157,8 @@ export default async function RootLayout({
             <SettingsSaveToast />
           </SettingsProvider>
         </ThemeProviderClient>
-        {shouldLoadWebOnlyServices && <Analytics />}
-        {shouldLoadWebOnlyServices && <SpeedInsights />}
+        {shouldLoadWebOnlyServices && !isCloudflareWeb && <Analytics />}
+        {shouldLoadWebOnlyServices && !isCloudflareWeb && <SpeedInsights />}
       </body>
     </html>
   )

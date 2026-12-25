@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url'
 /** @type {import('next').NextConfig} */
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
+const isCloudflareWeb = process.env.METRO_CLOUDFLARE_WEB === '1'
 const isCapacitorExport = process.env.METRO_MEMORY_CAPACITOR_EXPORT === '1'
 const assetBaseUrl = process.env.METRO_ASSET_BASE_URL?.trim().replace(/\/+$/, '')
 const reactIconsRoot = path.join(__dirname, 'node_modules', 'react-icons')
@@ -61,7 +62,7 @@ const nextConfig = {
     '/api/auth/change-email': LARGE_GAME_EXCLUDES,
     '/api/auth/resend-verification': LARGE_GAME_EXCLUDES,
   },
-  output: isCapacitorExport ? 'export' : 'standalone',
+  output: isCapacitorExport || isCloudflareWeb ? 'export' : 'standalone',
   trailingSlash: isCapacitorExport,
   distDir: isCapacitorExport ? '.next-mobile' : '.next',
   env: {
@@ -70,6 +71,7 @@ const nextConfig = {
     NEXT_PUBLIC_APP_VERSION: process.env.npm_package_version ?? '0.1.0',
   },
   images: {
+    unoptimized: isCloudflareWeb,
     qualities: [75, 100],
     localPatterns: [
       {
@@ -148,6 +150,15 @@ const nextConfig = {
       afterFiles: [],
     }
   },
+}
+
+if (isCloudflareWeb) {
+  // Keep Pages chunks distinct from the server-rendered Vercel pages.
+  nextConfig.assetPrefix = '/web'
+  delete nextConfig.redirects
+  delete nextConfig.rewrites
+  delete nextConfig.outputFileTracingIncludes
+  delete nextConfig.outputFileTracingExcludes
 }
 
 export default nextConfig
