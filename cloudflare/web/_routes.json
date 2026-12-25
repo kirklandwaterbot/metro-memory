@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/api/*", "/admin", "/admin/*", "/custom", "/custom/", "/stats/*", "/images/*", "/city-cards/*", "/asia/china/dujiangyan", "/metro-memory", "/_next/image", "/_next/static/*"],
+  "exclude": []
+}

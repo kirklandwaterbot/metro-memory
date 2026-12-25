@@ -1,3 +1,4 @@
+import CityDataGamePage from '@/components/CityDataGamePage'
 import GamePage from '@/components/GamePage'
 import Main from '@/components/Main'
 import { Provider } from '@/lib/configContext'
@@ -24,7 +25,11 @@ export const renderMiniCityPage = async (slug: string) => {
   return (
     <Provider value={assets.config}>
       <Main className={getMainClassName(assets.definition.parentSlug)}>
-        <GamePage fc={assets.features} routes={assets.routes} />
+        {process.env.METRO_CLOUDFLARE_WEB === '1' ? (
+          <CityDataGamePage slug={slug} />
+        ) : (
+          <GamePage fc={assets.features} routes={assets.routes} />
+        )}
       </Main>
     </Provider>
   )

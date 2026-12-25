@@ -181,7 +181,9 @@ export default function CitiesGlobe({
   const { resolvedTheme } = useTheme()
   const { requestInMainlandChina } = useSettings()
   const effectiveMapProvider =
-    mapProvider ?? (requestInMainlandChina ? 'amap' : 'mapbox')
+    process.env.NEXT_PUBLIC_CLOUDFLARE_WEB === '1' && !appConfig.mapbox.token
+      ? 'amap'
+      : mapProvider ?? (requestInMainlandChina ? 'amap' : 'mapbox')
   const usingAmapMapStyle = effectiveMapProvider === 'amap'
   const nativeMobileRuntime = isNativeMobileRuntime()
   const effectiveProjection: 'globe' | 'mercator' =

@@ -2478,7 +2478,9 @@ function GamePageContent({
   )
 
   const [mapStyleMode, setMapStyleMode] = useState<MapStyleMode>('default')
-  const usingAmapMapStyle = mapStyleMode === 'amap'
+  const usingAmapMapStyle =
+    mapStyleMode === 'amap' ||
+    (process.env.NEXT_PUBLIC_CLOUDFLARE_WEB === '1' && !appConfig.mapbox.token)
   const amapFeatureCacheKey = useMemo(
     () => `features:${cityPath ?? CITY_NAME}:${settings.language}`,
     [CITY_NAME, cityPath, settings.language],
