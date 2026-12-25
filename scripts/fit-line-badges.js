@@ -7,7 +7,7 @@
  * margin leaves a gap or a white hairline between the plate and the progress
  * ring, and the plate's corners don't match the ring's rounded corners.
  *
- * This script measures every raster badge image used by a square, wide or
+ * This script measures SVG and raster badges, detects square tiles and measures wide or
  * capsule badge, finds the plate inside it, and writes the plate's position to
  * src/lib/lineBadgeFit.json. LineBadge then crops each image to its plate and
  * rounds its corners to match the ring, so every badge fits its frame exactly.
@@ -21,7 +21,7 @@
  *   node scripts/fit-line-badges.js --trim a.png b.png
  *                                              crop image files to their plate
  *
- * Runs before `npm run dev`. Images that are missing locally keep their
+ * Runs before development and Cloudflare builds. Images that are missing locally keep their
  * existing entry, so a partial checkout never wipes the file.
  */
 
@@ -44,9 +44,24 @@ const MAX_MARGIN = 0.18
 // Rows/columns that are this empty count as pure margin.
 const EMPTY = 0.02
 
-const loadRaw = async (file) => {
-  const sharp = require('sharp')
-  const { data, info } = await sharp(file)
+let sharp
+const loadSharp = () => {
+  if (sharp) return sharp
+  try {
+    sharp = require('sharp')
+  } catch {
+    // Some builds skip native install scripts but ship Next's prebuilt sharp.
+    sharp = require(require.resolve('sharp', { paths: [path.dirname(require.resolve('next/package.json'))] }))
+  }
+  return sharp
+}
+
+const loadRaw = async (file, sample = false) => {
+  const sharp = loadSharp()
+  const image = sharp(file)
+  if (sample) image.resize(192, 192, { fit: 'inside' })
+  const { data, info } = await image
+    .toColourspace('srgb')
     .ensureAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true })
@@ -125,13 +140,38 @@ const detectPlate = ({ data, width, height }) => {
 
 const round4 = (value) => Math.round(value * 10000) / 10000
 
-const measure = async (file) => {
-  const raw = await loadRaw(file)
+// A rounded corner of radius r meets its diagonal at r * (1 - 1/sqrt(2)).
+// Require ink in all four corners, so discs, diamonds and free-form marks
+// cannot become square simply because their image canvas is square.
+const squareRadius = ({ data, width }, [x, y, w, h]) => {
+  const side = Math.min(w, h)
+  if (side < 12 || Math.max(w, h) / side > 1.08) return
+  const radii = []
+  for (const dx of [1, -1]) {
+    for (const dy of [1, -1]) {
+      let i = 0
+      for (; i < side * 0.1; i++) {
+        const col = x + (dx === 1 ? i : w - 1 - i)
+        const row = y + (dy === 1 ? i : h - 1 - i)
+        const pos = (row * width + col) * 4
+        if (!isBackground(data[pos], data[pos + 1], data[pos + 2], data[pos + 3])) break
+      }
+      if (i >= side * 0.1) return
+      radii.push(i / (side * (1 - Math.SQRT1_2)))
+    }
+  }
+  radii.sort((a, b) => a - b)
+  return Math.round((radii[1] + radii[2]) * 50) / 100
+}
+
+const measure = async (file, sample = false) => {
+  const raw = await loadRaw(file, sample)
   const { plate, box } = detectPlate(raw)
   if (!plate) return { plate: false }
   const [x, y, w, h] = box
   return {
     plate: true,
+    radius: squareRadius(raw, box),
     crop: [round4(x / raw.width), round4(y / raw.height), round4(w / raw.width), round4(h / raw.height)],
     aspectRatio: round4(w / h),
   }
@@ -149,7 +189,7 @@ const findLinesFiles = (dir, results = []) => {
 }
 
 const collectIcons = () => {
-  const icons = new Set()
+  const icons = new Map()
   for (const file of findLinesFiles(GAME_ROOT)) {
     let lines
     try {
@@ -159,10 +199,10 @@ const collectIcons = () => {
     }
     for (const line of Object.values(lines)) {
       if (!line || typeof line !== 'object') continue
-      const shape = line.badgeShape ?? 'circle'
+      const shape = line.badgeShape
       if (shape === 'circle' || shape === 'diamond' || typeof line.icon !== 'string') continue
-      if (!line.icon.includes('/') || !RASTER.test(line.icon)) continue
-      icons.add(line.icon.replace(/^\/+/, '').replace(/^images\//, ''))
+      if (!line.icon.includes('/') || (!RASTER.test(line.icon) && !/\.svg$/i.test(line.icon))) continue
+      icons.set(line.icon.replace(/^\/+/, '').replace(/^images\//, ''), shape)
     }
   }
   return [...icons].sort()
@@ -180,16 +220,18 @@ const buildManifest = async () => {
   const previous = readManifest()
   const next = {}
   let measured = 0
-  for (const icon of collectIcons()) {
+  for (const [icon, shape] of collectIcons()) {
     const file = path.join(IMAGES_ROOT, icon)
     if (!fs.existsSync(file)) {
       if (previous[icon]) next[icon] = previous[icon]
       continue
     }
     try {
-      const result = await measure(file)
+      const result = await measure(file, !shape || /\.svg$/i.test(icon))
       measured += 1
-      if (result.plate) next[icon] = { crop: result.crop, aspectRatio: result.aspectRatio }
+      if (!result.plate || (!shape && result.radius === undefined)) continue
+      next[icon] = { crop: result.crop, aspectRatio: result.aspectRatio }
+      if (!shape || shape === 'square') next[icon].radius = result.radius
     } catch (error) {
       if (previous[icon]) next[icon] = previous[icon]
       console.warn(`fit-line-badges: could not read ${icon}: ${error.message}`)
@@ -206,7 +248,7 @@ const serialize = (manifest) => {
 }
 
 const trimFiles = async (files) => {
-  const sharp = require('sharp')
+  const sharp = loadSharp()
   for (const file of files) {
     const raw = await loadRaw(file)
     const { plate, box } = detectPlate(raw)
@@ -231,7 +273,7 @@ const trimFiles = async (files) => {
 const main = async () => {
   const args = process.argv.slice(2)
   try {
-    require.resolve('sharp')
+    loadSharp()
   } catch {
     console.warn('fit-line-badges: sharp is not installed; skipping (run npm install).')
     return

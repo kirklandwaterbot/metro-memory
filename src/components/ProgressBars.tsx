@@ -17,7 +17,7 @@ import Image from 'next/image'
 import { useTheme } from 'next-themes'
 import { useEffect, useMemo, useRef } from 'react'
 import { CircularProgressbar, buildStyles } from 'react-circular-progressbar'
-import LineBadge, { getLineBadgeAspectRatio, getLineBadgeMetrics } from './LineBadge'
+import LineBadge, { getLineBadgeLayout, getLineBadgeShape } from './LineBadge'
 
 /** Path of a rounded rectangle starting at the middle of the top edge, clockwise. */
 const roundedRectPath = (
@@ -83,7 +83,7 @@ const BadgeProgressRing = ({
   const ring =
     shape === 'diamond'
       ? diamondPath(tip, tip, width - 2 * tip, height - 2 * tip)
-      : roundedRectPath(half, half, width - ringWidth, height - ringWidth, badgeRadius + half)
+      : roundedRectPath(half, half, width - ringWidth, height - ringWidth, badgeRadius === 0 ? 0 : badgeRadius + half)
   const pct = Math.max(0, Math.min(1, progress)) * 100
   return (
     <svg
@@ -101,7 +101,7 @@ const BadgeProgressRing = ({
           d={
             shape === 'diamond'
               ? diamondPath(0.5, 0.5, width - 1, height - 1)
-              : roundedRectPath(0.5, 0.5, width - 1, height - 1, badgeRadius + ringWidth - 0.5)
+              : roundedRectPath(0.5, 0.5, width - 1, height - 1, badgeRadius === 0 ? 0 : badgeRadius + ringWidth - 0.5)
           }
           fill="none"
           stroke="rgba(161,161,170,0.7)"
@@ -406,9 +406,9 @@ const ProgressBars = ({
       gaugeMode === 'inverted' && !isDark && isColorLight(progressColor)
     const contrastRingClass = needsContrastBoost ? 'ring-1 ring-zinc-400/70' : undefined
     const completionColor = getCompletionColor(percentComplete)
-    const badgeShape = meta.badgeShape ?? 'circle'
+    const badgeShape = getLineBadgeShape(meta)
     const usesFramedShell = badgeShape !== 'circle'
-    const badgeMetrics = getLineBadgeMetrics(badgeShape, 'small', getLineBadgeAspectRatio(meta))
+    const badgeMetrics = getLineBadgeLayout(meta, 'small')
     // The ring hugs the badge: same inset on every side, corners concentric with the badge's.
     const ringWidth = 3
     // a diamond's ring reaches √2 further out at its tips
@@ -423,7 +423,7 @@ const ProgressBars = ({
         key={line} 
         className={clsx(
             "flex items-center gap-2 transition-[color,background-color,box-shadow,transform] duration-300",
-            compact ? "rounded-full" : "rounded-lg",
+            compact && !usesFramedShell ? "rounded-full" : "rounded-lg",
             isHighlighted && [
                 "relative z-10 bg-amber-100 dark:bg-yellow-500/40",
                 "ring-[3px] ring-zinc-900 ring-offset-2 ring-offset-white",
@@ -431,6 +431,7 @@ const ProgressBars = ({
                 compact && "scale-110"
             ]
         )}
+        style={compact && badgeShape === 'square' ? { borderRadius: badgeMetrics.radius } : undefined}
         ref={(el) => {
             if (el) lineRefs.current[line] = el
         }}

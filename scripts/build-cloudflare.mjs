@@ -19,6 +19,7 @@ const exclude = new Set([
 ])
 rmSync(staging, {recursive:true, force:true})
 mkdirSync(staging, {recursive:true})
+execFileSync(process.execPath, ['scripts/fit-line-badges.js'], { stdio: 'inherit' })
 execFileSync(process.execPath, ['scripts/export-city-data.js'], {stdio:'inherit'})
 for (const file of ['src','data-sources','public','next.config.mjs','tsconfig.json','postcss.config.js','tailwind.config.ts','typography.ts','package.json']) {
   cpSync(file, join(staging,file), {recursive:true, filter: p => !exclude.has(p.replaceAll('\\','/'))})

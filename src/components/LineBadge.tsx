@@ -121,12 +121,22 @@ export const getLineBadgeMetrics = (
 
 type LineBadgeFitEntry = {
   /** Plate position inside the image: [x, y, width, height] as fractions. */
+  /** Corner radius as a fraction of the tile side, including zero for sharp corners. */
+  radius?: number
   crop: [number, number, number, number]
   /** Width / height of the plate. */
   aspectRatio: number
 }
 
 const LINE_BADGE_FIT = lineBadgeFitData as unknown as Record<string, LineBadgeFitEntry>
+
+type BadgeLine = Pick<Partial<Line>, 'icon' | 'badgeShape' | 'badgeAspectRatio'>
+
+const measuredBadge = (line?: BadgeLine | null) =>
+  line?.icon ? LINE_BADGE_FIT[line.icon.replace(/^\/+/, '').replace(/^images\//, '')] : undefined
+
+export const getLineBadgeShape = (line?: BadgeLine | null): LineBadgeShape =>
+  line?.badgeShape ?? (measuredBadge(line)?.radius !== undefined ? 'square' : 'circle')
 
 // Square badges show a plate edge to edge only if it is close to square;
 // anything further off would lose too much of the plate, so it is shown as before.
@@ -139,10 +149,10 @@ const MAX_SQUARE_MISMATCH = 0.15
 export const getLineBadgeFit = (
   line?: Pick<Partial<Line>, 'icon' | 'badgeShape'> | null,
 ): LineBadgeFitEntry | null => {
-  const shape = line?.badgeShape ?? 'circle'
+  const shape = getLineBadgeShape(line)
   const icon = line?.icon
   if (shape === 'circle' || shape === 'diamond' || !icon || !icon.includes('/')) return null
-  const entry = LINE_BADGE_FIT[icon.replace(/^\/+/, '').replace(/^images\//, '')]
+  const entry = measuredBadge(line)
   if (!entry) return null
   if (shape === 'square' && Math.abs(Math.log(entry.aspectRatio)) > Math.log(1 + MAX_SQUARE_MISMATCH)) {
     return null
@@ -154,6 +164,14 @@ export const getLineBadgeFit = (
 export const getLineBadgeAspectRatio = (
   line?: Pick<Partial<Line>, 'icon' | 'badgeShape' | 'badgeAspectRatio'> | null,
 ) => getLineBadgeFit(line)?.aspectRatio ?? line?.badgeAspectRatio
+
+// Use the same corner geometry for the logo and its progress outline.
+export const getLineBadgeLayout = (line: BadgeLine | null | undefined, size: LineBadgeSize) => {
+  const shape = getLineBadgeShape(line)
+  const metrics = getLineBadgeMetrics(shape, size, getLineBadgeAspectRatio(line))
+  const radius = shape === 'square' ? getLineBadgeFit(line)?.radius : undefined
+  return radius === undefined ? metrics : { ...metrics, radius: Math.round(metrics.height * radius) }
+}
 
 /** Position the image so its plate exactly covers a width x height box. */
 const placePlate = (fit: LineBadgeFitEntry, width: number, height: number) => {
@@ -234,10 +252,10 @@ const LineBadge = ({
   imageClassName,
   maxWidth,
 }: LineBadgeProps) => {
-  const shape = line?.badgeShape ?? 'circle'
+  const shape = getLineBadgeShape(line)
   const plateFit = getLineBadgeFit(line)
   const fit = line?.badgeFit ?? (shape === 'diamond' ? 'contain' : defaultFit)
-  const metrics = getLineBadgeMetrics(shape, size, getLineBadgeAspectRatio(line))
+  const metrics = getLineBadgeLayout(line, size)
   const scale =
     maxWidth && metrics.width > maxWidth ? maxWidth / metrics.width : 1
   const renderedWidth = Math.round(metrics.width * scale)

@@ -32,7 +32,7 @@ import {
 } from 'react-icons/md'
 import { createPortal } from 'react-dom'
 import CloseButton from './CloseButton'
-import LineBadge, { getLineBadgeAspectRatio, getLineBadgeMetrics } from './LineBadge'
+import LineBadge, { getLineBadgeLayout } from './LineBadge'
 
 type CityStatsPanelProps = {
   cityDisplayName: string
@@ -906,11 +906,7 @@ const CityStatsPanel = ({
                       {itemVisibleLines.map((line) => {
                         const fillColor = line.color ?? '#4f46e5'
                         const needsContrastBorder = isColorLight(fillColor)
-                        const badgeMetrics = getLineBadgeMetrics(
-                          line.badgeShape,
-                          'medium',
-                          getLineBadgeAspectRatio(line),
-                        )
+                        const badgeMetrics = getLineBadgeLayout(line, 'medium')
                         const badgeColumnWidth = Math.min(badgeMetrics.width, 96)
                         return (
                           <div
