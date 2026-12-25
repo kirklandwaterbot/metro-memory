@@ -153,6 +153,8 @@ const nextConfig = {
 }
 
 if (isCloudflareWeb) {
+  // Keep Pages chunks distinct from the server-rendered Vercel pages.
+  nextConfig.assetPrefix = '/web'
   delete nextConfig.redirects
   delete nextConfig.rewrites
   delete nextConfig.outputFileTracingIncludes

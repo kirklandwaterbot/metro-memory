@@ -1,4 +1,4 @@
-import { symlinkSync, cpSync, existsSync, mkdirSync, rmSync, readdirSync, statSync } from 'node:fs'
+import { symlinkSync, cpSync, existsSync, mkdirSync, renameSync, rmSync, readdirSync, statSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { join } from 'node:path'
 
@@ -15,7 +15,7 @@ const env = {
 const exclude = new Set([
   'src/proxy.ts', 'src/app/api', 'src/app/(website)/admin',
   'src/app/(website)/stats/[slug]', 'src/app/(game)/custom/page.tsx',
-  'public/images', 'public/city-cards',
+  'public/city-cards',
 ])
 rmSync(staging, {recursive:true, force:true})
 mkdirSync(staging, {recursive:true})
@@ -24,10 +24,11 @@ for (const file of ['src','data-sources','public','next.config.mjs','tsconfig.js
   cpSync(file, join(staging,file), {recursive:true, filter: p => !exclude.has(p.replaceAll('\\','/'))})
 }
 symlinkSync(join(process.cwd(), 'node_modules'), join(staging, 'node_modules'), 'junction')
-execFileSync(process.execPath, [requireNext(), 'build', '--webpack'], {cwd:staging, env, stdio:'inherit'})
-function requireNext() { return join(process.cwd(), 'node_modules/next/dist/bin/next') }
+execFileSync(process.execPath, [join(process.cwd(), 'node_modules/next/dist/bin/next'), 'build', '--webpack'], {cwd:staging, env, stdio:'inherit'})
 const out = join(staging,'out')
 if (!existsSync(join(out,'index.html'))) throw new Error('Missing home page')
+mkdirSync(join(out, 'web'), {recursive:true})
+renameSync(join(out, '_next'), join(out, 'web/_next'))
 for (const file of ['_worker.js','_routes.json','_headers']) cpSync(join('cloudflare/web',file), join(out,file))
 const files = readdirSync(out, {recursive:true, withFileTypes:true}).filter(f=>f.isFile())
 for (const file of files) {

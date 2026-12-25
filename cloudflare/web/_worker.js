@@ -11,7 +11,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url)
     const path = url.pathname
-    if (/^\/(images|city-cards)\//.test(path)) {
+    if (path.startsWith('/city-cards/')) {
       if (!readOnly(request)) return new Response(null, {status:405})
       // Never forward cookies, authorization or writes to the R2 sync endpoint.
       return fetch(MEDIA + path + url.search, {method:request.method, redirect:'manual'})
@@ -25,16 +25,13 @@ export default {
       url.pathname = city[1] === 'icon' ? '/city-icons/'+city[2]+'.ico' : '/city-data/'+city[2]+'.json'
       const asset = await env.ASSETS.fetch(new Request(url, {method:request.method}))
       if (asset.status !== 404 || city[1] === 'data') return asset
-      return env.ASSETS.fetch(new URL('/favicon.ico',url))
+      return env.ASSETS.fetch(new Request(new URL('/favicon.ico',url)))
     }
     if (path === '/api/geo/china-map-style' && readOnly(request)) {
       const country = request.cf?.country || null
       return Response.json({country, mode:country === 'CN' ? 'china-safe':'default'}, {headers:{'Cache-Control':'no-store'}})
     }
-    if (path.startsWith('/_next/static/')) {
-      const local = await env.ASSETS.fetch(request)
-      if (local.status !== 404) return local
-    } else if (!/^\/(api\/|admin(?:\/|$)|custom\/?$|stats\/[^/]+\/?$|_next\/image$)/.test(path)) {
+    if (!path.startsWith('/_next/static/') && !/^\/(api\/|admin(?:\/|$)|custom\/?$|stats\/[^/]+\/?$|_next\/image$)/.test(path)) {
       return env.ASSETS.fetch(request)
     }
     // The browser stays on one origin, including for HttpOnly session cookies.

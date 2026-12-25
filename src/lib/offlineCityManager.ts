@@ -27,6 +27,7 @@ const LABEL_FONT_STACKS = [
 // Next image optimiser) is skipped.
 const OFFLINE_PATH_PREFIXES = [
   '/_next/static/',
+  '/web/_next/static/',
   '/city-data/',
   '/city-icons/',
   '/city-cards/',

@@ -363,17 +363,37 @@ const SettingsContext = createContext<SettingsContextValue | undefined>(undefine
 
 export const SettingsProvider = ({
   children,
-  requestLocaleDefaults,
+  requestLocaleDefaults: initialLocale,
 }: {
   children: ReactNode
   requestLocaleDefaults?: RequestLocaleDefaults
 }) => {
+  const [edgeCountry, setEdgeCountry] = useState<string | null>(null)
+  const requestLocaleDefaults = edgeCountry
+    ? { countryCode: edgeCountry, inMainlandChina: edgeCountry === 'CN',
+        defaultLanguage: edgeCountry === 'CN' ? 'zh-CN' as const : 'en' as const }
+    : initialLocale
   const defaultLanguage =
     requestLocaleDefaults?.defaultLanguage ?? DEFAULT_SETTINGS.language
   const [settings, setSettings] = useState<Settings>(() => ({
     ...DEFAULT_SETTINGS,
     language: defaultLanguage,
   }))
+  useEffect(() => {
+    if (process.env.NEXT_PUBLIC_CLOUDFLARE_WEB !== '1') return
+    const controller = new AbortController()
+    fetch('/api/geo/china-map-style', {signal: controller.signal})
+      .then(res => res.ok ? res.json() : null)
+      .then(data => {
+        if (!data?.country || controller.signal.aborted) return
+        setEdgeCountry(data.country)
+        if (data.country === 'CN' && !localStorage.getItem(STORAGE_KEY)) {
+          setSettings(current => ({ ...current, language: 'zh-CN' }))
+        }
+      })
+      .catch(() => {}) // Keep the saved locale when offline.
+    return () => controller.abort()
+  }, [])
   const [customFont, setCustomFontState] = useState<CustomFontData | null>(null)
   const [lastSavedAt, setLastSavedAt] = useState(0)
 
