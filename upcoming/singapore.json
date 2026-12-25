@@ -45,21 +45,22 @@
     {
       "id": "wd:Q18386327",
       "refs": [
-        "wd:Q18386327"
+        "wd:Q18386327",
+        "osm:way/298087609"
       ],
       "name": "Sungei Bedok MRT",
       "alternateNames": [],
       "coordinates": [
-        103.964722,
-        1.328889
+        103.9649,
+        1.329088
       ],
-      "line": null,
+      "line": "SingaporeDTL",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
           "line": "SingaporeDTL",
-          "score": 3
+          "score": 5
         },
         {
           "line": "SingaporeTEL",
@@ -67,25 +68,30 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "needs-line",
-      "statusReason": "line evidence is ambiguous",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18386327"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087609"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-25",
+      "featureId": 252,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q18395717",
@@ -373,11 +379,11 @@
         "wd:Q54086819",
         "osm:node/5629904494"
       ],
-      "name": "Choa Chu Kang West MRT",
+      "name": "Choa Chu Kang West",
       "alternateNames": [],
       "coordinates": [
-        103.740796,
-        1.379755
+        103.74,
+        1.379215
       ],
       "line": null,
       "lineOverride": null,
@@ -714,8 +720,8 @@
       "name": "Nanyang Crescent",
       "alternateNames": [],
       "coordinates": [
-        103.681125,
-        1.348543
+        103.680976,
+        1.348531
       ],
       "line": null,
       "lineOverride": null,
@@ -750,8 +756,8 @@
       "name": "Nanyang Gateway",
       "alternateNames": [],
       "coordinates": [
-        103.686677,
-        1.353781
+        103.686601,
+        1.353701
       ],
       "line": null,
       "lineOverride": null,
@@ -786,8 +792,8 @@
       "name": "Jurong Hill",
       "alternateNames": [],
       "coordinates": [
-        103.71021,
-        1.318581
+        103.710216,
+        1.318591
       ],
       "line": null,
       "lineOverride": null,
@@ -822,8 +828,8 @@
       "name": "Tukang",
       "alternateNames": [],
       "coordinates": [
-        103.709275,
-        1.325322
+        103.709247,
+        1.325406
       ],
       "line": null,
       "lineOverride": null,
@@ -858,8 +864,8 @@
       "name": "Pandan Reservoir",
       "alternateNames": [],
       "coordinates": [
-        103.744803,
-        1.320439
+        103.744836,
+        1.320528
       ],
       "line": null,
       "lineOverride": null,
@@ -894,8 +900,8 @@
       "name": "Jurong Town Hall",
       "alternateNames": [],
       "coordinates": [
-        103.745227,
-        1.326415
+        103.745188,
+        1.326348
       ],
       "line": null,
       "lineOverride": null,
@@ -966,8 +972,8 @@
       "name": "Corporation",
       "alternateNames": [],
       "coordinates": [
-        103.713811,
-        1.352978
+        103.713846,
+        1.352998
       ],
       "line": null,
       "lineOverride": null,
@@ -1002,8 +1008,8 @@
       "name": "Toh Guan",
       "alternateNames": [],
       "coordinates": [
-        103.742601,
-        1.340047
+        103.742527,
+        1.33995
       ],
       "line": "SingaporeNSL",
       "lineOverride": null,
@@ -1043,8 +1049,8 @@
       "name": "Bukit Batok West",
       "alternateNames": [],
       "coordinates": [
-        103.739733,
-        1.345531
+        103.739547,
+        1.345641
       ],
       "line": null,
       "lineOverride": null,
@@ -1115,8 +1121,8 @@
       "name": "Hong Kah",
       "alternateNames": [],
       "coordinates": [
-        103.72611,
-        1.358112
+        103.726118,
+        1.358065
       ],
       "line": null,
       "lineOverride": null,
@@ -1151,8 +1157,8 @@
       "name": "Tengah Plantation",
       "alternateNames": [],
       "coordinates": [
-        103.733406,
-        1.357361
+        103.733454,
+        1.357338
       ],
       "line": null,
       "lineOverride": null,
@@ -1517,8 +1523,8 @@
       "name": "Tampines North",
       "alternateNames": [],
       "coordinates": [
-        103.938195,
-        1.369318
+        103.938121,
+        1.369364
       ],
       "line": null,
       "lineOverride": null,
@@ -1599,15 +1605,15 @@
       "name": "Maju",
       "alternateNames": [],
       "coordinates": [
-        103.776681,
-        1.328123
+        103.776705,
+        1.328149
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,

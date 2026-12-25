@@ -70120,6 +70120,806 @@
         "status": "future"
       },
       "id": 92053
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.255179,
+          23.041092
+        ]
+      },
+      "properties": {
+        "id": 92054,
+        "name": "Nanpu West (南浦西)",
+        "line": "szline22",
+        "order": 21,
+        "alternate_names": [
+          "南浦西",
+          "Nanpu West"
+        ]
+      },
+      "id": 92054
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.243292,
+          23.053263
+        ]
+      },
+      "properties": {
+        "id": 92055,
+        "name": "Nanjiao (南漖)",
+        "line": "szline22",
+        "order": 22,
+        "alternate_names": [
+          "南漖",
+          "Nanjiao"
+        ]
+      },
+      "id": 92055
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.219207,
+          23.279979
+        ]
+      },
+      "properties": {
+        "id": 92056,
+        "name": "Jianggao (江高)",
+        "line": "szline8",
+        "order": 12,
+        "alternate_names": [
+          "江高",
+          "Jianggao"
+        ]
+      },
+      "id": 92056
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.940597,
+          22.559773
+        ]
+      },
+      "properties": {
+        "id": 92057,
+        "name": "Hi-Tech North (高新北)",
+        "line": "gzline13",
+        "order": 34,
+        "alternate_names": [
+          "高新北",
+          "Hi-Tech North"
+        ]
+      },
+      "id": 92057
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.939158,
+          22.577738
+        ]
+      },
+      "properties": {
+        "id": 92058,
+        "name": "Shigu (石鼓)",
+        "line": "gzline13",
+        "order": 35,
+        "alternate_names": [
+          "石鼓",
+          "Shigu"
+        ]
+      },
+      "id": 92058
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.934165,
+          22.625236
+        ]
+      },
+      "properties": {
+        "id": 92059,
+        "name": "Baiwang (百旺)",
+        "line": "gzline13",
+        "order": 36,
+        "alternate_names": [
+          "百旺",
+          "Baiwang"
+        ]
+      },
+      "id": 92059
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.921597,
+          22.647062
+        ]
+      },
+      "properties": {
+        "id": 92060,
+        "name": "Yingrenshi (应人石)",
+        "line": "gzline13",
+        "order": 37,
+        "alternate_names": [
+          "应人石",
+          "Yingrenshi"
+        ]
+      },
+      "id": 92060
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.928801,
+          22.670962
+        ]
+      },
+      "properties": {
+        "id": 92061,
+        "name": "Luozu (罗租)",
+        "line": "gzline13",
+        "order": 38,
+        "alternate_names": [
+          "罗租",
+          "Luozu"
+        ]
+      },
+      "id": 92061
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.933408,
+          22.683238
+        ]
+      },
+      "properties": {
+        "id": 92062,
+        "name": "Shiyan (石岩)",
+        "line": "gzline13",
+        "order": 39,
+        "alternate_names": [
+          "石岩",
+          "Shiyan"
+        ]
+      },
+      "id": 92062
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.111885,
+          22.545601
+        ]
+      },
+      "properties": {
+        "id": 92063,
+        "name": "Dongmen (东门)",
+        "line": "gzline5",
+        "order": 30,
+        "alternate_names": [
+          "东门",
+          "Dongmen"
+        ]
+      },
+      "id": 92063
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.939045,
+          22.584781
+        ]
+      },
+      "properties": {
+        "id": 92064,
+        "name": "Liuxiandong (留仙洞)",
+        "line": "gzline13",
+        "order": 40,
+        "alternate_names": [
+          "留仙洞",
+          "Liuxiandong"
+        ]
+      },
+      "id": 92064
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.934822,
+          22.691432
+        ]
+      },
+      "properties": {
+        "id": 92065,
+        "name": "Shangwu (上屋)",
+        "line": "gzline13",
+        "order": 41,
+        "alternate_names": [
+          "上屋",
+          "Shangwu"
+        ]
+      },
+      "id": 92065
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.948696,
+          22.735742
+        ]
+      },
+      "properties": {
+        "id": 92066,
+        "name": "Guangmingcheng (光明城)",
+        "line": "gzline13",
+        "order": 42,
+        "alternate_names": [
+          "光明城",
+          "Guangmingcheng"
+        ],
+        "cluster_key": "stn-20019-3"
+      },
+      "id": 92066
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.118414,
+          22.546695
+        ]
+      },
+      "properties": {
+        "id": 92067,
+        "name": "Hubei (湖贝)",
+        "line": "gzline5",
+        "order": 31,
+        "alternate_names": [
+          "湖贝",
+          "Hubei"
+        ]
+      },
+      "id": 92067
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.226241,
+          23.067755
+        ]
+      },
+      "properties": {
+        "id": 92068,
+        "name": "Xilang (西塱)",
+        "line": "szline22",
+        "order": 23,
+        "alternate_names": [
+          "西塱",
+          "Xilang"
+        ],
+        "cluster_key": "stn-90026-4"
+      },
+      "id": 92068
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.229733,
+          23.100576
+        ]
+      },
+      "properties": {
+        "id": 92069,
+        "name": "Fangcun (芳村)",
+        "line": "szline22",
+        "order": 24,
+        "alternate_names": [
+          "芳村",
+          "Fangcun"
+        ]
+      },
+      "id": 92069
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.196242,
+          23.168604
+        ]
+      },
+      "properties": {
+        "id": 92070,
+        "name": "Xunfenggang (浔峰岗)",
+        "line": "szline12",
+        "order": 39,
+        "alternate_names": [
+          "浔峰岗",
+          "Xunfenggang"
+        ]
+      },
+      "id": 92070
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.201618,
+          23.175367
+        ]
+      },
+      "properties": {
+        "id": 92071,
+        "name": "Xunfenggang North (浔峰岗北)",
+        "line": "szline12",
+        "order": 40,
+        "alternate_names": [
+          "浔峰岗北",
+          "Xunfenggang North"
+        ]
+      },
+      "id": 92071
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.217917,
+          23.187056
+        ]
+      },
+      "properties": {
+        "id": 92072,
+        "name": "Xizhou (西洲)",
+        "line": "szline12",
+        "order": 41,
+        "alternate_names": [
+          "西洲",
+          "Xizhou"
+        ]
+      },
+      "id": 92072
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.242559,
+          23.1951
+        ]
+      },
+      "properties": {
+        "id": 92073,
+        "name": "Guangzhou Baiyun (广州白云)",
+        "line": "szline12",
+        "order": 42,
+        "alternate_names": [
+          "广州白云",
+          "Guangzhou Baiyun"
+        ]
+      },
+      "id": 92073
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.29807,
+          23.112605
+        ]
+      },
+      "properties": {
+        "id": 92074,
+        "name": "Ersha Island (二沙岛)",
+        "line": "szline12",
+        "order": 43,
+        "alternate_names": [
+          "二沙岛",
+          "Ersha Island"
+        ]
+      },
+      "id": 92074
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.318786,
+          23.104793
+        ]
+      },
+      "properties": {
+        "id": 92075,
+        "name": "Chigang Pagoda (赤岗塔)",
+        "line": "szline12",
+        "order": 44,
+        "alternate_names": [
+          "赤岗塔",
+          "Chigang Pagoda"
+        ]
+      },
+      "id": 92075
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.341282,
+          23.092885
+        ]
+      },
+      "properties": {
+        "id": 92076,
+        "name": "Chisha North (赤沙北)",
+        "line": "szline12",
+        "order": 45,
+        "alternate_names": [
+          "赤沙北",
+          "Chisha North"
+        ]
+      },
+      "id": 92076
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.255382,
+          23.173769
+        ]
+      },
+      "properties": {
+        "id": 92077,
+        "name": "Lejia Road (乐嘉路)",
+        "line": "szline14",
+        "order": 18,
+        "alternate_names": [
+          "乐嘉路",
+          "Lejia Road"
+        ]
+      },
+      "id": 92077
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.255363,
+          23.186157
+        ]
+      },
+      "properties": {
+        "id": 92078,
+        "name": "Yunxiao Road (云霄路)",
+        "line": "szline14",
+        "order": 19,
+        "alternate_names": [
+          "云霄路",
+          "Yunxiao Road"
+        ]
+      },
+      "id": 92078
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.273025,
+          23.183799
+        ]
+      },
+      "properties": {
+        "id": 92079,
+        "name": "Guangzhou Gymnasium (广州体育馆)",
+        "line": "szline12",
+        "order": 46,
+        "alternate_names": [
+          "广州体育馆",
+          "Guangzhou Gymnasium"
+        ]
+      },
+      "id": 92079
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.377069,
+          23.127933
+        ]
+      },
+      "properties": {
+        "id": 92080,
+        "name": "Tangxia (棠下)",
+        "line": "szline13",
+        "order": 30,
+        "alternate_names": [
+          "棠下",
+          "Tangxia"
+        ]
+      },
+      "id": 92080
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.415278,
+          23.11908
+        ]
+      },
+      "properties": {
+        "id": 92081,
+        "name": "Tianhe Zhucun (天河珠村)",
+        "line": "szline13",
+        "order": 31,
+        "alternate_names": [
+          "天河珠村",
+          "Tianhe Zhucun"
+        ]
+      },
+      "id": 92081
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.248517,
+          23.198745
+        ]
+      },
+      "properties": {
+        "id": 92082,
+        "name": "Tangchong (棠涌)",
+        "line": "szline12",
+        "order": 47,
+        "alternate_names": [
+          "棠涌",
+          "Tangchong"
+        ]
+      },
+      "id": 92082
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.258237,
+          23.197195
+        ]
+      },
+      "properties": {
+        "id": 92083,
+        "name": "Xinshixu (新市墟)",
+        "line": "szline14",
+        "order": 20,
+        "alternate_names": [
+          "新市墟",
+          "Xinshixu"
+        ]
+      },
+      "id": 92083
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.271021,
+          23.195774
+        ]
+      },
+      "properties": {
+        "id": 92084,
+        "name": "Baiyun Culture Square (白云文化广场)",
+        "line": "szline12",
+        "order": 48,
+        "alternate_names": [
+          "白云文化广场",
+          "Baiyun Culture Square"
+        ]
+      },
+      "id": 92084
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.258512,
+          23.204282
+        ]
+      },
+      "properties": {
+        "id": 92085,
+        "name": "Mawu (马务)",
+        "line": "szline14",
+        "order": 21,
+        "alternate_names": [
+          "马务",
+          "Mawu"
+        ]
+      },
+      "id": 92085
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.261217,
+          23.215668
+        ]
+      },
+      "properties": {
+        "id": 92086,
+        "name": "Hebian (鹤边)",
+        "line": "szline14",
+        "order": 22,
+        "alternate_names": [
+          "鹤边",
+          "Hebian"
+        ]
+      },
+      "id": 92086
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.266998,
+          23.225294
+        ]
+      },
+      "properties": {
+        "id": 92087,
+        "name": "Helong (鹤龙)",
+        "line": "szline14",
+        "order": 23,
+        "alternate_names": [
+          "鹤龙",
+          "Helong"
+        ]
+      },
+      "id": 92087
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.276033,
+          23.229742
+        ]
+      },
+      "properties": {
+        "id": 92088,
+        "name": "Pengbian (彭边)",
+        "line": "szline14",
+        "order": 24,
+        "alternate_names": [
+          "彭边",
+          "Pengbian"
+        ]
+      },
+      "id": 92088
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.364971,
+          23.313699
+        ]
+      },
+      "properties": {
+        "id": 92089,
+        "name": "Maofengshan (帽峰山)",
+        "line": "moeast",
+        "order": 7,
+        "alternate_names": [
+          "帽峰山",
+          "Maofengshan"
+        ]
+      },
+      "id": 92089
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.360854,
+          23.350405
+        ]
+      },
+      "properties": {
+        "id": 92090,
+        "name": "Zhuliao (竹料)",
+        "line": "moeast",
+        "order": 8,
+        "alternate_names": [
+          "竹料",
+          "Zhuliao"
+        ]
+      },
+      "id": 92090
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.369783,
+          23.087627
+        ]
+      },
+      "properties": {
+        "id": 92091,
+        "name": "Beishan (北山)",
+        "line": "szline12",
+        "order": 49,
+        "alternate_names": [
+          "北山",
+          "Beishan"
+        ]
+      },
+      "id": 92091
     }
   ],
   "properties": {

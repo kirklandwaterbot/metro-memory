@@ -725,8 +725,8 @@
         "Kazım Karabekir"
       ],
       "coordinates": [
-        29.098766,
-        41.042755
+        29.09875,
+        41.04288
       ],
       "line": null,
       "lineOverride": null,
@@ -1329,7 +1329,7 @@
         "wd:Q113522843",
         "osm:node/8768446680"
       ],
-      "name": "Halkalı (M1)",
+      "name": "Halkalı (M11)",
       "alternateNames": [
         "Halkalı"
       ],
@@ -1342,33 +1342,21 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "CM_Istanbulmetro_m1",
+          "line": "CM_Istanbulmetro_m11",
           "score": 3
         },
         {
-          "line": "CM_Istanbulmetro_m11",
+          "line": "CM_Istanbulmetro_m1",
           "score": 3
         }
       ],
       "kind": "subway",
       "osmState": "construction",
-      "wikidataState": "unknown",
+      "wikidataState": "construction",
       "osmOpening": null,
-      "wikidataOpening": {
-        "raw": "2026-06-19",
-        "source": "wikidata",
-        "date": "2026-06-19",
-        "latest": "2026-06-19",
-        "precision": "day"
-      },
+      "wikidataOpening": null,
       "webAnnounced": null,
-      "expected": {
-        "raw": "2026-06-19",
-        "source": "wikidata",
-        "date": "2026-06-19",
-        "latest": "2026-06-19",
-        "precision": "day"
-      },
+      "expected": null,
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "line evidence is ambiguous",
@@ -2268,7 +2256,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "tram",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,

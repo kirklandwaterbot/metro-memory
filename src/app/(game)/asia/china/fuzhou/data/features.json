@@ -3496,6 +3496,66 @@
         "order": 1
       },
       "id": 146
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.600108,
+          25.874389
+        ]
+      },
+      "properties": {
+        "id": 147,
+        "name": "Wenwusha / Guoji Xuexiao",
+        "display_name": "Wenwusha / Guoji Xuexiao",
+        "line": "fuzhou6",
+        "order": 21,
+        "alternate_names": [
+          "文武砂·国际学校"
+        ]
+      },
+      "id": 147
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.606196,
+          25.898268
+        ]
+      },
+      "properties": {
+        "id": 148,
+        "name": "Wansha / Sanzhong Binhai",
+        "display_name": "Wansha / Sanzhong Binhai",
+        "line": "fuzhou6",
+        "order": 22,
+        "alternate_names": [
+          "万沙·三中滨海"
+        ]
+      },
+      "id": 148
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.388032,
+          25.989527
+        ]
+      },
+      "properties": {
+        "id": 149,
+        "name": "福州南站甬广场",
+        "display_name": "福州南站甬广场",
+        "line": "fuzhou5",
+        "order": 20
+      },
+      "id": 149
     }
   ]
 }

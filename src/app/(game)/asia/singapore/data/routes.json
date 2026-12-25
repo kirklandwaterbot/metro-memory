@@ -43488,6 +43488,33 @@
           "built": "2026-11-19"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.962195,
+            1.335428
+          ],
+          [
+            103.9649,
+            1.329088
+          ]
+        ]
+      },
+      "properties": {
+        "line": "SingaporeDTL",
+        "name": "Downtown Line",
+        "color": "#005EC4",
+        "order": 194,
+        "osm_tracks": {
+          "source": "© OpenStreetMap contributors (ODbL), route relations",
+          "built": "2026-11-19"
+        },
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }

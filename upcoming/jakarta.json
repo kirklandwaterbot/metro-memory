@@ -579,6 +579,276 @@
       "firstSeen": "2026-12-11",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/12581548219",
+      "refs": [
+        "osm:node/12581548219"
+      ],
+      "name": "Thamrin",
+      "alternateNames": [],
+      "coordinates": [
+        106.823049,
+        -6.183315
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12581548219"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12709406472",
+      "refs": [
+        "osm:node/12709406472"
+      ],
+      "name": "Monas",
+      "alternateNames": [],
+      "coordinates": [
+        106.823409,
+        -6.177256
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12709406472"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11558883890",
+      "refs": [
+        "osm:node/11558883890"
+      ],
+      "name": "Harmoni",
+      "alternateNames": [],
+      "coordinates": [
+        106.820243,
+        -6.165729
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11558883890"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11558883896",
+      "refs": [
+        "osm:node/11558883896"
+      ],
+      "name": "Sawah Besar",
+      "alternateNames": [],
+      "coordinates": [
+        106.819115,
+        -6.160577
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11558883896"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11558883922",
+      "refs": [
+        "osm:node/11558883922"
+      ],
+      "name": "Mangga Besar",
+      "alternateNames": [],
+      "coordinates": [
+        106.817305,
+        -6.151204
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11558883922"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11558890839",
+      "refs": [
+        "osm:node/11558890839"
+      ],
+      "name": "Glodok",
+      "alternateNames": [],
+      "coordinates": [
+        106.815742,
+        -6.145529
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "JakartaMRTNorthSouth",
+          "score": 1
+        },
+        {
+          "line": "JakartaLRTSouth",
+          "score": 1
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11558890839"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }
