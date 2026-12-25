@@ -1,0 +1,115 @@
+{
+  "city": "hamburg",
+  "entries": [
+    {
+      "id": "wd:Q42321557",
+      "refs": [
+        "wd:Q42321557"
+      ],
+      "name": "Stoltenstraße",
+      "alternateNames": [
+        "U-Bahnhof Stoltenstraße"
+      ],
+      "coordinates": [
+        10.098597,
+        53.556949
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q42321557"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127389380",
+      "refs": [
+        "wd:Q127389380"
+      ],
+      "name": "U-Bahnhof Barmbek Nord",
+      "alternateNames": [],
+      "coordinates": [
+        10.038919,
+        53.60823
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127389380"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127389383",
+      "refs": [
+        "wd:Q127389383"
+      ],
+      "name": "U-Bahnhof City Nord",
+      "alternateNames": [],
+      "coordinates": [
+        10.017313,
+        53.602299
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127389383"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -7359,6 +7359,40 @@
         "order": 9
       },
       "id": 397
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.589886,
+          49.123349
+        ]
+      },
+      "properties": {
+        "id": 398,
+        "name": "Bruchsal ZOB",
+        "line": "ICE26",
+        "order": 24
+      },
+      "id": 398
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.132968,
+          50.75186
+        ]
+      },
+      "properties": {
+        "id": 399,
+        "name": "Bonn-Vilich",
+        "line": "ICE39",
+        "order": 15
+      },
+      "id": 399
     }
   ]
 }

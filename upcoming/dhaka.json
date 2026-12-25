@@ -1,0 +1,46 @@
+{
+  "city": "dhaka",
+  "entries": [
+    {
+      "id": "wd:Q118704096",
+      "refs": [
+        "wd:Q118704096"
+      ],
+      "name": "Kamalapur",
+      "alternateNames": [],
+      "coordinates": [
+        90.425456,
+        23.732959
+      ],
+      "line": "DHAK6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "DHAK6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118704096"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-23",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

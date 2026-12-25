@@ -1,0 +1,46 @@
+{
+  "city": "shanghai",
+  "entries": [
+    {
+      "id": "wd:Q137595291",
+      "refs": [
+        "wd:Q137595291"
+      ],
+      "name": "South Jiangyang Road",
+      "alternateNames": [],
+      "coordinates": [
+        121.4615,
+        31.352
+      ],
+      "line": "shanghai18",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "shanghai18",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137595291"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-17",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

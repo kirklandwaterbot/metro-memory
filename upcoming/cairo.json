@@ -1,0 +1,113 @@
+{
+  "city": "cairo",
+  "entries": [
+    {
+      "id": "osm:node/13484506028",
+      "refs": [
+        "osm:node/13484506028"
+      ],
+      "name": "الروضه",
+      "alternateNames": [],
+      "coordinates": [
+        31.22467,
+        30.015857
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13484506028"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1319201202",
+      "refs": [
+        "osm:way/1319201202"
+      ],
+      "name": "Bashteel",
+      "alternateNames": [],
+      "coordinates": [
+        31.187251,
+        30.062085
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "monorail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1319201202"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1319200091",
+      "refs": [
+        "osm:way/1319200091"
+      ],
+      "name": "Wadi El Nil",
+      "alternateNames": [],
+      "coordinates": [
+        31.199713,
+        30.060444
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "monorail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1319200091"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

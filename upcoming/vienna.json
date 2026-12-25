@@ -89,8 +89,8 @@
       "name": "Reinprechtsdorfer Straße",
       "alternateNames": [],
       "coordinates": [
-        16.35456,
-        48.186693
+        16.3545,
+        48.1867
       ],
       "line": "ViennaUBahnU2",
       "lineOverride": null,
@@ -98,7 +98,7 @@
       "lineCandidates": [
         {
           "line": "ViennaUBahnU2",
-          "score": 5
+          "score": 3
         }
       ],
       "kind": "subway",
@@ -171,24 +171,16 @@
       "name": "Matzleinsdorfer Platz",
       "alternateNames": [],
       "coordinates": [
-        16.358397,
-        48.1803
+        16.3584,
+        48.1802
       ],
-      "line": "ViennaUBahnU6",
+      "line": "ViennaUBahnU2",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "ViennaUBahnU6",
-          "score": 6
-        },
-        {
           "line": "ViennaUBahnU2",
-          "score": 5
-        },
-        {
-          "line": "ViennaUBahnU1",
-          "score": 4
+          "score": 3
         }
       ],
       "kind": "subway",

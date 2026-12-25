@@ -45,21 +45,22 @@
     {
       "id": "wd:Q18386327",
       "refs": [
-        "wd:Q18386327"
+        "wd:Q18386327",
+        "osm:way/298087609"
       ],
       "name": "Sungei Bedok MRT",
       "alternateNames": [],
       "coordinates": [
-        103.964722,
-        1.328889
+        103.9649,
+        1.329088
       ],
-      "line": null,
+      "line": "SingaporeDTL",
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
           "line": "SingaporeDTL",
-          "score": 3
+          "score": 5
         },
         {
           "line": "SingaporeTEL",
@@ -67,25 +68,30 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "operational",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "needs-line",
-      "statusReason": "line evidence is ambiguous",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18386327"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087609"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-25",
+      "featureId": 252,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q18395717",
@@ -319,13 +325,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-17",
         "opened": true,
         "openedOn": "2026-07-12",
         "announcedDate": "2026-07-12",
         "url": "https://www.straitstimes.com/singapore/transport/keppel-cantonment-prince-edward-road-mrt-stations-on-circle-line-to-open-on-july-12",
         "tier": 3,
-        "quote": "Keppel, Cantonment, Prince Edward Road MRT stations on Circle Line to open on July 12"
+        "quote": "The three final Circle Line stations (Keppel, Prince Edward Road and Cantonment) will open on July 12, completing the loop."
       },
       "firstSeen": "2026-12-03",
       "promotedOn": null,
@@ -1548,7 +1554,8 @@
     {
       "id": "osm:relation/21185135",
       "refs": [
-        "osm:relation/21185135"
+        "osm:relation/21185135",
+        "osm:way/298087609"
       ],
       "name": "Xilin",
       "alternateNames": [],
@@ -1579,10 +1586,50 @@
         {
           "type": "osm",
           "url": "https://www.openstreetmap.org/relation/21185135"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/298087609"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1096259942",
+      "refs": [
+        "osm:way/1096259942"
+      ],
+      "name": "Maju",
+      "alternateNames": [],
+      "coordinates": [
+        103.776705,
+        1.328149
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1096259942"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-12",
       "promotedOn": null,
       "featureId": null
     }

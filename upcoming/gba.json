@@ -1,0 +1,5761 @@
+{
+  "city": "gba",
+  "entries": [
+    {
+      "id": "wd:Q108429145",
+      "refs": [
+        "wd:Q108429145",
+        "osm:node/13411451230"
+      ],
+      "name": "Nanpu West (南浦西)",
+      "alternateNames": [
+        "南浦西",
+        "Nanpu West"
+      ],
+      "coordinates": [
+        113.255179,
+        23.041092
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 11
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108429145"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411451230"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-25",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": "https://www.scribd.com/document/1063516334/Buyer-Guide-Phase-1",
+        "tier": 3,
+        "quote": "Tongji Lu 同济路Nanpu West 南浦西Huijiang 会江Banqiao Intercity 广惠城际 赤沙北 2 大石东(城际) Foshan Line 3 板桥Haibang 海傍."
+      },
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92054,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q112821556",
+      "refs": [
+        "wd:Q112821556"
+      ],
+      "name": "Baiyun City Centre (白云城市中心)",
+      "alternateNames": [
+        "Baiyun City Centre",
+        "白云城市中心"
+      ],
+      "coordinates": [
+        113.27455,
+        23.26317
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112821556"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113456913",
+      "refs": [
+        "wd:Q113456913",
+        "osm:node/13948084483"
+      ],
+      "name": "Dunhou (敦厚)",
+      "alternateNames": [
+        "敦厚",
+        "Dunhou"
+      ],
+      "coordinates": [
+        113.09824,
+        23.051315
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2026-06-18",
+        "source": "osm:start_date",
+        "date": "2026-06-18",
+        "latest": "2026-06-18",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2026-06-18",
+        "source": "wikidata",
+        "date": "2026-06-18",
+        "latest": "2026-06-18",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-18",
+        "source": "wikidata",
+        "date": "2026-06-18",
+        "latest": "2026-06-18",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113456913"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13948084483"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113457160",
+      "refs": [
+        "wd:Q113457160"
+      ],
+      "name": "Foshan (佛山)",
+      "alternateNames": [
+        "Foshan",
+        "佛山"
+      ],
+      "coordinates": [
+        113.09037,
+        23.05338
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-07-01",
+        "source": "wikidata",
+        "date": "2026-07-01",
+        "latest": "2026-07-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113457160"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121358428",
+      "refs": [
+        "wd:Q121358428"
+      ],
+      "name": "Fangshi (方石)",
+      "alternateNames": [
+        "Fangshi",
+        "方石"
+      ],
+      "coordinates": [
+        113.275795,
+        23.321164
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358428"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121358429",
+      "refs": [
+        "wd:Q121358429"
+      ],
+      "name": "Xiamao (夏茅)",
+      "alternateNames": [
+        "Xiamao",
+        "夏茅"
+      ],
+      "coordinates": [
+        113.255858,
+        23.232034
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358429"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123929833",
+      "refs": [
+        "wd:Q123929833",
+        "osm:node/13411451242"
+      ],
+      "name": "Nanjiao (南漖)",
+      "alternateNames": [
+        "南漖",
+        "Nanjiao"
+      ],
+      "coordinates": [
+        113.243292,
+        23.053263
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 11
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123929833"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411451242"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92055,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q138478819",
+      "refs": [
+        "wd:Q138478819"
+      ],
+      "name": "Hualong (化龙)",
+      "alternateNames": [
+        "Hualong",
+        "化龙"
+      ],
+      "coordinates": [
+        113.453548,
+        23.0476
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478819"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478834",
+      "refs": [
+        "wd:Q138478834"
+      ],
+      "name": "展贸城",
+      "alternateNames": [],
+      "coordinates": [
+        113.448107,
+        23.061618
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478834"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138479364",
+      "refs": [
+        "wd:Q138479364"
+      ],
+      "name": "Yayao (雅瑶)",
+      "alternateNames": [
+        "Yayao",
+        "雅瑶"
+      ],
+      "coordinates": [
+        113.216634,
+        23.368333
+      ],
+      "line": "gzline24",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline24",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138479364"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127637755",
+      "refs": [
+        "wd:Q127637755",
+        "osm:node/7907339241",
+        "osm:node/7907339244",
+        "osm:node/14502687893"
+      ],
+      "name": "Yagang (鸦岗)",
+      "alternateNames": [
+        "鸦岗",
+        "Yagang"
+      ],
+      "coordinates": [
+        113.194963,
+        23.227683
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "dongguanline2",
+          "score": 0.17
+        },
+        {
+          "line": "gzline2",
+          "score": 0.17
+        },
+        {
+          "line": "gzt_thp2",
+          "score": 0.17
+        },
+        {
+          "line": "fs_line2",
+          "score": 0.17
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127637755"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7907339241"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7907339244"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687893"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127638462",
+      "refs": [
+        "wd:Q127638462",
+        "osm:node/14502687882"
+      ],
+      "name": "Chalong (槎龙)",
+      "alternateNames": [
+        "槎龙",
+        "Chalong"
+      ],
+      "coordinates": [
+        113.219591,
+        23.176204
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127638462"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687882"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127638481",
+      "refs": [
+        "wd:Q127638481",
+        "osm:node/14502687871"
+      ],
+      "name": "Songzhou (松洲)",
+      "alternateNames": [
+        "松洲",
+        "Songzhou"
+      ],
+      "coordinates": [
+        113.218045,
+        23.157597
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127638481"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687871"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138307573",
+      "refs": [
+        "wd:Q138307573",
+        "wd:Q134719190",
+        "osm:node/8736535210",
+        "osm:way/787909882"
+      ],
+      "name": "Jianggao (江高)",
+      "alternateNames": [
+        "江高",
+        "Jianggao"
+      ],
+      "coordinates": [
+        113.219207,
+        23.279979
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-01-28",
+        "source": "osm",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-28",
+        "source": "wikidata",
+        "date": "2026-01-28",
+        "latest": "2026-01-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138307573"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134719190"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8736535210"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/787909882"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92056,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q138466030",
+      "refs": [
+        "wd:Q138466030"
+      ],
+      "name": "Fengxiang Road (凤翔路)",
+      "alternateNames": [
+        "Fengxiang Road",
+        "凤翔路"
+      ],
+      "coordinates": [
+        113.210072,
+        23.259881
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466030"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138466064",
+      "refs": [
+        "wd:Q138466064"
+      ],
+      "name": "Jiangcun (江村)",
+      "alternateNames": [
+        "Jiangcun",
+        "江村"
+      ],
+      "coordinates": [
+        113.230226,
+        23.277582
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466064"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138466140",
+      "refs": [
+        "wd:Q138466140"
+      ],
+      "name": "Jiangfu (江府)",
+      "alternateNames": [
+        "Jiangfu",
+        "江府"
+      ],
+      "coordinates": [
+        113.23591,
+        23.29606
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138466140"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478746",
+      "refs": [
+        "wd:Q138478746"
+      ],
+      "name": "Lianhua (莲花)",
+      "alternateNames": [
+        "Lianhua",
+        "莲花"
+      ],
+      "coordinates": [
+        113.487965,
+        23.004279
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478746"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478792",
+      "refs": [
+        "wd:Q138478792"
+      ],
+      "name": "Longze Road (龙泽路)",
+      "alternateNames": [
+        "Longze Road",
+        "龙泽路"
+      ],
+      "coordinates": [
+        113.479555,
+        23.010237
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478792"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138478802",
+      "refs": [
+        "wd:Q138478802"
+      ],
+      "name": "Mengdi (蒙地)",
+      "alternateNames": [
+        "Mengdi",
+        "蒙地"
+      ],
+      "coordinates": [
+        113.464029,
+        23.021545
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138478802"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7680759",
+      "refs": [
+        "wd:Q7680759"
+      ],
+      "name": "Tamar (添馬)",
+      "alternateNames": [
+        "Tamar",
+        "添馬"
+      ],
+      "coordinates": [
+        114.166111,
+        22.281944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TCL",
+          "score": 3
+        },
+        {
+          "line": "TKL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7680759"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q8423437",
+      "refs": [
+        "wd:Q8423437"
+      ],
+      "name": "Science Park (白石角)",
+      "alternateNames": [
+        "Science Park",
+        "白石角"
+      ],
+      "coordinates": [
+        114.204833,
+        22.427667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8423437"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q10511475",
+      "refs": [
+        "wd:Q10511475"
+      ],
+      "name": "Xichong (溪涌)",
+      "alternateNames": [
+        "Xichong",
+        "溪涌"
+      ],
+      "coordinates": [
+        114.355692,
+        22.614952
+      ],
+      "line": "gzline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2025-12-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10511475"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q48864728",
+      "refs": [
+        "wd:Q48864728"
+      ],
+      "name": "Fulin (福邻)",
+      "alternateNames": [
+        "Fulin",
+        "福邻"
+      ],
+      "coordinates": [
+        114.090278,
+        22.537778
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline7",
+          "score": 1.5
+        },
+        {
+          "line": "szline7",
+          "score": 1.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48864728"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q60994840",
+      "refs": [
+        "wd:Q60994840"
+      ],
+      "name": "Fengpu Park (凤浦公园)",
+      "alternateNames": [
+        "Fengpu Park",
+        "凤浦公园"
+      ],
+      "coordinates": [
+        113.39557,
+        23.095591
+      ],
+      "line": "szline8",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline8",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60994840"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213907",
+      "refs": [
+        "wd:Q116213907",
+        "osm:node/13411831087"
+      ],
+      "name": "Hi-Tech North (高新北)",
+      "alternateNames": [
+        "高新北",
+        "Hi-Tech North"
+      ],
+      "coordinates": [
+        113.940597,
+        22.559773
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 15
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213907"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831087"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92057,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q116213908",
+      "refs": [
+        "wd:Q116213908",
+        "osm:way/1460974431"
+      ],
+      "name": "Xili High-Speed (西丽高铁)",
+      "alternateNames": [
+        "西丽高铁",
+        "Xili High-Speed"
+      ],
+      "coordinates": [
+        113.9402,
+        22.570222
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 7
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213908"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1460974431"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q116213909",
+      "refs": [
+        "wd:Q116213909",
+        "osm:node/13411831084"
+      ],
+      "name": "Shigu (石鼓)",
+      "alternateNames": [
+        "石鼓",
+        "Shigu"
+      ],
+      "coordinates": [
+        113.939158,
+        22.577738
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 15
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213909"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831084"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92058,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q116213976",
+      "refs": [
+        "wd:Q116213976",
+        "osm:node/13411831082"
+      ],
+      "name": "Baiwang (百旺)",
+      "alternateNames": [
+        "百旺",
+        "Baiwang"
+      ],
+      "coordinates": [
+        113.934165,
+        22.625236
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 15
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213976"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831082"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92059,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q116213977",
+      "refs": [
+        "wd:Q116213977",
+        "osm:node/13411831081"
+      ],
+      "name": "Yingrenshi (应人石)",
+      "alternateNames": [
+        "应人石",
+        "Yingrenshi"
+      ],
+      "coordinates": [
+        113.921597,
+        22.647062
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 15
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213977"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831081"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92060,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q116213978",
+      "refs": [
+        "wd:Q116213978",
+        "osm:node/13411831080"
+      ],
+      "name": "Luozu (罗租)",
+      "alternateNames": [
+        "罗租",
+        "Luozu"
+      ],
+      "coordinates": [
+        113.928801,
+        22.670962
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 15
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213978"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831080"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92061,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q116213979",
+      "refs": [
+        "wd:Q116213979",
+        "osm:node/13411831079",
+        "osm:way/1445330971"
+      ],
+      "name": "Shiyan (石岩)",
+      "alternateNames": [
+        "石岩",
+        "Shiyan"
+      ],
+      "coordinates": [
+        113.933408,
+        22.683238
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116213979"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831079"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1445330971"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92062,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q121358583",
+      "refs": [
+        "wd:Q121358583"
+      ],
+      "name": "Airport East (机场东)",
+      "alternateNames": [
+        "Airport East",
+        "机场东"
+      ],
+      "coordinates": [
+        113.313989,
+        23.367417
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121358583"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124154412",
+      "refs": [
+        "wd:Q124154412",
+        "osm:node/14502687767"
+      ],
+      "name": "Jinan University (暨大)",
+      "alternateNames": [
+        "暨大",
+        "Jinan University"
+      ],
+      "coordinates": [
+        113.343287,
+        23.128214
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124154412"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687767"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124154445",
+      "refs": [
+        "wd:Q124154445",
+        "osm:node/14502687740"
+      ],
+      "name": "Yuancun Shanding (员村山顶)",
+      "alternateNames": [
+        "员村山顶",
+        "Yuancun Shanding"
+      ],
+      "coordinates": [
+        113.349897,
+        23.12702
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124154445"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687740"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q127626369",
+      "refs": [
+        "wd:Q127626369",
+        "osm:node/14502687807"
+      ],
+      "name": "Zhixin (执信)",
+      "alternateNames": [
+        "执信",
+        "Zhixin"
+      ],
+      "coordinates": [
+        113.289813,
+        23.133542
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "osm:start_date",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q127626369"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14502687807"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920910",
+      "refs": [
+        "wd:Q135920910",
+        "osm:node/13415094322"
+      ],
+      "name": "Dongmen (东门)",
+      "alternateNames": [
+        "东门",
+        "Dongmen"
+      ],
+      "coordinates": [
+        114.111885,
+        22.545601
+      ],
+      "line": "gzline5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline5",
+          "score": 9
+        },
+        {
+          "line": "szline2",
+          "score": 1.33
+        },
+        {
+          "line": "dongguanline2",
+          "score": 0.33
+        },
+        {
+          "line": "gzline2",
+          "score": 0.33
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "wikidata",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920910"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13415094322"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 92063,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q135920973",
+      "refs": [
+        "wd:Q135920973"
+      ],
+      "name": "Yueliang Road (月亮路)",
+      "alternateNames": [
+        "Yueliang Road",
+        "月亮路"
+      ],
+      "coordinates": [
+        113.90601,
+        22.7495
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920973"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920991",
+      "refs": [
+        "wd:Q135920991"
+      ],
+      "name": "Lisonglang (李松蓢)",
+      "alternateNames": [
+        "Lisonglang",
+        "李松蓢"
+      ],
+      "coordinates": [
+        113.88936,
+        22.8084
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920991"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373069",
+      "refs": [
+        "wd:Q140373069"
+      ],
+      "name": "Jiangwei (将围)",
+      "alternateNames": [
+        "Jiangwei",
+        "将围"
+      ],
+      "coordinates": [
+        113.90087,
+        22.76009
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373069"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373108",
+      "refs": [
+        "wd:Q140373108"
+      ],
+      "name": "Xinzhuang (新庄)",
+      "alternateNames": [
+        "Xinzhuang",
+        "新庄"
+      ],
+      "coordinates": [
+        113.89792,
+        22.76885
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373108"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373140",
+      "refs": [
+        "wd:Q140373140"
+      ],
+      "name": "Shangcun (上村)",
+      "alternateNames": [
+        "Shangcun",
+        "上村"
+      ],
+      "coordinates": [
+        113.8894,
+        22.78753
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373140"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373146",
+      "refs": [
+        "wd:Q140373146"
+      ],
+      "name": "Xiacun (下村)",
+      "alternateNames": [
+        "Xiacun",
+        "下村"
+      ],
+      "coordinates": [
+        113.88967,
+        22.79637
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373146"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373248",
+      "refs": [
+        "wd:Q140373248"
+      ],
+      "name": "Deya Road (德雅路)",
+      "alternateNames": [
+        "Deya Road",
+        "德雅路"
+      ],
+      "coordinates": [
+        113.94263,
+        22.74167
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373248"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140373285",
+      "refs": [
+        "wd:Q140373285"
+      ],
+      "name": "Hong'ao Park (红坳公园)",
+      "alternateNames": [
+        "Hong'ao Park",
+        "红坳公园"
+      ],
+      "coordinates": [
+        113.94145,
+        22.72656
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-06-28",
+        "source": "wikidata",
+        "date": "2026-06-28",
+        "latest": "2026-06-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-06-28; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140373285"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-24",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11039819034",
+      "refs": [
+        "osm:node/11039819034",
+        "wd:Q15304770",
+        "osm:node/11039819035",
+        "osm:node/11039819036"
+      ],
+      "name": "Tung Chung East (東涌東)",
+      "alternateNames": [
+        "東涌東 Tung Chung East",
+        "Tung Chung East",
+        "東涌東"
+      ],
+      "coordinates": [
+        113.958592,
+        22.297306
+      ],
+      "line": "AEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11039819034"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15304770"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11039819035"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11039819036"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13994500484",
+      "refs": [
+        "osm:node/13994500484",
+        "wd:Q109346020"
+      ],
+      "name": "Oyster Bay (小蠔灣)",
+      "alternateNames": [
+        "小蠔灣 Oyster Bay",
+        "Oyster Bay",
+        "小蠔灣"
+      ],
+      "coordinates": [
+        113.980752,
+        22.305163
+      ],
+      "line": "AEL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "AEL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2030",
+        "source": "wikidata",
+        "date": "2030-01-01",
+        "latest": "2030-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2030",
+        "source": "wikidata",
+        "date": "2030-01-01",
+        "latest": "2030-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2030",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13994500484"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109346020"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13994500486",
+      "refs": [
+        "osm:node/13994500486"
+      ],
+      "name": "Tuen Mun South (屯門南)",
+      "alternateNames": [
+        "屯門南 Tuen Mun South",
+        "Tuen Mun South",
+        "屯門南"
+      ],
+      "coordinates": [
+        113.965808,
+        22.374505
+      ],
+      "line": "MTR507",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MTR507",
+          "score": 2
+        },
+        {
+          "line": "MTR614P",
+          "score": 1
+        },
+        {
+          "line": "MTR615P",
+          "score": 1
+        },
+        {
+          "line": "MTR610",
+          "score": 0.67
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13994500486"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14206976337",
+      "refs": [
+        "osm:node/14206976337",
+        "osm:way/1374749699",
+        "osm:relation/19290475"
+      ],
+      "name": "Hung Shui Kiu (洪水橋)",
+      "alternateNames": [
+        "洪水橋站 Hung Shui Kiu",
+        "Hung Shui Kiu",
+        "洪水橋"
+      ],
+      "coordinates": [
+        113.988251,
+        22.431825
+      ],
+      "line": "HKWRL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "HKWRL",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2030",
+        "source": "osm",
+        "date": "2030-01-01",
+        "latest": "2030-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2030",
+        "source": "osm",
+        "date": "2030-01-01",
+        "latest": "2030-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2030",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14206976337"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1374749699"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/relation/19290475"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14521145020",
+      "refs": [
+        "osm:node/14521145020"
+      ],
+      "name": "A2",
+      "alternateNames": [
+        "A2站 A2"
+      ],
+      "coordinates": [
+        113.986965,
+        22.430847
+      ],
+      "line": "HKWRL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "HKWRL",
+          "score": 1
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14521145020"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1450829673",
+      "refs": [
+        "osm:way/1450829673"
+      ],
+      "name": "Oriental Pearl Station (Construction) (東方明珠站 (興建中))",
+      "alternateNames": [
+        "東方明珠站 (興建中) Estação da Pérola Oriental (Construção)",
+        "Oriental Pearl Station (Construction)",
+        "東方明珠站 (興建中)"
+      ],
+      "coordinates": [
+        113.55802,
+        22.212759
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1450829673"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1450829669",
+      "refs": [
+        "osm:way/1450829669"
+      ],
+      "name": "Pac On Station (Construction) (北安站 (興建中))",
+      "alternateNames": [
+        "北安站 (興建中) Estação de Pac On (Construção)",
+        "Pac On Station (Construction)",
+        "北安站 (興建中)"
+      ],
+      "coordinates": [
+        113.567868,
+        22.167443
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1450829669"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1450829670",
+      "refs": [
+        "osm:way/1450829670"
+      ],
+      "name": "East Zone South Station (Construction) (東城南站 (興建中))",
+      "alternateNames": [
+        "東城南站 (興建中) Estação Sul da Zona Este (Construção)",
+        "East Zone South Station (Construction)",
+        "東城南站 (興建中)"
+      ],
+      "coordinates": [
+        113.568004,
+        22.193328
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1450829670"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1450829671",
+      "refs": [
+        "osm:way/1450829671"
+      ],
+      "name": "East Zone Central Station (Construction) (東城中站 (興建中))",
+      "alternateNames": [
+        "東城中站 (興建中) Estação Central da Zona Este (Construção)",
+        "East Zone Central Station (Construction)",
+        "東城中站 (興建中)"
+      ],
+      "coordinates": [
+        113.56774,
+        22.197961
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1450829671"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1450829672",
+      "refs": [
+        "osm:way/1450829672"
+      ],
+      "name": "East Zone North Station (Construction) (東城北站 (興建中))",
+      "alternateNames": [
+        "東城北站 (興建中) Estação Norte da Zona Este (Construção)",
+        "East Zone North Station (Construction)",
+        "東城北站 (興建中)"
+      ],
+      "coordinates": [
+        113.566448,
+        22.204726
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1450829672"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14211547568",
+      "refs": [
+        "osm:node/14211547568"
+      ],
+      "name": "HKU (香港大學)",
+      "alternateNames": [
+        "香港大學 HKU",
+        "HKU",
+        "香港大學"
+      ],
+      "coordinates": [
+        114.134641,
+        22.284398
+      ],
+      "line": "SIL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SIL",
+          "score": 1
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14211547568"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14211547575",
+      "refs": [
+        "osm:node/14211547575"
+      ],
+      "name": "Wong Chuk Hang (黃竹坑)",
+      "alternateNames": [
+        "黃竹坑 Wong Chuk Hang",
+        "Wong Chuk Hang",
+        "黃竹坑"
+      ],
+      "coordinates": [
+        114.167449,
+        22.248006
+      ],
+      "line": "ISL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ISL",
+          "score": 9
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14211547575"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004823",
+      "refs": [
+        "osm:node/14203004823"
+      ],
+      "name": "Yau Tong East (油塘東)",
+      "alternateNames": [
+        "油塘東 Yau Tong East",
+        "Yau Tong East",
+        "油塘東"
+      ],
+      "coordinates": [
+        114.239358,
+        22.298482
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004823"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004822",
+      "refs": [
+        "osm:node/14203004822"
+      ],
+      "name": "Lam Tin North (藍田北)",
+      "alternateNames": [
+        "藍田北 Lam Tin North",
+        "Lam Tin North",
+        "藍田北"
+      ],
+      "coordinates": [
+        114.238314,
+        22.31108
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004822"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004818",
+      "refs": [
+        "osm:node/14203004818"
+      ],
+      "name": "Shun On (順安)",
+      "alternateNames": [
+        "順安 Shun On",
+        "Shun On",
+        "順安"
+      ],
+      "coordinates": [
+        114.229226,
+        22.324784
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004818"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004820",
+      "refs": [
+        "osm:node/14203004820"
+      ],
+      "name": "Po Tat (寶達)",
+      "alternateNames": [
+        "寶達 Po Tat",
+        "Po Tat",
+        "寶達"
+      ],
+      "coordinates": [
+        114.238082,
+        22.318108
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004820"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004821",
+      "refs": [
+        "osm:node/14203004821"
+      ],
+      "name": "Ma Yau Tong (馬游塘)",
+      "alternateNames": [
+        "馬游塘 Ma Yau Tong",
+        "Ma Yau Tong",
+        "馬游塘"
+      ],
+      "coordinates": [
+        114.241061,
+        22.317361
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004821"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004819",
+      "refs": [
+        "osm:node/14203004819"
+      ],
+      "name": "Sau Mau Ping (秀茂坪)",
+      "alternateNames": [
+        "秀茂坪 Sau Mau Ping",
+        "Sau Mau Ping",
+        "秀茂坪"
+      ],
+      "coordinates": [
+        114.232748,
+        22.321292
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004819"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14256029711",
+      "refs": [
+        "osm:node/14256029711"
+      ],
+      "name": "Kai Tak Station Square (啟德車站廣場)",
+      "alternateNames": [
+        "啟德車站廣場 Kai Tak Station Square",
+        "Kai Tak Station Square",
+        "啟德車站廣場"
+      ],
+      "coordinates": [
+        114.198721,
+        22.330296
+      ],
+      "line": "TML",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "TML",
+          "score": 7.5
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14256029711"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004815",
+      "refs": [
+        "osm:node/14203004815"
+      ],
+      "name": "Choi Hung East (彩虹東)",
+      "alternateNames": [
+        "彩虹東 Choi Hung East",
+        "Choi Hung East",
+        "彩虹東"
+      ],
+      "coordinates": [
+        114.211544,
+        22.334457
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004815"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004816",
+      "refs": [
+        "osm:node/14203004816"
+      ],
+      "name": "Choi Wan (彩雲)",
+      "alternateNames": [
+        "彩雲 Choi Wan",
+        "Choi Wan",
+        "彩雲"
+      ],
+      "coordinates": [
+        114.216035,
+        22.332636
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004816"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14203004817",
+      "refs": [
+        "osm:node/14203004817"
+      ],
+      "name": "Shun Lee (順利)",
+      "alternateNames": [
+        "順利 Shun Lee",
+        "Shun Lee",
+        "順利"
+      ],
+      "coordinates": [
+        114.226295,
+        22.331562
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14203004817"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516786269",
+      "refs": [
+        "osm:node/13516786269"
+      ],
+      "name": "机场东",
+      "alternateNames": [],
+      "coordinates": [
+        113.817819,
+        22.649909
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 3.25
+        },
+        {
+          "line": "gzline12",
+          "score": 2.5
+        },
+        {
+          "line": "dongguanline1",
+          "score": 0.75
+        },
+        {
+          "line": "gzline1",
+          "score": 0.75
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516786269"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516770340",
+      "refs": [
+        "osm:node/13516770340"
+      ],
+      "name": "前保",
+      "alternateNames": [],
+      "coordinates": [
+        113.883537,
+        22.506258
+      ],
+      "line": "szline5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline5",
+          "score": 3
+        },
+        {
+          "line": "gzline5",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516770340"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516770341",
+      "refs": [
+        "osm:node/13516770341"
+      ],
+      "name": "怡海",
+      "alternateNames": [],
+      "coordinates": [
+        113.898156,
+        22.519695
+      ],
+      "line": "gzline9",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline9",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516770341"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13411831083",
+      "refs": [
+        "osm:node/13411831083"
+      ],
+      "name": "Liuxiandong (留仙洞)",
+      "alternateNames": [
+        "留仙洞",
+        "Liuxiandong"
+      ],
+      "coordinates": [
+        113.939045,
+        22.584781
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 12
+        },
+        {
+          "line": "gzline5",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831083"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92064,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13516786271",
+      "refs": [
+        "osm:node/13516786271"
+      ],
+      "name": "Shiyan Center (石岩中心)",
+      "alternateNames": [
+        "石岩中心",
+        "Shiyan Center"
+      ],
+      "coordinates": [
+        113.93468,
+        22.683045
+      ],
+      "line": "szline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline13",
+          "score": 6
+        },
+        {
+          "line": "gzline13",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516786271"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13411831078",
+      "refs": [
+        "osm:node/13411831078"
+      ],
+      "name": "Shangwu (上屋)",
+      "alternateNames": [
+        "上屋",
+        "Shangwu"
+      ],
+      "coordinates": [
+        113.934822,
+        22.691432
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 12
+        },
+        {
+          "line": "gzline6",
+          "score": 3
+        },
+        {
+          "line": "szline6b",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13411831078"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92065,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13100064714",
+      "refs": [
+        "osm:node/13100064714"
+      ],
+      "name": "Guangmingcheng (光明城)",
+      "alternateNames": [
+        "光明城",
+        "Guangmingcheng"
+      ],
+      "coordinates": [
+        113.948696,
+        22.735742
+      ],
+      "line": "gzline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline13",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-28",
+        "source": "osm:start_date",
+        "date": "2025-09-28",
+        "latest": "2025-09-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-28",
+        "source": "osm:start_date",
+        "date": "2025-09-28",
+        "latest": "2025-09-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13100064714"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92066,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/3471195524",
+      "refs": [
+        "osm:node/3471195524"
+      ],
+      "name": "Huangjiang South (黄江南)",
+      "alternateNames": [
+        "黄江南",
+        "Huangjiang South"
+      ],
+      "coordinates": [
+        113.972886,
+        22.830386
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/3471195524"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13994500490",
+      "refs": [
+        "osm:node/13994500490"
+      ],
+      "name": "Chau Tau (洲頭)",
+      "alternateNames": [
+        "洲頭 Chau Tau",
+        "Chau Tau",
+        "洲頭"
+      ],
+      "coordinates": [
+        114.076789,
+        22.502462
+      ],
+      "line": "NOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "NOL",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13994500490"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13516786272",
+      "refs": [
+        "osm:node/13516786272"
+      ],
+      "name": "龙胜",
+      "alternateNames": [],
+      "coordinates": [
+        114.009338,
+        22.646847
+      ],
+      "line": "szline6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline6",
+          "score": 1.67
+        },
+        {
+          "line": "gzline6",
+          "score": 0.67
+        },
+        {
+          "line": "szline6b",
+          "score": 0.67
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13516786272"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13415094321",
+      "refs": [
+        "osm:node/13415094321"
+      ],
+      "name": "Hubei (湖贝)",
+      "alternateNames": [
+        "湖贝",
+        "Hubei"
+      ],
+      "coordinates": [
+        114.118414,
+        22.546695
+      ],
+      "line": "gzline5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline5",
+          "score": 6
+        },
+        {
+          "line": "dongguanline2",
+          "score": 0.4
+        },
+        {
+          "line": "gzline2",
+          "score": 0.4
+        },
+        {
+          "line": "gzt_thp2",
+          "score": 0.4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-28",
+        "source": "osm:start_date",
+        "date": "2025-12-28",
+        "latest": "2025-12-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13415094321"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92067,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/11559182743",
+      "refs": [
+        "osm:node/11559182743"
+      ],
+      "name": "罗湖北",
+      "alternateNames": [],
+      "coordinates": [
+        114.107909,
+        22.584686
+      ],
+      "line": "gzline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "gzline14",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11559182743"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/623697442",
+      "refs": [
+        "osm:way/623697442"
+      ],
+      "name": "Kwu Tung (古洞)",
+      "alternateNames": [
+        "古洞站 Kwu Tung",
+        "Kwu Tung",
+        "古洞"
+      ],
+      "coordinates": [
+        114.100154,
+        22.507547
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 8
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2027",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/623697442"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1459060191",
+      "refs": [
+        "osm:way/1459060191"
+      ],
+      "name": "Laojie Station (under construction) (老街站（在建）)",
+      "alternateNames": [
+        "老街站（在建）",
+        "Laojie Station (under construction)"
+      ],
+      "coordinates": [
+        114.110263,
+        22.546513
+      ],
+      "line": "prdir_guangshen",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "prdir_guangshen",
+          "score": 5
+        },
+        {
+          "line": "gzline3",
+          "score": 2
+        },
+        {
+          "line": "fs_line3",
+          "score": 2
+        },
+        {
+          "line": "dongguanline1",
+          "score": 0.75
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1459060191"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/14162414773",
+      "refs": [
+        "osm:node/14162414773"
+      ],
+      "name": "Xilang (西塱)",
+      "alternateNames": [
+        "西塱",
+        "Xilang"
+      ],
+      "coordinates": [
+        113.226241,
+        23.067755
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 8
+        },
+        {
+          "line": "moeast",
+          "score": 2.5
+        },
+        {
+          "line": "szline10",
+          "score": 2
+        },
+        {
+          "line": "dongguanline1",
+          "score": 0.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14162414773"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92068,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/14162414774",
+      "refs": [
+        "osm:node/14162414774"
+      ],
+      "name": "Fangcun (芳村)",
+      "alternateNames": [
+        "芳村",
+        "Fangcun"
+      ],
+      "coordinates": [
+        113.229733,
+        23.100576
+      ],
+      "line": "szline22",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline22",
+          "score": 8
+        },
+        {
+          "line": "dongguanline1",
+          "score": 0.5
+        },
+        {
+          "line": "gzt_thp1",
+          "score": 0.5
+        },
+        {
+          "line": "gzt_thz1",
+          "score": 0.5
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-12-29",
+        "source": "osm:start_date",
+        "date": "2025-12-29",
+        "latest": "2025-12-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14162414774"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92069,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510592",
+      "refs": [
+        "osm:node/12961510592"
+      ],
+      "name": "Xunfenggang (浔峰岗)",
+      "alternateNames": [
+        "浔峰岗",
+        "Xunfenggang"
+      ],
+      "coordinates": [
+        113.196242,
+        23.168604
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510592"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92070,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510593",
+      "refs": [
+        "osm:node/12961510593"
+      ],
+      "name": "Xunfenggang North (浔峰岗北)",
+      "alternateNames": [
+        "浔峰岗北",
+        "Xunfenggang North"
+      ],
+      "coordinates": [
+        113.201618,
+        23.175367
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510593"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92071,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510594",
+      "refs": [
+        "osm:node/12961510594"
+      ],
+      "name": "Xizhou (西洲)",
+      "alternateNames": [
+        "西洲",
+        "Xizhou"
+      ],
+      "coordinates": [
+        113.217917,
+        23.187056
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510594"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92072,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510595",
+      "refs": [
+        "osm:node/12961510595"
+      ],
+      "name": "Guangzhou Baiyun (广州白云)",
+      "alternateNames": [
+        "广州白云",
+        "Guangzhou Baiyun"
+      ],
+      "coordinates": [
+        113.242559,
+        23.1951
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510595"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92073,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961482900",
+      "refs": [
+        "osm:node/12961482900"
+      ],
+      "name": "Ersha Island (二沙岛)",
+      "alternateNames": [
+        "二沙岛",
+        "Ersha Island"
+      ],
+      "coordinates": [
+        113.29807,
+        23.112605
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961482900"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92074,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961547201",
+      "refs": [
+        "osm:node/12961547201"
+      ],
+      "name": "Chigang Pagoda (赤岗塔)",
+      "alternateNames": [
+        "赤岗塔",
+        "Chigang Pagoda"
+      ],
+      "coordinates": [
+        113.318786,
+        23.104793
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961547201"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92075,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961547202",
+      "refs": [
+        "osm:node/12961547202"
+      ],
+      "name": "Chisha North (赤沙北)",
+      "alternateNames": [
+        "赤沙北",
+        "Chisha North"
+      ],
+      "coordinates": [
+        113.341282,
+        23.092885
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961547202"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92076,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176823950",
+      "refs": [
+        "osm:node/13176823950"
+      ],
+      "name": "Lejia Road (乐嘉路)",
+      "alternateNames": [
+        "乐嘉路",
+        "Lejia Road"
+      ],
+      "coordinates": [
+        113.255382,
+        23.173769
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176823950"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92077,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176823951",
+      "refs": [
+        "osm:node/13176823951"
+      ],
+      "name": "Yunxiao Road (云霄路)",
+      "alternateNames": [
+        "云霄路",
+        "Yunxiao Road"
+      ],
+      "coordinates": [
+        113.255363,
+        23.186157
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176823951"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92078,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510599",
+      "refs": [
+        "osm:node/12961510599"
+      ],
+      "name": "Guangzhou Gymnasium (广州体育馆)",
+      "alternateNames": [
+        "广州体育馆",
+        "Guangzhou Gymnasium"
+      ],
+      "coordinates": [
+        113.273025,
+        23.183799
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510599"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92079,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176837191",
+      "refs": [
+        "osm:node/13176837191"
+      ],
+      "name": "Tangxia (棠下)",
+      "alternateNames": [
+        "棠下",
+        "Tangxia"
+      ],
+      "coordinates": [
+        113.377069,
+        23.127933
+      ],
+      "line": "szline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline13",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176837191"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92080,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176837192",
+      "refs": [
+        "osm:node/13176837192"
+      ],
+      "name": "Tianhe Zhucun (天河珠村)",
+      "alternateNames": [
+        "天河珠村",
+        "Tianhe Zhucun"
+      ],
+      "coordinates": [
+        113.415278,
+        23.11908
+      ],
+      "line": "szline13",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline13",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176837192"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92081,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510596",
+      "refs": [
+        "osm:node/12961510596"
+      ],
+      "name": "Tangchong (棠涌)",
+      "alternateNames": [
+        "棠涌",
+        "Tangchong"
+      ],
+      "coordinates": [
+        113.248517,
+        23.198745
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510596"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92082,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510597",
+      "refs": [
+        "osm:node/12961510597"
+      ],
+      "name": "Xinshixu (新市墟)",
+      "alternateNames": [
+        "新市墟",
+        "Xinshixu"
+      ],
+      "coordinates": [
+        113.258237,
+        23.197195
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        },
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510597"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92083,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12961510598",
+      "refs": [
+        "osm:node/12961510598"
+      ],
+      "name": "Baiyun Culture Square (白云文化广场)",
+      "alternateNames": [
+        "白云文化广场",
+        "Baiyun Culture Square"
+      ],
+      "coordinates": [
+        113.271021,
+        23.195774
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12961510598"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92084,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176823952",
+      "refs": [
+        "osm:node/13176823952"
+      ],
+      "name": "Mawu (马务)",
+      "alternateNames": [
+        "马务",
+        "Mawu"
+      ],
+      "coordinates": [
+        113.258512,
+        23.204282
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176823952"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92085,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176837188",
+      "refs": [
+        "osm:node/13176837188"
+      ],
+      "name": "Hebian (鹤边)",
+      "alternateNames": [
+        "鹤边",
+        "Hebian"
+      ],
+      "coordinates": [
+        113.261217,
+        23.215668
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176837188"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92086,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176837189",
+      "refs": [
+        "osm:node/13176837189"
+      ],
+      "name": "Helong (鹤龙)",
+      "alternateNames": [
+        "鹤龙",
+        "Helong"
+      ],
+      "coordinates": [
+        113.266998,
+        23.225294
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176837189"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92087,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/13176837190",
+      "refs": [
+        "osm:node/13176837190"
+      ],
+      "name": "Pengbian (彭边)",
+      "alternateNames": [
+        "彭边",
+        "Pengbian"
+      ],
+      "coordinates": [
+        113.276033,
+        23.229742
+      ],
+      "line": "szline14",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline14",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13176837190"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92088,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12387014249",
+      "refs": [
+        "osm:node/12387014249"
+      ],
+      "name": "Maofengshan (帽峰山)",
+      "alternateNames": [
+        "帽峰山",
+        "Maofengshan"
+      ],
+      "coordinates": [
+        113.364971,
+        23.313699
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 14
+        }
+      ],
+      "kind": "rail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12387014249"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92089,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/12712348633",
+      "refs": [
+        "osm:node/12712348633"
+      ],
+      "name": "Zhuliao (竹料)",
+      "alternateNames": [
+        "竹料",
+        "Zhuliao"
+      ],
+      "coordinates": [
+        113.360854,
+        23.350405
+      ],
+      "line": "moeast",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "moeast",
+          "score": 14
+        }
+      ],
+      "kind": "rail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-09-29",
+        "source": "osm:start_date",
+        "date": "2025-09-29",
+        "latest": "2025-09-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12712348633"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92090,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/1412177325",
+      "refs": [
+        "osm:way/1412177325"
+      ],
+      "name": "Beishan (北山)",
+      "alternateNames": [
+        "北山",
+        "Beishan"
+      ],
+      "coordinates": [
+        113.369783,
+        23.087627
+      ],
+      "line": "szline12",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "szline12",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2025-06-29",
+        "source": "osm:start_date",
+        "date": "2025-06-29",
+        "latest": "2025-06-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1412177325"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 92091,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/6289527417",
+      "refs": [
+        "osm:node/6289527417"
+      ],
+      "name": "Xipingxi (西平西)",
+      "alternateNames": [
+        "西平西",
+        "Xipingxi"
+      ],
+      "coordinates": [
+        113.74045,
+        22.997435
+      ],
+      "line": "prdir_guangzhao",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "prdir_guangzhao",
+          "score": 6
+        },
+        {
+          "line": "dongguanline2",
+          "score": 1.67
+        },
+        {
+          "line": "gzline2",
+          "score": 0.67
+        },
+        {
+          "line": "gzt_thp2",
+          "score": 0.67
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6289527417"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-25",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

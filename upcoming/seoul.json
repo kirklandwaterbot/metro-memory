@@ -1,0 +1,93 @@
+{
+  "city": "seoul",
+  "entries": [
+    {
+      "id": "wd:Q109460545",
+      "refs": [
+        "wd:Q109460545"
+      ],
+      "name": "Gwacheon Information Town (과천정보타운)",
+      "alternateNames": [
+        "Gwacheon Information Town",
+        "과천정보타운"
+      ],
+      "coordinates": [
+        126.97958,
+        37.412401
+      ],
+      "line": "SeoulSubway4Hoseon",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SeoulSubway4Hoseon",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109460545"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-17",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135108398",
+      "refs": [
+        "wd:Q135108398"
+      ],
+      "name": "International Theme Park (국제테마파크)",
+      "alternateNames": [
+        "International Theme Park",
+        "국제테마파크"
+      ],
+      "coordinates": [
+        126.786944,
+        37.281389
+      ],
+      "line": "SeoulLightRailTransitSeohaeseon",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SeoulLightRailTransitSeohaeseon",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135108398"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-17",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

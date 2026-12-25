@@ -1,0 +1,87 @@
+{
+  "city": "nagpur",
+  "entries": [
+    {
+      "id": "wd:Q61367849",
+      "refs": [
+        "wd:Q61367849"
+      ],
+      "name": "Eco Park",
+      "alternateNames": [],
+      "coordinates": [
+        79.040875,
+        21.030622
+      ],
+      "line": "NAGPORANGELI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "NAGPORANGELI",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61367849"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q61367854",
+      "refs": [
+        "wd:Q61367854"
+      ],
+      "name": "Metro City",
+      "alternateNames": [],
+      "coordinates": [
+        79.039014,
+        21.025015
+      ],
+      "line": "NAGPORANGELI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "NAGPORANGELI",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61367854"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

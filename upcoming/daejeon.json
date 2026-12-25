@@ -339,14 +339,11 @@
       "refs": [
         "osm:node/11115459432"
       ],
-      "name": "Yongdu (용두)",
-      "alternateNames": [
-        "용두",
-        "Yongdu"
-      ],
+      "name": "용두",
+      "alternateNames": [],
       "coordinates": [
-        127.399794,
-        36.33291
+        127.399882,
+        36.332769
       ],
       "line": "daejeon1",
       "lineOverride": null,
@@ -358,7 +355,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "proposed",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,

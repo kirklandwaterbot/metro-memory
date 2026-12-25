@@ -1,0 +1,41 @@
+{
+  "city": "santiago",
+  "entries": [
+    {
+      "id": "wd:Q18644319",
+      "refs": [
+        "wd:Q18644319"
+      ],
+      "name": "Lo Errázuriz",
+      "alternateNames": [],
+      "coordinates": [
+        -70.722806,
+        -33.4905
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18644319"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-17",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

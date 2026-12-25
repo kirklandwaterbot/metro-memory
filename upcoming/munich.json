@@ -1,0 +1,89 @@
+{
+  "city": "munich",
+  "entries": [
+    {
+      "id": "wd:Q124347549",
+      "refs": [
+        "wd:Q124347549"
+      ],
+      "name": "Baumschule Laim",
+      "alternateNames": [
+        "U-Bahnhof Baumschule Laim"
+      ],
+      "coordinates": [
+        11.484833,
+        48.136833
+      ],
+      "line": "MunichUBahn_UbahnU5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MunichUBahn_UbahnU5",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124347549"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135925597",
+      "refs": [
+        "wd:Q135925597"
+      ],
+      "name": "U-Bahnhof Martinsried",
+      "alternateNames": [],
+      "coordinates": [
+        11.457413,
+        48.108428
+      ],
+      "line": "MunichUBahn_UbahnU6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MunichUBahn_UbahnU6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135925597"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-14",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

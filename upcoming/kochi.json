@@ -1,0 +1,120 @@
+{
+  "city": "kochi",
+  "entries": [
+    {
+      "id": "osm:node/7944686345",
+      "refs": [
+        "osm:node/7944686345"
+      ],
+      "name": "InfoPark I",
+      "alternateNames": [],
+      "coordinates": [
+        76.362724,
+        10.008351
+      ],
+      "line": "KOCHI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KOCHI",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026-12",
+        "source": "osm",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2027-08",
+        "source": "web",
+        "date": "2027-08-01",
+        "latest": "2027-08-31",
+        "precision": "month"
+      },
+      "expected": {
+        "raw": "2027-08",
+        "source": "web",
+        "date": "2027-08-01",
+        "latest": "2027-08-31",
+        "precision": "month"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-21",
+          "from": "2026-12",
+          "to": "2027-08",
+          "source": "web"
+        }
+      ],
+      "status": "scheduled",
+      "statusReason": "expected 2027-08",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7944686345"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-21",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027-08",
+        "url": "https://beeworker.in/blog-details.php?p=117",
+        "tier": 3,
+        "quote": "Kochi Metro Rail Ltd (KMRL) is now working to an August 2027 target."
+      },
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1288338936",
+      "refs": [
+        "osm:way/1288338936"
+      ],
+      "name": "Cochin SEZ",
+      "alternateNames": [],
+      "coordinates": [
+        76.345678,
+        10.005856
+      ],
+      "line": "KOCHI",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KOCHI",
+          "score": 2
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1288338936"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-11",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

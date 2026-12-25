@@ -4,20 +4,22 @@
     {
       "id": "wd:Q141567455",
       "refs": [
-        "wd:Q141567455"
+        "wd:Q141567455",
+        "osm:node/2335210905",
+        "osm:node/2335210906"
       ],
       "name": "Zuidpoort",
       "alternateNames": [],
       "coordinates": [
-        4.363906,
-        52.008167
+        4.364341,
+        52.008386
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
       "kind": "tram",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "unknown",
       "osmOpening": null,
       "wikidataOpening": {
@@ -42,10 +44,223 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q141567455"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/2335210905"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/2335210906"
         }
       ],
       "webCheck": null,
       "firstSeen": "2026-12-02",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1999885337",
+      "refs": [
+        "osm:node/1999885337",
+        "osm:node/1999885398"
+      ],
+      "name": "Berlageweg",
+      "alternateNames": [],
+      "coordinates": [
+        4.376789,
+        51.995997
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1999885337"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1999885398"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/2349089351",
+      "refs": [
+        "osm:node/2349089351",
+        "osm:node/2349089352"
+      ],
+      "name": "Mekelpark",
+      "alternateNames": [],
+      "coordinates": [
+        4.373882,
+        51.999641
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/2349089351"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/2349089352"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/10683344499",
+      "refs": [
+        "osm:node/10683344499",
+        "osm:node/10964995915"
+      ],
+      "name": "Schoemakerstraat",
+      "alternateNames": [],
+      "coordinates": [
+        4.379534,
+        51.996113
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10683344499"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10964995915"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5751467893",
+      "refs": [
+        "osm:node/5751467893",
+        "osm:node/5751467894"
+      ],
+      "name": "Julianalaan",
+      "alternateNames": [],
+      "coordinates": [
+        4.368297,
+        52.005862
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5751467893"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5751467894"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/10683361284",
+      "refs": [
+        "osm:node/10683361284",
+        "osm:node/11054477617"
+      ],
+      "name": "Aula",
+      "alternateNames": [],
+      "coordinates": [
+        4.371552,
+        52.003003
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10683361284"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11054477617"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
       "promotedOn": null,
       "featureId": null
     }

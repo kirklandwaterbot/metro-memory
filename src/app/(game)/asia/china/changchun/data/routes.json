@@ -13594,6 +13594,52 @@
         "order": 6,
         "auto_filled": "station-extension"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.321128,
+            43.786327
+          ],
+          [
+            125.32104,
+            43.76084
+          ]
+        ]
+      },
+      "properties": {
+        "line": "changchun1",
+        "name": "Line 1",
+        "color": "#ee3e41",
+        "order": 1,
+        "auto_generated": "upcoming-stations"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.32104,
+            43.76084
+          ],
+          [
+            125.32087,
+            43.75433
+          ]
+        ]
+      },
+      "properties": {
+        "line": "changchun1",
+        "name": "Line 1",
+        "color": "#ee3e41",
+        "order": 1,
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }

@@ -1,0 +1,217 @@
+{
+  "city": "fuzhou",
+  "entries": [
+    {
+      "id": "wd:Q142372789",
+      "refs": [
+        "wd:Q142372789"
+      ],
+      "name": "Wenwusha / Guoji Xuexiao",
+      "alternateNames": [
+        "文武砂·国际学校"
+      ],
+      "coordinates": [
+        119.600108,
+        25.874389
+      ],
+      "line": "fuzhou6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fuzhou6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-01",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/articles/fuzhou-line-6-eastern-extension)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142372789"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-25",
+        "opened": true,
+        "openedOn": "2026-12-01",
+        "announcedDate": "2026-12-01",
+        "url": "https://www.metroman.cn/en/articles/fuzhou-line-6-eastern-extension",
+        "tier": 1,
+        "quote": "At 09:00 on 1 December 2026, Fuzhou Metro Line 6 opened five stations beyond Wanshou. ... Wenwusha · Guoji Xuexiao and Shibakongzha."
+      },
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 147,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142372813",
+      "refs": [
+        "wd:Q142372813"
+      ],
+      "name": "Wansha / Sanzhong Binhai",
+      "alternateNames": [
+        "万沙·三中滨海"
+      ],
+      "coordinates": [
+        119.606196,
+        25.898268
+      ],
+      "line": "fuzhou6",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fuzhou6",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-01",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-01",
+        "source": "wikidata",
+        "date": "2026-12-01",
+        "latest": "2026-12-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/articles/fuzhou-line-6-eastern-extension)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142372813"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-25",
+        "opened": true,
+        "openedOn": "2026-12-01",
+        "announcedDate": "2026-12-01",
+        "url": "https://www.metroman.cn/en/articles/fuzhou-line-6-eastern-extension",
+        "tier": 1,
+        "quote": "Heading east from Wanshou, the stops are Wansha · Sanzhong Binhai, Binhai CBD, Shawei, Wenwusha · Guoji Xuexiao and Shibakongzha."
+      },
+      "firstSeen": "2026-12-24",
+      "promotedOn": "2026-12-25",
+      "featureId": 148,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/916922045",
+      "refs": [
+        "osm:way/916922045"
+      ],
+      "name": "福州南站甬广场",
+      "alternateNames": [],
+      "coordinates": [
+        119.388032,
+        25.989527
+      ],
+      "line": "fuzhou5",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fuzhou5",
+          "score": 16
+        },
+        {
+          "line": "fuzhou1",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2023-09-30",
+        "source": "osm",
+        "date": "2023-09-30",
+        "latest": "2023-09-30",
+        "precision": "day"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2023-09-28",
+        "source": "web",
+        "date": "2023-09-28",
+        "latest": "2023-09-28",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2023-09-30",
+        "source": "osm",
+        "date": "2023-09-30",
+        "latest": "2023-09-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E5%8D%97%E7%AB%99)",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/916922045"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-25",
+        "opened": true,
+        "openedOn": "2023-09-28",
+        "announcedDate": "2023-09-28",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E5%8D%97%E7%AB%99",
+        "tier": 2,
+        "quote": "甬广场站房...于2023年9月28日随福厦高铁的通车而启用"
+      },
+      "firstSeen": "2026-12-25",
+      "promotedOn": "2026-12-25",
+      "featureId": 149,
+      "promotionConfidence": "confirmed"
+    }
+  ]
+}

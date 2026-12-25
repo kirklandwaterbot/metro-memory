@@ -1,0 +1,785 @@
+{
+  "city": "pune",
+  "entries": [
+    {
+      "id": "wd:Q121139922",
+      "refs": [
+        "wd:Q121139922"
+      ],
+      "name": "Shivaji Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        73.849544,
+        18.532716
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2023-08",
+        "source": "web",
+        "date": "2023-08-01",
+        "latest": "2023-08-31",
+        "precision": "month"
+      },
+      "expected": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.punemetrorail.org/station/shivaji-nagar/)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121139922"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-16",
+        "opened": true,
+        "openedOn": "2023-08-01",
+        "announcedDate": "2023-08",
+        "url": "https://www.punemetrorail.org/station/shivaji-nagar/",
+        "tier": 1,
+        "quote": "opened\":{\"wt\":\"{{Start date and age|df=yes|2023|08|01}}\"}"
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": "2026-12-16",
+      "featureId": 46,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142010465",
+      "refs": [
+        "wd:Q142010465",
+        "osm:node/13647113368"
+      ],
+      "name": "Balewadi High Street",
+      "alternateNames": [],
+      "coordinates": [
+        73.774838,
+        18.570512
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 12
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2026-11-25",
+        "source": "osm:start_date",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-25",
+        "source": "web",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142010465"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647113368"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-16",
+        "opened": true,
+        "openedOn": "2026-11-25",
+        "announcedDate": "2026-11-25",
+        "url": "https://www.instagram.com/p/DgJ1nQLDSjq/?hl=en",
+        "tier": 3,
+        "quote": "Opening Date:** 25th November 2026 ⏰ **Time:** 3:30 PM onwards **New Stations:** PMR 13 – Balewadi High Street"
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": "2026-12-21",
+      "featureId": 48,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142018889",
+      "refs": [
+        "wd:Q142018889"
+      ],
+      "name": "Balewadi Phata",
+      "alternateNames": [],
+      "coordinates": [
+        73.779767,
+        18.564186
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-25",
+        "source": "web",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://railzi.com/stories/pune-metro-line-3-hinjewadi-shivajinagar)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018889"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-16",
+        "opened": true,
+        "openedOn": "2026-11-25",
+        "announcedDate": "2026-11-25",
+        "url": "https://railzi.com/stories/pune-metro-line-3-hinjewadi-shivajinagar",
+        "tier": 1,
+        "quote": "Balewadi High Street and Balewadi Phata opened on 25 November ..."
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": "2026-12-16",
+      "featureId": 47,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142018998",
+      "refs": [
+        "wd:Q142018998",
+        "osm:node/13647113366"
+      ],
+      "name": "Baner Gaon",
+      "alternateNames": [],
+      "coordinates": [
+        73.790598,
+        18.559196
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 7
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-11-25",
+        "source": "web",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "web",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-21",
+          "from": "2027",
+          "to": "2026-11-25",
+          "source": "web"
+        }
+      ],
+      "status": "due",
+      "statusReason": "opening window started 2026-11-25",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018998"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647113366"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-21",
+        "opened": true,
+        "openedOn": "2026-11-25",
+        "announcedDate": "2026-11-25",
+        "url": "https://realtyconnect.tech/baner-gaon-balewadi-phata-shivajinagar-metro-prices-opening-status/",
+        "tier": 3,
+        "quote": "Balewadi Phata and Balewadi High Street opened on November 25, 2026, taking Pune Metro Line 3 to 19 operational stations."
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019136",
+      "refs": [
+        "wd:Q142019136",
+        "osm:node/13647113365"
+      ],
+      "name": "Baner Pashan Link Road",
+      "alternateNames": [],
+      "coordinates": [
+        73.797667,
+        18.554955
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 7
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2026-12",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "expected": {
+        "raw": "2026-12",
+        "source": "web",
+        "date": "2026-12-01",
+        "latest": "2026-12-31",
+        "precision": "month"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-21",
+          "from": "2027",
+          "to": "2026-12",
+          "source": "web"
+        }
+      ],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-01",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019136"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647113365"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-21",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-12",
+        "url": "https://www.magicbricks.com/news/pune-metro-pink-line---2-more-stations-in-baner-to-open-in-december-2026-kamb/152911.html",
+        "tier": 3,
+        "quote": "both stations are awaiting the final safety inspection ... services could begin in the first week of December 2026"
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019589",
+      "refs": [
+        "wd:Q142019589",
+        "osm:node/7944597700"
+      ],
+      "name": "Bhosalenagar RBI",
+      "alternateNames": [],
+      "coordinates": [
+        73.836692,
+        18.536371
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 7
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2027",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "expected": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2027",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019589"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7944597700"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-22",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027",
+        "url": "https://en.wikipedia.org/wiki/Pink_Line_(Pune_Metro)",
+        "tier": 2,
+        "quote": "Bhosale Nagar - RBI, भोसले नगर - आरबीआय, 2027."
+      },
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13647412354",
+      "refs": [
+        "osm:node/13647412354"
+      ],
+      "name": "Akurdi",
+      "alternateNames": [],
+      "coordinates": [
+        73.784747,
+        18.65116
+      ],
+      "line": "PUNE1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE1",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647412354"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13647412355",
+      "refs": [
+        "osm:node/13647412355"
+      ],
+      "name": "Chinchwad",
+      "alternateNames": [],
+      "coordinates": [
+        73.794931,
+        18.639173
+      ],
+      "line": "PUNE1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE1",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647412355"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13647412352",
+      "refs": [
+        "osm:node/13647412352"
+      ],
+      "name": "Nigdi",
+      "alternateNames": [],
+      "coordinates": [
+        73.778398,
+        18.658399
+      ],
+      "line": "PUNE1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE1",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647412352"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13647412351",
+      "refs": [
+        "osm:node/13647412351"
+      ],
+      "name": "Bhakti Shakti",
+      "alternateNames": [],
+      "coordinates": [
+        73.774575,
+        18.662561
+      ],
+      "line": "PUNE1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE1",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2029",
+        "source": "osm",
+        "date": "2029-01-01",
+        "latest": "2029-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2029",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13647412351"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7944584969",
+      "refs": [
+        "osm:node/7944584969"
+      ],
+      "name": "Range Hills",
+      "alternateNames": [],
+      "coordinates": [
+        73.845807,
+        18.550287
+      ],
+      "line": "PUNE1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE1",
+          "score": 8
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7944584969"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7944597693",
+      "refs": [
+        "osm:node/7944597693"
+      ],
+      "name": "Kalyani Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        73.905866,
+        18.549237
+      ],
+      "line": "PUNE2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE2",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7944597693"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1482521088",
+      "refs": [
+        "osm:way/1482521088"
+      ],
+      "name": "Shivaji Chowk",
+      "alternateNames": [],
+      "coordinates": [
+        73.737349,
+        18.592393
+      ],
+      "line": "PUNE3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "PUNE3",
+          "score": 11
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1482521088"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-21",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

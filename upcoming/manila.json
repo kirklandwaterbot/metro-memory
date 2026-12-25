@@ -1,0 +1,782 @@
+{
+  "city": "manila",
+  "entries": [
+    {
+      "id": "osm:way/910344270",
+      "refs": [
+        "osm:way/910344270",
+        "wd:Q140436294"
+      ],
+      "name": "North Avenue",
+      "alternateNames": [],
+      "coordinates": [
+        121.03207,
+        14.655152
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 13
+        },
+        {
+          "line": "ManilaLRT1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/910344270"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436294"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q5284647",
+      "refs": [
+        "wd:Q5284647"
+      ],
+      "name": "Divisoria",
+      "alternateNames": [
+        "Estasyong Divisoria"
+      ],
+      "coordinates": [
+        120.967778,
+        14.602933
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5284647"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q5303842",
+      "refs": [
+        "wd:Q5303842"
+      ],
+      "name": "Doña Carmen MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.07827,
+        14.7051
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5303842"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q6863607",
+      "refs": [
+        "wd:Q6863607"
+      ],
+      "name": "Mindanao Avenue MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.06111,
+        14.73278
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6863607"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7054028",
+      "refs": [
+        "wd:Q7054028"
+      ],
+      "name": "North Avenue Grand Central",
+      "alternateNames": [
+        "Estasyong North Avenue Grand Central"
+      ],
+      "coordinates": [
+        121.028056,
+        14.655833
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7054028"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7191696",
+      "refs": [
+        "wd:Q7191696"
+      ],
+      "name": "Pier 4",
+      "alternateNames": [
+        "Estasyong Pier 4"
+      ],
+      "coordinates": [
+        120.961536,
+        14.603531
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7191696"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7271608",
+      "refs": [
+        "wd:Q7271608"
+      ],
+      "name": "Quezon Memorial",
+      "alternateNames": [],
+      "coordinates": [
+        121.047222,
+        14.652222
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7271608"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7307928",
+      "refs": [
+        "wd:Q7307928"
+      ],
+      "name": "Regalado Avenue MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.06811,
+        14.70649
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7307928"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7397230",
+      "refs": [
+        "wd:Q7397230"
+      ],
+      "name": "Sacred Heart MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.085028,
+        14.753889
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7397230"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q7894520",
+      "refs": [
+        "wd:Q7894520"
+      ],
+      "name": "University Avenue MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.05491,
+        14.65503
+      ],
+      "line": "ManilaMRT7",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ManilaMRT7",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7894520"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q16989915",
+      "refs": [
+        "wd:Q16989915"
+      ],
+      "name": "Manggahan MRT",
+      "alternateNames": [],
+      "coordinates": [
+        121.08731,
+        14.69751
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16989915"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109284477",
+      "refs": [
+        "wd:Q109284477"
+      ],
+      "name": "East Valenzuela",
+      "alternateNames": [],
+      "coordinates": [
+        121.01609,
+        14.7012
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109284477"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q113468683",
+      "refs": [
+        "wd:Q113468683"
+      ],
+      "name": "Quirino Highway",
+      "alternateNames": [],
+      "coordinates": [
+        121.02834,
+        14.68951
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113468683"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137884081",
+      "refs": [
+        "wd:Q137884081"
+      ],
+      "name": "Ortigas",
+      "alternateNames": [
+        "Estasyong Ortigas"
+      ],
+      "coordinates": [
+        121.064261,
+        14.587419
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137884081"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140436287",
+      "refs": [
+        "wd:Q140436287"
+      ],
+      "name": "Tandang Sora",
+      "alternateNames": [],
+      "coordinates": [
+        121.0314,
+        14.6792
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436287"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140436297",
+      "refs": [
+        "wd:Q140436297"
+      ],
+      "name": "East Avenue",
+      "alternateNames": [],
+      "coordinates": [
+        121.050639,
+        14.63683
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436297"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140436301",
+      "refs": [
+        "wd:Q140436301"
+      ],
+      "name": "Camp Aguinaldo",
+      "alternateNames": [],
+      "coordinates": [
+        121.0617,
+        14.6192
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436301"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140436308",
+      "refs": [
+        "wd:Q140436308"
+      ],
+      "name": "Shaw Boulevard",
+      "alternateNames": [],
+      "coordinates": [
+        121.0633,
+        14.5761
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436308"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q140436315",
+      "refs": [
+        "wd:Q140436315"
+      ],
+      "name": "Bonifacio Global City",
+      "alternateNames": [],
+      "coordinates": [
+        121.05483,
+        14.549355
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140436315"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141431215",
+      "refs": [
+        "wd:Q141431215"
+      ],
+      "name": "Kalayaan Avenue",
+      "alternateNames": [],
+      "coordinates": [
+        121.056018,
+        14.558436
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141431215"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

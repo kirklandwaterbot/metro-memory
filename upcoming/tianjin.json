@@ -19,11 +19,11 @@
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "tianjin7",
+          "line": "tianjin4",
           "score": 3
         },
         {
-          "line": "tianjin4",
+          "line": "tianjin7",
           "score": 3
         }
       ],
@@ -96,8 +96,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.railwaygazette.com/data/knowledge-hub/organisation-categories/organisation-countries/china-organisations/tianjin-rail-transit-group-trt/)",
       "sources": [
         {
           "type": "wikidata",
@@ -105,17 +105,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-15",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/ZHONGBEI%20Station/8078224",
-        "tier": 3,
-        "quote": "it was put into operation on November 28, 2026."
+        "url": "https://www.railwaygazette.com/data/knowledge-hub/organisation-categories/organisation-countries/china-organisations/tianjin-rail-transit-group-trt/",
+        "tier": 1,
+        "quote": "The Line 8 extension north and west across the city centre to Zhongbei opened on November 28 2026"
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-15",
+      "featureId": 282,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309740",
@@ -375,8 +376,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro))",
       "sources": [
         {
           "type": "wikidata",
@@ -384,17 +385,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-15",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/L%C3%BCshui%20Park%20Station/8078154",
-        "tier": 3,
-        "quote": "On November 28, 2026, the connection to Tianjin Metro Line 8 opened for operation."
+        "url": "https://en.wikipedia.org/wiki/Line_8_(Tianjin_Metro)",
+        "tier": 2,
+        "quote": "Phase 1 and the western extension from Zhongbei to Lushuidao opened on 28 November 2026."
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-15",
+      "featureId": 283,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309744",
@@ -444,8 +446,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-11-28",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/tianjin/stations/lanpinglu)",
       "sources": [
         {
           "type": "wikidata",
@@ -453,17 +455,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/fr/item/Station%20Lanpinglu/8078202",
-        "tier": 3,
-        "quote": "Le 28 novembre 2026, la station Lanpinglu a été mise en service."
+        "url": "https://www.metroman.cn/en/cities/tianjin/stations/lanpinglu",
+        "tier": 1,
+        "quote": "Data version: 2026-11-29 ... LANPINGLU Station, served by Line 8 ... First and last departures from this station are listed"
       },
       "firstSeen": "2026-12-04",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-16",
+      "featureId": 284,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q142309745",
@@ -522,7 +525,7 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-23",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
@@ -591,13 +594,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://baike.baidu.com/en/item/CHENGDUDAO%20Station/8078189",
+        "url": "https://www.chinadaily.com.cn/a/202612/01/WS6b0e2307e4b03ebf8519f933.html",
         "tier": 3,
-        "quote": "On November 28, 2026, it opened for operation with the Phase I and Extension Projects of Tianjin Metro Line 8."
+        "quote": "Tianjin Metro Line 8 ... officially launched its trial operation on Saturday. ... Chengdudao Station obtained the first three-star green urban rail transit building pre-certification in northern China."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
@@ -724,13 +727,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-16",
         "opened": null,
         "openedOn": null,
         "announcedDate": null,
-        "url": null,
+        "url": "https://mapcarta.com/W1472898848",
         "tier": 3,
-        "quote": null
+        "quote": "Renmingongyuan is a metro station in Tianjin Municipality, Tianjin."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
@@ -933,13 +936,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-18",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
-        "url": "https://www.facebook.com/CRCCNews/videos/crccupdates-a-new-chapter-for-smart-urban-transit-in-tianjin-china-on-november-2/2616829525466263/",
+        "url": "https://baike.baidu.com/en/item/Yishan%20Road%20Station/8078284",
         "tier": 3,
-        "quote": "On November 28, Phase I and the extension of Tianjin Metro Line 8 ... officially opened to traffic."
+        "quote": "it was put into operation on November 28, 2026."
       },
       "firstSeen": "2026-12-04",
       "promotedOn": null,
@@ -1002,15 +1005,241 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-04",
+        "checkedOn": "2026-12-18",
         "opened": true,
         "openedOn": "2026-11-28",
         "announcedDate": "2026-11-28",
         "url": "https://baike.baidu.com/en/item/Changtaihedong%20Station/8078054",
         "tier": 3,
-        "quote": "On November 28, 2026, Changtaihedong Station was opened and entered service along with the opening of the Tianjin Rail Transit Line 8 Phase I Project and Extension Project."
+        "quote": "On November 28, 2026, Changtaihedong Station was opened and entered service..."
       },
       "firstSeen": "2026-12-04",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7930649661",
+      "refs": [
+        "osm:node/7930649661"
+      ],
+      "name": "梨双路北",
+      "alternateNames": [],
+      "coordinates": [
+        117.327591,
+        39.050174
+      ],
+      "line": "tianjin1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7930649661"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4708113057",
+      "refs": [
+        "osm:node/4708113057"
+      ],
+      "name": "上郭庄",
+      "alternateNames": [],
+      "coordinates": [
+        117.364641,
+        39.039011
+      ],
+      "line": "tianjin1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "tianjin1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4708113057"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12446573860",
+      "refs": [
+        "osm:node/12446573860"
+      ],
+      "name": "欣嘉园西",
+      "alternateNames": [],
+      "coordinates": [
+        117.600817,
+        39.122539
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12446573860"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/12446573859",
+      "refs": [
+        "osm:node/12446573859"
+      ],
+      "name": "欣嘉园北",
+      "alternateNames": [],
+      "coordinates": [
+        117.610144,
+        39.127564
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12446573859"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8242742761",
+      "refs": [
+        "osm:node/8242742761"
+      ],
+      "name": "欣嘉园",
+      "alternateNames": [],
+      "coordinates": [
+        117.627293,
+        39.124851
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8242742761"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/8036807177",
+      "refs": [
+        "osm:node/8036807177"
+      ],
+      "name": "欣嘉园东",
+      "alternateNames": [],
+      "coordinates": [
+        117.642954,
+        39.119371
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8036807177"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-10",
       "promotedOn": null,
       "featureId": null
     }

@@ -1,0 +1,77 @@
+{
+  "city": "samara",
+  "entries": [
+    {
+      "id": "wd:Q4122829",
+      "refs": [
+        "wd:Q4122829"
+      ],
+      "name": "Vokzalnaya",
+      "alternateNames": [],
+      "coordinates": [
+        50.120472,
+        53.186097
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4122829"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q65177943",
+      "refs": [
+        "wd:Q65177943"
+      ],
+      "name": "Teatralnaya",
+      "alternateNames": [],
+      "coordinates": [
+        50.101892,
+        53.195739
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q65177943"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-16",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "city": "madrid",
+  "entries": [
+    {
+      "id": "wd:Q115843138",
+      "refs": [
+        "wd:Q115843138"
+      ],
+      "name": "Madrid Río",
+      "alternateNames": [],
+      "coordinates": [
+        -3.706667,
+        40.396944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115843138"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q115860832",
+      "refs": [
+        "wd:Q115860832"
+      ],
+      "name": "Comillas",
+      "alternateNames": [],
+      "coordinates": [
+        -3.713289,
+        40.392687
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115860832"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-13",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1173,6 +1173,218 @@
       "firstSeen": "2026-12-08",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "wd:Q142860776",
+      "refs": [
+        "wd:Q142860776"
+      ],
+      "name": "Xingchuang Lu (Guoji Bolan Zhongxin Bei) (兴创路（国际博览中心北）)",
+      "alternateNames": [
+        "Xingchuang Lu (Guoji Bolan Zhongxin Bei)",
+        "兴创路（国际博览中心北）"
+      ],
+      "coordinates": [
+        125.32104,
+        43.76084
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-21",
+        "source": "web",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://zh.wikipedia.org/wiki/%E5%85%B4%E5%88%9B%E8%B7%AF%EF%BC%88%E5%9B%BD%E9%99%85%E5%8D%9A%E8%A7%88%E4%B8%AD%E5%BF%83%E5%8C%97%EF%BC%89%E7%AB%99)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860776"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-23",
+        "opened": true,
+        "openedOn": "2026-12-21",
+        "announcedDate": "2026-12-21",
+        "url": "https://zh.wikipedia.org/wiki/%E5%85%B4%E5%88%9B%E8%B7%AF%EF%BC%88%E5%9B%BD%E9%99%85%E5%8D%9A%E8%A7%88%E4%B8%AD%E5%BF%83%E5%8C%97%EF%BC%89%E7%AB%99",
+        "tier": 2,
+        "quote": "于2026年12月21日开通"
+      },
+      "firstSeen": "2026-12-22",
+      "promotedOn": "2026-12-23",
+      "featureId": 239,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142860780",
+      "refs": [
+        "wd:Q142860780"
+      ],
+      "name": "Xingbo Lu (Guoji Bolan Zhongxin Nan) (兴博路（国际博览中心南）)",
+      "alternateNames": [
+        "Xingbo Lu (Guoji Bolan Zhongxin Nan)",
+        "兴博路（国际博览中心南）"
+      ],
+      "coordinates": [
+        125.32087,
+        43.75433
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-21",
+        "source": "web",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Line_1_(Changchun_Rail_Transit))",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860780"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-24",
+        "opened": true,
+        "openedOn": "2026-12-21",
+        "announcedDate": "2026-12-21",
+        "url": "https://en.wikipedia.org/wiki/Line_1_(Changchun_Rail_Transit)",
+        "tier": 2,
+        "quote": "In this phase, 4 out of 6 stations commenced operations on 21 December 2026."
+      },
+      "firstSeen": "2026-12-22",
+      "promotedOn": "2026-12-24",
+      "featureId": 240,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142860769",
+      "refs": [
+        "wd:Q142860769"
+      ],
+      "name": "Hongshi (红石)",
+      "alternateNames": [
+        "Hongshi",
+        "红石"
+      ],
+      "coordinates": [
+        125.3207,
+        43.77193
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-21",
+        "source": "web",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-21",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860769"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-23",
+        "opened": true,
+        "openedOn": "2026-12-21",
+        "announcedDate": "2026-12-21",
+        "url": "https://baike.baidu.com/en/item/Hongshi%20Station/8718585",
+        "tier": 3,
+        "quote": "on December 21, 2026, it opened for initial operation along with the Changchun Rail Transit Line 1 South Extension Line"
+      },
+      "firstSeen": "2026-12-22",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

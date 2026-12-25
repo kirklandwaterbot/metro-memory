@@ -54,8 +54,8 @@
           "source": "web"
         }
       ],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-01",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Qalqaman,_Almaty)",
       "sources": [
         {
           "type": "wikidata",
@@ -63,15 +63,57 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-06",
+        "checkedOn": "2026-12-13",
         "opened": true,
         "openedOn": "2026-12-01",
         "announcedDate": "2026-12-01",
-        "url": "https://en.tengrinews.kz/news_overview/new-metro-station-opens-in-almaty-photo-report-275169/",
-        "tier": 3,
-        "quote": "The long-awaited \"Kalkaman\" metro station has finally opened in Almaty following several delays."
+        "url": "https://en.wikipedia.org/wiki/Qalqaman,_Almaty",
+        "tier": 2,
+        "quote": "it opened on 1 December 2026 as a one-station extension from Bauyrjan Momyshuly"
       },
       "firstSeen": "2026-12-06",
+      "promotedOn": "2026-12-13",
+      "featureId": 11,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q48969011",
+      "refs": [
+        "wd:Q48969011"
+      ],
+      "name": "Zapadny Bus",
+      "alternateNames": [],
+      "coordinates": [
+        76.7972,
+        43.2142
+      ],
+      "line": "ALA1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "ALA1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48969011"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-20",
       "promotedOn": null,
       "featureId": null
     }

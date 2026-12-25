@@ -1,0 +1,66 @@
+{
+  "city": "goldcoast",
+  "entries": [
+    {
+      "id": "wd:Q141036963",
+      "refs": [
+        "wd:Q141036963"
+      ],
+      "name": "Second Avenue Burleigh",
+      "alternateNames": [],
+      "coordinates": [
+        153.448389,
+        -28.084239
+      ],
+      "line": "Glink",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Glink",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-08-09",
+        "source": "wikidata",
+        "date": "2026-08-09",
+        "latest": "2026-08-09",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "overdue",
+      "statusReason": "expected by 2026-08-09; no confirmation it opened yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141036963"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-24",
+        "opened": null,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": null,
+        "tier": 3,
+        "quote": null
+      },
+      "firstSeen": "2026-12-10",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
