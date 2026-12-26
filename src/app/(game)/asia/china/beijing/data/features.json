@@ -3272,12 +3272,17 @@
       },
       "properties": {
         "id": 131,
-        "name": "Tongzhou Beiguan",
-        "display_name": "Tongzhou Beiguan (通州北关)",
+        "name": "Canal Business District",
+        "display_name": "Canal Business District (运河商务区)",
         "alternate_names": [
+          "Canal Business District",
+          "运河商务区",
+          "運河商務區",
+          "yun he shang wu qu",
           "Tongzhou Beiguan",
           "通州北关",
           "通州北關",
+          "Yunhe Shangwuqu",
           "Tongzhoubeiguan",
           "tong zhou bei guan",
           "Tōngzhōubĕiguān"
@@ -14418,6 +14423,496 @@
         ]
       },
       "id": 575
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.472061,
+          39.914571
+        ]
+      },
+      "properties": {
+        "id": 576,
+        "name": "Hongmiao",
+        "display_name": "Hongmiao (红庙)",
+        "alternate_names": [
+          "Hongmiao",
+          "红庙",
+          "紅廟",
+          "hong miao"
+        ],
+        "line": "beijing22",
+        "order": 0
+      },
+      "id": 576
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.48381,
+          39.91426
+        ]
+      },
+      "properties": {
+        "id": 577,
+        "name": "Ciyunsi",
+        "display_name": "Ciyunsi (慈云寺)",
+        "alternate_names": [
+          "Ciyunsi",
+          "慈云寺",
+          "慈雲寺",
+          "ci yun si"
+        ],
+        "line": "beijing22",
+        "order": 1
+      },
+      "id": 577
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.51524,
+          39.91569
+        ]
+      },
+      "properties": {
+        "id": 578,
+        "name": "Ganluyuan",
+        "display_name": "Ganluyuan (甘露园)",
+        "alternate_names": [
+          "Ganluyuan",
+          "甘露园",
+          "甘露園",
+          "gan lu yuan"
+        ],
+        "line": "beijing22",
+        "order": 2
+      },
+      "id": 578
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.55805,
+          39.91491
+        ]
+      },
+      "properties": {
+        "id": 579,
+        "name": "Dingfuzhuang",
+        "display_name": "Dingfuzhuang (定福庄)",
+        "alternate_names": [
+          "Dingfuzhuang",
+          "定福庄",
+          "定福莊",
+          "ding fu zhuang"
+        ],
+        "line": "beijing22",
+        "order": 3
+      },
+      "id": 579
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.593167,
+          39.908067
+        ]
+      },
+      "properties": {
+        "id": 580,
+        "name": "Guanzhuang",
+        "display_name": "Guanzhuang (管庄)",
+        "alternate_names": [
+          "Guanzhuang",
+          "管庄",
+          "管莊",
+          "guan zhuang",
+          "Guaanzhuang"
+        ],
+        "line": "beijing22",
+        "order": 4
+      },
+      "id": 580
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6357,
+          39.91201
+        ]
+      },
+      "properties": {
+        "id": 581,
+        "name": "Yongshun",
+        "display_name": "Yongshun (永顺)",
+        "alternate_names": [
+          "Yongshun",
+          "永顺",
+          "永順",
+          "yong shun"
+        ],
+        "line": "beijing22",
+        "order": 5
+      },
+      "id": 581
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.655596,
+          39.917472
+        ]
+      },
+      "properties": {
+        "id": 582,
+        "name": "Canal Business District",
+        "display_name": "Canal Business District (运河商务区)",
+        "alternate_names": [
+          "Canal Business District",
+          "运河商务区",
+          "運河商務區",
+          "yun he shang wu qu",
+          "Tongzhou Beiguan",
+          "通州北关",
+          "通州北關",
+          "Yunhe Shangwuqu",
+          "Tongzhoubeiguan",
+          "tong zhou bei guan",
+          "Tōngzhōubĕiguān"
+        ],
+        "line": "beijing22",
+        "order": 6
+      },
+      "id": 582
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.679352,
+          39.910322
+        ]
+      },
+      "properties": {
+        "id": 583,
+        "name": "Furong Xilu",
+        "display_name": "Furong Xilu (芙蓉西路)",
+        "alternate_names": [
+          "Furong Xilu",
+          "芙蓉西路",
+          "fu rong xi lu",
+          "Furong West Road"
+        ],
+        "line": "beijing22",
+        "order": 7
+      },
+      "id": 583
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.701807,
+          39.902211
+        ]
+      },
+      "properties": {
+        "id": 584,
+        "name": "Beiyunhe East",
+        "display_name": "Beiyunhe East (北运河东)",
+        "alternate_names": [
+          "Beiyunhe East",
+          "北运河东",
+          "北運河東",
+          "bei yun he dong",
+          "Beiyunhe Dong",
+          "Beiyunhedong"
+        ],
+        "line": "beijing22",
+        "order": 8
+      },
+      "id": 584
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715469,
+          39.908944
+        ]
+      },
+      "properties": {
+        "id": 585,
+        "name": "Luyuan",
+        "display_name": "Luyuan (潞源)",
+        "alternate_names": [
+          "Luyuan",
+          "潞源",
+          "lu yuan"
+        ],
+        "line": "beijing22",
+        "order": 9
+      },
+      "id": 585
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.732508,
+          39.909303
+        ]
+      },
+      "properties": {
+        "id": 586,
+        "name": "Luyuan East",
+        "display_name": "Luyuan East (潞源东)",
+        "alternate_names": [
+          "Luyuan East",
+          "潞源东",
+          "潞源東",
+          "lu yuan dong",
+          "Luyuandong"
+        ],
+        "line": "beijing22",
+        "order": 10
+      },
+      "id": 586
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.810418,
+          39.931843
+        ]
+      },
+      "properties": {
+        "id": 587,
+        "name": "Yanjiao",
+        "display_name": "Yanjiao (燕郊)",
+        "alternate_names": [
+          "Yanjiao",
+          "燕郊",
+          "yan jiao"
+        ],
+        "line": "beijing22",
+        "order": 11
+      },
+      "id": 587
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.806523,
+          39.970904
+        ]
+      },
+      "properties": {
+        "id": 588,
+        "name": "Shenwei Dajie",
+        "display_name": "Shenwei Dajie (神威大街)",
+        "alternate_names": [
+          "Shenwei Dajie",
+          "神威大街",
+          "shen wei da jie",
+          "Shenwei Avenue"
+        ],
+        "line": "beijing22",
+        "order": 12
+      },
+      "id": 588
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.805167,
+          39.990858
+        ]
+      },
+      "properties": {
+        "id": 589,
+        "name": "Chaobai Dajie",
+        "display_name": "Chaobai Dajie (潮白大街)",
+        "alternate_names": [
+          "Chaobai Dajie",
+          "潮白大街",
+          "chao bai da jie",
+          "Chaobai Avenue"
+        ],
+        "line": "beijing22",
+        "order": 13
+      },
+      "id": 589
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.853997,
+          40.002042
+        ]
+      },
+      "properties": {
+        "id": 590,
+        "name": "Gaolou",
+        "display_name": "Gaolou (高楼)",
+        "alternate_names": [
+          "Gaolou",
+          "高楼",
+          "高樓",
+          "gao lou"
+        ],
+        "line": "beijing22",
+        "order": 14
+      },
+      "id": 590
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.940017,
+          39.993442
+        ]
+      },
+      "properties": {
+        "id": 591,
+        "name": "Qixinzhuang",
+        "display_name": "Qixinzhuang (齐心庄)",
+        "alternate_names": [
+          "Qixinzhuang",
+          "齐心庄",
+          "齊心莊",
+          "qi xin zhuang"
+        ],
+        "line": "beijing22",
+        "order": 15
+      },
+      "id": 591
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.994011,
+          40.051569
+        ]
+      },
+      "properties": {
+        "id": 592,
+        "name": "Mafang Logistics Hub",
+        "display_name": "Mafang Logistics Hub (马坊物流港)",
+        "alternate_names": [
+          "Mafang Logistics Hub",
+          "马坊物流港",
+          "馬坊物流港",
+          "ma fang wu liu gang",
+          "Mafang Logistics Port"
+        ],
+        "line": "beijing22",
+        "order": 16
+      },
+      "id": 592
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.017111,
+          40.142194
+        ]
+      },
+      "properties": {
+        "id": 593,
+        "name": "Machangying",
+        "display_name": "Machangying (马昌营)",
+        "alternate_names": [
+          "Machangying",
+          "马昌营",
+          "馬昌營",
+          "ma chang ying"
+        ],
+        "line": "beijing22",
+        "order": 17
+      },
+      "id": 593
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.062241,
+          40.148851
+        ]
+      },
+      "properties": {
+        "id": 594,
+        "name": "Agricultural Innovation Hub",
+        "display_name": "Agricultural Innovation Hub (国农港)",
+        "alternate_names": [
+          "Agricultural Innovation Hub",
+          "国农港",
+          "國農港",
+          "guo nong gang",
+          "Guononggang"
+        ],
+        "line": "beijing22",
+        "order": 18
+      },
+      "id": 594
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.089089,
+          40.148611
+        ]
+      },
+      "properties": {
+        "id": 595,
+        "name": "Pinggu",
+        "display_name": "Pinggu (平谷)",
+        "alternate_names": [
+          "Pinggu",
+          "平谷",
+          "ping gu"
+        ],
+        "line": "beijing22",
+        "order": 19
+      },
+      "id": 595
     }
   ]
 }

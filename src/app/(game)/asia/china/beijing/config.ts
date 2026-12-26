@@ -55,7 +55,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['beijingyanfang', 'beijingdae'],
+        lines: ['beijingyanfang', 'beijingdae', 'beijing22'],
       },
     ],
   },

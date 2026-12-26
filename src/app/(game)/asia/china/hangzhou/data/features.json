@@ -6498,7 +6498,7 @@
           "yi sheng lu"
         ],
         "line": "hangzhou10",
-        "order": 0
+        "order": 13
       },
       "id": 264
     },
@@ -6522,7 +6522,7 @@
           "jin de lu"
         ],
         "line": "hangzhou10",
-        "order": 1
+        "order": 14
       },
       "id": 265
     },
@@ -6546,7 +6546,7 @@
           "hang xing lu"
         ],
         "line": "hangzhou10",
-        "order": 2,
+        "order": 15,
         "cluster_key": "stn-132-2"
       },
       "id": 266
@@ -6572,7 +6572,7 @@
           "xiang yuan lu"
         ],
         "line": "hangzhou10",
-        "order": 3
+        "order": 16
       },
       "id": 267
     },
@@ -6596,7 +6596,7 @@
           "du jia qiao"
         ],
         "line": "hangzhou10",
-        "order": 4
+        "order": 17
       },
       "id": 268
     },
@@ -6620,7 +6620,7 @@
           "hua yuan gang"
         ],
         "line": "hangzhou10",
-        "order": 5
+        "order": 18
       },
       "id": 269
     },
@@ -6643,7 +6643,7 @@
           "he mu"
         ],
         "line": "hangzhou10",
-        "order": 6
+        "order": 19
       },
       "id": 270
     },
@@ -6668,7 +6668,7 @@
           "Beida Bridge"
         ],
         "line": "hangzhou10",
-        "order": 7
+        "order": 20
       },
       "id": 271
     },
@@ -6692,7 +6692,7 @@
           "cui bai lu"
         ],
         "line": "hangzhou10",
-        "order": 8
+        "order": 21
       },
       "id": 272
     },
@@ -6717,7 +6717,7 @@
           "xue yuan lu"
         ],
         "line": "hangzhou10",
-        "order": 9
+        "order": 22
       },
       "id": 273
     },
@@ -6741,7 +6741,7 @@
           "wen san lu"
         ],
         "line": "hangzhou10",
-        "order": 10
+        "order": 23
       },
       "id": 274
     },
@@ -6766,7 +6766,7 @@
           "huang long ti yu zhong xin"
         ],
         "line": "hangzhou10",
-        "order": 11,
+        "order": 24,
         "cluster_key": "stn-84-2"
       },
       "id": 275
@@ -8810,6 +8810,324 @@
         "order": 8
       },
       "id": 358
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.099226,
+          30.397416
+        ]
+      },
+      "properties": {
+        "id": 359,
+        "name": "Shuangchen",
+        "display_name": "Shuangchen (双陈)",
+        "alternate_names": [
+          "Shuangchen",
+          "双陈",
+          "雙陳",
+          "shuang chen"
+        ],
+        "line": "hangzhou10",
+        "order": 12
+      },
+      "id": 359
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.096943,
+          30.415833
+        ]
+      },
+      "properties": {
+        "id": 360,
+        "name": "Yunhui",
+        "display_name": "Yunhui (云会)",
+        "alternate_names": [
+          "Yunhui",
+          "云会",
+          "雲會",
+          "yun hui"
+        ],
+        "line": "hangzhou10",
+        "order": 11
+      },
+      "id": 360
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.092976,
+          30.429015
+        ]
+      },
+      "properties": {
+        "id": 361,
+        "name": "Dongshanyang",
+        "display_name": "Dongshanyang (东山漾)",
+        "alternate_names": [
+          "Dongshanyang",
+          "东山漾",
+          "東山漾",
+          "dong shan yang"
+        ],
+        "line": "hangzhou10",
+        "order": 10
+      },
+      "id": 361
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.086828,
+          30.443723
+        ]
+      },
+      "properties": {
+        "id": 362,
+        "name": "Renhe",
+        "display_name": "Renhe (仁和)",
+        "alternate_names": [
+          "Renhe",
+          "仁和",
+          "ren he"
+        ],
+        "line": "hangzhou10",
+        "order": 9
+      },
+      "id": 362
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.071741,
+          30.452971
+        ]
+      },
+      "properties": {
+        "id": 363,
+        "name": "Qihang Road",
+        "display_name": "Qihang Road (启航路)",
+        "alternate_names": [
+          "Qihang Road",
+          "启航路",
+          "啟航路",
+          "qi hang lu",
+          "Qihanglu"
+        ],
+        "line": "hangzhou10",
+        "order": 8
+      },
+      "id": 363
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.029643,
+          30.473691
+        ]
+      },
+      "properties": {
+        "id": 364,
+        "name": "Baziqiao",
+        "display_name": "Baziqiao (八字桥)",
+        "alternate_names": [
+          "Baziqiao",
+          "八字桥",
+          "八字橋",
+          "ba zi qiao"
+        ],
+        "line": "hangzhou10",
+        "order": 7
+      },
+      "id": 364
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.007,
+          30.493
+        ]
+      },
+      "properties": {
+        "id": 365,
+        "name": "Xiazhuhu",
+        "display_name": "Xiazhuhu (下渚湖)",
+        "alternate_names": [
+          "Xiazhuhu",
+          "下渚湖",
+          "xia zhu hu",
+          "Xiazhu Lake"
+        ],
+        "line": "hangzhou10",
+        "order": 6
+      },
+      "id": 365
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.98,
+          30.5
+        ]
+      },
+      "properties": {
+        "id": 366,
+        "name": "Wuyang",
+        "display_name": "Wuyang (舞阳)",
+        "alternate_names": [
+          "Wuyang",
+          "舞阳",
+          "舞陽",
+          "wu yang"
+        ],
+        "line": "hangzhou10",
+        "order": 5
+      },
+      "id": 366
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.979,
+          30.512
+        ]
+      },
+      "properties": {
+        "id": 367,
+        "name": "Geographic Information Town",
+        "display_name": "Geographic Information Town (地信小镇)",
+        "alternate_names": [
+          "Geographic Information Town",
+          "地信小镇",
+          "地信小鎮",
+          "di xin xiao zhen",
+          "Dixin Xiaozhen",
+          "GIS Town"
+        ],
+        "line": "hangzhou10",
+        "order": 4
+      },
+      "id": 367
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.981,
+          30.529
+        ]
+      },
+      "properties": {
+        "id": 368,
+        "name": "Chunhui Park",
+        "display_name": "Chunhui Park (春晖公园)",
+        "alternate_names": [
+          "Chunhui Park",
+          "春晖公园",
+          "春暉公園",
+          "chun hui gong yuan",
+          "Chunhui Gongyuan"
+        ],
+        "line": "hangzhou10",
+        "order": 3
+      },
+      "id": 368
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.993,
+          30.543
+        ]
+      },
+      "properties": {
+        "id": 369,
+        "name": "Deqing Sports Center",
+        "display_name": "Deqing Sports Center (德清体育中心)",
+        "alternate_names": [
+          "Deqing Sports Center",
+          "德清体育中心",
+          "德清體育中心",
+          "de qing ti yu zhong xin"
+        ],
+        "line": "hangzhou10",
+        "order": 2
+      },
+      "id": 369
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.021,
+          30.548
+        ]
+      },
+      "properties": {
+        "id": 370,
+        "name": "Zhejiang University of Technology Moganshan Campus",
+        "display_name": "Zhejiang University of Technology Moganshan Campus (浙工大莫干山校区)",
+        "alternate_names": [
+          "Zhejiang University of Technology Moganshan Campus",
+          "浙工大莫干山校区",
+          "浙工大莫干山校區",
+          "zhe gong da mo gan shan xiao qu",
+          "ZJUT Moganshan Campus"
+        ],
+        "line": "hangzhou10",
+        "order": 1
+      },
+      "id": 370
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.05682,
+          30.547025
+        ]
+      },
+      "properties": {
+        "id": 371,
+        "name": "Deqing High-Speed Railway Station",
+        "display_name": "Deqing High-Speed Railway Station (德清高铁站)",
+        "alternate_names": [
+          "Deqing High-Speed Railway Station",
+          "德清高铁站",
+          "德清高鐵站",
+          "de qing gao tie zhan",
+          "Deqing Railway Station",
+          "Deqing HSR Station"
+        ],
+        "line": "hangzhou10",
+        "order": 0
+      },
+      "id": 371
     }
   ]
 }
