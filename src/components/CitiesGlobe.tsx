@@ -1,5 +1,6 @@
 
 'use client'
+import { getCityOpenGraphImagePath } from '@/lib/cityAssets'
 
 import { ICity, cities as defaultCities, getSlugFromLink, isCityDisabled as isCityDisabledFlag } from '@/lib/citiesConfig'
 import { CITY_COORDINATES } from '@/lib/cityCoordinates'
@@ -98,7 +99,7 @@ const buildMiniCityCard = (
   parentCity?: ICity,
 ): ICity => ({
   name: miniCity.name,
-  image: miniCity.image ?? parentCity?.image ?? DEFAULT_CITY_CARD_IMAGE,
+  image: getCityOpenGraphImagePath(miniCity.slug, miniCity.image ?? parentCity?.image ?? DEFAULT_CITY_CARD_IMAGE),
   link: miniCity.link,
   continent: miniCity.continent,
   disabled: parentCity ? isCityDisabledFlag(parentCity) : false,
