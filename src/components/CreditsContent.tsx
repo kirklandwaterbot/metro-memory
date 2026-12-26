@@ -89,6 +89,15 @@ export default function CreditsContent({ showBackLink = true }: { showBackLink?:
         </Link>
       </section>
 
+      <a
+        className="block text-sm font-medium text-[var(--accent-600)] underline underline-offset-4 dark:text-[var(--accent-300)]"
+        href="https://github.com/kirklandwaterbot/metro-memory/blob/main/public/images/CREDITS.md#transit-photographs"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Wikimedia Commons · {t('creditsTitle')}
+      </a>
+
       <footer className="pb-4 text-sm text-zinc-500 dark:text-zinc-400">
         {t('creditsFooter')}
       </footer>

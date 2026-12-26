@@ -83,6 +83,12 @@ const resolveCityAssetSlug = (
     return assetSourceSlug
   }
 
+  // Some mini maps have a dedicated icon but no photograph.
+  if (kind === 'openGraph') {
+    const parentSlug = getMiniCityBySlug(normalizedSlug)?.parentSlug
+    if (parentSlug && manifestHasAsset(parentSlug, kind)) return parentSlug
+  }
+
   if (kind === 'openGraph' && resolveCityAssetRoutePath(normalizedSlug)) {
     return normalizedSlug
   }
