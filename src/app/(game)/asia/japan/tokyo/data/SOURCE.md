@@ -1,0 +1,1 @@
+The six Greater Tokyo lines (TOKYNS, TOKYNT, TOKYR, TOKYSR, TOKYTR and TOKYU) come from the adjacent tokyo-area data. Station and route data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Their station IDs are the original IDs plus 1000 to preserve both maps’ saves.

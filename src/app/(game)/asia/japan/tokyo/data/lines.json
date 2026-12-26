@@ -110,5 +110,53 @@
     "textColor": "#FFFFFF",
     "order": 13,
     "icon": "asia/japan/tokyo/ToeiSubwayA.svg"
+  },
+  "TOKYNS": {
+    "name": "New Shuttle",
+    "color": "#10A899",
+    "backgroundColor": "#10A899",
+    "textColor": "#FFFFFF",
+    "order": 14,
+    "icon": "asia/japan/tokyo-area/TOKYNS.svg"
+  },
+  "TOKYNT": {
+    "name": "Nippori-Toneri Liner",
+    "color": "#FF69B4",
+    "backgroundColor": "#FF69B4",
+    "textColor": "#FFFFFF",
+    "order": 15,
+    "icon": "asia/japan/tokyo-area/TOKYNT.svg"
+  },
+  "TOKYR": {
+    "name": "Rinkai Line",
+    "color": "#00389E",
+    "backgroundColor": "#00389E",
+    "textColor": "#FFFFFF",
+    "order": 16,
+    "icon": "asia/japan/tokyo-area/TOKYR.svg"
+  },
+  "TOKYSR": {
+    "name": "Saitama Rapid Railway Line",
+    "color": "#3564AF",
+    "backgroundColor": "#3564AF",
+    "textColor": "#FFFFFF",
+    "order": 17,
+    "icon": "asia/japan/tokyo-area/TOKYSR.svg"
+  },
+  "TOKYTR": {
+    "name": "Tōyō Rapid Railway Line",
+    "color": "#02AC39",
+    "backgroundColor": "#02AC39",
+    "textColor": "#FFFFFF",
+    "order": 18,
+    "icon": "asia/japan/tokyo-area/TOKYTR.svg"
+  },
+  "TOKYU": {
+    "name": "Yurikamome",
+    "color": "#1662B8",
+    "backgroundColor": "#1662B8",
+    "textColor": "#FFFFFF",
+    "order": 19,
+    "icon": "asia/japan/tokyo-area/TOKYU.svg"
   }
 }

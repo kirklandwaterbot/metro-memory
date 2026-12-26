@@ -1,17 +1,2 @@
-export { metadata } from './metadata'
-import 'mapbox-gl/dist/mapbox-gl.css'
-import 'react-circular-progressbar/dist/styles.css'
-import config from './config'
-import CityDataGamePage from '@/components/CityDataGamePage'
-import { Provider } from '@/lib/configContext'
-import Main from '@/components/Main'
-
-export default function TokyoAreaPage() {
-  return (
-    <Provider value={config}>
-      <Main className="min-h-screen">
-        <CityDataGamePage slug="tokyo-area" />
-      </Main>
-    </Provider>
-  )
-}
+// Keep bookmarks working with the same map and progress scope as Tokyo.
+export { default, metadata } from '../tokyo/page'

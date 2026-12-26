@@ -463,7 +463,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "thsr": 12,
   "tianjin": 281,
   "tianshui": 31,
-  "tokyo": 292,
+  "tokyo": 359,
   "tokyo-area": 67,
   "tokyo-metro": 186,
   "tokyo-toei-subway": 106,

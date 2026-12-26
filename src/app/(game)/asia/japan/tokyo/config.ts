@@ -1,3 +1,4 @@
+import lineData from './data/lines.json'
 import { Metadata } from 'next'
 import type { MapboxOptions } from 'mapbox-gl'
 import { Config, Line, LineGroup } from '@/lib/types'
@@ -104,6 +105,7 @@ export const LINES: {
     textColor: '#FFFFFF',
     order: 13,
   },
+  ...Object.fromEntries(Object.entries(lineData).filter(([id]) => id.startsWith('TOKY'))),
 }
 
 export const LINE_GROUPS: LineGroup[] = [
@@ -133,6 +135,15 @@ export const LINE_GROUPS: LineGroup[] = [
       {
         type: 'lines',
         lines: ['ToeiSubwayI', 'ToeiSubwayE', 'ToeiSubwayS', 'ToeiSubwayA'],
+      },
+    ],
+  },
+  {
+    title: 'Greater Tokyo',
+    items: [
+      {
+        type: 'lines',
+        lines: ['TOKYNS', 'TOKYNT', 'TOKYR', 'TOKYSR', 'TOKYTR', 'TOKYU'],
       },
     ],
   },
@@ -180,6 +191,7 @@ export const MAP_FROM_DATA = true
 export const GAUGE_COLORS = 'inverted'
 
 const config: Config = {
+  ASSET_BASE_PATH: 'asia/japan/tokyo',
   GAUGE_COLORS,
   MAP_FROM_DATA,
   LOCALE,

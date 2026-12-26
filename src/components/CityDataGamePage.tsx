@@ -1,5 +1,6 @@
 'use client'
 
+import { importTokyoAreaProgress } from '@/lib/progressRepository'
 import GamePage from '@/components/GamePage'
 import { useConfig } from '@/lib/configContext'
 import { DataFeatureCollection, RoutesFeatureCollection } from '@/lib/types'
@@ -30,6 +31,7 @@ export default function CityDataGamePage({
   const [state, setState] = useState<LoadState>({ status: 'loading' })
 
   useEffect(() => {
+    if (slug === 'tokyo') importTokyoAreaProgress()
     const controller = new AbortController()
 
     setState({ status: 'loading' })

@@ -139,6 +139,31 @@ export const writeLocalProgress = (
   return record
 }
 
+// Tokyo kept its original IDs. Greater Tokyo's 0–66 overlap them, so the
+// combined station data uses 1000–1066. Import only once, including after resets.
+export function importTokyoAreaProgress() {
+  const marker = 'mm-tokyo-area-import-v1'
+  try {
+    if (window.localStorage.getItem(marker)) return
+    const legacy = readLocalProgress('tokyo-area')
+    if (!legacy) return
+    const ids = legacy.foundIds.filter((id) => Number.isInteger(id) && id >= 0 && id <= 66)
+    if (!ids.length) return
+    const foundTimestamps: Record<string, string> = {}
+    for (const id of ids) {
+      const time = legacy.foundTimestamps?.[id]
+      if (time) foundTimestamps[id + 1000] = time
+    }
+    writeLocalProgress('tokyo', {
+      foundIds: ids.map((id) => id + 1000),
+      foundTimestamps,
+    }, { dirty: true })
+    window.localStorage.setItem(marker, '1')
+  } catch {
+    // Leave the original save intact if storage is unavailable.
+  }
+}
+
 export const clearLocalProgressRecord = (citySlug: string) => {
   if (typeof window === 'undefined') {
     return
