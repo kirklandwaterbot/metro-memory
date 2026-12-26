@@ -5332,7 +5332,7 @@
           "Provincial TCM Hospital West"
         ],
         "line": "hefeis1",
-        "order": 0
+        "order": 1
       },
       "id": 220
     },
@@ -5357,7 +5357,7 @@
           "he fei xi zhan"
         ],
         "line": "hefeis1",
-        "order": 1
+        "order": 2
       },
       "id": 221
     },
@@ -5382,7 +5382,7 @@
           "lu zhou gong yuan"
         ],
         "line": "hefeis1",
-        "order": 2
+        "order": 3
       },
       "id": 222
     },
@@ -5406,7 +5406,7 @@
           "da yang"
         ],
         "line": "hefeis1",
-        "order": 3
+        "order": 4
       },
       "id": 223
     },
@@ -5430,7 +5430,7 @@
           "gang ji"
         ],
         "line": "hefeis1",
-        "order": 4
+        "order": 5
       },
       "id": 224
     },
@@ -5456,7 +5456,7 @@
           "Future Science City"
         ],
         "line": "hefeis1",
-        "order": 5
+        "order": 6
       },
       "id": 225
     },
@@ -5480,7 +5480,7 @@
           "chang xing hu"
         ],
         "line": "hefeis1",
-        "order": 6
+        "order": 7
       },
       "id": 226
     },
@@ -5504,7 +5504,7 @@
           "wei lai hu"
         ],
         "line": "hefeis1",
-        "order": 7
+        "order": 8
       },
       "id": 227
     },
@@ -5529,7 +5529,7 @@
           "ying bin da dao"
         ],
         "line": "hefeis1",
-        "order": 8
+        "order": 9
       },
       "id": 228
     },
@@ -5558,9 +5558,33 @@
           "T2 Terminal"
         ],
         "line": "hefeis1",
-        "order": 9
+        "order": 10
       },
       "id": 229
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.235561,
+          31.85293
+        ]
+      },
+      "properties": {
+        "id": 230,
+        "name": "Wulidun",
+        "display_name": "Wulidun (五里墩)",
+        "alternate_names": [
+          "Wulidun",
+          "五里墩",
+          "wulidun",
+          "wu li dun"
+        ],
+        "line": "hefeis1",
+        "order": 0
+      },
+      "id": 230
     }
   ]
 }

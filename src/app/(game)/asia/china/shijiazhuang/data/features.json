@@ -19,7 +19,7 @@
           "Xiwang"
         ],
         "line": "shijiazhuang1",
-        "order": 0
+        "order": 2
       },
       "id": 1
     },
@@ -42,7 +42,7 @@
           "Shiguangjie"
         ],
         "line": "shijiazhuang1",
-        "order": 1
+        "order": 3
       },
       "id": 2
     },
@@ -65,7 +65,7 @@
           "Changchengqiao"
         ],
         "line": "shijiazhuang1",
-        "order": 2
+        "order": 4
       },
       "id": 3
     },
@@ -88,7 +88,7 @@
           "Hepingyiyuan"
         ],
         "line": "shijiazhuang1",
-        "order": 3
+        "order": 5
       },
       "id": 4
     },
@@ -111,7 +111,7 @@
           "Lieshilingyuan"
         ],
         "line": "shijiazhuang1",
-        "order": 4
+        "order": 6
       },
       "id": 5
     },
@@ -134,7 +134,7 @@
           "xinbaiguangchang"
         ],
         "line": "shijiazhuang1",
-        "order": 5
+        "order": 7
       },
       "id": 6
     },
@@ -157,7 +157,7 @@
           "jiefangguangchang"
         ],
         "line": "shijiazhuang1",
-        "order": 6
+        "order": 8
       },
       "id": 7
     },
@@ -182,7 +182,7 @@
           "pingandajie"
         ],
         "line": "shijiazhuang1",
-        "order": 7
+        "order": 9
       },
       "id": 8
     },
@@ -205,7 +205,7 @@
           "Beiguoshangcheng"
         ],
         "line": "shijiazhuang1",
-        "order": 8
+        "order": 10
       },
       "id": 9
     },
@@ -227,7 +227,7 @@
           "Bowuyuan"
         ],
         "line": "shijiazhuang1",
-        "order": 9
+        "order": 11
       },
       "id": 10
     },
@@ -250,7 +250,7 @@
           "Tiyuchang"
         ],
         "line": "shijiazhuang1",
-        "order": 10
+        "order": 12
       },
       "id": 11
     },
@@ -272,7 +272,7 @@
           "beisong"
         ],
         "line": "shijiazhuang1",
-        "order": 11
+        "order": 13
       },
       "id": 12
     },
@@ -295,7 +295,7 @@
           "Tangu"
         ],
         "line": "shijiazhuang1",
-        "order": 12
+        "order": 14
       },
       "id": 13
     },
@@ -318,7 +318,7 @@
           "zhaohuiqiao"
         ],
         "line": "shijiazhuang1",
-        "order": 13
+        "order": 15
       },
       "id": 14
     },
@@ -340,7 +340,7 @@
           "Baifo"
         ],
         "line": "shijiazhuang1",
-        "order": 14
+        "order": 16
       },
       "id": 15
     },
@@ -362,7 +362,7 @@
           "Liucun"
         ],
         "line": "shijiazhuang1",
-        "order": 15
+        "order": 17
       },
       "id": 16
     },
@@ -385,7 +385,7 @@
           "huojuguangchang"
         ],
         "line": "shijiazhuang1",
-        "order": 16
+        "order": 18
       },
       "id": 17
     },
@@ -409,7 +409,7 @@
           "shijiazhuangeastrailwaystation"
         ],
         "line": "shijiazhuang1",
-        "order": 17
+        "order": 19
       },
       "id": 18
     },
@@ -431,7 +431,7 @@
           "nancun"
         ],
         "line": "shijiazhuang1",
-        "order": 18
+        "order": 20
       },
       "id": 19
     },
@@ -453,7 +453,7 @@
           "xiaohedadao"
         ],
         "line": "shijiazhuang1",
-        "order": 19
+        "order": 21
       },
       "id": 20
     },
@@ -476,7 +476,7 @@
           "Xizhuang"
         ],
         "line": "shijiazhuang1",
-        "order": 20
+        "order": 22
       },
       "id": 21
     },
@@ -499,7 +499,7 @@
           "dongzhuang"
         ],
         "line": "shijiazhuang1",
-        "order": 21
+        "order": 23
       },
       "id": 22
     },
@@ -522,7 +522,7 @@
           "Huizhanzhongxin"
         ],
         "line": "shijiazhuang1",
-        "order": 22
+        "order": 24
       },
       "id": 23
     },
@@ -545,7 +545,7 @@
           "shangwuzhongxin"
         ],
         "line": "shijiazhuang1",
-        "order": 23
+        "order": 25
       },
       "id": 24
     },
@@ -568,7 +568,7 @@
           "yuanboyuan"
         ],
         "line": "shijiazhuang1",
-        "order": 24
+        "order": 26
       },
       "id": 25
     },
@@ -591,7 +591,7 @@
           "fuze"
         ],
         "line": "shijiazhuang1",
-        "order": 25
+        "order": 27
       },
       "id": 26
     },
@@ -1446,6 +1446,97 @@
         "order": 21
       },
       "id": 63
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.383,
+          38.023
+        ]
+      },
+      "properties": {
+        "id": 64,
+        "name": "Huai’an West Road (槐安西路)",
+        "alternate_names": [
+          "Huai’an West Road",
+          "槐安西路",
+          "huaianxilu"
+        ],
+        "line": "shijiazhuang1",
+        "order": 0
+      },
+      "id": 64
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.383,
+          38.0395
+        ]
+      },
+      "properties": {
+        "id": 65,
+        "name": "Shangzhuang (上庄)",
+        "alternate_names": [
+          "Shangzhuang",
+          "上庄",
+          "上莊",
+          "shangzhuang"
+        ],
+        "line": "shijiazhuang1",
+        "order": 1
+      },
+      "id": 65
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.61584,
+          38.166
+        ]
+      },
+      "properties": {
+        "id": 66,
+        "name": "Dongshangze (东上泽)",
+        "alternate_names": [
+          "Dongshangze",
+          "东上泽",
+          "東上泽",
+          "dongshangze"
+        ],
+        "line": "shijiazhuang1",
+        "order": 28
+      },
+      "id": 66
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.616,
+          38.181
+        ]
+      },
+      "properties": {
+        "id": 67,
+        "name": "Dongyang (东洋)",
+        "alternate_names": [
+          "Dongyang",
+          "东洋",
+          "東洋",
+          "dongyang"
+        ],
+        "line": "shijiazhuang1",
+        "order": 29
+      },
+      "id": 67
     }
   ]
 }

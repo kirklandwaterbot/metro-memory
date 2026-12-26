@@ -14,7 +14,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['ningbo1', 'ningbo2', 'ningbo3', 'ningbo4', 'ningbo5', 'ningbo6', 'ningbo7', 'ningbo8', 'ningbo12'],
+        lines: ['ningbo1', 'ningbo2', 'ningbo3', 'ningbo4', 'ningbo5', 'ningbo6', 'ningbo7', 'ningbo8', 'ningbo10', 'ningbo12'],
       },
     ],
   },
@@ -40,8 +40,8 @@ export const MAP_CONFIG: MapboxOptions = {
   container: 'map',
   style: 'mapbox://styles/benjamintd/cls31ijdo010o01plcpzag11d',
   bounds: [
-    [121.383, 29.362],
-    [121.969, 30.043],
+    [121.21, 29.362],
+    [121.969, 30.25],
   ],
   maxBounds: [
     [121.136, 29.096],

@@ -12,7 +12,18 @@
     "济阳市民中心": "Jiyang Citizen Service Center",
     "济阳北": "Jiyang North",
     "英才学院北校区": "Shandong Yingcai University North Campus",
-    "黄河会展中心": "Yellow River Convention and Exhibition Center"
+    "黄河会展中心": "Yellow River Convention and Exhibition Center",
+    "第一医科大学西门": "Shandong First Medical University West Gate",
+    "孟王庄": "Mengwangzhuang",
+    "医学中心": "Medical Center",
+    "省会大剧院": "Shandong Grand Theatre",
+    "中央公园": "Central Park",
+    "山东会展中心": "Shandong International Convention and Exhibition Center",
+    "老屯": "Laotun",
+    "西市场": "Xishichang",
+    "经一纬六": "Jingyi Weiliu",
+    "北坦": "Beitan",
+    "遥墙机场": "Yaoqiang Airport"
   },
   "alternates": {},
   "lines": [
@@ -53,7 +64,28 @@
       "extra": {
         "badgeShape": "wide",
         "badgeFit": "contain"
-      }
+      },
+      "addStations": [
+        {
+          "zh": "遥墙机场",
+          "point": [
+            117.211,
+            36.858
+          ]
+        }
+      ],
+      "extraTrack": [
+        [
+          [
+            117.204418,
+            36.85077
+          ],
+          [
+            117.211,
+            36.858
+          ]
+        ]
+      ]
     },
     {
       "id": "jinan4",
@@ -79,7 +111,145 @@
       "extra": {
         "badgeShape": "wide",
         "badgeFit": "contain"
-      }
+      },
+      "addStations": [
+        {
+          "zh": "北坦",
+          "point": [
+            116.994,
+            36.672
+          ]
+        },
+        {
+          "zh": "济南站",
+          "point": [
+            116.979,
+            36.669
+          ]
+        },
+        {
+          "zh": "经一纬六",
+          "point": [
+            116.968,
+            36.668
+          ]
+        },
+        {
+          "zh": "西市场",
+          "point": [
+            116.959,
+            36.666
+          ]
+        },
+        {
+          "zh": "老屯",
+          "point": [
+            116.946581,
+            36.66511
+          ]
+        },
+        {
+          "zh": "山东会展中心",
+          "point": [
+            116.927,
+            36.667
+          ]
+        },
+        {
+          "zh": "中央公园",
+          "point": [
+            116.913,
+            36.669
+          ]
+        },
+        {
+          "zh": "省会大剧院",
+          "point": [
+            116.9,
+            36.669
+          ]
+        },
+        {
+          "zh": "济南西站",
+          "point": [
+            116.88833,
+            36.669104
+          ]
+        },
+        {
+          "zh": "医学中心",
+          "point": [
+            116.879,
+            36.67
+          ]
+        },
+        {
+          "zh": "孟王庄",
+          "point": [
+            116.872,
+            36.678
+          ]
+        },
+        {
+          "zh": "第一医科大学西门",
+          "point": [
+            116.863,
+            36.679
+          ]
+        }
+      ],
+      "extraTrack": [
+        [
+          [
+            116.994,
+            36.672
+          ],
+          [
+            116.979,
+            36.669
+          ],
+          [
+            116.968,
+            36.668
+          ],
+          [
+            116.959,
+            36.666
+          ],
+          [
+            116.946581,
+            36.66511
+          ],
+          [
+            116.927,
+            36.667
+          ],
+          [
+            116.913,
+            36.669
+          ],
+          [
+            116.9,
+            36.669
+          ],
+          [
+            116.88833,
+            36.669104
+          ],
+          [
+            116.879,
+            36.67
+          ],
+          [
+            116.872,
+            36.678
+          ],
+          [
+            116.863,
+            36.679
+          ]
+        ]
+      ]
     },
     {
       "id": "jinan8",

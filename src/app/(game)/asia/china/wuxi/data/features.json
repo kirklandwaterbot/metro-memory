@@ -2224,6 +2224,149 @@
         "order": 9
       },
       "id": 99
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.333,
+          31.482
+        ]
+      },
+      "properties": {
+        "id": 100,
+        "name": "Ruijing Road (瑞景道)",
+        "alternate_names": [
+          "Ruijing Road",
+          "瑞景道",
+          "ruijingdao"
+        ],
+        "line": "wuxi4",
+        "order": 18
+      },
+      "id": 100
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.346,
+          31.486
+        ]
+      },
+      "properties": {
+        "id": 101,
+        "name": "Huazhuang (华庄)",
+        "alternate_names": [
+          "Huazhuang",
+          "华庄",
+          "华莊",
+          "huazhuang"
+        ],
+        "line": "wuxi4",
+        "order": 19
+      },
+      "id": 101
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.358,
+          31.49
+        ]
+      },
+      "properties": {
+        "id": 102,
+        "name": "Symphony Hall (交响音乐厅)",
+        "alternate_names": [
+          "Symphony Hall",
+          "交响音乐厅",
+          "交響音樂廳",
+          "jiaoxiangyinyueting",
+          "净慧西道",
+          "Wuxi Symphony Hall"
+        ],
+        "line": "wuxi4",
+        "order": 20
+      },
+      "id": 102
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.371,
+          31.495
+        ]
+      },
+      "properties": {
+        "id": 103,
+        "name": "Xin’an (新安)",
+        "alternate_names": [
+          "Xin’an",
+          "新安",
+          "xinan",
+          "菱湖大道"
+        ],
+        "line": "wuxi4",
+        "order": 21
+      },
+      "id": 103
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.387661,
+          31.501057
+        ]
+      },
+      "properties": {
+        "id": 104,
+        "name": "Wuxi New District Station (无锡新区站)",
+        "alternate_names": [
+          "Wuxi New District Station",
+          "无锡新区站",
+          "無錫新區站",
+          "wuxixinquzhan",
+          "无锡新区",
+          "Wuxi New District",
+          "Wuxi New Distric Station",
+          "wu xi xin qu zhan"
+        ],
+        "line": "wuxi4",
+        "order": 22
+      },
+      "id": 104
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.396,
+          31.508
+        ]
+      },
+      "properties": {
+        "id": 105,
+        "name": "Xishi Road (锡士路)",
+        "alternate_names": [
+          "Xishi Road",
+          "锡士路",
+          "錫士路",
+          "xishilu"
+        ],
+        "line": "wuxi4",
+        "order": 23
+      },
+      "id": 105
     }
   ]
 }

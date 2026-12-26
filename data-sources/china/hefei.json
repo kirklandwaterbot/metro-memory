@@ -6,7 +6,8 @@
   "english": {
     "合肥火车站": "Hefei Railway Station",
     "合肥南站": "Hefei South Railway Station",
-    "省中医院西区": "Shengzhongyiyuan West"
+    "省中医院西区": "Shengzhongyiyuan West",
+    "五里墩": "Wulidun"
   },
   "alternates": {
     "省中医院西区": [
@@ -123,7 +124,29 @@
       "icon": "asia/china/hefei/LineS1.png",
       "color": "#BAA284",
       "backgroundColor": "#BAA284",
-      "textColor": "#ffffff"
+      "textColor": "#ffffff",
+      "addStations": [
+        {
+          "zh": "五里墩",
+          "point": [
+            117.235561,
+            31.85293
+          ],
+          "before": "省中医院西区"
+        }
+      ],
+      "extraTrack": [
+        [
+          [
+            117.235561,
+            31.85293
+          ],
+          [
+            117.23615,
+            31.86513
+          ]
+        ]
+      ]
     }
   ],
   "cityName": "Hefei",

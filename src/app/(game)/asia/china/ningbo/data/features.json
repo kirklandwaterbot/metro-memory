@@ -5145,6 +5145,292 @@
         "order": 9
       },
       "id": 210
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.588118,
+          29.906772
+        ]
+      },
+      "properties": {
+        "id": 211,
+        "name": "Kongpu",
+        "display_name": "Kongpu (孔浦)",
+        "alternate_names": [
+          "Kongpu",
+          "孔浦",
+          "kongpu",
+          "kong pu"
+        ],
+        "line": "ningbo10",
+        "order": 0
+      },
+      "id": 211
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.590776,
+          29.926477
+        ]
+      },
+      "properties": {
+        "id": 212,
+        "name": "Meiyan",
+        "display_name": "Meiyan (梅堰)",
+        "alternate_names": [
+          "Meiyan",
+          "梅堰",
+          "meiyan",
+          "mei yan"
+        ],
+        "line": "ningbo10",
+        "order": 1
+      },
+      "id": 212
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.579893,
+          29.951922
+        ]
+      },
+      "properties": {
+        "id": 213,
+        "name": "Yongmao Road",
+        "display_name": "Yongmao Road (永茂路)",
+        "alternate_names": [
+          "Yongmao Road",
+          "永茂路",
+          "yongmaolu",
+          "Yongmaolu",
+          "yong mao lu"
+        ],
+        "line": "ningbo10",
+        "order": 2
+      },
+      "id": 213
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.561518,
+          29.970213
+        ]
+      },
+      "properties": {
+        "id": 214,
+        "name": "Luoxing",
+        "display_name": "Luoxing (骆兴)",
+        "alternate_names": [
+          "Luoxing",
+          "骆兴",
+          "駱興",
+          "luoxing",
+          "luo xing"
+        ],
+        "line": "ningbo10",
+        "order": 3
+      },
+      "id": 214
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.547921,
+          30.032107
+        ]
+      },
+      "properties": {
+        "id": 215,
+        "name": "Jiulonghu",
+        "display_name": "Jiulonghu (九龙湖)",
+        "alternate_names": [
+          "Jiulonghu",
+          "九龙湖",
+          "九龍湖",
+          "jiulonghu"
+        ],
+        "line": "ningbo10",
+        "order": 4
+      },
+      "id": 215
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.526202,
+          30.101502
+        ]
+      },
+      "properties": {
+        "id": 216,
+        "name": "Longshan",
+        "display_name": "Longshan (龙山)",
+        "alternate_names": [
+          "Longshan",
+          "龙山",
+          "龍山",
+          "longshan"
+        ],
+        "line": "ningbo10",
+        "order": 5
+      },
+      "id": 216
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.462868,
+          30.126836
+        ]
+      },
+      "properties": {
+        "id": 217,
+        "name": "Zhangqi",
+        "display_name": "Zhangqi (掌起)",
+        "alternate_names": [
+          "Zhangqi",
+          "掌起",
+          "zhangqi"
+        ],
+        "line": "ningbo10",
+        "order": 6
+      },
+      "id": 217
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4330806,
+          30.16995
+        ]
+      },
+      "properties": {
+        "id": 218,
+        "name": "Guanhaiwei",
+        "display_name": "Guanhaiwei (观海卫)",
+        "alternate_names": [
+          "Guanhaiwei",
+          "观海卫",
+          "觀海衛",
+          "guanhaiwei"
+        ],
+        "line": "ningbo10",
+        "order": 7
+      },
+      "id": 218
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3841111,
+          30.1932528
+        ]
+      },
+      "properties": {
+        "id": 219,
+        "name": "Guanfu",
+        "display_name": "Guanfu (观附)",
+        "alternate_names": [
+          "Guanfu",
+          "观附",
+          "觀附",
+          "guanfu"
+        ],
+        "line": "ningbo10",
+        "order": 8
+      },
+      "id": 219
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3036306,
+          30.1954056
+        ]
+      },
+      "properties": {
+        "id": 220,
+        "name": "Xiaolin",
+        "display_name": "Xiaolin (逍林)",
+        "alternate_names": [
+          "Xiaolin",
+          "逍林",
+          "xiaolin"
+        ],
+        "line": "ningbo10",
+        "order": 9
+      },
+      "id": 220
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2700889,
+          30.1968583
+        ]
+      },
+      "properties": {
+        "id": 221,
+        "name": "Xincheng Avenue",
+        "display_name": "Xincheng Avenue (新城大道)",
+        "alternate_names": [
+          "Xincheng Avenue",
+          "新城大道",
+          "xinchengdadao"
+        ],
+        "line": "ningbo10",
+        "order": 10
+      },
+      "id": 221
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2456472,
+          30.2103056
+        ]
+      },
+      "properties": {
+        "id": 222,
+        "name": "Chaotang",
+        "display_name": "Chaotang (潮塘)",
+        "alternate_names": [
+          "Chaotang",
+          "潮塘",
+          "chaotang"
+        ],
+        "line": "ningbo10",
+        "order": 11
+      },
+      "id": 222
     }
   ]
 }

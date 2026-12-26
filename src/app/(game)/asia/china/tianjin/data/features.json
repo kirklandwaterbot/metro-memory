@@ -4593,7 +4593,7 @@
           "Lushui Avenue"
         ],
         "line": "tianjin8",
-        "order": 0
+        "order": 21
       },
       "id": 190
     },
@@ -4618,7 +4618,7 @@
           "Shuangjiang"
         ],
         "line": "tianjin8",
-        "order": 1
+        "order": 22
       },
       "id": 191
     },
@@ -4641,7 +4641,7 @@
           "jing he dao"
         ],
         "line": "tianjin8",
-        "order": 2
+        "order": 23
       },
       "id": 192
     },
@@ -4664,7 +4664,7 @@
           "jing li dao"
         ],
         "line": "tianjin8",
-        "order": 3
+        "order": 24
       },
       "id": 193
     },
@@ -4688,7 +4688,7 @@
           "tian jin da xue bei yang yuan xiao qu"
         ],
         "line": "tianjin8",
-        "order": 4
+        "order": 25
       },
       "id": 194
     },
@@ -4713,7 +4713,7 @@
           "Haihe Educational Park"
         ],
         "line": "tianjin8",
-        "order": 5
+        "order": 26
       },
       "id": 195
     },
@@ -4737,7 +4737,7 @@
           "nan kai da xue jin nan xiao qu"
         ],
         "line": "tianjin8",
-        "order": 6
+        "order": 27
       },
       "id": 196
     },
@@ -4762,7 +4762,7 @@
           "Heihuinanlu"
         ],
         "line": "tianjin8",
-        "order": 7
+        "order": 28
       },
       "id": 197
     },
@@ -4787,7 +4787,7 @@
           "xian shui gu xi"
         ],
         "line": "tianjin8",
-        "order": 8
+        "order": 29
       },
       "id": 198
     },
@@ -6666,12 +6666,14 @@
       "properties": {
         "id": 276,
         "name": "Fujianglu",
-        "display_name": "Fujianglu",
-        "line": "tianjin8",
-        "order": 9,
+        "display_name": "Fujianglu (福姜路)",
         "alternate_names": [
-          "福姜路"
-        ]
+          "Fujianglu",
+          "福姜路",
+          "fujianglu"
+        ],
+        "line": "tianjin8",
+        "order": 1
       },
       "id": 276
     },
@@ -6687,12 +6689,14 @@
       "properties": {
         "id": 277,
         "name": "Nanniwanlu",
-        "display_name": "Nanniwanlu",
-        "line": "tianjin8",
-        "order": 10,
+        "display_name": "Nanniwanlu (南泥湾路)",
         "alternate_names": [
-          "南泥湾路"
-        ]
+          "Nanniwanlu",
+          "南泥湾路",
+          "nanniwanlu"
+        ],
+        "line": "tianjin8",
+        "order": 2
       },
       "id": 277
     },
@@ -6708,12 +6712,15 @@
       "properties": {
         "id": 278,
         "name": "Machangdao",
-        "display_name": "Machangdao",
-        "line": "tianjin8",
-        "order": 11,
+        "display_name": "Machangdao (马场道)",
         "alternate_names": [
-          "马场道"
-        ]
+          "Machangdao",
+          "马场道",
+          "馬場道",
+          "machangdao"
+        ],
+        "line": "tianjin8",
+        "order": 11
       },
       "id": 278
     },
@@ -6728,13 +6735,16 @@
       },
       "properties": {
         "id": 279,
-        "name": "Meijiangdaodong",
-        "display_name": "Meijiangdaodong",
-        "line": "tianjin8",
-        "order": 12,
+        "name": "Meijiangdao East",
+        "display_name": "Meijiangdao East (梅江道东)",
         "alternate_names": [
-          "梅江道东"
-        ]
+          "Meijiangdao East",
+          "梅江道东",
+          "梅江道東",
+          "meijiangdaodong"
+        ],
+        "line": "tianjin8",
+        "order": 17
       },
       "id": 279
     },
@@ -6750,12 +6760,15 @@
       "properties": {
         "id": 280,
         "name": "Leshandao",
-        "display_name": "Leshandao",
-        "line": "tianjin8",
-        "order": 13,
+        "display_name": "Leshandao (乐山道)",
         "alternate_names": [
-          "乐山道"
-        ]
+          "Leshandao",
+          "乐山道",
+          "樂山道",
+          "leshandao"
+        ],
+        "line": "tianjin8",
+        "order": 3
       },
       "id": 280
     },
@@ -6771,14 +6784,378 @@
       "properties": {
         "id": 281,
         "name": "Xiangjiangdao",
-        "display_name": "Xiangjiangdao",
-        "line": "tianjin8",
-        "order": 14,
+        "display_name": "Xiangjiangdao (湘江道)",
         "alternate_names": [
-          "湘江道"
-        ]
+          "Xiangjiangdao",
+          "湘江道",
+          "xiangjiangdao"
+        ],
+        "line": "tianjin8",
+        "order": 14
       },
       "id": 281
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.084743,
+          39.124441
+        ]
+      },
+      "properties": {
+        "id": 282,
+        "name": "Zhongbei",
+        "display_name": "Zhongbei (中北)",
+        "alternate_names": [
+          "Zhongbei",
+          "中北",
+          "zhongbei"
+        ],
+        "line": "tianjin8",
+        "order": 0
+      },
+      "id": 282
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.12542,
+          39.11898
+        ]
+      },
+      "properties": {
+        "id": 283,
+        "name": "Lüshui Park",
+        "display_name": "Lüshui Park (绿水公园)",
+        "alternate_names": [
+          "Lüshui Park",
+          "绿水公园",
+          "綠水公園",
+          "lvshuigongyuan",
+          "Lushui Park"
+        ],
+        "line": "tianjin8",
+        "order": 4
+      },
+      "id": 283
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.13248,
+          39.11416
+        ]
+      },
+      "properties": {
+        "id": 284,
+        "name": "Lanpinglu",
+        "display_name": "Lanpinglu (兰坪路)",
+        "alternate_names": [
+          "Lanpinglu",
+          "兰坪路",
+          "lanpinglu"
+        ],
+        "line": "tianjin8",
+        "order": 5
+      },
+      "id": 284
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.14306,
+          39.115243
+        ]
+      },
+      "properties": {
+        "id": 285,
+        "name": "Anshanxidao",
+        "display_name": "Anshanxidao (鞍山西道)",
+        "alternate_names": [
+          "Anshanxidao",
+          "鞍山西道",
+          "anshanxidao",
+          "an shan xi dao"
+        ],
+        "line": "tianjin8",
+        "order": 6
+      },
+      "id": 285
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.15795,
+          39.11353
+        ]
+      },
+      "properties": {
+        "id": 286,
+        "name": "Nanfenglu",
+        "display_name": "Nanfenglu (南丰路)",
+        "alternate_names": [
+          "Nanfenglu",
+          "南丰路",
+          "南豐路",
+          "nanfenglu"
+        ],
+        "line": "tianjin8",
+        "order": 7
+      },
+      "id": 286
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.173265,
+          39.111615
+        ]
+      },
+      "properties": {
+        "id": 287,
+        "name": "Tianjin University Liulitai",
+        "display_name": "Tianjin University Liulitai (天津大学六里台)",
+        "alternate_names": [
+          "Tianjin University Liulitai",
+          "天津大学六里台",
+          "天津大學六里臺",
+          "tianjindaxueliulitai",
+          "Tianjindaxueliulitai",
+          "tian jin da xue liu li tai"
+        ],
+        "line": "tianjin8",
+        "order": 8
+      },
+      "id": 287
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.181655,
+          39.111189
+        ]
+      },
+      "properties": {
+        "id": 288,
+        "name": "Xikanglu",
+        "display_name": "Xikanglu (西康路)",
+        "alternate_names": [
+          "Xikanglu",
+          "西康路",
+          "xikanglu",
+          "Xikang Road",
+          "xi kang lu"
+        ],
+        "line": "tianjin8",
+        "order": 9
+      },
+      "id": 288
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1844,
+          39.10641
+        ]
+      },
+      "properties": {
+        "id": 289,
+        "name": "Chengdudao",
+        "display_name": "Chengdudao (成都道)",
+        "alternate_names": [
+          "Chengdudao",
+          "成都道",
+          "chengdudao"
+        ],
+        "line": "tianjin8",
+        "order": 10
+      },
+      "id": 289
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.20764,
+          39.1029
+        ]
+      },
+      "properties": {
+        "id": 290,
+        "name": "People’s Park",
+        "display_name": "People’s Park (人民公园)",
+        "alternate_names": [
+          "People’s Park",
+          "人民公园",
+          "人民公園",
+          "renmingongyuan",
+          "Renmin Park"
+        ],
+        "line": "tianjin8",
+        "order": 12
+      },
+      "id": 290
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.216559,
+          39.104349
+        ]
+      },
+      "properties": {
+        "id": 291,
+        "name": "Xiawafang",
+        "display_name": "Xiawafang (下瓦房)",
+        "alternate_names": [
+          "Xiawafang",
+          "下瓦房",
+          "xiawafang",
+          "xia wa fang"
+        ],
+        "line": "tianjin8",
+        "order": 13
+      },
+      "id": 291
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.226008,
+          39.088196
+        ]
+      },
+      "properties": {
+        "id": 292,
+        "name": "Tucheng",
+        "display_name": "Tucheng (土城)",
+        "alternate_names": [
+          "Tucheng",
+          "土城",
+          "tucheng",
+          "tu cheng"
+        ],
+        "line": "tianjin8",
+        "order": 15
+      },
+      "id": 292
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.227239,
+          39.081755
+        ]
+      },
+      "properties": {
+        "id": 293,
+        "name": "Lishuidao",
+        "display_name": "Lishuidao (澧水道)",
+        "alternate_names": [
+          "Lishuidao",
+          "澧水道",
+          "lishuidao",
+          "li shui dao"
+        ],
+        "line": "tianjin8",
+        "order": 16
+      },
+      "id": 293
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22443,
+          39.062674
+        ]
+      },
+      "properties": {
+        "id": 294,
+        "name": "Nanzhuqiao",
+        "display_name": "Nanzhuqiao (南珠桥)",
+        "alternate_names": [
+          "Nanzhuqiao",
+          "南珠桥",
+          "南珠橋",
+          "nanzhuqiao",
+          "nan zhu qiao"
+        ],
+        "line": "tianjin8",
+        "order": 18
+      },
+      "id": 294
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.23397,
+          39.05281
+        ]
+      },
+      "properties": {
+        "id": 295,
+        "name": "Yishanlu",
+        "display_name": "Yishanlu (沂山路)",
+        "alternate_names": [
+          "Yishanlu",
+          "沂山路",
+          "yishanlu"
+        ],
+        "line": "tianjin8",
+        "order": 19
+      },
+      "id": 295
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.24566,
+          39.05231
+        ]
+      },
+      "properties": {
+        "id": 296,
+        "name": "Changtaihe East",
+        "display_name": "Changtaihe East (长泰河东)",
+        "alternate_names": [
+          "Changtaihe East",
+          "长泰河东",
+          "長泰河東",
+          "changtaihedong"
+        ],
+        "line": "tianjin8",
+        "order": 20
+      },
+      "id": 296
     }
   ]
 }

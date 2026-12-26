@@ -13,3 +13,15 @@ For both cities, replace the station-to-station extraTrack arrays with surveyed 
 ## Guangzhou
 
 The [approved western section names](https://mzj.gz.gov.cn/gk/dmgg/content/post_10991630.html) replace six working names in the shared GBA data. Retain the earlier answers. The [December 30 opening](https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_11159360.html) also includes seven Line 12 stations already in the map.
+
+## Other mainland updates
+
+The new track segments use station-to-station geometry. Ningbo uses the OSM snapshot and Chinese Wikipedia station coordinates. Qingdao, Hefei and Tianjin use the existing station, probe and upcoming data. The new Shijiazhuang, Wuxi, Shenyang and Jinan pins outside existing transfers are approximate. Recheck them against surveyed coordinates when new probe data becomes available.
+
+- [Ningbo 10](https://epaper.cnnb.com.cn/nbwb/pc/content/202612/26/content_317929.html) runs from Kongpu to Chaotang from December 28. Cixi Railway Station is deferred.
+- [Qingdao 2](https://news.qtv.com.cn/system/2026/12/25/016195398.shtml) reaches the Expo Garden.
+- [Wuxi 4](https://js.people.com.cn/n2/2026/1214/c358232-41777949.html) adds six stations.
+- [Jinan 3 and 6](https://feng.ifeng.com/c/8z8tqWqIigo) add Yaoqiang Airport and a separate western section. Keep the [gap between Beitan and Shandong University](https://www.metroman.cn/cities/jinan/lines/line-6).
+- [Shijiazhuang 1](https://finance.sina.com.cn/wm/2026-12-25/doc-inkfikve7087873.shtml) extends at both ends.
+- [Hefei S1](https://ah.ifeng.com/c/8z93wNrPZYD) reaches Wulidun.
+- [Shenyang 3](https://www.cnr.cn/ln/tpxw/20260701/t20260701_527684803.shtml) and [Tianjin 8](https://www.metroman.cn/cities/tianjin/lines/line-8) include earlier openings missing from the game.
