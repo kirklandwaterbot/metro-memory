@@ -110,7 +110,7 @@ export const LINES: {
 
 export const LINE_GROUPS: LineGroup[] = [
   {
-    title: 'Tokyo Metro',
+    title: 'Tokyo Metro Co., Ltd.',
     items: [
       {
         type: 'lines',
@@ -130,22 +130,33 @@ export const LINE_GROUPS: LineGroup[] = [
     ],
   },
   {
-    title: 'Toei Subway',
+    title: 'Toei Transportation',
     items: [
       {
         type: 'lines',
-        lines: ['ToeiSubwayI', 'ToeiSubwayE', 'ToeiSubwayS', 'ToeiSubwayA'],
+        lines: ['ToeiSubwayI', 'ToeiSubwayE', 'ToeiSubwayS', 'ToeiSubwayA', 'TOKYNT'],
       },
     ],
   },
   {
-    title: 'Greater Tokyo',
-    items: [
-      {
-        type: 'lines',
-        lines: ['TOKYNS', 'TOKYNT', 'TOKYR', 'TOKYSR', 'TOKYTR', 'TOKYU'],
-      },
-    ],
+    title: 'Saitama New Urban Transit Co., Ltd.',
+    items: [{ type: 'lines', lines: ['TOKYNS'] }],
+  },
+  {
+    title: 'Tokyo Waterfront Area Rapid Transit, Inc.',
+    items: [{ type: 'lines', lines: ['TOKYR'] }],
+  },
+  {
+    title: 'Saitama Railway Corporation',
+    items: [{ type: 'lines', lines: ['TOKYSR'] }],
+  },
+  {
+    title: 'Toyo Rapid Railway Co., Ltd.',
+    items: [{ type: 'lines', lines: ['TOKYTR'] }],
+  },
+  {
+    title: 'Yurikamome Inc.',
+    items: [{ type: 'lines', lines: ['TOKYU'] }],
   },
 ]
 
