@@ -134,7 +134,9 @@
     "textColor": "#ffffff",
     "statsColor": "#C95260",
     "order": 17,
-    "badgeShape": "square"
+    "badgeShape": "circle",
+    "icon": "asia/china/chongqing/chongqing7-commons.png",
+    "badgeFit": "contain"
   },
   "chongqing17": {
     "name": "Line 17",
@@ -143,7 +145,9 @@
     "textColor": "#ffffff",
     "statsColor": "#619842",
     "order": 18,
-    "badgeShape": "wide"
+    "badgeShape": "circle",
+    "icon": "asia/china/chongqing/chongqing17-commons.png",
+    "badgeFit": "contain"
   },
   "chongqing24": {
     "name": "Line 24",
@@ -152,7 +156,9 @@
     "textColor": "#ffffff",
     "statsColor": "#268A9A",
     "order": 19,
-    "badgeShape": "wide"
+    "badgeShape": "circle",
+    "icon": "asia/china/chongqing/chongqing24-commons.png",
+    "badgeFit": "contain"
   },
   "chongqing27": {
     "name": "Line 27",
@@ -161,6 +167,8 @@
     "textColor": "#ffffff",
     "statsColor": "#315CA1",
     "order": 20,
-    "badgeShape": "wide"
+    "badgeShape": "circle",
+    "icon": "asia/china/chongqing/chongqing27-commons.png",
+    "badgeFit": "contain"
   }
 }

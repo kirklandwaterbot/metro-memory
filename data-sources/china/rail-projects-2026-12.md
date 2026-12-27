@@ -2,7 +2,7 @@
 
 These projects count toward ordinary games and their operator maps. Keep feature IDs when updating names and retain earlier names in alternate_names. Do not infer passenger service from inclusion in the game.
 
-Locations come primarily from the project’s osm-probes branch (© OpenStreetMap contributors, ODbL) and existing transfers. The new segments connect station points directly. Approximate positions are used for some stations in Beijing, northern Shanghai Line 19, Shanghai Lines 20 and 21, Jinan 7, Qingdao 6 and Chengdu S5. Check against surveyed track data and replace the manual extraTrack paths as route relations become available. Some station names are working names. Line colors without confirmed operator artwork are illustrative.
+Locations come primarily from the project’s osm-probes branch (© OpenStreetMap contributors, ODbL) and existing transfers. See [OSM track sources and gaps](osm-track-2026-12.md). Approximate positions are used for some stations in Beijing, northern Shanghai Line 19, Shanghai Lines 20 and 21, Jinan 7, Qingdao 6 and Chengdu S5. Check against surveyed track data and replace the manual extraTrack paths as route relations become available. Some station names are working names. Line colors without confirmed operator artwork are illustrative.
 
 ## Project references
 

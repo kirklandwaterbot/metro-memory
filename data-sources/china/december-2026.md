@@ -8,7 +8,7 @@
 
 [Line 10 and the Hangzhou–Deqing railway](https://ori.hangzhou.com.cn/ornews/content/2026-12/26/content_9443529.htm) are included as one through service for the [scheduled December 30 opening](https://hwyst.hangzhou.com.cn/mtld/content/2026-12/22/content_9441039.htm). The first six new coordinates come from the Hangzhou OSM snapshot. The seven pins north of Baziqiao are approximate, based on station areas, interstation distances and the Deqing rail terminus.
 
-For both cities, replace the station-to-station extraTrack arrays with surveyed OSM geometry when available. Remove the Beijing Line 22 empty stations override and manual addStations once the route relation includes the complete stop sequence.
+Both cities use [OSM track geometry](osm-track-2026-12.md). Remove the Beijing Line 22 empty stations override and manual addStations once the route relation includes the complete stop sequence.
 
 ## Guangzhou
 
@@ -16,7 +16,7 @@ The [approved western section names](https://mzj.gz.gov.cn/gk/dmgg/content/post_
 
 ## Other mainland updates
 
-The new track segments use station-to-station geometry. Ningbo uses the OSM snapshot and Chinese Wikipedia station coordinates. Qingdao, Hefei and Tianjin use the existing station, probe and upcoming data. The new Shijiazhuang, Wuxi, Shenyang and Jinan pins outside existing transfers are approximate. Recheck them against surveyed coordinates when new probe data becomes available.
+See [OSM track sources and gaps](osm-track-2026-12.md). Ningbo uses the OSM snapshot and Chinese Wikipedia station coordinates. Qingdao, Hefei and Tianjin use the existing station, probe and upcoming data. The new Shijiazhuang, Wuxi, Shenyang and Jinan pins outside existing transfers are approximate. Recheck them against surveyed coordinates when new probe data becomes available.
 
 - [Ningbo 10](https://epaper.cnnb.com.cn/nbwb/pc/content/202612/26/content_317929.html) runs from Kongpu to Chaotang from December 28. Cixi Railway Station is deferred.
 - [Qingdao 2](https://news.qtv.com.cn/system/2026/12/25/016195398.shtml) reaches the Expo Garden.

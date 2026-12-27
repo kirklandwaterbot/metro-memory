@@ -248,7 +248,9 @@
     "textColor": "#ffffff",
     "statsColor": "#D1A13D",
     "order": 26,
-    "badgeShape": "wide"
+    "badgeShape": "square",
+    "icon": "asia/china/shanghai/shanghai19-commons.png",
+    "badgeFit": "contain"
   },
   "shanghai20": {
     "name": "Line 20",
@@ -257,7 +259,9 @@
     "textColor": "#ffffff",
     "statsColor": "#009B91",
     "order": 27,
-    "badgeShape": "wide"
+    "badgeShape": "square",
+    "icon": "asia/china/shanghai/shanghai20-commons.png",
+    "badgeFit": "contain"
   },
   "shanghai21": {
     "name": "Line 21",
@@ -266,7 +270,9 @@
     "textColor": "#ffffff",
     "statsColor": "#8B70B8",
     "order": 28,
-    "badgeShape": "wide"
+    "badgeShape": "square",
+    "icon": "asia/china/shanghai/shanghai21-commons.png",
+    "badgeFit": "contain"
   },
   "shanghai22": {
     "name": "Line 22",
@@ -275,7 +281,9 @@
     "textColor": "#ffffff",
     "statsColor": "#557CAA",
     "order": 29,
-    "badgeShape": "wide"
+    "badgeShape": "square",
+    "icon": "asia/china/shanghai/shanghai22-commons.png",
+    "badgeFit": "contain"
   },
   "shanghai23": {
     "name": "Line 23",
@@ -284,6 +292,8 @@
     "textColor": "#ffffff",
     "statsColor": "#B7537D",
     "order": 30,
-    "badgeShape": "wide"
+    "badgeShape": "square",
+    "icon": "asia/china/shanghai/shanghai23-commons.png",
+    "badgeFit": "contain"
   }
 }

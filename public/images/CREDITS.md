@@ -408,3 +408,23 @@ These Wikimedia Commons photographs are cropped and resized to 3:2. Each adaptat
 - `asia/china/wuhan-trams/opengraph-image.jpg` — [Wuhan Optics Valley Modern Tram (1).jpg](https://commons.wikimedia.org/wiki/File:Wuhan_Optics_Valley_Modern_Tram_(1).jpg) by Painjet, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/xian-byd/opengraph-image.jpg` — [西安云巴 车辆驶入时代广场站 2.jpg](https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E4%BA%91%E5%B7%B4_%E8%BD%A6%E8%BE%86%E9%A9%B6%E5%85%A5%E6%97%B6%E4%BB%A3%E5%B9%BF%E5%9C%BA%E7%AB%99_2.jpg) by Takatsuki225, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 - `asia/china/xian-metro/opengraph-image.jpg` — [Train of Line 3, Xi'an Metro, at XINZHU Station (Jul 4, 2023).jpg](https://commons.wikimedia.org/wiki/File:Train_of_Line_3,_Xi%27an_Metro,_at_XINZHU_Station_(Jul_4,_2023).jpg) by Bob Wehn, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+
+## Mainland China line badges
+
+Unmodified Wikimedia Commons PNG renders. Trademark rights may apply. The Qingdao branch uses the Line 8 badge shown in its Wikipedia article.
+
+- `asia/china/beijing/beijing22-commons.png` — [beijing22](https://commons.wikimedia.org/wiki/File:BJS_Line_22_icon.svg) by Dindo94, Public domain
+- `asia/china/chongqing/chongqing17-commons.png` — [chongqing17](https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_icon_17.svg) by 重庆轨道交通（集团）有限公司, Public domain
+- `asia/china/chongqing/chongqing24-commons.png` — [chongqing24](https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_icon_24.svg) by 重庆轨道交通（集团）有限公司, Public domain
+- `asia/china/chongqing/chongqing27-commons.png` — [chongqing27](https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_icon_27.svg) by 重庆轨道交通（集团）有限公司, Public domain
+- `asia/china/chongqing/chongqing7-commons.png` — [chongqing7](https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_icon_7.svg) by 重庆轨道交通（集团）有限公司, Public domain
+- `asia/china/hangzhou/hangzhou12-commons.png` — [hangzhou12](https://commons.wikimedia.org/wiki/File:HZM_Line_12_icon.svg) by Yveltal, Public domain
+- `asia/china/hangzhou/hangzhou15-commons.png` — [hangzhou15](https://commons.wikimedia.org/wiki/File:HZM_Line_15_icon.svg) by Yveltal, Public domain
+- `asia/china/hangzhou/hangzhou18-commons.png` — [hangzhou18](https://commons.wikimedia.org/wiki/File:HZM_Line_18_icon.svg) by Yveltal, Public domain
+- `asia/china/ningbo/ningbo10-commons.png` — [ningbo10](https://commons.wikimedia.org/wiki/File:NBRT_Line_10_icon_(Round-3_Style).svg) by TransportationMEE, Public domain
+- `asia/china/qingdao/qingdao8branch-commons.png` — [qingdao8branch](https://commons.wikimedia.org/wiki/File:QM_L8_icon.svg) by Ginbayashi, Public domain
+- `asia/china/shanghai/shanghai19-commons.png` — [shanghai19](https://commons.wikimedia.org/wiki/File:Shmetro_Line_19_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- `asia/china/shanghai/shanghai20-commons.png` — [shanghai20](https://commons.wikimedia.org/wiki/File:Shmetro_Line_20_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- `asia/china/shanghai/shanghai21-commons.png` — [shanghai21](https://commons.wikimedia.org/wiki/File:Shmetro_Line_21_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- `asia/china/shanghai/shanghai22-commons.png` — [shanghai22](https://commons.wikimedia.org/wiki/File:Shmetro_Line_22_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- `asia/china/shanghai/shanghai23-commons.png` — [shanghai23](https://commons.wikimedia.org/wiki/File:Shmetro_Line_23_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)

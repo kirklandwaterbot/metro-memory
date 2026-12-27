@@ -138,7 +138,10 @@
     "textColor": "#ffffff",
     "statsColor": "#88509F",
     "order": 16,
-    "badgeShape": "wide"
+    "badgeShape": "wide",
+    "icon": "asia/china/hangzhou/hangzhou12-commons.png",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.303
   },
   "hangzhou15": {
     "name": "Line 15",
@@ -147,7 +150,10 @@
     "textColor": "#ffffff",
     "statsColor": "#007F82",
     "order": 17,
-    "badgeShape": "wide"
+    "badgeShape": "wide",
+    "icon": "asia/china/hangzhou/hangzhou15-commons.png",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.303
   },
   "hangzhou18": {
     "name": "Line 18",
@@ -156,6 +162,9 @@
     "textColor": "#ffffff",
     "statsColor": "#AE495C",
     "order": 18,
-    "badgeShape": "wide"
+    "badgeShape": "wide",
+    "icon": "asia/china/hangzhou/hangzhou18-commons.png",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.303
   }
 }
