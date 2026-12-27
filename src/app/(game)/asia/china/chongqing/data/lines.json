@@ -126,5 +126,41 @@
     "textColor": "#ffffff",
     "order": 16,
     "icon": "asia/china/chongqing/linebishan.png"
+  },
+  "chongqing7": {
+    "name": "Line 7",
+    "color": "#C95260",
+    "backgroundColor": "#C95260",
+    "textColor": "#ffffff",
+    "statsColor": "#C95260",
+    "order": 17,
+    "badgeShape": "square"
+  },
+  "chongqing17": {
+    "name": "Line 17",
+    "color": "#619842",
+    "backgroundColor": "#619842",
+    "textColor": "#ffffff",
+    "statsColor": "#619842",
+    "order": 18,
+    "badgeShape": "wide"
+  },
+  "chongqing24": {
+    "name": "Line 24",
+    "color": "#268A9A",
+    "backgroundColor": "#268A9A",
+    "textColor": "#ffffff",
+    "statsColor": "#268A9A",
+    "order": 19,
+    "badgeShape": "wide"
+  },
+  "chongqing27": {
+    "name": "Line 27",
+    "color": "#315CA1",
+    "backgroundColor": "#315CA1",
+    "textColor": "#ffffff",
+    "statsColor": "#315CA1",
+    "order": 20,
+    "badgeShape": "wide"
   }
 }

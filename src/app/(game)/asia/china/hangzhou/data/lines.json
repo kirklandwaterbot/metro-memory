@@ -130,5 +130,32 @@
     "textColor": "#000000",
     "order": 15,
     "icon": "asia/china/hangzhou/shaoxing2.png"
+  },
+  "hangzhou12": {
+    "name": "Line 12",
+    "color": "#88509F",
+    "backgroundColor": "#88509F",
+    "textColor": "#ffffff",
+    "statsColor": "#88509F",
+    "order": 16,
+    "badgeShape": "wide"
+  },
+  "hangzhou15": {
+    "name": "Line 15",
+    "color": "#007F82",
+    "backgroundColor": "#007F82",
+    "textColor": "#ffffff",
+    "statsColor": "#007F82",
+    "order": 17,
+    "badgeShape": "wide"
+  },
+  "hangzhou18": {
+    "name": "Line 18",
+    "color": "#AE495C",
+    "backgroundColor": "#AE495C",
+    "textColor": "#ffffff",
+    "statsColor": "#AE495C",
+    "order": 18,
+    "badgeShape": "wide"
   }
 }

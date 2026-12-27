@@ -14,7 +14,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['hangzhou2', 'hangzhou3', 'hangzhou4', 'hangzhou6', 'hangzhou7', 'hangzhou8', 'hangzhou9', 'hangzhou10', 'hangzhou16', 'hangzhou19', 'hangzhouhanghai'],
+        lines: ['hangzhou2', 'hangzhou3', 'hangzhou4', 'hangzhou6', 'hangzhou7', 'hangzhou8', 'hangzhou9', 'hangzhou10', 'hangzhou16', 'hangzhou19', 'hangzhouhanghai', 'hangzhou12', 'hangzhou15', 'hangzhou18'],
       },
     ],
   },

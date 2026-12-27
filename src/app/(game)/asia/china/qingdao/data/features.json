@@ -5253,6 +5253,550 @@
         "order": 32
       },
       "id": 215
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.059038,
+          35.884712
+        ]
+      },
+      "properties": {
+        "id": 216,
+        "name": "Hongshulin",
+        "display_name": "Hongshulin (红树林)",
+        "alternate_names": [
+          "Hongshulin",
+          "红树林",
+          "紅樹林",
+          "hong shu lin"
+        ],
+        "line": "qingdao6",
+        "order": 21
+      },
+      "id": 216
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.045,
+          35.882
+        ]
+      },
+      "properties": {
+        "id": 217,
+        "name": "Hainan Road",
+        "display_name": "Hainan Road (海南路)",
+        "alternate_names": [
+          "Hainan Road",
+          "海南路",
+          "Hainanlu",
+          "hai nan lu"
+        ],
+        "line": "qingdao6",
+        "order": 22
+      },
+      "id": 217
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.031,
+          35.882
+        ]
+      },
+      "properties": {
+        "id": 218,
+        "name": "Chaoyangshan Road",
+        "display_name": "Chaoyangshan Road (朝阳山路)",
+        "alternate_names": [
+          "Chaoyangshan Road",
+          "朝阳山路",
+          "朝陽山路",
+          "Chaoyangshanlu",
+          "chao yang shan lu"
+        ],
+        "line": "qingdao6",
+        "order": 23
+      },
+      "id": 218
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.017495,
+          35.889969
+        ]
+      },
+      "properties": {
+        "id": 219,
+        "name": "Fenghuangshan Road",
+        "display_name": "Fenghuangshan Road (凤凰山路)",
+        "alternate_names": [
+          "Fenghuangshan Road",
+          "凤凰山路",
+          "鳳凰山路",
+          "Fenghuangshanlu",
+          "feng huang shan lu"
+        ],
+        "line": "qingdao6",
+        "order": 24
+      },
+      "id": 219
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.011263,
+          35.871264
+        ]
+      },
+      "properties": {
+        "id": 220,
+        "name": "Shuangzhu Road",
+        "display_name": "Shuangzhu Road (双珠路)",
+        "alternate_names": [
+          "Shuangzhu Road",
+          "双珠路",
+          "雙珠路",
+          "Shuangzhulu",
+          "shuang zhu lu"
+        ],
+        "line": "qingdao6",
+        "order": 25
+      },
+      "id": 220
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.994,
+          35.873
+        ]
+      },
+      "properties": {
+        "id": 221,
+        "name": "Langyatai Road",
+        "display_name": "Langyatai Road (琅琊台路)",
+        "alternate_names": [
+          "Langyatai Road",
+          "琅琊台路",
+          "琅琊臺路",
+          "Langyatailu",
+          "lang ya tai lu",
+          "琅玡台路"
+        ],
+        "line": "qingdao6",
+        "order": 26
+      },
+      "id": 221
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.978624,
+          35.875315
+        ]
+      },
+      "properties": {
+        "id": 222,
+        "name": "Lingshanwan Road",
+        "display_name": "Lingshanwan Road (灵山湾路)",
+        "alternate_names": [
+          "Lingshanwan Road",
+          "灵山湾路",
+          "靈山灣路",
+          "Lingshanwanlu",
+          "ling shan wan lu"
+        ],
+        "line": "qingdao6",
+        "order": 27
+      },
+      "id": 222
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.972221,
+          35.886941
+        ]
+      },
+      "properties": {
+        "id": 223,
+        "name": "Dongyue Road",
+        "display_name": "Dongyue Road (东岳路)",
+        "alternate_names": [
+          "Dongyue Road",
+          "东岳路",
+          "東嶽路",
+          "Dongyuelu",
+          "dong yue lu"
+        ],
+        "line": "qingdao6",
+        "order": 28
+      },
+      "id": 223
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.96135,
+          35.894502
+        ]
+      },
+      "properties": {
+        "id": 224,
+        "name": "Haixi Road",
+        "display_name": "Haixi Road (海西路)",
+        "alternate_names": [
+          "Haixi Road",
+          "海西路",
+          "Haixilu",
+          "hai xi lu"
+        ],
+        "line": "qingdao6",
+        "order": 29
+      },
+      "id": 224
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.950495,
+          35.902408
+        ]
+      },
+      "properties": {
+        "id": 225,
+        "name": "Qingdao West Railway Station",
+        "display_name": "Qingdao West Railway Station (青岛西站)",
+        "alternate_names": [
+          "Qingdao West Railway Station",
+          "青岛西站",
+          "青島西站",
+          "Qingdaoxizhan",
+          "qing dao xi zhan",
+          "青西站"
+        ],
+        "line": "qingdao6",
+        "order": 30
+      },
+      "id": 225
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.994212,
+          36.297061
+        ]
+      },
+      "properties": {
+        "id": 226,
+        "name": "Jiaozhou Railway Station",
+        "display_name": "Jiaozhou Railway Station (胶州火车站)",
+        "alternate_names": [
+          "Jiaozhou Railway Station",
+          "胶州火车站",
+          "膠州火車站",
+          "Jiaozhouhuochezhan",
+          "jiao zhou huo che zhan"
+        ],
+        "line": "qingdao8branch",
+        "order": 0
+      },
+      "id": 226
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.995831,
+          36.284689
+        ]
+      },
+      "properties": {
+        "id": 227,
+        "name": "Lanzhou West Road",
+        "display_name": "Lanzhou West Road (兰州西路)",
+        "alternate_names": [
+          "Lanzhou West Road",
+          "兰州西路",
+          "蘭州西路",
+          "Lanzhouxilu",
+          "lan zhou xi lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 1
+      },
+      "id": 227
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.997067,
+          36.274877
+        ]
+      },
+      "properties": {
+        "id": 228,
+        "name": "Luzhou Road",
+        "display_name": "Luzhou Road (泸州路)",
+        "alternate_names": [
+          "Luzhou Road",
+          "泸州路",
+          "瀘州路",
+          "Luzhoulu",
+          "lu zhou lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 2
+      },
+      "id": 228
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.003818,
+          36.267078
+        ]
+      },
+      "properties": {
+        "id": 229,
+        "name": "Guangzhou Road",
+        "display_name": "Guangzhou Road (广州路)",
+        "alternate_names": [
+          "Guangzhou Road",
+          "广州路",
+          "廣州路",
+          "Guangzhoulu",
+          "guang zhou lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 3
+      },
+      "id": 229
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.020289,
+          36.269609
+        ]
+      },
+      "properties": {
+        "id": 230,
+        "name": "Fuzhou South Road",
+        "display_name": "Fuzhou South Road (福州南路)",
+        "alternate_names": [
+          "Fuzhou South Road",
+          "福州南路",
+          "Fuzhounanlu",
+          "fu zhou nan lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 4
+      },
+      "id": 230
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.031012,
+          36.272329
+        ]
+      },
+      "properties": {
+        "id": 231,
+        "name": "Wenzhou Road",
+        "display_name": "Wenzhou Road (温州路)",
+        "alternate_names": [
+          "Wenzhou Road",
+          "温州路",
+          "溫州路",
+          "Wenzhoulu",
+          "wen zhou lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 5
+      },
+      "id": 231
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.048702,
+          36.273677
+        ]
+      },
+      "properties": {
+        "id": 232,
+        "name": "Haier Avenue",
+        "display_name": "Haier Avenue (海尔大道)",
+        "alternate_names": [
+          "Haier Avenue",
+          "海尔大道",
+          "海爾大道",
+          "Haierdadao",
+          "hai er da dao"
+        ],
+        "line": "qingdao8branch",
+        "order": 6
+      },
+      "id": 232
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.066771,
+          36.274262
+        ]
+      },
+      "properties": {
+        "id": 233,
+        "name": "Zhanqian Avenue",
+        "display_name": "Zhanqian Avenue (站前大道)",
+        "alternate_names": [
+          "Zhanqian Avenue",
+          "站前大道",
+          "Zhanqiandadao",
+          "zhan qian da dao"
+        ],
+        "line": "qingdao8branch",
+        "order": 7
+      },
+      "id": 233
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.082898,
+          36.275952
+        ]
+      },
+      "properties": {
+        "id": 234,
+        "name": "Taihu Road",
+        "display_name": "Taihu Road (太湖路)",
+        "alternate_names": [
+          "Taihu Road",
+          "太湖路",
+          "Taihulu",
+          "tai hu lu"
+        ],
+        "line": "qingdao8branch",
+        "order": 8
+      },
+      "id": 234
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.096877,
+          36.278202
+        ]
+      },
+      "properties": {
+        "id": 235,
+        "name": "Shaohai North",
+        "display_name": "Shaohai North (少海北)",
+        "alternate_names": [
+          "Shaohai North",
+          "少海北",
+          "Shaohaibei",
+          "shao hai bei"
+        ],
+        "line": "qingdao8branch",
+        "order": 9
+      },
+      "id": 235
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10848,
+          36.271964
+        ]
+      },
+      "properties": {
+        "id": 236,
+        "name": "Dagu River Museum",
+        "display_name": "Dagu River Museum (大沽河博物馆)",
+        "alternate_names": [
+          "Dagu River Museum",
+          "大沽河博物馆",
+          "大沽河博物館",
+          "Daguhebowuguan",
+          "da gu he bo wu guan"
+        ],
+        "line": "qingdao8branch",
+        "order": 10
+      },
+      "id": 236
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.155882,
+          36.258778
+        ]
+      },
+      "properties": {
+        "id": 237,
+        "name": "Dajian",
+        "display_name": "Dajian (大涧)",
+        "alternate_names": [
+          "Dajian",
+          "大涧",
+          "大澗",
+          "da jian"
+        ],
+        "line": "qingdao8branch",
+        "order": 11
+      },
+      "id": 237
     }
   ]
 }

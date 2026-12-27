@@ -568,7 +568,7 @@
           "South Ring Road"
         ],
         "line": "kunming2",
-        "order": 0
+        "order": 11
       },
       "id": 23
     },
@@ -591,7 +591,7 @@
           "tang zi xiang"
         ],
         "line": "kunming2",
-        "order": 1
+        "order": 12
       },
       "id": 24
     },
@@ -616,7 +616,7 @@
           "dong feng guang chang"
         ],
         "line": "kunming2",
-        "order": 2
+        "order": 13
       },
       "id": 25
     },
@@ -640,7 +640,7 @@
           "jiao san qiao"
         ],
         "line": "kunming2",
-        "order": 3
+        "order": 14
       },
       "id": 26
     },
@@ -665,7 +665,7 @@
           "Chuanxin Gulou"
         ],
         "line": "kunming2",
-        "order": 4
+        "order": 15
       },
       "id": 27
     },
@@ -694,7 +694,7 @@
           "Huoche North"
         ],
         "line": "kunming2",
-        "order": 5
+        "order": 16
       },
       "id": 28
     },
@@ -719,7 +719,7 @@
           "bai yun lu"
         ],
         "line": "kunming2",
-        "order": 6
+        "order": 17
       },
       "id": 29
     },
@@ -742,7 +742,7 @@
           "jin xing"
         ],
         "line": "kunming2",
-        "order": 7
+        "order": 18
       },
       "id": 30
     },
@@ -765,7 +765,7 @@
           "bei chen"
         ],
         "line": "kunming2",
-        "order": 8
+        "order": 19
       },
       "id": 31
     },
@@ -790,7 +790,7 @@
           "Linyu bridge"
         ],
         "line": "kunming2",
-        "order": 9
+        "order": 20
       },
       "id": 32
     },
@@ -814,7 +814,7 @@
           "yang chang cun"
         ],
         "line": "kunming2",
-        "order": 10
+        "order": 21
       },
       "id": 33
     },
@@ -838,7 +838,7 @@
           "si jia ying"
         ],
         "line": "kunming2",
-        "order": 11
+        "order": 22
       },
       "id": 34
     },
@@ -863,7 +863,7 @@
           "Longtou Street"
         ],
         "line": "kunming2",
-        "order": 12
+        "order": 23
       },
       "id": 35
     },
@@ -888,7 +888,7 @@
           "North Coach"
         ],
         "line": "kunming2",
-        "order": 13
+        "order": 24
       },
       "id": 36
     },
@@ -2814,6 +2814,274 @@
         "order": 7
       },
       "id": 115
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.734054,
+          24.925006
+        ]
+      },
+      "properties": {
+        "id": 116,
+        "name": "Haidong Park",
+        "display_name": "Haidong Park (海东公园)",
+        "alternate_names": [
+          "Haidong Park",
+          "海东公园",
+          "海東公園",
+          "Haidonggongyuan",
+          "hai dong gong yuan"
+        ],
+        "line": "kunming2",
+        "order": 0
+      },
+      "id": 116
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.721676,
+          24.933514
+        ]
+      },
+      "properties": {
+        "id": 117,
+        "name": "Baofeng",
+        "display_name": "Baofeng (宝丰)",
+        "alternate_names": [
+          "Baofeng",
+          "宝丰",
+          "寶豐",
+          "bao feng"
+        ],
+        "line": "kunming2",
+        "order": 1
+      },
+      "id": 117
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.706957,
+          24.941973
+        ]
+      },
+      "properties": {
+        "id": 118,
+        "name": "Dianchiguoji Exhibition Center",
+        "display_name": "Dianchiguoji Exhibition Center (滇池国际会展中心)",
+        "alternate_names": [
+          "Dianchiguoji Exhibition Center",
+          "滇池国际会展中心",
+          "滇池國際會展中心",
+          "Dianchiguojihuizhanzhongxin",
+          "dian chi guo ji hui zhan zhong xin",
+          "Dianchi International Convention and Exhibition Center"
+        ],
+        "line": "kunming2",
+        "order": 2
+      },
+      "id": 118
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.700439,
+          24.95821
+        ]
+      },
+      "properties": {
+        "id": 119,
+        "name": "Gongjiacun",
+        "display_name": "Gongjiacun (龚家村)",
+        "alternate_names": [
+          "Gongjiacun",
+          "龚家村",
+          "龔家村",
+          "gong jia cun"
+        ],
+        "line": "kunming2",
+        "order": 3
+      },
+      "id": 119
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.708646,
+          24.965541
+        ]
+      },
+      "properties": {
+        "id": 120,
+        "name": "Liujia",
+        "display_name": "Liujia (六甲)",
+        "alternate_names": [
+          "Liujia",
+          "六甲",
+          "liu jia"
+        ],
+        "line": "kunming2",
+        "order": 4
+      },
+      "id": 120
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.714247,
+          24.972315
+        ]
+      },
+      "properties": {
+        "id": 121,
+        "name": "Yejiacun",
+        "display_name": "Yejiacun (叶家村)",
+        "alternate_names": [
+          "Yejiacun",
+          "叶家村",
+          "葉家村",
+          "ye jia cun"
+        ],
+        "line": "kunming2",
+        "order": 5
+      },
+      "id": 121
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.717233,
+          24.979153
+        ]
+      },
+      "properties": {
+        "id": 122,
+        "name": "Guangfu Road",
+        "display_name": "Guangfu Road (广福路)",
+        "alternate_names": [
+          "Guangfu Road",
+          "广福路",
+          "廣福路",
+          "Guangfulu",
+          "guang fu lu"
+        ],
+        "line": "kunming2",
+        "order": 6
+      },
+      "id": 122
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.720376,
+          24.996726
+        ]
+      },
+      "properties": {
+        "id": 123,
+        "name": "Xiaojie",
+        "display_name": "Xiaojie (小街)",
+        "alternate_names": [
+          "Xiaojie",
+          "小街",
+          "xiao jie"
+        ],
+        "line": "kunming2",
+        "order": 7
+      },
+      "id": 123
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.72102,
+          25.004821
+        ]
+      },
+      "properties": {
+        "id": 124,
+        "name": "Yulong",
+        "display_name": "Yulong (玉龙)",
+        "alternate_names": [
+          "Yulong",
+          "玉龙",
+          "玉龍",
+          "yu long"
+        ],
+        "line": "kunming2",
+        "order": 8
+      },
+      "id": 124
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.719743,
+          25.010572
+        ]
+      },
+      "properties": {
+        "id": 125,
+        "name": "Nanba",
+        "display_name": "Nanba (南坝)",
+        "alternate_names": [
+          "Nanba",
+          "南坝",
+          "南壩",
+          "nan ba"
+        ],
+        "line": "kunming2",
+        "order": 9
+      },
+      "id": 125
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.72173,
+          25.016446
+        ]
+      },
+      "properties": {
+        "id": 126,
+        "name": "Kunming Railway Station",
+        "display_name": "Kunming Railway Station (昆明火车站)",
+        "alternate_names": [
+          "Kunming Railway Station",
+          "昆明火车站",
+          "昆明火車站",
+          "Kunminghuochezhan",
+          "kun ming huo che zhan",
+          "Kunming"
+        ],
+        "line": "kunming2",
+        "order": 10
+      },
+      "id": 126
     }
   ]
 }

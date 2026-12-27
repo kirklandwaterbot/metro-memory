@@ -14,7 +14,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['qingdao1', 'qingdao2', 'qingdao3', 'qingdao4', 'qingdao6', 'qingdao8', 'qingdao11', 'qingdao13'],
+        lines: ['qingdao1', 'qingdao2', 'qingdao3', 'qingdao4', 'qingdao6', 'qingdao8', 'qingdao11', 'qingdao13', 'qingdao8branch'],
       },
     ],
   },

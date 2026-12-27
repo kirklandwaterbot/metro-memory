@@ -33,6 +33,11 @@ export const LINE_GROUPS: LineGroup[] = [
           'shanghai17',
           'shanghai18',
           'shanghaipujiang',
+          'shanghai19',
+          'shanghai20',
+          'shanghai21',
+          'shanghai22',
+          'shanghai23',
         ],
       },
     ],
@@ -83,7 +88,7 @@ export const MAP_CONFIG: MapboxOptions = {
   style: 'mapbox://styles/benjamintd/cls31ijdo010o01plcpzag11d',
   bounds: [
     [120.9, 30.68],
-    [122.0, 31.48],
+    [122.0, 31.58],
   ],
   maxBounds: [
     [120.3, 30.3],

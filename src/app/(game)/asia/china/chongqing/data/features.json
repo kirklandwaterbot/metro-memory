@@ -8835,6 +8835,1509 @@
         "order": 14
       },
       "id": 358
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.36364,
+          29.699562
+        ]
+      },
+      "properties": {
+        "id": 368,
+        "name": "Science City",
+        "display_name": "Science City (科学城)",
+        "alternate_names": [
+          "Science City",
+          "科学城",
+          "科學城",
+          "Kexuecheng",
+          "ke xue cheng"
+        ],
+        "line": "chongqing7",
+        "order": 0
+      },
+      "id": 368
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.36072,
+          29.687955
+        ]
+      },
+      "properties": {
+        "id": 369,
+        "name": "Logistics Park Hub",
+        "display_name": "Logistics Park Hub (物流园枢纽)",
+        "alternate_names": [
+          "Logistics Park Hub",
+          "物流园枢纽",
+          "物流園樞紐",
+          "Wuliuyuanshuniu",
+          "wu liu yuan shu niu"
+        ],
+        "line": "chongqing7",
+        "order": 1
+      },
+      "id": 369
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.35762,
+          29.66484
+        ]
+      },
+      "properties": {
+        "id": 370,
+        "name": "Wuyunxincheng",
+        "display_name": "Wuyunxincheng (五云新城)",
+        "alternate_names": [
+          "Wuyunxincheng",
+          "五云新城",
+          "五雲新城",
+          "wu yun xin cheng",
+          "物流园北"
+        ],
+        "line": "chongqing7",
+        "order": 2
+      },
+      "id": 370
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.361312,
+          29.652015
+        ]
+      },
+      "properties": {
+        "id": 371,
+        "name": "Logistics Park South",
+        "display_name": "Logistics Park South (物流园南)",
+        "alternate_names": [
+          "Logistics Park South",
+          "物流园南",
+          "物流園南",
+          "Wuliuyuannan",
+          "wu liu yuan nan"
+        ],
+        "line": "chongqing7",
+        "order": 3
+      },
+      "id": 371
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.356633,
+          29.643159
+        ]
+      },
+      "properties": {
+        "id": 372,
+        "name": "Feixuesi",
+        "display_name": "Feixuesi (飞雪寺)",
+        "alternate_names": [
+          "Feixuesi",
+          "飞雪寺",
+          "飛雪寺",
+          "fei xue si"
+        ],
+        "line": "chongqing7",
+        "order": 4
+      },
+      "id": 372
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.357862,
+          29.625929
+        ]
+      },
+      "properties": {
+        "id": 373,
+        "name": "Xijing Avenue",
+        "display_name": "Xijing Avenue (西井大道)",
+        "alternate_names": [
+          "Xijing Avenue",
+          "西井大道",
+          "Xijingdadao",
+          "xi jing da dao"
+        ],
+        "line": "chongqing7",
+        "order": 5
+      },
+      "id": 373
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.358898,
+          29.612162
+        ]
+      },
+      "properties": {
+        "id": 374,
+        "name": "Weidianyuan",
+        "display_name": "Weidianyuan (微电园)",
+        "alternate_names": [
+          "Weidianyuan",
+          "微电园",
+          "微電園",
+          "wei dian yuan"
+        ],
+        "line": "chongqing7",
+        "order": 6
+      },
+      "id": 374
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.366389,
+          29.601774
+        ]
+      },
+      "properties": {
+        "id": 375,
+        "name": "Xiyong",
+        "display_name": "Xiyong (西永)",
+        "alternate_names": [
+          "Xiyong",
+          "西永",
+          "xi yong"
+        ],
+        "line": "chongqing7",
+        "order": 7
+      },
+      "id": 375
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.367697,
+          29.588257
+        ]
+      },
+      "properties": {
+        "id": 376,
+        "name": "Xiyong South",
+        "display_name": "Xiyong South (西永南)",
+        "alternate_names": [
+          "Xiyong South",
+          "西永南",
+          "Xiyongnan",
+          "xi yong nan"
+        ],
+        "line": "chongqing7",
+        "order": 8
+      },
+      "id": 376
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.366923,
+          29.577053
+        ]
+      },
+      "properties": {
+        "id": 377,
+        "name": "Zhongzhucun",
+        "display_name": "Zhongzhucun (中柱村)",
+        "alternate_names": [
+          "Zhongzhucun",
+          "中柱村",
+          "zhong zhu cun"
+        ],
+        "line": "chongqing7",
+        "order": 9
+      },
+      "id": 377
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.361494,
+          29.551427
+        ]
+      },
+      "properties": {
+        "id": 378,
+        "name": "Tongshanqiao",
+        "display_name": "Tongshanqiao (童善桥)",
+        "alternate_names": [
+          "Tongshanqiao",
+          "童善桥",
+          "童善橋",
+          "tong shan qiao"
+        ],
+        "line": "chongqing7",
+        "order": 10
+      },
+      "id": 378
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.356972,
+          29.543322
+        ]
+      },
+      "properties": {
+        "id": 379,
+        "name": "Baohongshan",
+        "display_name": "Baohongshan (宝洪山)",
+        "alternate_names": [
+          "Baohongshan",
+          "宝洪山",
+          "寶洪山",
+          "bao hong shan"
+        ],
+        "line": "chongqing7",
+        "order": 11
+      },
+      "id": 379
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.351337,
+          29.528808
+        ]
+      },
+      "properties": {
+        "id": 380,
+        "name": "Hangu",
+        "display_name": "Hangu (含谷)",
+        "alternate_names": [
+          "Hangu",
+          "含谷",
+          "han gu"
+        ],
+        "line": "chongqing7",
+        "order": 12
+      },
+      "id": 380
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.350843,
+          29.522213
+        ]
+      },
+      "properties": {
+        "id": 381,
+        "name": "Science Hall",
+        "display_name": "Science Hall (科学会堂)",
+        "alternate_names": [
+          "Science Hall",
+          "科学会堂",
+          "科學會堂",
+          "Kexuehuitang",
+          "ke xue hui tang"
+        ],
+        "line": "chongqing7",
+        "order": 13
+      },
+      "id": 381
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.34258,
+          29.514377
+        ]
+      },
+      "properties": {
+        "id": 382,
+        "name": "Xicheng Park",
+        "display_name": "Xicheng Park (西城公园)",
+        "alternate_names": [
+          "Xicheng Park",
+          "西城公园",
+          "西城公園",
+          "Xichenggongyuan",
+          "xi cheng gong yuan"
+        ],
+        "line": "chongqing7",
+        "order": 14
+      },
+      "id": 382
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.324525,
+          29.514132
+        ]
+      },
+      "properties": {
+        "id": 383,
+        "name": "Shimenba",
+        "display_name": "Shimenba (石门坝)",
+        "alternate_names": [
+          "Shimenba",
+          "石门坝",
+          "石門壩",
+          "shi men ba"
+        ],
+        "line": "chongqing7",
+        "order": 15
+      },
+      "id": 383
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.311486,
+          29.509738
+        ]
+      },
+      "properties": {
+        "id": 384,
+        "name": "Banzhulin",
+        "display_name": "Banzhulin (斑竹林)",
+        "alternate_names": [
+          "Banzhulin",
+          "斑竹林",
+          "ban zhu lin",
+          "班竹林"
+        ],
+        "line": "chongqing7",
+        "order": 16
+      },
+      "id": 384
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.297218,
+          29.50974
+        ]
+      },
+      "properties": {
+        "id": 385,
+        "name": "Jinfeng",
+        "display_name": "Jinfeng (金凤)",
+        "alternate_names": [
+          "Jinfeng",
+          "金凤",
+          "金鳳",
+          "jin feng"
+        ],
+        "line": "chongqing7",
+        "order": 17
+      },
+      "id": 385
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.304938,
+          29.609961
+        ]
+      },
+      "properties": {
+        "id": 386,
+        "name": "Daxuecheng",
+        "display_name": "Daxuecheng (大学城)",
+        "alternate_names": [
+          "Daxuecheng",
+          "大学城",
+          "大學城",
+          "da xue cheng"
+        ],
+        "line": "chongqing17",
+        "order": 0
+      },
+      "id": 386
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.303557,
+          29.601261
+        ]
+      },
+      "properties": {
+        "id": 387,
+        "name": "Huxi",
+        "display_name": "Huxi (虎溪)",
+        "alternate_names": [
+          "Huxi",
+          "虎溪",
+          "hu xi"
+        ],
+        "line": "chongqing17",
+        "order": 1
+      },
+      "id": 387
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.303233,
+          29.590771
+        ]
+      },
+      "properties": {
+        "id": 388,
+        "name": "Sixian Road",
+        "display_name": "Sixian Road (思贤路)",
+        "alternate_names": [
+          "Sixian Road",
+          "思贤路",
+          "思賢路",
+          "Sixianlu",
+          "si xian lu"
+        ],
+        "line": "chongqing17",
+        "order": 2
+      },
+      "id": 388
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.30433,
+          29.57904
+        ]
+      },
+      "properties": {
+        "id": 389,
+        "name": "Chongqing City Management University",
+        "display_name": "Chongqing City Management University (重庆城市管理职业大学)",
+        "alternate_names": [
+          "Chongqing City Management University",
+          "重庆城市管理职业大学",
+          "重慶城市管理職業大學",
+          "Chongqingchengshiguanlizhiyedaxue",
+          "chong qing cheng shi guan li zhi ye da xue",
+          "City Management University",
+          "重庆城市管理职业学院"
+        ],
+        "line": "chongqing17",
+        "order": 3
+      },
+      "id": 389
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.303858,
+          29.55981
+        ]
+      },
+      "properties": {
+        "id": 390,
+        "name": "Pengjiayuanzi",
+        "display_name": "Pengjiayuanzi (彭家院子)",
+        "alternate_names": [
+          "Pengjiayuanzi",
+          "彭家院子",
+          "peng jia yuan zi"
+        ],
+        "line": "chongqing17",
+        "order": 4
+      },
+      "id": 390
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.304214,
+          29.548537
+        ]
+      },
+      "properties": {
+        "id": 391,
+        "name": "Shuanglongcun",
+        "display_name": "Shuanglongcun (双龙村)",
+        "alternate_names": [
+          "Shuanglongcun",
+          "双龙村",
+          "雙龍村",
+          "shuang long cun"
+        ],
+        "line": "chongqing17",
+        "order": 5
+      },
+      "id": 391
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.310404,
+          29.534868
+        ]
+      },
+      "properties": {
+        "id": 392,
+        "name": "Jinfeng North",
+        "display_name": "Jinfeng North (金凤北)",
+        "alternate_names": [
+          "Jinfeng North",
+          "金凤北",
+          "金鳳北",
+          "Jinfengbei",
+          "jin feng bei"
+        ],
+        "line": "chongqing17",
+        "order": 6
+      },
+      "id": 392
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.311745,
+          29.523303
+        ]
+      },
+      "properties": {
+        "id": 393,
+        "name": "Gaolong Avenue",
+        "display_name": "Gaolong Avenue (高龙大道)",
+        "alternate_names": [
+          "Gaolong Avenue",
+          "高龙大道",
+          "高龍大道",
+          "Gaolongdadao",
+          "gao long da dao"
+        ],
+        "line": "chongqing17",
+        "order": 7
+      },
+      "id": 393
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.311486,
+          29.509738
+        ]
+      },
+      "properties": {
+        "id": 394,
+        "name": "Banzhulin",
+        "display_name": "Banzhulin (斑竹林)",
+        "alternate_names": [
+          "Banzhulin",
+          "斑竹林",
+          "ban zhu lin",
+          "班竹林"
+        ],
+        "line": "chongqing17",
+        "order": 8
+      },
+      "id": 394
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.313127,
+          29.496069
+        ]
+      },
+      "properties": {
+        "id": 395,
+        "name": "Shijiayuanzi",
+        "display_name": "Shijiayuanzi (石家院子)",
+        "alternate_names": [
+          "Shijiayuanzi",
+          "石家院子",
+          "shi jia yuan zi"
+        ],
+        "line": "chongqing17",
+        "order": 9
+      },
+      "id": 395
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.510462,
+          29.542331
+        ]
+      },
+      "properties": {
+        "id": 396,
+        "name": "Dapingxi",
+        "display_name": "Dapingxi (大坪西)",
+        "alternate_names": [
+          "Dapingxi",
+          "大坪西",
+          "da ping xi"
+        ],
+        "line": "chongqing18",
+        "order": 19
+      },
+      "id": 396
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.520381,
+          29.53739
+        ]
+      },
+      "properties": {
+        "id": 397,
+        "name": "Huangshaxi",
+        "display_name": "Huangshaxi (黄沙溪)",
+        "alternate_names": [
+          "Huangshaxi",
+          "黄沙溪",
+          "黃沙溪",
+          "huang sha xi"
+        ],
+        "line": "chongqing18",
+        "order": 20
+      },
+      "id": 397
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.526558,
+          29.540561
+        ]
+      },
+      "properties": {
+        "id": 398,
+        "name": "Caiyuan Road",
+        "display_name": "Caiyuan Road (菜袁路)",
+        "alternate_names": [
+          "Caiyuan Road",
+          "菜袁路",
+          "Caiyuanlu",
+          "cai yuan lu"
+        ],
+        "line": "chongqing18",
+        "order": 21
+      },
+      "id": 398
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.539551,
+          29.549765
+        ]
+      },
+      "properties": {
+        "id": 399,
+        "name": "Chongqing Railway Station",
+        "display_name": "Chongqing Railway Station (重庆站)",
+        "alternate_names": [
+          "Chongqing Railway Station",
+          "重庆站",
+          "重慶站",
+          "Chongqingzhan",
+          "chong qing zhan"
+        ],
+        "line": "chongqing18",
+        "order": 22
+      },
+      "id": 399
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.558368,
+          29.556913
+        ]
+      },
+      "properties": {
+        "id": 400,
+        "name": "Qixinggang",
+        "display_name": "Qixinggang (七星岗)",
+        "alternate_names": [
+          "Qixinggang",
+          "七星岗",
+          "七星崗",
+          "qi xing gang"
+        ],
+        "line": "chongqing18",
+        "order": 23
+      },
+      "id": 400
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.568887,
+          29.551885
+        ]
+      },
+      "properties": {
+        "id": 401,
+        "name": "Shibati",
+        "display_name": "Shibati (十八梯)",
+        "alternate_names": [
+          "Shibati",
+          "十八梯",
+          "shi ba ti"
+        ],
+        "line": "chongqing18",
+        "order": 24
+      },
+      "id": 401
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.576573,
+          29.555162
+        ]
+      },
+      "properties": {
+        "id": 402,
+        "name": "Kaixuan Road",
+        "display_name": "Kaixuan Road (凯旋路)",
+        "alternate_names": [
+          "Kaixuan Road",
+          "凯旋路",
+          "凱旋路",
+          "Kaixuanlu",
+          "kai xuan lu"
+        ],
+        "line": "chongqing18",
+        "order": 25
+      },
+      "id": 402
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.579148,
+          29.561838
+        ]
+      },
+      "properties": {
+        "id": 403,
+        "name": "Xiaoshizi",
+        "display_name": "Xiaoshizi (小什字)",
+        "alternate_names": [
+          "Xiaoshizi",
+          "小什字",
+          "Xiaoshenzi",
+          "xiao shen zi"
+        ],
+        "line": "chongqing18",
+        "order": 26
+      },
+      "id": 403
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.62033,
+          29.465355
+        ]
+      },
+      "properties": {
+        "id": 404,
+        "name": "Lujiao North",
+        "display_name": "Lujiao North (鹿角北)",
+        "alternate_names": [
+          "Lujiao North",
+          "鹿角北",
+          "Lujiaobei",
+          "lu jiao bei"
+        ],
+        "line": "chongqing24",
+        "order": 0
+      },
+      "id": 404
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.629964,
+          29.465289
+        ]
+      },
+      "properties": {
+        "id": 405,
+        "name": "Kuangjiatang",
+        "display_name": "Kuangjiatang (况家塘)",
+        "alternate_names": [
+          "Kuangjiatang",
+          "况家塘",
+          "況家塘",
+          "kuang jia tang"
+        ],
+        "line": "chongqing24",
+        "order": 1
+      },
+      "id": 405
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.643377,
+          29.47598
+        ]
+      },
+      "properties": {
+        "id": 406,
+        "name": "Zhuyuancun",
+        "display_name": "Zhuyuancun (竹园村)",
+        "alternate_names": [
+          "Zhuyuancun",
+          "竹园村",
+          "竹園村",
+          "zhu yuan cun"
+        ],
+        "line": "chongqing24",
+        "order": 2
+      },
+      "id": 406
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.667647,
+          29.487642
+        ]
+      },
+      "properties": {
+        "id": 407,
+        "name": "Chongqing East Railway Station",
+        "display_name": "Chongqing East Railway Station (重庆东站)",
+        "alternate_names": [
+          "Chongqing East Railway Station",
+          "重庆东站",
+          "重慶東站",
+          "Chongqingdongzhan",
+          "chong qing dong zhan",
+          "Chongqing East",
+          "Chongqingdong"
+        ],
+        "line": "chongqing24",
+        "order": 3
+      },
+      "id": 407
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.671093,
+          29.500539
+        ]
+      },
+      "properties": {
+        "id": 408,
+        "name": "Dilongwan",
+        "display_name": "Dilongwan (地龙湾)",
+        "alternate_names": [
+          "Dilongwan",
+          "地龙湾",
+          "地龍灣",
+          "di long wan"
+        ],
+        "line": "chongqing24",
+        "order": 4
+      },
+      "id": 408
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.677504,
+          29.512917
+        ]
+      },
+      "properties": {
+        "id": 409,
+        "name": "Waziba",
+        "display_name": "Waziba (瓦子坝)",
+        "alternate_names": [
+          "Waziba",
+          "瓦子坝",
+          "瓦子壩",
+          "wa zi ba"
+        ],
+        "line": "chongqing24",
+        "order": 5
+      },
+      "id": 409
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.694288,
+          29.515383
+        ]
+      },
+      "properties": {
+        "id": 410,
+        "name": "Chafu Road",
+        "display_name": "Chafu Road (茶涪路)",
+        "alternate_names": [
+          "Chafu Road",
+          "茶涪路",
+          "Chafulu",
+          "cha fu lu"
+        ],
+        "line": "chongqing24",
+        "order": 6
+      },
+      "id": 410
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.710625,
+          29.521484
+        ]
+      },
+      "properties": {
+        "id": 411,
+        "name": "Shangmaocheng",
+        "display_name": "Shangmaocheng (商贸城)",
+        "alternate_names": [
+          "Shangmaocheng",
+          "商贸城",
+          "商貿城",
+          "shang mao cheng"
+        ],
+        "line": "chongqing24",
+        "order": 7
+      },
+      "id": 411
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.722758,
+          29.521167
+        ]
+      },
+      "properties": {
+        "id": 412,
+        "name": "Yinglong",
+        "display_name": "Yinglong (迎龙)",
+        "alternate_names": [
+          "Yinglong",
+          "迎龙",
+          "迎龍",
+          "ying long"
+        ],
+        "line": "chongqing24",
+        "order": 8
+      },
+      "id": 412
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.724066,
+          29.538003
+        ]
+      },
+      "properties": {
+        "id": 413,
+        "name": "Shangmaocheng North",
+        "display_name": "Shangmaocheng North (商贸城北)",
+        "alternate_names": [
+          "Shangmaocheng North",
+          "商贸城北",
+          "商貿城北",
+          "Shangmaochengbei",
+          "shang mao cheng bei"
+        ],
+        "line": "chongqing24",
+        "order": 9
+      },
+      "id": 413
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73732,
+          29.562264
+        ]
+      },
+      "properties": {
+        "id": 414,
+        "name": "Guangyangwan",
+        "display_name": "Guangyangwan (广阳湾)",
+        "alternate_names": [
+          "Guangyangwan",
+          "广阳湾",
+          "廣陽灣",
+          "guang yang wan"
+        ],
+        "line": "chongqing24",
+        "order": 10
+      },
+      "id": 414
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.228801,
+          29.614981
+        ]
+      },
+      "properties": {
+        "id": 415,
+        "name": "Bishan",
+        "display_name": "Bishan (璧山)",
+        "alternate_names": [
+          "Bishan",
+          "璧山",
+          "bi shan"
+        ],
+        "line": "chongqing27",
+        "order": 0
+      },
+      "id": 415
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.303557,
+          29.601261
+        ]
+      },
+      "properties": {
+        "id": 416,
+        "name": "Huxi",
+        "display_name": "Huxi (虎溪)",
+        "alternate_names": [
+          "Huxi",
+          "虎溪",
+          "hu xi"
+        ],
+        "line": "chongqing27",
+        "order": 1
+      },
+      "id": 416
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.32674,
+          29.60104
+        ]
+      },
+      "properties": {
+        "id": 417,
+        "name": "Chongqing University of Science and Technology",
+        "display_name": "Chongqing University of Science and Technology (重庆科技大学)",
+        "alternate_names": [
+          "Chongqing University of Science and Technology",
+          "重庆科技大学",
+          "重慶科技大學",
+          "Chongqingkejidaxue",
+          "chong qing ke ji da xue",
+          "大学城南",
+          "CQUST",
+          "Chongqing University of Science & Technology"
+        ],
+        "line": "chongqing27",
+        "order": 2
+      },
+      "id": 417
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.345554,
+          29.601891
+        ]
+      },
+      "properties": {
+        "id": 418,
+        "name": "Zhaishanping",
+        "display_name": "Zhaishanping (寨山坪)",
+        "alternate_names": [
+          "Zhaishanping",
+          "寨山坪",
+          "zhai shan ping"
+        ],
+        "line": "chongqing27",
+        "order": 3
+      },
+      "id": 418
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.366389,
+          29.601774
+        ]
+      },
+      "properties": {
+        "id": 419,
+        "name": "Xiyong",
+        "display_name": "Xiyong (西永)",
+        "alternate_names": [
+          "Xiyong",
+          "西永",
+          "xi yong"
+        ],
+        "line": "chongqing27",
+        "order": 4
+      },
+      "id": 419
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.442433,
+          29.57933
+        ]
+      },
+      "properties": {
+        "id": 420,
+        "name": "Ciqikou",
+        "display_name": "Ciqikou (磁器口)",
+        "alternate_names": [
+          "Ciqikou",
+          "磁器口",
+          "ci qi kou"
+        ],
+        "line": "chongqing27",
+        "order": 5
+      },
+      "id": 420
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.456466,
+          29.559241
+        ]
+      },
+      "properties": {
+        "id": 421,
+        "name": "Shapingba",
+        "display_name": "Shapingba (沙坪坝)",
+        "alternate_names": [
+          "Shapingba",
+          "沙坪坝",
+          "沙坪壩",
+          "sha ping ba"
+        ],
+        "line": "chongqing27",
+        "order": 6
+      },
+      "id": 421
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4812,
+          29.535489
+        ]
+      },
+      "properties": {
+        "id": 422,
+        "name": "Shiqiaopu",
+        "display_name": "Shiqiaopu (石桥铺)",
+        "alternate_names": [
+          "Shiqiaopu",
+          "石桥铺",
+          "石橋鋪",
+          "shi qiao pu"
+        ],
+        "line": "chongqing27",
+        "order": 7
+      },
+      "id": 422
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.508229,
+          29.537814
+        ]
+      },
+      "properties": {
+        "id": 423,
+        "name": "Chongqing Medical University",
+        "display_name": "Chongqing Medical University (重医)",
+        "alternate_names": [
+          "Chongqing Medical University",
+          "重医",
+          "重醫",
+          "Zhongyi",
+          "zhong yi"
+        ],
+        "line": "chongqing27",
+        "order": 8
+      },
+      "id": 423
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.539551,
+          29.549765
+        ]
+      },
+      "properties": {
+        "id": 424,
+        "name": "Chongqing Railway Station",
+        "display_name": "Chongqing Railway Station (重庆站)",
+        "alternate_names": [
+          "Chongqing Railway Station",
+          "重庆站",
+          "重慶站",
+          "Chongqingzhan",
+          "chong qing zhan"
+        ],
+        "line": "chongqing27",
+        "order": 9
+      },
+      "id": 424
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.569158,
+          29.543092
+        ]
+      },
+      "properties": {
+        "id": 425,
+        "name": "Nanbin Road",
+        "display_name": "Nanbin Road (南滨路)",
+        "alternate_names": [
+          "Nanbin Road",
+          "南滨路",
+          "南濱路",
+          "Nanbinlu",
+          "nan bin lu",
+          "后堡"
+        ],
+        "line": "chongqing27",
+        "order": 10
+      },
+      "id": 425
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.566034,
+          29.529111
+        ]
+      },
+      "properties": {
+        "id": 426,
+        "name": "Nanping",
+        "display_name": "Nanping (南坪)",
+        "alternate_names": [
+          "Nanping",
+          "南坪",
+          "nan ping"
+        ],
+        "line": "chongqing27",
+        "order": 11
+      },
+      "id": 426
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.637977,
+          29.497902
+        ]
+      },
+      "properties": {
+        "id": 427,
+        "name": "Guangfu",
+        "display_name": "Guangfu (广福)",
+        "alternate_names": [
+          "Guangfu",
+          "广福",
+          "廣福",
+          "guang fu",
+          "广福大道"
+        ],
+        "line": "chongqing27",
+        "order": 12
+      },
+      "id": 427
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.667647,
+          29.487642
+        ]
+      },
+      "properties": {
+        "id": 428,
+        "name": "Chongqing East Railway Station",
+        "display_name": "Chongqing East Railway Station (重庆东站)",
+        "alternate_names": [
+          "Chongqing East Railway Station",
+          "重庆东站",
+          "重慶東站",
+          "Chongqingdongzhan",
+          "chong qing dong zhan",
+          "Chongqing East",
+          "Chongqingdong"
+        ],
+        "line": "chongqing27",
+        "order": 13
+      },
+      "id": 428
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.701902,
+          29.466892
+        ]
+      },
+      "properties": {
+        "id": 429,
+        "name": "Huimin",
+        "display_name": "Huimin (惠民)",
+        "alternate_names": [
+          "Huimin",
+          "惠民",
+          "hui min"
+        ],
+        "line": "chongqing27",
+        "order": 14
+      },
+      "id": 429
     }
   ]
 }

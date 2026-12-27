@@ -14,7 +14,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['chongqing1', 'chongqing2', 'chongqing3', 'chongqing3k', 'chongqing4', 'chongqing5', 'chongqing6', 'chongqing6i', 'chongqing9', 'chongqing10', 'chongqing15', 'chongqing18', 'chongqingloop', 'chongqingbitong', 'chongqingjiangtiao'],
+        lines: ['chongqing1', 'chongqing2', 'chongqing3', 'chongqing3k', 'chongqing4', 'chongqing5', 'chongqing6', 'chongqing6i', 'chongqing9', 'chongqing10', 'chongqing15', 'chongqing18', 'chongqingloop', 'chongqingbitong', 'chongqingjiangtiao', 'chongqing7', 'chongqing17', 'chongqing24', 'chongqing27'],
       },
     ],
   },

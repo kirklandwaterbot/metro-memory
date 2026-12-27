@@ -14,7 +14,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['jinan1', 'jinan2', 'jinan3', 'jinan4', 'jinan6', 'jinan8', 'jinanjiyang'],
+        lines: ['jinan1', 'jinan2', 'jinan3', 'jinan4', 'jinan6', 'jinan8', 'jinanjiyang', 'jinan7'],
       },
     ],
   },
