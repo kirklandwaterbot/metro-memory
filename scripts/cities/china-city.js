@@ -758,7 +758,7 @@ function main() {
         )
         continue
       }
-      const item = { zh: extra.zh, point }
+      const item = { zh: extra.zh, point, preferPoint: extra.preferPoint }
       const k = stops.findIndex((s) => s.zh === (extra.after || extra.before))
       if (k < 0) stops.push(item)
       else stops.splice(extra.after ? k + 1 : k, 0, item)
@@ -805,7 +805,8 @@ function main() {
     }
     stops.forEach((s, i) => {
       const st = nearestStation(s.zh, s.point, spec.stationRadius ?? 400)
-      const coords = st ? [st.lon, st.lat] : s.point
+      // Keep explicitly aligned map points while using the OSM station for aliases.
+      const coords = st && !s.preferPoint ? [st.lon, st.lat] : s.point
       const osmEn = [st?.tags?.['name:en'], s.nameEn].filter(
         (v) => v && !HAN.test(v),
       )

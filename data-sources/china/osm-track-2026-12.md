@@ -41,7 +41,7 @@ Three portions retain approximate links where the OSM tracks end.
 - `chongqing24` uses [1244156601](https://www.openstreetmap.org/way/1244156601).
 - `chongqing27` uses [1479539704](https://www.openstreetmap.org/way/1479539704), [1151519549](https://www.openstreetmap.org/way/1151519549), [1157423389](https://www.openstreetmap.org/way/1157423389), [1491037182](https://www.openstreetmap.org/way/1491037182), [1151519554](https://www.openstreetmap.org/way/1151519554), [1493294104](https://www.openstreetmap.org/way/1493294104), [1493294103](https://www.openstreetmap.org/way/1493294103), [1493294097](https://www.openstreetmap.org/way/1493294097), [1493294116](https://www.openstreetmap.org/way/1493294116).
 - `beijing22` uses [736844599](https://www.openstreetmap.org/way/736844599), [858398011](https://www.openstreetmap.org/way/858398011), [951794021](https://www.openstreetmap.org/way/951794021), [951794020](https://www.openstreetmap.org/way/951794020), [858398010](https://www.openstreetmap.org/way/858398010).
-- `beijing1branch` uses [1271319886](https://www.openstreetmap.org/way/1271319886).
+- The southwest branch of `beijing1` uses [1271319886](https://www.openstreetmap.org/way/1271319886).
 - `beijing28` uses [677427609](https://www.openstreetmap.org/way/677427609).
 - `tianjin8` uses [1022457628](https://www.openstreetmap.org/way/1022457628).
 - `shenyang3` uses [1347310325](https://www.openstreetmap.org/way/1347310325), [687607290](https://www.openstreetmap.org/way/687607290), [1547431589](https://www.openstreetmap.org/way/1547431589).
@@ -62,3 +62,5 @@ Three portions retain approximate links where the OSM tracks end.
 - `shenyang3` uses 13989565660, 14084954227, 14084954230, 14084954233, 14080472394, 14080472397, 14080472398, 14080511101, 14074467746.
 - `shijiazhuang1` uses 14523480772, 14523480768, 14520957705, 14523480770.
 - `wuxi4` uses 14488264868, 14488264879, 14488264884, 14488264898.
+
+Beijing Line 1 includes the southwest branch under one badge. Its branch stops and the stops on Lines 22 and 28 use display coordinates projected onto their respective tracks. These positions are for the game and are not surveyed platform locations.

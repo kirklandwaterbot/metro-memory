@@ -35,7 +35,6 @@ export const LINE_GROUPS: LineGroup[] = [
           'beijingyanfang',
           'beijings1',
           'beijingchangping',
-          'beijing1branch',
           'beijing28',
         ],
       },
