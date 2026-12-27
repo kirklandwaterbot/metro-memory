@@ -23,14 +23,26 @@
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "due",
+      "statusReason": "opening window started 2026-12-26",
       "sources": [
         {
           "type": "wikidata",
@@ -68,11 +80,23 @@
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "line evidence is ambiguous",
@@ -1440,19 +1464,19 @@
       "lineCandidates": [
         {
           "line": "SingaporeTEL",
-          "score": 2
+          "score": 10
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1461,8 +1485,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 252,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "osm:way/298087598",
@@ -1481,23 +1506,23 @@
       "lineCandidates": [
         {
           "line": "SingaporeTEL",
-          "score": 10
+          "score": 20
         },
         {
           "line": "SingaporeDTL",
-          "score": 8
+          "score": 16
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1506,8 +1531,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 253,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "osm:way/715734164",
@@ -1562,19 +1588,19 @@
       "lineCandidates": [
         {
           "line": "SingaporeDTL",
-          "score": 2
+          "score": 8
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1583,8 +1609,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 254,
+      "promotionConfidence": "confirmed"
     }
   ]
 }

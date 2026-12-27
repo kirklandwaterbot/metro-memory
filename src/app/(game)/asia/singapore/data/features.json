@@ -5491,6 +5491,57 @@
         "order": 38
       },
       "id": 251
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.949051,
+          1.316441
+        ]
+      },
+      "properties": {
+        "id": 252,
+        "name": "Bedok South",
+        "line": "SingaporeTEL",
+        "order": 30
+      },
+      "id": 252
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.95726,
+          1.320392
+        ]
+      },
+      "properties": {
+        "id": 253,
+        "name": "Sungei Bedok",
+        "line": "SingaporeTEL",
+        "order": 31
+      },
+      "id": 253
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9649,
+          1.328656
+        ]
+      },
+      "properties": {
+        "id": 254,
+        "name": "Xilin",
+        "line": "SingaporeDTL",
+        "order": 36
+      },
+      "id": 254
     }
   ],
   "properties": {

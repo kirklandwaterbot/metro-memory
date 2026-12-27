@@ -1,0 +1,97 @@
+{
+  "city": "lisbon",
+  "entries": [
+    {
+      "id": "osm:way/1111908508",
+      "refs": [
+        "osm:way/1111908508",
+        "wd:Q116956863"
+      ],
+      "name": "Estrela",
+      "alternateNames": [],
+      "coordinates": [
+        -9.159154,
+        38.713422
+      ],
+      "line": "LISBVERDE",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LISBVERDE",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1111908508"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116956863"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-27",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1111908518",
+      "refs": [
+        "osm:way/1111908518",
+        "wd:Q61001014"
+      ],
+      "name": "Santos",
+      "alternateNames": [],
+      "coordinates": [
+        -9.153943,
+        38.709481
+      ],
+      "line": "LISBVERDE",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "LISBVERDE",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1111908518"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61001014"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-27",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
