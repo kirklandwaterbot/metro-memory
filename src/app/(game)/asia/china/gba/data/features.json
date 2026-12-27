@@ -5882,7 +5882,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90309
     },
@@ -7362,7 +7363,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90582
     },
@@ -9017,7 +9019,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90566
     },
@@ -11101,7 +11104,8 @@
         ],
         "line": "gzline5",
         "order": 7,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 90134
     },
@@ -13663,7 +13667,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Guangzhou Baiyun Railway Station"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90220
     },
@@ -60363,7 +60368,8 @@
         ],
         "line": "gzline12",
         "order": 20,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 91609
     },
@@ -60690,7 +60696,8 @@
         ],
         "line": "gzline13",
         "order": 11,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 91620
     },
@@ -64959,7 +64966,8 @@
         "connections": [
           "Qingyuan Chimelong (清远长隆)",
           "Qingyuan Chimelong"
-        ]
+        ],
+        "cluster_key": "gba_yinzhan_qingyuan_chimelong"
       },
       "id": 91773
     },
@@ -65172,7 +65180,8 @@
         "connections": [
           "Guangzhou Baiyun Railway Station",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 91780
     },
@@ -66706,7 +66715,8 @@
         "connections": [
           "Yinzhan (银盏)",
           "Yinzhan"
-        ]
+        ],
+        "cluster_key": "gba_yinzhan_qingyuan_chimelong"
       },
       "id": 91850
     },
