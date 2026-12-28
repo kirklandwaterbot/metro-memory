@@ -5,7 +5,11 @@
     "backgroundColor": "#000066",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "NUREU1.svg"
+    "badgeLabel": "U1",
+    "badgeFit": "contain",
+    "icon": "europe/germany/nuremberg/commons-NUREU1.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.761
   },
   "NUREU2": {
     "name": "U-Bahn U2",
@@ -13,7 +17,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "NUREU2.svg"
+    "badgeLabel": "U2",
+    "badgeFit": "contain",
+    "icon": "europe/germany/nuremberg/commons-NUREU2.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.761
   },
   "NUREU3": {
     "name": "U-Bahn U3",
@@ -21,6 +29,10 @@
     "backgroundColor": "#00868B",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "NUREU3.svg"
+    "badgeLabel": "U3",
+    "badgeFit": "contain",
+    "icon": "europe/germany/nuremberg/commons-NUREU3.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.761
   }
 }

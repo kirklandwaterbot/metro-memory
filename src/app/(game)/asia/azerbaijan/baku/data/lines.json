@@ -5,7 +5,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "BAK1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "BAK2": {
     "name": "Green line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BAK2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "BAK2B": {
     "name": "Light Green line",
@@ -21,7 +25,10 @@
     "backgroundColor": "#8DC63F",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "BAK2B.svg"
+    "badgeLabel": "2B",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BAK3": {
     "name": "Purple line",
@@ -29,6 +36,8 @@
     "backgroundColor": "#8E3E97",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "BAK3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "WARSM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "WARSM2": {
     "name": "Line M2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#C60C30",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "WARSM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

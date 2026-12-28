@@ -5,7 +5,9 @@
     "backgroundColor": "#FF0F04",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TEHR1.svg"
+    "badgeLabel": "۱",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TEHR2": {
     "name": "Line 2",
@@ -13,7 +15,9 @@
     "backgroundColor": "#003380",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "TEHR2.svg"
+    "badgeLabel": "۲",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TEHR3": {
     "name": "Line 3",
@@ -21,7 +25,9 @@
     "backgroundColor": "#00AAD4",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "TEHR3.svg"
+    "badgeLabel": "۳",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TEHR4": {
     "name": "Line 4",
@@ -29,7 +35,9 @@
     "backgroundColor": "#FFD100",
     "textColor": "#222222",
     "order": 3,
-    "icon": "TEHR4.svg"
+    "badgeLabel": "۴",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TEHR6": {
     "name": "Line 6",
@@ -37,7 +45,9 @@
     "backgroundColor": "#FF5599",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "TEHR6.svg"
+    "badgeLabel": "۶",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TEHR7": {
     "name": "Line 7",
@@ -45,6 +55,8 @@
     "backgroundColor": "#6A00FF",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "TEHR7.svg"
+    "badgeLabel": "۷",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

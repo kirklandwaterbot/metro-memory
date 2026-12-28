@@ -5,7 +5,9 @@
     "backgroundColor": "#005BA5",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "YOKOB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "YOKOG": {
     "name": "Green Line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#048D58",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "YOKOG.svg"
+    "badgeLabel": "G",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "YOKOMM": {
     "name": "Yokohama Minatomirai Line",
@@ -21,7 +25,10 @@
     "backgroundColor": "#C61094",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "YOKOMM.svg"
+    "badgeLabel": "MM",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.6
   },
   "YOKOSL": {
     "name": "Kanazawa Seaside Line",
@@ -29,6 +36,9 @@
     "backgroundColor": "#004EA2",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "YOKOSL.svg"
+    "badgeLabel": "シーサイド",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.4
   }
 }

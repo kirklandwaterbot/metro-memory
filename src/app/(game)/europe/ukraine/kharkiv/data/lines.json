@@ -5,7 +5,9 @@
     "backgroundColor": "#DD2A26",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KHK1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "KHK2": {
     "name": "Saltivska line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#2782C5",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "KHK2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "KHK3": {
     "name": "Oleksiivska line",
@@ -21,6 +25,8 @@
     "backgroundColor": "#37B957",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KHK3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

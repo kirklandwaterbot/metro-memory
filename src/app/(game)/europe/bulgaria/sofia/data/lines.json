@@ -5,7 +5,11 @@
     "backgroundColor": "#FF0000",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "SOFIM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "icon": "europe/bulgaria/sofia/commons-SOFIM1.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.089
   },
   "SOFIM2": {
     "name": "Line M2",
@@ -13,7 +17,11 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "SOFIM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "icon": "europe/bulgaria/sofia/commons-SOFIM2.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.089
   },
   "SOFIM3": {
     "name": "Line M3",
@@ -21,7 +29,11 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "SOFIM3.svg"
+    "badgeLabel": "M3",
+    "badgeFit": "contain",
+    "icon": "europe/bulgaria/sofia/commons-SOFIM3.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.089
   },
   "SOFIM4": {
     "name": "Line M4",
@@ -29,6 +41,10 @@
     "backgroundColor": "#FFD100",
     "textColor": "#222222",
     "order": 3,
-    "icon": "SOFIM4.svg"
+    "badgeLabel": "M4",
+    "badgeFit": "contain",
+    "icon": "europe/bulgaria/sofia/commons-SOFIM4.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.089
   }
 }

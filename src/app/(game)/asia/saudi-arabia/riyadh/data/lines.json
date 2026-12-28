@@ -5,7 +5,9 @@
     "backgroundColor": "#00AEE6",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "RIYA1.svg"
+    "badgeLabel": "١",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RIYA2": {
     "name": "Red Line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#EF3434",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "RIYA2.svg"
+    "badgeLabel": "٢",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RIYA3": {
     "name": "Orange Line",
@@ -21,7 +25,9 @@
     "backgroundColor": "#ED872D",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "RIYA3.svg"
+    "badgeLabel": "٣",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RIYA4": {
     "name": "Yellow Line",
@@ -29,7 +35,9 @@
     "backgroundColor": "#FFD009",
     "textColor": "#222222",
     "order": 3,
-    "icon": "RIYA4.svg"
+    "badgeLabel": "٤",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RIYA5": {
     "name": "Green Line",
@@ -37,7 +45,9 @@
     "backgroundColor": "#008000",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "RIYA5.svg"
+    "badgeLabel": "٥",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RIYA6": {
     "name": "Purple Line",
@@ -45,6 +55,8 @@
     "backgroundColor": "#7F00FF",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "RIYA6.svg"
+    "badgeLabel": "٦",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

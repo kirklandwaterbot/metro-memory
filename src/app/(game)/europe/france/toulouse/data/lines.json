@@ -5,7 +5,9 @@
     "backgroundColor": "#DB001B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TOULA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TOULB": {
     "name": "Line B",
@@ -13,6 +15,9 @@
     "backgroundColor": "#FFD900",
     "textColor": "#222222",
     "order": 1,
-    "icon": "TOULB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "icon": "europe/france/toulouse/commons-TOULB.png",
+    "badgeShape": "square"
   }
 }

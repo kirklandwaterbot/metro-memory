@@ -5,7 +5,9 @@
     "backgroundColor": "#FECA1B",
     "textColor": "#222222",
     "order": 0,
-    "icon": "NAPL1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "NAPL6": {
     "name": "Linea 6",
@@ -13,6 +15,8 @@
     "backgroundColor": "#0099CC",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "NAPL6.svg"
+    "badgeLabel": "6",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

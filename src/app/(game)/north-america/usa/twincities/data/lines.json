@@ -5,14 +5,21 @@
     "backgroundColor": "#0069AA",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "north-america/usa/twincities/MAXBlue.svg"
+    "badgeLabel": "Blue",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.79
   },
   "MAXGreen": {
     "name": "METRO Green Line",
     "color": "#008752",
     "backgroundColor": "#008752",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Green",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "HubTram": {
     "name": "Hub Tram",

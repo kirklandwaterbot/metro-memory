@@ -5,7 +5,10 @@
     "backgroundColor": "#D6083B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "SPB1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/russia/saint-petersburg/commons-SPB1.png",
+    "badgeShape": "circle"
   },
   "SPB2": {
     "name": "Moskovsko-Petrogradskaya line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#0078C9",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "SPB2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/russia/saint-petersburg/commons-SPB2.png",
+    "badgeShape": "circle"
   },
   "SPB3": {
     "name": "Nevsko-Vasileostrovskaya line",
@@ -21,7 +27,10 @@
     "backgroundColor": "#009A49",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "SPB3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "icon": "europe/russia/saint-petersburg/commons-SPB3.png",
+    "badgeShape": "circle"
   },
   "SPB4": {
     "name": "Pravoberezhnaya line",
@@ -29,7 +38,10 @@
     "backgroundColor": "#EA7125",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "SPB4.svg"
+    "badgeLabel": "4",
+    "badgeFit": "contain",
+    "icon": "europe/russia/saint-petersburg/commons-SPB4.png",
+    "badgeShape": "circle"
   },
   "SPB5": {
     "name": "Frunzensko-Primorskaya line",
@@ -37,7 +49,9 @@
     "backgroundColor": "#702785",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "SPB5.svg"
+    "badgeLabel": "5",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "SPB6": {
     "name": "Krasnoselsko-Kalininskaya line",
@@ -45,6 +59,8 @@
     "backgroundColor": "#8B5A2B",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "SPB6.svg"
+    "badgeLabel": "6",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

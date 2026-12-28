@@ -5,7 +5,10 @@
     "backgroundColor": "#008D41",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "COPEM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "COPEM2": {
     "name": "M2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#FFC600",
     "textColor": "#222222",
     "order": 1,
-    "icon": "COPEM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "COPEM3": {
     "name": "M3 Cityringen",
@@ -21,7 +27,10 @@
     "backgroundColor": "#FF0A0A",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "COPEM3.svg"
+    "badgeLabel": "M3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "COPEM4": {
     "name": "M4",
@@ -29,6 +38,9 @@
     "backgroundColor": "#009CD3",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "COPEM4.svg"
+    "badgeLabel": "M4",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

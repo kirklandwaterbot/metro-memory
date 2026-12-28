@@ -5,7 +5,10 @@
     "backgroundColor": "#8C1D40",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TM1.svg"
+    "badgeLabel": "T1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM2": {
     "name": "Tramo 2: Escárcega–Calkiní",
@@ -13,7 +16,10 @@
     "backgroundColor": "#B5651D",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "TM2.svg"
+    "badgeLabel": "T2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM3": {
     "name": "Tramo 3: Calkiní–Izamal",
@@ -21,7 +27,10 @@
     "backgroundColor": "#C9A100",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "TM3.svg"
+    "badgeLabel": "T3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM4": {
     "name": "Tramo 4: Izamal–Cancún",
@@ -29,7 +38,10 @@
     "backgroundColor": "#2E7D32",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "TM4.svg"
+    "badgeLabel": "T4",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM5": {
     "name": "Tramo 5: Cancún–Tulum",
@@ -37,7 +49,10 @@
     "backgroundColor": "#00838F",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "TM5.svg"
+    "badgeLabel": "T5",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM6": {
     "name": "Tramo 6: Tulum–Chetumal",
@@ -45,7 +60,10 @@
     "backgroundColor": "#1565C0",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "TM6.svg"
+    "badgeLabel": "T6",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TM7": {
     "name": "Tramo 7: Chetumal–Escárcega",
@@ -53,6 +71,9 @@
     "backgroundColor": "#6A1B9A",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "TM7.svg"
+    "badgeLabel": "T7",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   }
 }

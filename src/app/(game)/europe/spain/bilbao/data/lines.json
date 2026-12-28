@@ -5,7 +5,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "BILBL1.svg"
+    "badgeLabel": "L1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BILBL2": {
     "name": "Line L2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#333333",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BILBL2.svg"
+    "badgeLabel": "L2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BILBL3": {
     "name": "Line L3",
@@ -21,6 +27,9 @@
     "backgroundColor": "#E3007D",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "BILBL3.svg"
+    "badgeLabel": "L3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   }
 }

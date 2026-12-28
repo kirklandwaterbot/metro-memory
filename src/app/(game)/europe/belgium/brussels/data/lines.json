@@ -5,7 +5,10 @@
     "backgroundColor": "#B5378C",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "BRUS1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/belgium/brussels/commons-BRUS1.png",
+    "badgeShape": "square"
   },
   "BRUS2": {
     "name": "Line 2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#ED6C23",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BRUS2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/belgium/brussels/commons-BRUS2.png",
+    "badgeShape": "square"
   },
   "BRUS5": {
     "name": "Line 5",
@@ -21,7 +27,10 @@
     "backgroundColor": "#F6A90B",
     "textColor": "#222222",
     "order": 2,
-    "icon": "BRUS5.svg"
+    "badgeLabel": "5",
+    "badgeFit": "contain",
+    "icon": "europe/belgium/brussels/commons-BRUS5.png",
+    "badgeShape": "square"
   },
   "BRUS6": {
     "name": "Line 6",
@@ -29,6 +38,9 @@
     "backgroundColor": "#0066A3",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "BRUS6.svg"
+    "badgeLabel": "6",
+    "badgeFit": "contain",
+    "icon": "europe/belgium/brussels/commons-BRUS6.png",
+    "badgeShape": "square"
   }
 }

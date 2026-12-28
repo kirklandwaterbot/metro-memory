@@ -5,7 +5,10 @@
     "backgroundColor": "#C8102E",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "RZDSapsan.svg"
+    "badgeLabel": "Сапсан",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   },
   "RZDLastochka": {
     "name": "Lastochka",
@@ -13,7 +16,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "RZDLastochka.svg"
+    "badgeLabel": "Ласточка",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "RZDPremiumhighspeed": {
     "name": "Premium & high-speed",
@@ -21,7 +27,10 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "RZDPremiumhighspeed.svg"
+    "badgeLabel": "Скоростные",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.2
   },
   "RZDFarEast": {
     "name": "Far East",
@@ -29,7 +38,10 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "RZDFarEast.svg"
+    "badgeLabel": "Дальний Восток",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.49
   },
   "RZDTransSiberian": {
     "name": "Trans-Siberian",
@@ -37,7 +49,10 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "RZDTransSiberian.svg"
+    "badgeLabel": "Транссиб",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "RZDUrals": {
     "name": "Urals",
@@ -45,7 +60,10 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "RZDUrals.svg"
+    "badgeLabel": "Урал",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "RZDVolga": {
     "name": "Volga",
@@ -53,7 +71,10 @@
     "backgroundColor": "#00A7B5",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "RZDVolga.svg"
+    "badgeLabel": "Поволжье",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "RZDSouthCaucasus": {
     "name": "South & Caucasus",
@@ -61,7 +82,10 @@
     "backgroundColor": "#F26522",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "RZDSouthCaucasus.svg"
+    "badgeLabel": "Юг и Кавказ",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "RZDNorth": {
     "name": "North",
@@ -69,7 +93,10 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "RZDNorth.svg"
+    "badgeLabel": "Север",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "RZDWestSouthwest": {
     "name": "West & Southwest",
@@ -77,7 +104,10 @@
     "backgroundColor": "#F7A800",
     "textColor": "#222222",
     "order": 9,
-    "icon": "RZDWestSouthwest.svg"
+    "badgeLabel": "Запад",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "RZDCentralRussia": {
     "name": "Central Russia",
@@ -85,6 +115,9 @@
     "backgroundColor": "#004D40",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "RZDCentralRussia.svg"
+    "badgeLabel": "Центр",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#DD2A26",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KYIVM1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/ukraine/kyiv/commons-KYIVM1.png",
+    "badgeShape": "circle"
   },
   "KYIVM2": {
     "name": "Obolonsko-Teremkivska line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#2782C5",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "KYIVM2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/ukraine/kyiv/commons-KYIVM2.png",
+    "badgeShape": "circle"
   },
   "KYIVM3": {
     "name": "Syretsko-Pecherska line",
@@ -21,6 +27,9 @@
     "backgroundColor": "#35AB52",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KYIVM3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "icon": "europe/ukraine/kyiv/commons-KYIVM3.png",
+    "badgeShape": "circle"
   }
 }

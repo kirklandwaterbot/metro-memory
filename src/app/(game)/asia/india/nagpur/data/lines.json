@@ -5,7 +5,10 @@
     "backgroundColor": "#00B3E3",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "NAGPAQUALINE.svg"
+    "badgeLabel": "अ‍ॅक्वा",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "NAGPORANGELI": {
     "name": "Orange Line",
@@ -13,6 +16,9 @@
     "backgroundColor": "#F7941D",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "NAGPORANGELI.svg"
+    "badgeLabel": "नारंगी",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

@@ -5,7 +5,9 @@
     "backgroundColor": "#0000FF",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "CAIR1.svg"
+    "badgeLabel": "١",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "CAIR2": {
     "name": "Line 2",
@@ -13,7 +15,9 @@
     "backgroundColor": "#FF7000",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "CAIR2.svg"
+    "badgeLabel": "٢",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "CAIR3": {
     "name": "Line 3",
@@ -21,6 +25,8 @@
     "backgroundColor": "#00AF23",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "CAIR3.svg"
+    "badgeLabel": "٣",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#0073DB",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "OSLO1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/norway/oslo/commons-OSLO1.png",
+    "badgeShape": "square"
   },
   "OSLO2": {
     "name": "Line 2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#EC700C",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "OSLO2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/norway/oslo/commons-OSLO2.png",
+    "badgeShape": "square"
   },
   "OSLO3": {
     "name": "Line 3",
@@ -21,7 +27,9 @@
     "backgroundColor": "#A85FA5",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "OSLO3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "OSLO4": {
     "name": "Line 4",
@@ -29,7 +37,10 @@
     "backgroundColor": "#004A98",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "OSLO4.svg"
+    "badgeLabel": "4",
+    "badgeFit": "contain",
+    "icon": "europe/norway/oslo/commons-OSLO4.png",
+    "badgeShape": "square"
   },
   "OSLO5": {
     "name": "Line 5",
@@ -37,6 +48,9 @@
     "backgroundColor": "#32AA35",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "OSLO5.svg"
+    "badgeLabel": "5",
+    "badgeFit": "contain",
+    "icon": "europe/norway/oslo/commons-OSLO5.png",
+    "badgeShape": "square"
   }
 }

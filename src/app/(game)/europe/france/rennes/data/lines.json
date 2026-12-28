@@ -5,7 +5,9 @@
     "backgroundColor": "#ED1C24",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "RENNA.svg"
+    "badgeLabel": "a",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "RENNB": {
     "name": "Line b",
@@ -13,6 +15,8 @@
     "backgroundColor": "#00893E",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "RENNB.svg"
+    "badgeLabel": "b",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

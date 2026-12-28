@@ -5,7 +5,9 @@
     "backgroundColor": "#E03F89",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "LYONA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYONB": {
     "name": "Line B",
@@ -13,7 +15,9 @@
     "backgroundColor": "#2575BC",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "LYONB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYONC": {
     "name": "Line C",
@@ -21,7 +25,9 @@
     "backgroundColor": "#EB6736",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "LYONC.svg"
+    "badgeLabel": "C",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYOND": {
     "name": "Line D",
@@ -29,6 +35,8 @@
     "backgroundColor": "#489E43",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "LYOND.svg"
+    "badgeLabel": "D",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#009933",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "BENGGREEN.svg"
+    "badgeLabel": "ಹಸಿರು",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "BENGPINK": {
     "name": "Pink Line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#FF49A7",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BENGPINK.svg"
+    "badgeLabel": "ಗುಲಾಬಿ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "BENGPURPLE": {
     "name": "Purple Line",
@@ -21,7 +27,10 @@
     "backgroundColor": "#E542DE",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "BENGPURPLE.svg"
+    "badgeLabel": "ನೇರಳೆ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "BENGYELLOW": {
     "name": "Yellow Line",
@@ -29,6 +38,9 @@
     "backgroundColor": "#FFD100",
     "textColor": "#222222",
     "order": 3,
-    "icon": "BENGYELLOW.svg"
+    "badgeLabel": "ಹಳದಿ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#E30613",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "VLGST.svg"
+    "badgeLabel": "СТ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "VLGST2": {
     "name": "ST2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#F39200",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "VLGST2.svg"
+    "badgeLabel": "СТ2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

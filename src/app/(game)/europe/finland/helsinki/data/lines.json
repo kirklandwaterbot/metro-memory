@@ -5,7 +5,10 @@
     "backgroundColor": "#FF6319",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "HELSM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "HELSM2": {
     "name": "Line M2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#FF6319",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "HELSM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

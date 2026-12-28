@@ -5,7 +5,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "HYDE1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "HYDE2": {
     "name": "Green Line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "HYDE2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "HYDE3": {
     "name": "Blue Line",
@@ -21,6 +25,8 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "HYDE3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

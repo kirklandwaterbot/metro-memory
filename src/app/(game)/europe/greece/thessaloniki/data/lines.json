@@ -5,7 +5,9 @@
     "backgroundColor": "#FF0000",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "THES1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "THES2": {
     "name": "Line 2 (Kalamaria)",
@@ -13,6 +15,8 @@
     "backgroundColor": "#0070FF",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "THES2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

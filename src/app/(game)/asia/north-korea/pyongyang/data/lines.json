@@ -5,7 +5,10 @@
     "backgroundColor": "#FF0000",
     "textColor": "#ffffff",
     "order": 1,
-    "icon": "asia/north-korea/pyongyang/nkchol.png"
+    "badgeLabel": "천리마선",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.82
   },
   "pyongyang-hyoksin": {
     "name": "Hyoksin",
@@ -13,7 +16,10 @@
     "backgroundColor": "#008008",
     "textColor": "#ffffff",
     "order": 2,
-    "icon": "asia/north-korea/pyongyang/nkhyok.png"
+    "badgeLabel": "혁신선",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "PYT1": {
     "name": "Mangyongdae – Pyongyang Station",

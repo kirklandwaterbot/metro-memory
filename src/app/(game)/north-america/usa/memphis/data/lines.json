@@ -5,14 +5,21 @@
     "backgroundColor": "#D11241",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "north-america/usa/memphis/MAXRed.svg"
+    "badgeLabel": "Main St",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.89
   },
   "MAXGreen": {
     "name": "Riverfront Loop",
     "color": "#008752",
     "backgroundColor": "#008752",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Riverfront",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "MAXYellow": {
     "name": "Madison Avenue",
@@ -20,6 +27,9 @@
     "backgroundColor": "#FFC424",
     "textColor": "#000000",
     "order": 2,
-    "icon": "north-america/usa/memphis/MAXYellow.svg"
+    "badgeLabel": "Madison",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.08
   }
 }

@@ -5,7 +5,10 @@
     "backgroundColor": "#00AA50",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "ROTTA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/rotterdam/commons-ROTTA.png",
+    "badgeShape": "square"
   },
   "ROTTB": {
     "name": "Line B",
@@ -13,7 +16,10 @@
     "backgroundColor": "#FFD301",
     "textColor": "#222222",
     "order": 1,
-    "icon": "ROTTB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/rotterdam/commons-ROTTB.png",
+    "badgeShape": "square"
   },
   "ROTTC": {
     "name": "Line C",
@@ -21,7 +27,10 @@
     "backgroundColor": "#EF1F1F",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "ROTTC.svg"
+    "badgeLabel": "C",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/rotterdam/commons-ROTTC.png",
+    "badgeShape": "square"
   },
   "ROTTD": {
     "name": "Line D",
@@ -29,7 +38,10 @@
     "backgroundColor": "#1BC5E9",
     "textColor": "#222222",
     "order": 3,
-    "icon": "ROTTD.svg"
+    "badgeLabel": "D",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/rotterdam/commons-ROTTD.png",
+    "badgeShape": "square"
   },
   "ROTTE": {
     "name": "Line E",
@@ -37,6 +49,9 @@
     "backgroundColor": "#1A389A",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "ROTTE.svg"
+    "badgeLabel": "E",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/rotterdam/commons-ROTTE.png",
+    "badgeShape": "square"
   }
 }

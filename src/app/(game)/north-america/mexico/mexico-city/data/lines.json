@@ -133,7 +133,10 @@
     "backgroundColor": "#733605",
     "textColor": "#FFFFFF",
     "order": 16,
-    "icon": "north-america/mexico/mexico-city/DFCablebus1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "north-america/mexico/mexico-city/commons-DFCablebus1.png",
+    "badgeShape": "square"
   },
   "DFCablebus2": {
     "name": "Cablebús Línea 2",
@@ -141,7 +144,10 @@
     "backgroundColor": "#3d1f4c",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "north-america/mexico/mexico-city/DFCablebus2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "north-america/mexico/mexico-city/commons-DFCablebus2.png",
+    "badgeShape": "square"
   },
   "DFCablebus3": {
     "name": "Cablebús Línea 3",
@@ -149,6 +155,9 @@
     "backgroundColor": "#17452b",
     "textColor": "#FFFFFF",
     "order": 18,
-    "icon": "north-america/mexico/mexico-city/DFCablebus3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "icon": "north-america/mexico/mexico-city/commons-DFCablebus3.png",
+    "badgeShape": "square"
   }
 }

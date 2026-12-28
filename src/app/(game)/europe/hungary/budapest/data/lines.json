@@ -53,7 +53,10 @@
     "backgroundColor": "#7D4A07",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "europe/hungary/budapest/BudapestHEV7.svg"
+    "badgeLabel": "H7",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BudapestHEV8": {
     "name": "H8",

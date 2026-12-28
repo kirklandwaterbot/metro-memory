@@ -5,7 +5,9 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "PUNE1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "PUNE2": {
     "name": "Aqua Line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#00B3E3",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "PUNE2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "PUNE3": {
     "name": "Pink Line",
@@ -21,6 +25,8 @@
     "backgroundColor": "#F91C91",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "PUNE3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

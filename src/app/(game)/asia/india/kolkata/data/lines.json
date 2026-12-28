@@ -5,7 +5,10 @@
     "backgroundColor": "#0000FF",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KOLKBLUE.svg"
+    "badgeLabel": "নীল",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "KOLKGREEN": {
     "name": "Green Line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "KOLKGREEN.svg"
+    "badgeLabel": "সবুজ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "KOLKORANGE": {
     "name": "Orange Line",
@@ -21,7 +27,10 @@
     "backgroundColor": "#F47421",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KOLKORANGE.svg"
+    "badgeLabel": "কমলা",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "KOLKPURPLE": {
     "name": "Purple Line",
@@ -29,7 +38,10 @@
     "backgroundColor": "#800080",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "KOLKPURPLE.svg"
+    "badgeLabel": "বেগুনি",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "KOLKYELLOW": {
     "name": "Yellow Line",
@@ -37,6 +49,9 @@
     "backgroundColor": "#FFFF00",
     "textColor": "#222222",
     "order": 4,
-    "icon": "KOLKYELLOW.svg"
+    "badgeLabel": "হলুদ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

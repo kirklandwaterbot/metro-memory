@@ -5,7 +5,10 @@
     "backgroundColor": "#FFFF00",
     "textColor": "#222222",
     "order": 0,
-    "icon": "BUCHM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "BUCHM2": {
     "name": "Line M2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#003399",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BUCHM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "BUCHM3": {
     "name": "Line M3",
@@ -21,7 +27,10 @@
     "backgroundColor": "#BC1725",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "BUCHM3.svg"
+    "badgeLabel": "M3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "BUCHM4": {
     "name": "Line M4",
@@ -29,7 +38,10 @@
     "backgroundColor": "#347C11",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "BUCHM4.svg"
+    "badgeLabel": "M4",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "BUCHM5": {
     "name": "Line M5",
@@ -37,6 +49,9 @@
     "backgroundColor": "#FF8040",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "BUCHM5.svg"
+    "badgeLabel": "M5",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

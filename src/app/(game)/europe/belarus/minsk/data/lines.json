@@ -5,7 +5,9 @@
     "backgroundColor": "#0072BC",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "MSQ1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MSQ2": {
     "name": "Autazavodskaya line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "MSQ2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MSQ3": {
     "name": "Zelenaluzhskaya line",
@@ -21,6 +25,8 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "MSQ3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

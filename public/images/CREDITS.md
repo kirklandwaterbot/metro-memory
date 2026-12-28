@@ -1,5 +1,7 @@
 # Image credits
 
+[Wikimedia Commons route badge credits](LINE-CREDITS.md)
+
 City images from Wikimedia Commons.
 - `oceania/australia/adelaide/opengraph-image.jpg`: [4000 Class EMU.jpg](https://commons.wikimedia.org/wiki/File:4000_Class_EMU.jpg) by Adelaide Trains and Trams, CC BY-SA 4.0
 - `oceania/australia/brisbane/opengraph-image.jpg`: [NGR arrives at Roma Street station.jpg](https://commons.wikimedia.org/wiki/File:NGR_arrives_at_Roma_Street_station.jpg) by Mint0ri, CC BY-SA 4.0
