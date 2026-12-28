@@ -62,3 +62,11 @@ test('two nearby Pueyrredón stations have distinct transfer partners', () => {
     point(3, 'Pueyrredón', 'BAD'), point(4, 'Santa Fe - Carlos Jáuregui', 'BAH'),
   ], 'buenos-aires'), ['1-2', '3-4'])
 })
+
+test('Humen North only links the intercity stop to Humen Railway Station', () => {
+  assert.deepEqual(links([
+    point(1, 'Humen Railway Station (虎门火车站)', 'dongguanline2'),
+    point(2, 'Humen North (虎门北)', 'prdir_suishen'),
+    point(3, 'Humen North (虎门北)', 'dongguanline2'),
+  ], 'gba'), ['1-2'])
+})

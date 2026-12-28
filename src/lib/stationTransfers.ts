@@ -4,6 +4,9 @@ import { repairMojibakeString } from './repairMojibake.ts'
 
 // Source labels, scoped to the parent map. Qualify names shared by different stations.
 export const transferGroups: Record<string, (string | ManualComplexSelector)[][]> = {
+  'algiers': [
+    ['Les fusillés (المعدومين)', 'Ruisseau (العناصر)'],
+  ],
   'baku': [
     ['28 May', 'Cəfər Cabbarlı'],
   ],
@@ -46,9 +49,13 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
   'chicago': [
     ['LaSalle Street', 'LaSalle'],
     ['Main Street (Evanston)', { name: 'Main', line: 'CTAMetroPurpleLine' }],
+    [{ name: "O'Hare", line: 'CTAMetroBlueLine' }, { name: 'Terminal 2', line: 'ChicagoATS' }],
   ],
   'dc': [
     ['King St-Old Town', 'Alexandria'],
+  ],
+  'dublin': [
+    ['Abbey Street', 'Marlborough', "O'Connell - GPO"],
   ],
   'florida-state': [
     ['Miami International Airport', 'Miami Airport', 'Miami Intermodal Center'],
@@ -59,6 +66,8 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
     ['Airport North (机场北)', 'Shenzhen Airport North (深圳机场北)'],
     ['Pingshan (坪山)', 'Pingshan High-speed Railway Station (坪山高铁站)'],
     ['Airport East (Terminal 3) (机场东（3号航站楼）)', 'Baiyun Airport East (白云机场东)'],
+    ['Humen Railway Station (虎门火车站)', { name: 'Humen North (虎门北)', line: 'prdir_suishen' }, 'Humen (虎门)'],
+    ['Guanlan (观澜)', 'Xinlan (新澜)'],
   ],
   'istanbul': [
     ['Bağcılar', 'Bağcılar Meydan'],
@@ -100,6 +109,9 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
     ['Novokuznetskaya', 'Tretyakovskaya'],
     ['Dobryninskaya', 'Serpukhovskaya'],
   ],
+  'nanjing': [
+    ['Aoti East', 'Aotizhongxindongmen'],
+  ],
   'nyc': [
     ['Grand Central - 42 St', 'Grand Central Madison', 'Grand Central'],
     ['Woodside - 61 St', 'Woodside'],
@@ -107,6 +119,11 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
     ['Brooklyn Bridge - City Hall', { name: 'Chambers St', line: 'NewYorkSubwayJ' }, { name: 'Chambers St', line: 'NewYorkSubwayZ' }],
     ['Newark Airport', 'RailLink Station'],
     ['New Haven', 'New Haven Union Station'],
+    ['14 St', '6 Av - 14 St'],
+    ['Newark Broad St', { name: 'Broad St', line: 'NJTLRNewarkBroad' }],
+    [{ name: 'E 22 St', line: 'NJTLR8thStHoboken' }, { name: '22 St', line: 'NJTLRBayonneFlyer' }],
+    [{ name: 'E 34 St', line: 'NJTLR8thStHoboken' }, { name: '34 St', line: 'NJTLRBayonneFlyer' }],
+    [{ name: 'E 45 St', line: 'NJTLR8thStHoboken' }, { name: '45 St', line: 'NJTLRBayonneFlyer' }],
   ],
   'osaka-kobe': [
     ['Umeda (梅田)', 'Nishi-Umeda (西梅田)', 'Higashi-Umeda (東梅田)'],
@@ -117,6 +134,11 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
     ['69th Street Transportation Center', '69th St Transit Center'],
     ['8th', '8th & Market'],
     ['11th', 'Jefferson'],
+    ['40th', '40th-Market', '40th St & Filbert St'],
+    ['49th St & Woodland Av', 'Woodland Av & 49th St'],
+    ['Lancaster Av & Girard Av', 'Girard Av & Lancaster Av'],
+    ['Broad-Girard', 'Girard Av & Broad St'],
+    ['Front-Girard', 'Girard Av & Front St'],
   ],
   'saint-petersburg': [
     ['Kirovsky Zavod', 'Putilovskaya'],
