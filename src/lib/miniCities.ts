@@ -194,6 +194,8 @@ export const MINI_CITY_MARKER_COORDINATES: Record<string, [number, number]> = {
   'recife-vlt': [-34.9758, -8.1885],
   'rome-metro': [12.5277, 41.8823],
   'rome-ferrovie-concesse': [12.4308, 41.8758],
+  'china-railway-high-speed': [117.38, 32.92],
+  'china-railway-conventional': [108.95, 34.28],
   'russian-railways-high-speed': [40.3725, 54.6809],
   'russian-railways-long-distance': [59.9673, 54.689],
   'santo-domingo-metro': [-69.923, 18.4941],

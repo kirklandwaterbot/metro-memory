@@ -101,6 +101,8 @@ export const CITY_PATH_MAP: Record<string, string> = {
   'chicago-cta': 'north-america/usa/chicago-cta',
   'chicago-metra': 'north-america/usa/chicago-metra',
   'china-railway': 'asia/china/china-railway',
+  'china-railway-high-speed': 'asia/china/china-railway-high-speed',
+  'china-railway-conventional': 'asia/china/china-railway-conventional',
   'chongqing': 'asia/china/chongqing',
   'chongqing-byd': 'asia/china/chongqing-byd',
   'chongqing-rail-transit': 'asia/china/chongqing-rail-transit',

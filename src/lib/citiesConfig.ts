@@ -832,7 +832,7 @@ const rawCities: CityBase[] = [
     continent: 'Asia',
   },
   {
-    name: 'China Railway High-speed (中国高铁), CN',
+    name: 'China Railway – All Stations (中国铁路全站), CN',
     link: '/asia/china/china-railway',
     continent: 'Asia',
   },

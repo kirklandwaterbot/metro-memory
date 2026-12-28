@@ -428,3 +428,8 @@ Unmodified Wikimedia Commons PNG renders. Trademark rights may apply. The Qingda
 - `asia/china/shanghai/shanghai21-commons.png` — [shanghai21](https://commons.wikimedia.org/wiki/File:Shmetro_Line_21_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai/shanghai22-commons.png` — [shanghai22](https://commons.wikimedia.org/wiki/File:Shmetro_Line_22_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai/shanghai23-commons.png` — [shanghai23](https://commons.wikimedia.org/wiki/File:Shmetro_Line_23_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+
+## China Railway mini maps
+
+- [CR400AF-A-1004 on G1302](https://commons.wikimedia.org/wiki/File:20241014_CR400AF-A-1004@G1302.jpg) by TrainGuyHK102, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed for the high-speed map.
+- [HXD3D 0651 with K28 at Liucun](https://commons.wikimedia.org/wiki/File:HXD3D_0651_with_K28_at_Liucun_(20261023082914).jpg) by N509FZ, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed for the conventional map.

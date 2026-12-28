@@ -268,8 +268,8 @@ const LineBadge = ({
   const [failedSrc, setFailedSrc] = useState<string | null>(null)
   const handleImageError = () => setFailedSrc(src)
 
-  if (failedSrc === src) {
-    const label = getLineBadgeFallbackLabel(lineId, line)
+  if (line?.badgeLabel || failedSrc === src) {
+    const label = line?.badgeLabel || getLineBadgeFallbackLabel(lineId, line)
     const fontSize = Math.max(
       7,
       Math.round(renderedHeight * (label.length >= 3 ? 0.36 : label.length === 2 ? 0.42 : 0.52)),

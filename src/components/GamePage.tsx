@@ -59,6 +59,7 @@ import {
     repairManualComplexGroups,
     type ManualComplexSelector,
 } from '@/lib/manualComplexes'
+import { forEachNearbyStationPair } from '@/lib/nearbyStationPairs'
 import { linkStationTransfers } from '@/lib/stationTransfers'
 import { disableMapboxTelemetry } from '@/lib/mapboxTelemetry'
 import { configureMapboxRuntime } from '@/lib/mapboxRuntime'
@@ -2291,23 +2292,14 @@ function GamePageContent({
       rest.forEach((id) => union(first, id))
     })
 
-    for (let i = 0; i < pointFeatures.length; i++) {
-      const current = pointFeatures[i]
-      for (let j = i + 1; j < pointFeatures.length; j++) {
-        const other = pointFeatures[j]
-        const distance = Math.hypot(current.lng - other.lng, current.lat - other.lat)
-        if (
-          distance <= COMPLEX_THRESHOLD &&
-          !isAutoComplexExcluded(current, other) &&
-          autoClusterAliasSetsOverlap(
-            current.autoClusterAliases,
-            other.autoClusterAliases,
-          )
-        ) {
-          union(current.id, other.id)
-        }
+    forEachNearbyStationPair(pointFeatures, COMPLEX_THRESHOLD, (current, other) => {
+      if (
+        !isAutoComplexExcluded(current, other) &&
+        autoClusterAliasSetsOverlap(current.autoClusterAliases, other.autoClusterAliases)
+      ) {
+        union(current.id, other.id)
       }
-    }
+    })
 
     // Match on the source names before localization or generated guess aliases.
     linkStationTransfers(fc.features, customLayoutParentSlug, MANUAL_COMPLEX_GROUPS, union)

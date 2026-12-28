@@ -1230,5 +1230,1301 @@
     "textColor": "#FFFFFF",
     "order": 153,
     "icon": "CR154.svg"
+  },
+  "HS1": {
+    "name": "Suishenchengji (穗深城际铁路)",
+    "color": "#705483",
+    "order": 154,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "穗深"
+  },
+  "HS2": {
+    "name": "Guanghui Intercity Line (广惠城际线)",
+    "color": "#006891",
+    "order": 155,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广惠"
+  },
+  "HS3": {
+    "name": "Changsha–Zhuzhou Intercity Railway (长株城际线)",
+    "color": "#006C78",
+    "order": 156,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "长株"
+  },
+  "HS4": {
+    "name": "Guangzhoudonghuanchengji (广州东环城际线)",
+    "color": "#B44726",
+    "order": 157,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广州东"
+  },
+  "HS5": {
+    "name": "Guanzhou–Qingyuan Intercity Railway (广清城际铁路)",
+    "color": "#594397",
+    "order": 158,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广清"
+  },
+  "HS6": {
+    "name": "Xiongxingaosu (雄忻高速线)",
+    "color": "#0064A2",
+    "order": 159,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "雄忻"
+  },
+  "HS7": {
+    "name": "Guangzhou–Foshan–Zhaoqing Intercity Railway (广肇城际线)",
+    "color": "#9A275A",
+    "order": 160,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广肇"
+  },
+  "HS8": {
+    "name": "Lanxin High-Speed Line (兰新客专线)",
+    "color": "#397041",
+    "order": 161,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "兰新客专"
+  },
+  "HS9": {
+    "name": "Xiangtan Intercity Line (湘潭城际线)",
+    "color": "#915415",
+    "order": 162,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "湘潭"
+  },
+  "HS10": {
+    "name": "Zhujichengji (珠机城际铁路)",
+    "color": "#3C5189",
+    "order": 163,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "珠机"
+  },
+  "HS11": {
+    "name": "Changshaxichengji (长沙西城际线)",
+    "color": "#047F67",
+    "order": 164,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "长沙西"
+  },
+  "HS12": {
+    "name": "Foshan–Dongguan Intercity Railway (佛莞城际铁路)",
+    "color": "#A22427",
+    "order": 165,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "佛莞"
+  },
+  "HS13": {
+    "name": "Guangfuhuan (广佛环线)",
+    "color": "#705483",
+    "order": 166,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广佛环"
+  },
+  "HS14": {
+    "name": "Zhengkai Inter-City Line (郑开城际线)",
+    "color": "#006891",
+    "order": 167,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "郑开"
+  },
+  "HS15": {
+    "name": "Other high-speed and intercity lines",
+    "color": "#006C78",
+    "order": 168,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "城际"
+  },
+  "CN1": {
+    "name": "Beijing–Guangzhou Railway (京广线)",
+    "color": "#B44726",
+    "order": 169,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京广"
+  },
+  "CN2": {
+    "name": "Shanghai–Kunming Railway (沪昆线)",
+    "color": "#594397",
+    "order": 170,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "沪昆"
+  },
+  "CN3": {
+    "name": "Longhai Line (陇海线)",
+    "color": "#0064A2",
+    "order": 171,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "陇海"
+  },
+  "CN4": {
+    "name": "Jiaoliu Line (焦柳线)",
+    "color": "#9A275A",
+    "order": 172,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "焦柳"
+  },
+  "CN5": {
+    "name": "Beijing–Shanghai Railway (京沪线)",
+    "color": "#397041",
+    "order": 173,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京沪"
+  },
+  "CN6": {
+    "name": "Beijing–Kowloon Railway (京九线)",
+    "color": "#915415",
+    "order": 174,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京九"
+  },
+  "CN7": {
+    "name": "Chengdu–Kunming railway (成昆线)",
+    "color": "#3C5189",
+    "order": 175,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "成昆"
+  },
+  "CN8": {
+    "name": "Lanzhou–Xinjiang Railway (兰新线)",
+    "color": "#047F67",
+    "order": 176,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "兰新"
+  },
+  "CN9": {
+    "name": "Xianggui Line (湘桂线)",
+    "color": "#A22427",
+    "order": 177,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "湘桂"
+  },
+  "CN10": {
+    "name": "Jingtong Line (京通线)",
+    "color": "#705483",
+    "order": 178,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京通"
+  },
+  "CN11": {
+    "name": "Baolan Line (包兰线)",
+    "color": "#006891",
+    "order": 179,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "包兰"
+  },
+  "CN12": {
+    "name": "Geku (格库线)",
+    "color": "#006C78",
+    "order": 180,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "格库"
+  },
+  "CN13": {
+    "name": "Yingtan–Xiamen Railway (鹰厦线)",
+    "color": "#B44726",
+    "order": 181,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "鹰厦"
+  },
+  "CN14": {
+    "name": "Haoji Railway (浩吉线)",
+    "color": "#594397",
+    "order": 182,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "浩吉"
+  },
+  "CN15": {
+    "name": "Qinghai–Tibet Railway (青藏线)",
+    "color": "#0064A2",
+    "order": 183,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "青藏"
+  },
+  "CN16": {
+    "name": "Beijing–Harbin Railway (京哈线)",
+    "color": "#9A275A",
+    "order": 184,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京哈"
+  },
+  "CN17": {
+    "name": "Nankun Line (南昆线)",
+    "color": "#397041",
+    "order": 185,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "南昆"
+  },
+  "CN18": {
+    "name": "Binzhou railway line (滨洲线)",
+    "color": "#915415",
+    "order": 186,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "滨洲"
+  },
+  "CN19": {
+    "name": "Baocheng Line (宝成线)",
+    "color": "#3C5189",
+    "order": 187,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宝成"
+  },
+  "CN20": {
+    "name": "Chengdu–Chongqing railway (成渝线)",
+    "color": "#047F67",
+    "order": 188,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "成渝"
+  },
+  "CN21": {
+    "name": "Wan'gan Railway (皖赣线)",
+    "color": "#A22427",
+    "order": 189,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "皖赣"
+  },
+  "CN22": {
+    "name": "Chuanqian Railway (川黔线)",
+    "color": "#705483",
+    "order": 190,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "川黔"
+  },
+  "CN23": {
+    "name": "Yizhan (益湛线)",
+    "color": "#006891",
+    "order": 191,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "益湛"
+  },
+  "CN24": {
+    "name": "Xiangyang-Chongqing Railway (襄渝线)",
+    "color": "#006C78",
+    "order": 192,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "襄渝"
+  },
+  "CN25": {
+    "name": "Jingbao Line (京包线)",
+    "color": "#B44726",
+    "order": 193,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京包"
+  },
+  "CN26": {
+    "name": "Neiliu (内六线)",
+    "color": "#594397",
+    "order": 194,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "内六"
+  },
+  "CN27": {
+    "name": "Nantongpu Line (南同蒲线)",
+    "color": "#0064A2",
+    "order": 195,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "南同蒲"
+  },
+  "CN28": {
+    "name": "Changchun–Tumen Railway (长图线)",
+    "color": "#9A275A",
+    "order": 196,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "长图"
+  },
+  "CN29": {
+    "name": "Jingyuan Line (京原线)",
+    "color": "#397041",
+    "order": 197,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京原"
+  },
+  "CN30": {
+    "name": "Nanjiang Line (南疆线)",
+    "color": "#915415",
+    "order": 198,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "南疆"
+  },
+  "CN31": {
+    "name": "Ningxi (宁西线)",
+    "color": "#3C5189",
+    "order": 199,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宁西"
+  },
+  "CN32": {
+    "name": "Tangbao Line (唐包线)",
+    "color": "#047F67",
+    "order": 200,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "唐包"
+  },
+  "CN33": {
+    "name": "Tujia Railway (图佳线)",
+    "color": "#A22427",
+    "order": 201,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "图佳"
+  },
+  "CN34": {
+    "name": "Taijiao Line (太焦线)",
+    "color": "#705483",
+    "order": 202,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "太焦"
+  },
+  "CN35": {
+    "name": "Shenyang-Jilin Railway (沈吉线)",
+    "color": "#006891",
+    "order": 203,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "沈吉"
+  },
+  "CN36": {
+    "name": "Linha Railway (临哈线)",
+    "color": "#006C78",
+    "order": 204,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "临哈"
+  },
+  "CN37": {
+    "name": "Fuyu-Xilinji Railway (嫩林线)",
+    "color": "#B44726",
+    "order": 205,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "嫩林"
+  },
+  "CN38": {
+    "name": "Baozhong railway (宝中线)",
+    "color": "#594397",
+    "order": 206,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宝中"
+  },
+  "CN39": {
+    "name": "Shenda Railway (沈大线)",
+    "color": "#0064A2",
+    "order": 207,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "沈大"
+  },
+  "CN40": {
+    "name": "Watang–Rizhao Railway (瓦日线)",
+    "color": "#9A275A",
+    "order": 208,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "瓦日"
+  },
+  "CN41": {
+    "name": "Yuhuai Railway (渝怀线)",
+    "color": "#397041",
+    "order": 209,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "渝怀"
+  },
+  "CN42": {
+    "name": "Jitong Line (集通线)",
+    "color": "#915415",
+    "order": 210,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "集通"
+  },
+  "CN43": {
+    "name": "Guangmao Line (广茂线)",
+    "color": "#3C5189",
+    "order": 211,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广茂"
+  },
+  "CN44": {
+    "name": "Baoxi Railway (包西线)",
+    "color": "#047F67",
+    "order": 212,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "包西"
+  },
+  "CN45": {
+    "name": "Xingquan (兴泉线)",
+    "color": "#A22427",
+    "order": 213,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "兴泉"
+  },
+  "CN46": {
+    "name": "Beitongpu Line (北同蒲线)",
+    "color": "#705483",
+    "order": 214,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "北同蒲"
+  },
+  "CN47": {
+    "name": "Dunhuang Railway (敦煌线)",
+    "color": "#006891",
+    "order": 215,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "敦煌"
+  },
+  "CN48": {
+    "name": "Shuohuang Line (朔黄线)",
+    "color": "#006C78",
+    "order": 216,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "朔黄"
+  },
+  "CN49": {
+    "name": "Jincheng Railway (锦承线)",
+    "color": "#B44726",
+    "order": 217,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "锦承"
+  },
+  "CN50": {
+    "name": "Taizhong Line (太中线)",
+    "color": "#594397",
+    "order": 218,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "太中"
+  },
+  "CN51": {
+    "name": "Fengfu Line (峰福线)",
+    "color": "#0064A2",
+    "order": 219,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "峰福"
+  },
+  "CN52": {
+    "name": "Jiaoji Line (胶济线)",
+    "color": "#9A275A",
+    "order": 220,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "胶济"
+  },
+  "CN53": {
+    "name": "Vladivostok - Harbin (滨绥线)",
+    "color": "#397041",
+    "order": 221,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "滨绥"
+  },
+  "CN54": {
+    "name": "Shitai Railway (石太线)",
+    "color": "#915415",
+    "order": 222,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "石太"
+  },
+  "CN55": {
+    "name": "Quning (衢宁线)",
+    "color": "#3C5189",
+    "order": 223,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "衢宁"
+  },
+  "CN56": {
+    "name": "Dacheng Railway (达成线)",
+    "color": "#047F67",
+    "order": 224,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "达成"
+  },
+  "CN57": {
+    "name": "Hanhuang (邯黄线)",
+    "color": "#A22427",
+    "order": 225,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "邯黄"
+  },
+  "CN58": {
+    "name": "Jier Railway (集二线)",
+    "color": "#705483",
+    "order": 226,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "集二"
+  },
+  "CN59": {
+    "name": "Xinyi–Changxing Railway (新长线)",
+    "color": "#006891",
+    "order": 227,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "新长"
+  },
+  "CN60": {
+    "name": "Shenshan (沈山线)",
+    "color": "#006C78",
+    "order": 228,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "沈山"
+  },
+  "CN61": {
+    "name": "Qiangui Railway (黔桂线)",
+    "color": "#B44726",
+    "order": 229,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "黔桂"
+  },
+  "CN62": {
+    "name": "Jingcheng Line (京承线)",
+    "color": "#594397",
+    "order": 230,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "京承"
+  },
+  "CN63": {
+    "name": "Jinshan Line (津山线)",
+    "color": "#0064A2",
+    "order": 231,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "津山"
+  },
+  "CN64": {
+    "name": "Zhanglong (漳龙线)",
+    "color": "#9A275A",
+    "order": 232,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "漳龙"
+  },
+  "CN65": {
+    "name": "Jiaoxin Railway (胶新线)",
+    "color": "#397041",
+    "order": 233,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "胶新"
+  },
+  "CN66": {
+    "name": "Yang'an Line (阳安线)",
+    "color": "#915415",
+    "order": 234,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "阳安"
+  },
+  "CN67": {
+    "name": "Suijia Railway (绥佳线)",
+    "color": "#3C5189",
+    "order": 235,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "绥佳"
+  },
+  "CN68": {
+    "name": "Xiwu (锡乌线)",
+    "color": "#047F67",
+    "order": 236,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "锡乌"
+  },
+  "CN69": {
+    "name": "Shuangyashan Mining Railways (双鸭山矿区铁路系统)",
+    "color": "#A22427",
+    "order": 237,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "双鸭山"
+  },
+  "CN70": {
+    "name": "Emei-Guangtong Railway (峨广线)",
+    "color": "#705483",
+    "order": 238,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "峨广"
+  },
+  "CN71": {
+    "name": "Shendan Line (沈丹线)",
+    "color": "#006891",
+    "order": 239,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "沈丹"
+  },
+  "CN72": {
+    "name": "Handan–Changzhi Railway (邯长线)",
+    "color": "#006C78",
+    "order": 240,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "邯长"
+  },
+  "CN73": {
+    "name": "Kunming–Mohan railway (中老昆万线)",
+    "color": "#B44726",
+    "order": 241,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "中老昆"
+  },
+  "CN74": {
+    "name": "Siping-Qiqihar railway (平齐线)",
+    "color": "#594397",
+    "order": 242,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "平齐"
+  },
+  "CN75": {
+    "name": "Yunnan–Tibet Railway (滇藏铁路)",
+    "color": "#0064A2",
+    "order": 243,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "滇藏"
+  },
+  "CN76": {
+    "name": "Hongnao (红淖线)",
+    "color": "#9A275A",
+    "order": 244,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "红淖"
+  },
+  "CN77": {
+    "name": "Guangda (广达线)",
+    "color": "#397041",
+    "order": 245,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广达"
+  },
+  "CN78": {
+    "name": "Handan Railway (汉丹线)",
+    "color": "#915415",
+    "order": 246,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "汉丹"
+  },
+  "CN79": {
+    "name": "Binbei Railway (滨北线)",
+    "color": "#3C5189",
+    "order": 247,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "滨北"
+  },
+  "CN80": {
+    "name": "Houxi Railway (侯西线)",
+    "color": "#047F67",
+    "order": 248,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "侯西"
+  },
+  "CN81": {
+    "name": "Guangzhou–Shenzhen Railway (广深线)",
+    "color": "#A22427",
+    "order": 249,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广深"
+  },
+  "CN82": {
+    "name": "Yuhe (玉河线)",
+    "color": "#705483",
+    "order": 250,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "玉河"
+  },
+  "CN83": {
+    "name": "Daqin Line (大秦线)",
+    "color": "#006891",
+    "order": 251,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "大秦"
+  },
+  "CN84": {
+    "name": "Ningqi Railway (宁启线)",
+    "color": "#006C78",
+    "order": 252,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宁启"
+  },
+  "CN85": {
+    "name": "Ganquanbei - Zhongjiacun Railway (甘钟线)",
+    "color": "#B44726",
+    "order": 253,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "甘钟"
+  },
+  "CN86": {
+    "name": "Jinwenhuo Line (金温货线)",
+    "color": "#594397",
+    "order": 254,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "金温货"
+  },
+  "CN87": {
+    "name": "Ningwu (宁芜线)",
+    "color": "#0064A2",
+    "order": 255,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宁芜"
+  },
+  "CN88": {
+    "name": "Xinyan Railway (新兖线)",
+    "color": "#9A275A",
+    "order": 256,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "新兖"
+  },
+  "CN89": {
+    "name": "Meiji (梅集线)",
+    "color": "#397041",
+    "order": 257,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "梅集"
+  },
+  "CN90": {
+    "name": "Wujiu Railway (武九线)",
+    "color": "#915415",
+    "order": 258,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "武九"
+  },
+  "CN91": {
+    "name": "Jingyihuo Line (精霍线)",
+    "color": "#3C5189",
+    "order": 259,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "精霍"
+  },
+  "CN92": {
+    "name": "Xi'an-Pingliang Railway (西平线)",
+    "color": "#047F67",
+    "order": 260,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "西平"
+  },
+  "CN93": {
+    "name": "Tongrang Railway (通让线)",
+    "color": "#A22427",
+    "order": 261,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "通让"
+  },
+  "CN94": {
+    "name": "Yanshi Line (兖石线)",
+    "color": "#705483",
+    "order": 262,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "兖石"
+  },
+  "CN95": {
+    "name": "Dazheng Railway (大郑线)",
+    "color": "#006891",
+    "order": 263,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "大郑"
+  },
+  "CN96": {
+    "name": "Kuibei Railway (奎北线)",
+    "color": "#006C78",
+    "order": 264,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "奎北"
+  },
+  "CN97": {
+    "name": "Deda Line (德大线)",
+    "color": "#B44726",
+    "order": 265,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "德大"
+  },
+  "CN98": {
+    "name": "Hunbai (浑白线)",
+    "color": "#594397",
+    "order": 266,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "浑白"
+  },
+  "CN99": {
+    "name": "Ruohe (若和线)",
+    "color": "#0064A2",
+    "order": 267,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "若和"
+  },
+  "CN100": {
+    "name": "Chidabai Line (赤大白线)",
+    "color": "#9A275A",
+    "order": 268,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "赤大白"
+  },
+  "CN101": {
+    "name": "Hefei-Jiujiang Railway (合九线)",
+    "color": "#397041",
+    "order": 269,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "合九"
+  },
+  "CN102": {
+    "name": "Huainan Line (淮南线)",
+    "color": "#915415",
+    "order": 270,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "淮南"
+  },
+  "CN103": {
+    "name": "Yalin Railway (牙林线)",
+    "color": "#3C5189",
+    "order": 271,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "牙林"
+  },
+  "CN104": {
+    "name": "Shenshuo Railway (神朔线)",
+    "color": "#047F67",
+    "order": 272,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "神朔"
+  },
+  "CN105": {
+    "name": "Hanji Line (邯济线)",
+    "color": "#A22427",
+    "order": 273,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "邯济"
+  },
+  "CN106": {
+    "name": "Tongjiu Railway (铜九线)",
+    "color": "#705483",
+    "order": 274,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "铜九"
+  },
+  "CN107": {
+    "name": "Changchun–Baicheng Railway (长白线)",
+    "color": "#006891",
+    "order": 275,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "长白"
+  },
+  "CN108": {
+    "name": "Lizhan Railway (黎湛线)",
+    "color": "#006C78",
+    "order": 276,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "黎湛"
+  },
+  "CN109": {
+    "name": "Beihei Railway (北黑线)",
+    "color": "#B44726",
+    "order": 277,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "北黑"
+  },
+  "CN110": {
+    "name": "Nanfang Line (南防线)",
+    "color": "#594397",
+    "order": 278,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "南防"
+  },
+  "CN111": {
+    "name": "Ji'an–Hengyang Railway (吉衡线)",
+    "color": "#0064A2",
+    "order": 279,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "吉衡"
+  },
+  "CN112": {
+    "name": "Hajia (哈佳线)",
+    "color": "#9A275A",
+    "order": 280,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "哈佳"
+  },
+  "CN113": {
+    "name": "Dazhun railway (大准铁路)",
+    "color": "#397041",
+    "order": 281,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "大准"
+  },
+  "CN114": {
+    "name": "Ganquan (甘泉线)",
+    "color": "#915415",
+    "order": 282,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "甘泉"
+  },
+  "CN115": {
+    "name": "Bai'a railway line (白阿线)",
+    "color": "#3C5189",
+    "order": 283,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "白阿"
+  },
+  "CN116": {
+    "name": "Fuqian (福前线)",
+    "color": "#047F67",
+    "order": 284,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "福前"
+  },
+  "CN117": {
+    "name": "Baoshen (包神线)",
+    "color": "#A22427",
+    "order": 285,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "包神"
+  },
+  "CN118": {
+    "name": "Funen (富嫩线)",
+    "color": "#705483",
+    "order": 286,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "富嫩"
+  },
+  "CN119": {
+    "name": "Sichuan–Tibet Railway (川藏线)",
+    "color": "#006891",
+    "order": 287,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "川藏"
+  },
+  "CN120": {
+    "name": "Baxin (巴新铁路)",
+    "color": "#006C78",
+    "order": 288,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "巴新"
+  },
+  "CN121": {
+    "name": "Labin Railway (拉滨线)",
+    "color": "#B44726",
+    "order": 289,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "拉滨"
+  },
+  "CN122": {
+    "name": "Shuihong Railway (水红线)",
+    "color": "#594397",
+    "order": 290,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "水红"
+  },
+  "CN123": {
+    "name": "Ganlong Railway (赣龙线)",
+    "color": "#0064A2",
+    "order": 291,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "赣龙"
+  },
+  "CN124": {
+    "name": "Jinchi (锦赤线)",
+    "color": "#9A275A",
+    "order": 292,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "锦赤"
+  },
+  "CN125": {
+    "name": "Wujiang Line (乌将线)",
+    "color": "#397041",
+    "order": 293,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "乌将"
+  },
+  "CN126": {
+    "name": "Kahe (喀和线)",
+    "color": "#915415",
+    "order": 294,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "喀和"
+  },
+  "CN127": {
+    "name": "Xuancheng–Hangzhou Railway (宣杭线)",
+    "color": "#3C5189",
+    "order": 295,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "宣杭"
+  },
+  "CN128": {
+    "name": "Guangda Railway (广大线)",
+    "color": "#047F67",
+    "order": 296,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "广大"
+  },
+  "CN129": {
+    "name": "Linmi (林密线)",
+    "color": "#A22427",
+    "order": 297,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "林密"
+  },
+  "CN130": {
+    "name": "Xikang Railway (西康线)",
+    "color": "#705483",
+    "order": 298,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "西康"
+  },
+  "CN131": {
+    "name": "Xintai Railway (辛泰线)",
+    "color": "#006891",
+    "order": 299,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "辛泰"
+  },
+  "CN132": {
+    "name": "Yangshe Railway (阳涉线)",
+    "color": "#006C78",
+    "order": 300,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "阳涉"
+  },
+  "CN133": {
+    "name": "Fengsha Line (丰沙线)",
+    "color": "#B44726",
+    "order": 301,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "丰沙"
+  },
+  "CN134": {
+    "name": "Lanqing (兰青线)",
+    "color": "#594397",
+    "order": 302,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "兰青"
+  },
+  "CN135": {
+    "name": "Fengshang Line (凤上线)",
+    "color": "#0064A2",
+    "order": 303,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "凤上"
+  },
+  "CN136": {
+    "name": "Xiantong Line (咸铜线)",
+    "color": "#9A275A",
+    "order": 304,
+    "backgroundColor": "#9A275A",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "咸铜"
+  },
+  "CN137": {
+    "name": "Fushundiantie (抚顺电铁)",
+    "color": "#397041",
+    "order": 305,
+    "backgroundColor": "#397041",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "抚顺电"
+  },
+  "CN138": {
+    "name": "TangLin Line (汤林线)",
+    "color": "#915415",
+    "order": 306,
+    "backgroundColor": "#915415",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "汤林"
+  },
+  "CN139": {
+    "name": "Hainanxihuanhuo (海南西环货线)",
+    "color": "#3C5189",
+    "order": 307,
+    "backgroundColor": "#3C5189",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "海南西"
+  },
+  "CN140": {
+    "name": "Luohe-Fuyang Railway (漯阜线)",
+    "color": "#047F67",
+    "order": 308,
+    "backgroundColor": "#047F67",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "漯阜"
+  },
+  "CN141": {
+    "name": "Shichang Railway (石长线)",
+    "color": "#A22427",
+    "order": 309,
+    "backgroundColor": "#A22427",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "石长"
+  },
+  "CN142": {
+    "name": "Guiyang Orbital (贵阳环线)",
+    "color": "#705483",
+    "order": 310,
+    "backgroundColor": "#705483",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "贵阳环"
+  },
+  "CN143": {
+    "name": "Dawan Railway (达万线)",
+    "color": "#006891",
+    "order": 311,
+    "backgroundColor": "#006891",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "达万"
+  },
+  "CN144": {
+    "name": "Tonghuo (通霍线)",
+    "color": "#006C78",
+    "order": 312,
+    "backgroundColor": "#006C78",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "通霍"
+  },
+  "CN145": {
+    "name": "Jintai (金台线)",
+    "color": "#B44726",
+    "order": 313,
+    "backgroundColor": "#B44726",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "金台"
+  },
+  "CN146": {
+    "name": "Jingshen (靖神线)",
+    "color": "#594397",
+    "order": 314,
+    "backgroundColor": "#594397",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "靖神"
+  },
+  "CN147": {
+    "name": "Other conventional and freight lines",
+    "color": "#0064A2",
+    "order": 315,
+    "backgroundColor": "#0064A2",
+    "textColor": "#FFFFFF",
+    "badgeLabel": "支线"
   }
 }

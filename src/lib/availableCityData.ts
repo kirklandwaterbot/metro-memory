@@ -101,6 +101,8 @@ export const AVAILABLE_CITY_SLUGS = new Set([
   'chicago-cta',
   'chicago-metra',
   'china-railway',
+  'china-railway-high-speed',
+  'china-railway-conventional',
   'chongqing',
   'chongqing-byd',
   'chongqing-rail-transit',
