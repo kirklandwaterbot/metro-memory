@@ -9,3 +9,5 @@ The December 28, 2026 expansion uses Overpass railway stations, halts, named yar
 The two playable subsets partition the line IDs. CR and HS include high-speed and intercity lines. CN includes conventional passenger, freight and operating stations. A shared station can count in both subsets. Track tags, line names, speed and proximity inform assignment. Parallel corridors can be ambiguous. Minor routes share a badge and retain their source line name where available. Routes keep disconnected OSM segments separate. Points are projected onto the displayed geometry.
 
 Coverage follows mapped data and is not an operator inventory. Unnamed locations, sections lacking usable track geometry, metro-only facilities and individual yard tracks are excluded. Not every point has passenger service. Pinyin aliases supplement local names and English labels.
+
+For name checks, see the [China Railway 12306 station directory](https://kyfw.12306.cn/otn/resources/js/framework/station_name.js). Source labels retain proper names and explicit directions. Earlier romanizations remain available as search aliases.

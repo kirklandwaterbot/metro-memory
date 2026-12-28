@@ -46,6 +46,7 @@ import { generateChineseDirectionalAlternates } from '@/lib/chineseDirectionalAl
 import {
     extractChineseStationNameContext,
     normalizeChineseStationDisplayName,
+    stationDisplayNameForMap,
 } from '@/lib/chineseStationNameNormalization'
 import {
     generateChineseStreetAlternates,
@@ -2145,28 +2146,28 @@ function GamePageContent({
         name:
           typeof feature.properties.name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.name),
+                stationDisplayNameForMap(feature.properties.name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.name,
         display_name:
           typeof feature.properties.display_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.display_name),
+                stationDisplayNameForMap(feature.properties.display_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.display_name,
         long_name:
           typeof feature.properties.long_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.long_name),
+                stationDisplayNameForMap(feature.properties.long_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.long_name,
         short_name:
           typeof feature.properties.short_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.short_name),
+                stationDisplayNameForMap(feature.properties.short_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.short_name,

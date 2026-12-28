@@ -81,3 +81,20 @@ test('both Taishan stations retain their romanized proper name', async () => {
   }
   assert.equal(normalizeChineseStationDisplayName('Xiangshanshan (香山山)'), 'Xiangshan Mountain (香山山)')
 })
+
+test('railway labels preserve proper names and explicit directions on every subset', async () => {
+  const { stationDisplayNameForMap } = await import('../../src/lib/chineseStationNameNormalization.ts')
+  const points = data('features').features
+  const expected = [
+    'Dandong (丹东)', 'Shanghai Hongqiao (上海虹桥)', 'Taishan (泰山)', 'Taishan (台山)',
+    'Haidong (海东)', 'Jiangshan (江山)', 'Shenzhen Pingshan (深圳坪山)',
+    'Dandong West (丹东西)', 'Beijing South (北京南)', 'Guangzhou East (广州东)',
+  ]
+  const names = new Set<string>()
+  for (const { properties } of points) {
+    assert.equal(stationDisplayNameForMap(properties.name, 'china-railway'), properties.name)
+    names.add(properties.name)
+  }
+  for (const label of expected) assert.ok(names.has(label), label)
+  assert.equal(stationDisplayNameForMap('Xiangshanshan (香山山)', 'other'), 'Xiangshan Mountain (香山山)')
+})
