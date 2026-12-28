@@ -1058,6 +1058,26 @@ const rawCities: CityBase[] = [
     hideInStats: true,
   },
   {
+    name: 'Japan Railways (JRグループ), JP',
+    link: '/asia/japan/japan-railways',
+    continent: 'Asia',
+  },
+  {
+    name: 'KTMB (Keretapi Tanah Melayu), MY',
+    link: '/asia/malaysia/ktmb',
+    continent: 'Asia',
+  },
+  {
+    name: 'Pyongyang Tram (평양 궤도전차), KP',
+    link: '/asia/north-korea/pyongyang-tram',
+    continent: 'Asia',
+  },
+  {
+    name: 'Vietnam Railways (Đường sắt Việt Nam), VN',
+    link: '/asia/vietnam/vietnam-railways',
+    continent: 'Asia',
+  },
+  {
     name: 'Shinkansen (新幹線), JP',
     link: '/asia/japan/shinkansen',
     continent: 'Asia',

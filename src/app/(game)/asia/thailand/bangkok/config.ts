@@ -74,7 +74,7 @@ export const LINE_GROUPS: LineGroup[] = [
     items: [
       {
         type: 'lines',
-        lines: ['BangkokSRTLopburi', 'BangkokSRTKaengKhoi', 'BangkokSRTPrachinburi', 'BangkokSRTRatchaburi', 'BangkokSRTSuphanburi'],
+        lines: ['BangkokSRTLopburi', 'BangkokSRTKaengKhoi', 'BangkokSRTPrachinburi', 'BangkokSRTRatchaburi', 'BangkokSRTSuphanburi', 'BangkokSRTMahaChai', 'BangkokSRTMaeKlong'],
       },
     ],
   },

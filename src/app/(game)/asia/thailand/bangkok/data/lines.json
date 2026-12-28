@@ -160,5 +160,27 @@
     "textColor": "#FFFFFF",
     "order": 15,
     "icon": "BangkokSRTSuphanburi.svg"
+  },
+  "BangkokSRTMahaChai": {
+    "name": "Wongwian Yai – Maha Chai",
+    "color": "#97512A",
+    "backgroundColor": "#97512A",
+    "textColor": "#FFFFFF",
+    "order": 16,
+    "badgeLabel": "มหาชัย",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 4.25,
+    "badgeFit": "contain"
+  },
+  "BangkokSRTMaeKlong": {
+    "name": "Ban Laem – Mae Klong",
+    "color": "#087E75",
+    "backgroundColor": "#087E75",
+    "textColor": "#FFFFFF",
+    "order": 17,
+    "badgeLabel": "แม่กลอง",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 4.88,
+    "badgeFit": "contain"
   }
 }
