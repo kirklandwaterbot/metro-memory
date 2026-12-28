@@ -857,6 +857,11 @@ const rawCities: CityBase[] = [
     continent: 'Asia',
   },
   {
+    name: 'Greater Tokyo (首都圏), TKY',
+    link: '/asia/japan/tokyo-area',
+    continent: 'Asia',
+  },
+  {
     name: 'Guangdong–Hong Kong–Macao Greater Bay Area (粤港澳大湾区), GD/HK/MO',
     link: '/asia/china/gba',
     continent: 'Asia',
