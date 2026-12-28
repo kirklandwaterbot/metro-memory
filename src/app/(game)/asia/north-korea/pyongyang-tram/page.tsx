@@ -1,17 +1,11 @@
-export { metadata } from './metadata'
+import { generateMiniCityMetadata, renderMiniCityPage } from '@/lib/miniCityPage'
 import 'mapbox-gl/dist/mapbox-gl.css'
 import 'react-circular-progressbar/dist/styles.css'
-import config from './config'
-import CityDataGamePage from '@/components/CityDataGamePage'
-import { Provider } from '@/lib/configContext'
-import Main from '@/components/Main'
 
-export default function RailwayPage() {
-  return (
-    <Provider value={config}>
-      <Main className="min-h-screen">
-        <CityDataGamePage slug="pyongyang-tram" />
-      </Main>
-    </Provider>
-  )
+export async function generateMetadata() {
+  return generateMiniCityMetadata('pyongyang-tram')
+}
+
+export default async function Page() {
+  return renderMiniCityPage('pyongyang-tram')
 }

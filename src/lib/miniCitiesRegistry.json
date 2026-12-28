@@ -5788,6 +5788,33 @@
           ]
         }
       ]
+    },
+    {
+      "parentSlug": "pyongyang",
+      "parentName": "Pyongyang",
+      "parentLink": "/asia/north-korea/pyongyang",
+      "parentPath": "asia/north-korea/pyongyang",
+      "continent": "Asia",
+      "country": "north-korea",
+      "children": [
+        {
+          "slug": "pyongyang-tram",
+          "name": "Pyongyang Tram",
+          "link": "/asia/north-korea/pyongyang-tram",
+          "assetSourceSlug": "pyongyang-tram",
+          "keywords": [
+            "평양 궤도전차",
+            "Kumsusan"
+          ],
+          "countingMode": "mini",
+          "includeLines": [
+            "PYT1",
+            "PYT2",
+            "PYT3",
+            "PYT4"
+          ]
+        }
+      ]
     }
   ]
 }

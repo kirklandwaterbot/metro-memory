@@ -16,6 +16,10 @@ export const LINE_GROUPS: LineGroup[] = [
       },
     ],
   },
+  {
+    title: 'Pyongyang Tram',
+    items: [{ type: 'lines', lines: ['PYT1', 'PYT2', 'PYT3', 'PYT4'] }],
+  },
 ]
 
 export const METADATA: Metadata = {
@@ -23,11 +27,11 @@ export const METADATA: Metadata = {
     icon: '/api/city-icon/pyongyang',
     apple: '/api/city-icon/pyongyang',
   },
-  title: 'Pyongyang Metro Memory Game',
-  description: 'How many of the Pyongyang Metro stations can you name from memory?',
+  title: 'Pyongyang Metro & Tram Memory Game',
+  description: 'How many Pyongyang metro stations and tram stops can you name from memory?',
   openGraph: {
-    title: 'Pyongyang Metro Memory Game',
-    description: 'How many of the Pyongyang Metro stations can you name from memory?',
+    title: 'Pyongyang Metro & Tram Memory Game',
+    description: 'How many Pyongyang metro stations and tram stops can you name from memory?',
     type: 'website',
     locale: 'en_US',
     url: 'https://metro-memory.xyz/asia/north-korea/pyongyang',
@@ -38,14 +42,14 @@ export const MAP_CONFIG: MapboxOptions = {
   container: 'map',
   style: 'mapbox://styles/benjamintd/cls31ijdo010o01plcpzag11d',
   bounds: [
-    [125.69, 38.99],
+    [125.64, 38.96],
     [125.84, 39.09],
   ],
   maxBounds: [
     [125.6, 38.94],
     [125.93, 39.15],
   ],
-  minZoom: 11,
+  minZoom: 9,
   fadeDuration: 50,
 }
 

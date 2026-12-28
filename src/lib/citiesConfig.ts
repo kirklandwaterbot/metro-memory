@@ -996,6 +996,7 @@ const rawCities: CityBase[] = [
   },
   {
     name: 'Pyongyang (평양), KP',
+    keywords: ['Pyongyang Metro', 'Pyongyang Tram', '평양 궤도전차'],
     link: '/asia/north-korea/pyongyang',
     continent: 'Asia',
   },
@@ -1071,11 +1072,6 @@ const rawCities: CityBase[] = [
   {
     name: 'KTMB (Keretapi Tanah Melayu), MY',
     link: '/asia/malaysia/ktmb',
-    continent: 'Asia',
-  },
-  {
-    name: 'Pyongyang Tram (평양 궤도전차), KP',
-    link: '/asia/north-korea/pyongyang-tram',
     continent: 'Asia',
   },
   {

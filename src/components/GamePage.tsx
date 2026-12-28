@@ -3610,32 +3610,42 @@ function GamePageContent({
   }, [foundTimestamps, scopeFound, submitProgress, user])
 
   useEffect(() => {
-    if (progressScopeSlug === CITY_NAME) {
+    // Tram IDs 0–19 overlapped metro IDs 1–16 before the maps were combined.
+    const importingTrams = progressScopeSlug === 'pyongyang' &&
+      (CITY_NAME === 'pyongyang' || CITY_NAME === 'pyongyang-tram')
+    const legacySlug = importingTrams ? 'pyongyang-tram' : CITY_NAME
+    if (progressScopeSlug === legacySlug) {
       return
     }
     if (typeof window === 'undefined') {
       return
     }
 
-    const migrationScopeKey = `${progressScopeSlug}->${CITY_NAME}`
+    const migrationScopeKey = `${progressScopeSlug}->${legacySlug}`
     if (legacyMiniCityMigrationRef.current === migrationScopeKey) {
       return
     }
     legacyMiniCityMigrationRef.current = migrationScopeKey
 
     try {
-      const legacyFoundRaw = window.localStorage.getItem(`${CITY_NAME}-stations`)
+      const legacyFoundRaw = window.localStorage.getItem(`${legacySlug}-stations`)
       const legacyTimestampsRaw = window.localStorage.getItem(
-        `${CITY_NAME}-stations-found-at`,
+        `${legacySlug}-stations-found-at`,
       )
       const legacyIsNewPlayerRaw = window.localStorage.getItem(
-        `${CITY_NAME}-stations-is-new-player`,
+        `${legacySlug}-stations-is-new-player`,
       )
 
       const legacyFound = legacyFoundRaw ? JSON.parse(legacyFoundRaw) : null
-      const legacyTimestamps = legacyTimestampsRaw
+      let legacyTimestamps = legacyTimestampsRaw
         ? (JSON.parse(legacyTimestampsRaw) as Record<string, string>)
         : null
+
+      if (importingTrams && legacyTimestamps) {
+        legacyTimestamps = Object.fromEntries(
+          Object.entries(legacyTimestamps).map(([id, time]) => [Number(id) + 17, time]),
+        )
+      }
 
       const hasLegacyFound =
         Array.isArray(legacyFound) &&
@@ -3649,11 +3659,14 @@ function GamePageContent({
       }
 
       if (hasLegacyFound) {
-        const merged = mergeScopeFoundIds(
-          legacyFound.filter((id): id is number => typeof id === 'number'),
-          localFound,
-        )
-        setStoredFound(merged)
+        const ids = legacyFound.filter((id): id is number => typeof id === 'number')
+        if (importingTrams) {
+          const trams = ids.filter((id) => Number.isInteger(id) && id >= 0 && id < 20)
+            .map((id) => id + 17)
+          setStoredFound((prev) => Array.from(new Set([...(prev ?? []), ...trams])))
+        } else {
+          setStoredFound(mergeScopeFoundIds(ids, localFound))
+        }
       }
 
       if (hasLegacyTimestamps) {
@@ -3667,9 +3680,9 @@ function GamePageContent({
         setStoredIsNewPlayer(false)
       }
 
-      window.localStorage.removeItem(`${CITY_NAME}-stations`)
-      window.localStorage.removeItem(`${CITY_NAME}-stations-found-at`)
-      window.localStorage.removeItem(`${CITY_NAME}-stations-is-new-player`)
+      window.localStorage.removeItem(`${legacySlug}-stations`)
+      window.localStorage.removeItem(`${legacySlug}-stations-found-at`)
+      window.localStorage.removeItem(`${legacySlug}-stations-is-new-player`)
     } catch {
       // ignore storage migration errors
     }
