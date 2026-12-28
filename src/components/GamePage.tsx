@@ -59,6 +59,7 @@ import {
     repairManualComplexGroups,
     type ManualComplexSelector,
 } from '@/lib/manualComplexes'
+import { linkStationTransfers } from '@/lib/stationTransfers'
 import { disableMapboxTelemetry } from '@/lib/mapboxTelemetry'
 import { configureMapboxRuntime } from '@/lib/mapboxRuntime'
 import { loadMiniCityStationIdSet } from '@/lib/miniCityProgress'
@@ -879,7 +880,7 @@ const MANUAL_COMPLEX_GROUPS: ManualComplexSelector[][] = repairManualComplexGrou
   ],
   [
     { name: 'Hub Building', line: 'HubTram' },
-    { name: 'Terminal 2-Humphrey', line: 'MAXBlue' },
+    { name: 'Terminal 1-Lindbergh', line: 'MAXBlue' },
   ],
   [
     { name: 'Terminal 1', line: 'HubTram' },
@@ -2308,36 +2309,8 @@ function GamePageContent({
       }
     }
 
-    const pointFeaturesByName = new Map<string, PointFeatureEntry[]>()
-    pointFeatures.forEach((entry) => {
-      const key = entry.name.trim().toLowerCase()
-      if (!key) {
-        return
-      }
-      if (!pointFeaturesByName.has(key)) {
-        pointFeaturesByName.set(key, [])
-      }
-      pointFeaturesByName.get(key)!.push(entry)
-    })
-
-    const collectMatches = (selector: ManualComplexSelector) => {
-      const key = selector.name.trim().toLowerCase()
-      const candidates = pointFeaturesByName.get(key) ?? []
-      return candidates.filter((entry) => matchesManualSelector(entry, selector))
-    }
-
-    MANUAL_COMPLEX_GROUPS.forEach((group) => {
-      const memberIds = new Set<number>()
-      group.forEach((selector) => {
-        collectMatches(selector).forEach((entry) => memberIds.add(entry.id))
-      })
-      const ids = Array.from(memberIds)
-      if (ids.length <= 1) {
-        return
-      }
-      const [first, ...rest] = ids
-      rest.forEach((id) => union(first, id))
-    })
+    // Match on the source names before localization or generated guess aliases.
+    linkStationTransfers(fc.features, customLayoutParentSlug, MANUAL_COMPLEX_GROUPS, union)
 
     const clusters = new Map<number, PointFeatureEntry[]>()
     pointFeatures.forEach((entry) => {
@@ -2468,7 +2441,7 @@ function GamePageContent({
       clusterGroups,
       clusterMembersById,
     }
-  }, [CITY_NAME, fc, normalizeString, settings.language])
+  }, [CITY_NAME, customLayoutParentSlug, fc, normalizeString, settings.language])
 
   const displayLines = LINES
 

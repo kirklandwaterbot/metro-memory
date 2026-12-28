@@ -14,6 +14,7 @@ export type DataFeatureCollection = FeatureCollection<
     line?: string
     alternate_names?: string[]
     display_name?: string
+    connections?: string[]
     cluster_key?: number | string
   }
 >
