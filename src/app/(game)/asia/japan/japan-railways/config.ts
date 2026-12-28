@@ -30,10 +30,6 @@ export const LINE_GROUPS: LineGroup[] = [
     title: 'JR Kyushu (JR九州)',
     items: [{ type: 'lines', lines: ['JRK001', 'JRK002', 'JRK003', 'JRK004', 'JRK005', 'JRK006', 'JRK007', 'JRK008', 'JRK009', 'JRK010', 'JRK011', 'JRK012', 'JRK013', 'JRK014', 'JRK015', 'JRK016', 'JRK017', 'JRK018', 'JRK019', 'JRK020', 'JRK021', 'JRK022', 'JRK023'] }],
   },
-  {
-    title: 'JR Freight (JR貨物)',
-    items: [{ type: 'lines', lines: ['JRF01', 'JRF02', 'JRF03', 'JRF04', 'JRF05', 'JRF06'] }],
-  },
 ]
 
 export const METADATA: Metadata = {

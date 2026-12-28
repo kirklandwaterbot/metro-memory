@@ -927,6 +927,10 @@ export const loadCityConfig = async (slug: string): Promise<Config | null> => {
       const configModule = await import('@/app/(game)/asia/china/shijiazhuang/config')
       return configModule.default
     }
+    case 'jr-freight': {
+      const configModule = await import('@/app/(game)/asia/japan/jr-freight/config')
+      return configModule.default
+    }
     case 'japan-railways': {
       const configModule = await import('@/app/(game)/asia/japan/japan-railways/config')
       return configModule.default

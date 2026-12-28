@@ -1058,6 +1058,12 @@ const rawCities: CityBase[] = [
     hideInStats: true,
   },
   {
+    name: 'JR Freight Terminals (JR貨物), JP',
+    link: '/asia/japan/jr-freight',
+    continent: 'Asia',
+    hideInStats: true,
+  },
+  {
     name: 'Japan Railways (JRグループ), JP',
     link: '/asia/japan/japan-railways',
     continent: 'Asia',

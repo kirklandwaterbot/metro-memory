@@ -219,7 +219,6 @@ export const MINI_CITY_MARKER_COORDINATES: Record<string, [number, number]> = {
   'jr-west': [135.5, 34.7],
   'jr-shikoku': [134.05, 34.35],
   'jr-kyushu': [130.42, 33.59],
-  'jr-freight': [139.75, 35.6],
   'shinkansen-jr-central-west': [135.2966, 34.7244],
   'shinkansen-jr-kyushu': [130.3425, 32.7834],
   'shinkansen-jr-east': [139.4812, 37.6909],

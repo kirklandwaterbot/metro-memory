@@ -200,7 +200,7 @@ export const STATION_TOTALS: Record<string, number> = {
   "jakarta-krl-commuterline": 87,
   "jakarta-lrt": 11,
   "jakarta-mrt": 13,
-  "japan-railways": 4766,
+  "japan-railways": 4678,
   "jr-central": 433,
   "jr-east": 1780,
   "jr-freight": 88,

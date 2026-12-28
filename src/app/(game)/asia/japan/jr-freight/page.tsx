@@ -1,11 +1,17 @@
-import { generateMiniCityMetadata, renderMiniCityPage } from '@/lib/miniCityPage'
+export { metadata } from './metadata'
 import 'mapbox-gl/dist/mapbox-gl.css'
 import 'react-circular-progressbar/dist/styles.css'
+import config from './config'
+import CityDataGamePage from '@/components/CityDataGamePage'
+import { Provider } from '@/lib/configContext'
+import Main from '@/components/Main'
 
-export async function generateMetadata() {
-  return generateMiniCityMetadata('jr-freight')
-}
-
-export default async function Page() {
-  return renderMiniCityPage('jr-freight')
+export default function RailwayPage() {
+  return (
+    <Provider value={config}>
+      <Main className="min-h-screen">
+        <CityDataGamePage slug="jr-freight" />
+      </Main>
+    </Provider>
+  )
 }
