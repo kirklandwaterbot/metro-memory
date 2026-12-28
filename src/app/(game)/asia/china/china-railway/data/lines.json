@@ -5,7 +5,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "CR1.svg"
+    "icon": "CR1.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "沪昆高铁"
   },
   "CR2": {
     "name": "Jingguang High-Speed Railway",
@@ -13,23 +17,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "CR2.svg"
+    "icon": "CR2.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "京广高铁"
   },
   "CR3": {
     "name": "Jinggang High-Speed Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 2,
-    "icon": "CR3.svg"
+    "icon": "CR3.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "京港"
   },
   "CR4": {
     "name": "Lanxin Passenger Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 3,
-    "icon": "CR4.svg"
+    "icon": "CR4.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "兰新高铁"
   },
   "CR5": {
     "name": "Hurong Railway",
@@ -37,15 +53,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "CR5.svg"
+    "icon": "CR5.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "沪蓉"
   },
   "CR6": {
     "name": "Hangshen Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 5,
-    "icon": "CR6.svg"
+    "icon": "CR6.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "杭深"
   },
   "CR7": {
     "name": "Xulan High-Speed Railway",
@@ -53,7 +77,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "CR7.svg"
+    "icon": "CR7.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "徐兰"
   },
   "CR8": {
     "name": "Jinghu High-Speed Railway",
@@ -61,7 +89,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "CR8.svg"
+    "icon": "CR8.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "京沪高铁"
   },
   "CR9": {
     "name": "Jingha High-Speed Railway",
@@ -69,15 +101,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "CR9.svg"
+    "icon": "CR9.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "京哈高铁"
   },
   "CR10": {
     "name": "Zhengyu High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 9,
-    "icon": "CR10.svg"
+    "icon": "CR10.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "郑渝"
   },
   "CR11": {
     "name": "Shenjia High-Speed Railway",
@@ -85,7 +125,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "CR11.svg"
+    "icon": "CR11.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "沈佳"
   },
   "CR12": {
     "name": "Guiguang Passenger Railway",
@@ -93,7 +137,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 11,
-    "icon": "CR12.svg"
+    "icon": "CR12.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "贵广"
   },
   "CR13": {
     "name": "Hefu High-Speed Railway",
@@ -101,7 +149,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 12,
-    "icon": "CR13.svg"
+    "icon": "CR13.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "合福"
   },
   "CR14": {
     "name": "Yusha High-Speed Railway",
@@ -109,15 +161,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 13,
-    "icon": "CR14.svg"
+    "icon": "CR14.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "渝厦"
   },
   "CR15": {
     "name": "Nankun Passenger Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 14,
-    "icon": "CR15.svg"
+    "icon": "CR15.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "南昆客专"
   },
   "CR16": {
     "name": "Xicheng Passenger Railway",
@@ -125,7 +185,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 15,
-    "icon": "CR16.svg"
+    "icon": "CR16.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "西成"
   },
   "CR17": {
     "name": "Chenggui Passenger Railway",
@@ -133,7 +197,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 16,
-    "icon": "CR17.svg"
+    "icon": "CR17.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "成贵"
   },
   "CR18": {
     "name": "Yongguang High-Speed Railway",
@@ -141,7 +209,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "CR18.svg"
+    "icon": "CR18.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "甬广"
   },
   "CR19": {
     "name": "Hangchang High-Speed Railway",
@@ -149,7 +221,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 18,
-    "icon": "CR19.svg"
+    "icon": "CR19.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "杭昌"
   },
   "CR20": {
     "name": "Nanguang Railway",
@@ -157,7 +233,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 19,
-    "icon": "CR20.svg"
+    "icon": "CR20.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "南广"
   },
   "CR21": {
     "name": "Changfu Railway",
@@ -165,7 +245,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "CR21.svg"
+    "icon": "CR21.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "昌福"
   },
   "CR22": {
     "name": "Yinxi High-Speed Railway",
@@ -173,23 +257,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 21,
-    "icon": "CR22.svg"
+    "icon": "CR22.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "银西"
   },
   "CR23": {
     "name": "Wuxi High-Speed Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 22,
-    "icon": "CR23.svg"
+    "icon": "CR23.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "武西"
   },
   "CR24": {
     "name": "Daxi High-Speed Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 23,
-    "icon": "CR24.svg"
+    "icon": "CR24.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "大西"
   },
   "CR25": {
     "name": "Jingbao Passenger Railway",
@@ -197,15 +293,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 24,
-    "icon": "CR25.svg"
+    "icon": "CR25.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "京包客专"
   },
   "CR26": {
     "name": "Baoyin High-Speed Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 25,
-    "icon": "CR26.svg"
+    "icon": "CR26.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "包银"
   },
   "CR27": {
     "name": "Hengliu Railway",
@@ -213,7 +317,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 26,
-    "icon": "CR27.svg"
+    "icon": "CR27.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "衡柳"
   },
   "CR28": {
     "name": "Guinan High-Speed Railway",
@@ -221,7 +329,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "CR28.svg"
+    "icon": "CR28.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "贵南"
   },
   "CR29": {
     "name": "Rilan High-Speed Railway",
@@ -229,15 +341,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 28,
-    "icon": "CR29.svg"
+    "icon": "CR29.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "日兰"
   },
   "CR30": {
     "name": "Hehang High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 29,
-    "icon": "CR30.svg"
+    "icon": "CR30.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "合杭"
   },
   "CR31": {
     "name": "Zhengtai Passenger Railway",
@@ -245,7 +365,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 30,
-    "icon": "CR31.svg"
+    "icon": "CR31.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "郑太"
   },
   "CR32": {
     "name": "Yinlan High-Speed Railway",
@@ -253,7 +377,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 31,
-    "icon": "CR32.svg"
+    "icon": "CR32.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "银兰"
   },
   "CR33": {
     "name": "Qingyan Railway",
@@ -261,7 +389,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 32,
-    "icon": "CR33.svg"
+    "icon": "CR33.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "青盐"
   },
   "CR34": {
     "name": "Jizheng High-Speed Railway",
@@ -269,15 +401,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 33,
-    "icon": "CR34.svg"
+    "icon": "CR34.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "济郑"
   },
   "CR35": {
     "name": "Guangzhan High-Speed Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 34,
-    "icon": "CR35.svg"
+    "icon": "CR35.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "广湛"
   },
   "CR36": {
     "name": "Jingha Railway",
@@ -285,7 +425,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 35,
-    "icon": "CR36.svg"
+    "icon": "CR36.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "秦沈"
   },
   "CR37": {
     "name": "Shenda High-Speed Railway",
@@ -293,7 +437,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 36,
-    "icon": "CR37.svg"
+    "icon": "CR37.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "沈大高铁"
   },
   "CR38": {
     "name": "Yugui Railway",
@@ -301,7 +449,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 37,
-    "icon": "CR38.svg"
+    "icon": "CR38.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "渝贵"
   },
   "CR39": {
     "name": "Jiaoji Passenger Railway",
@@ -309,7 +461,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 38,
-    "icon": "CR39.svg"
+    "icon": "CR39.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "胶济客专"
   },
   "CR40": {
     "name": "Shenzhan Railway",
@@ -317,7 +473,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 39,
-    "icon": "CR40.svg"
+    "icon": "CR40.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "深湛"
   },
   "CR41": {
     "name": "Hainanxihuan High-Speed Railway",
@@ -325,7 +485,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 40,
-    "icon": "CR41.svg"
+    "icon": "CR41.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "海南西环"
   },
   "CR42": {
     "name": "Changhui Intercity Railway",
@@ -333,23 +497,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 41,
-    "icon": "CR42.svg"
+    "icon": "CR42.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "长珲"
   },
   "CR43": {
     "name": "Huaiheng Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 42,
-    "icon": "CR43.svg"
+    "icon": "CR43.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "怀衡"
   },
   "CR44": {
     "name": "Weirong High-Speed Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 43,
-    "icon": "CR44.svg"
+    "icon": "CR44.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "潍荣"
   },
   "CR45": {
     "name": "Xuyan Passenger Railway",
@@ -357,15 +533,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 44,
-    "icon": "CR45.svg"
+    "icon": "CR45.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "徐盐"
   },
   "CR46": {
     "name": "Shiji Passenger Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 45,
-    "icon": "CR46.svg"
+    "icon": "CR46.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "石济"
   },
   "CR47": {
     "name": "Hainandonghuan High-Speed Railway",
@@ -373,7 +557,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 46,
-    "icon": "CR47.svg"
+    "icon": "CR47.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "海南东环"
   },
   "CR48": {
     "name": "Lianzhen Passenger Railway",
@@ -381,7 +569,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 47,
-    "icon": "CR48.svg"
+    "icon": "CR48.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "连镇"
   },
   "CR49": {
     "name": "Baoxi High-Speed Railway",
@@ -389,15 +581,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 48,
-    "icon": "CR49.svg"
+    "icon": "CR49.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "包西高铁"
   },
   "CR50": {
     "name": "Jiqing High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 49,
-    "icon": "CR50.svg"
+    "icon": "CR50.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "济青"
   },
   "CR51": {
     "name": "Chengyu High-Speed Railway",
@@ -405,7 +605,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 50,
-    "icon": "CR51.svg"
+    "icon": "CR51.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "成渝高铁"
   },
   "CR52": {
     "name": "Huning Intercity Railway",
@@ -413,7 +617,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 51,
-    "icon": "CR52.svg"
+    "icon": "CR52.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "沪宁"
   },
   "CR53": {
     "name": "Qingrong Intercity Railway",
@@ -421,7 +629,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 52,
-    "icon": "CR53.svg"
+    "icon": "CR53.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "青荣"
   },
   "CR54": {
     "name": "Hayi High-Speed Railway",
@@ -429,15 +641,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 53,
-    "icon": "CR54.svg"
+    "icon": "CR54.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "哈伊"
   },
   "CR55": {
     "name": "Hamu Passenger Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 54,
-    "icon": "CR55.svg"
+    "icon": "CR55.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "哈牡"
   },
   "CR56": {
     "name": "Huyurong High-Speed Railway",
@@ -445,7 +665,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 55,
-    "icon": "CR56.svg"
+    "icon": "CR56.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "沪渝蓉"
   },
   "CR57": {
     "name": "Jinqin High-Speed Railway",
@@ -453,7 +677,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 56,
-    "icon": "CR57.svg"
+    "icon": "CR57.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "津秦"
   },
   "CR58": {
     "name": "Haqi Passenger Railway",
@@ -461,7 +689,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 57,
-    "icon": "CR58.svg"
+    "icon": "CR58.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "哈齐"
   },
   "CR59": {
     "name": "Lanyu Railway",
@@ -469,7 +701,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 58,
-    "icon": "CR59.svg"
+    "icon": "CR59.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "兰渝"
   },
   "CR60": {
     "name": "Huningyanjiang High-Speed Railway",
@@ -477,7 +713,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 59,
-    "icon": "CR60.svg"
+    "icon": "CR60.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "沪宁沿江"
   },
   "CR61": {
     "name": "Chuanqing Railway",
@@ -485,7 +725,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 60,
-    "icon": "CR61.svg"
+    "icon": "CR61.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "川青"
   },
   "CR62": {
     "name": "Nanzhu High-Speed Railway",
@@ -493,23 +737,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 61,
-    "icon": "CR62.svg"
+    "icon": "CR62.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "南珠"
   },
   "CR63": {
     "name": "Qujiu Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 62,
-    "icon": "CR63.svg"
+    "icon": "CR63.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "衢九"
   },
   "CR64": {
     "name": "Hangtai High-Speed Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 63,
-    "icon": "CR64.svg"
+    "icon": "CR64.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "杭台"
   },
   "CR65": {
     "name": "Hangwen High-Speed Railway",
@@ -517,15 +773,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 64,
-    "icon": "CR65.svg"
+    "icon": "CR65.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "杭温"
   },
   "CR66": {
     "name": "Ningan Passenger Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 65,
-    "icon": "CR66.svg"
+    "icon": "CR66.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "宁安"
   },
   "CR67": {
     "name": "Ninghang High-Speed Railway",
@@ -533,7 +797,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 66,
-    "icon": "CR67.svg"
+    "icon": "CR67.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "宁杭"
   },
   "CR68": {
     "name": "Yuwan High-Speed Railway",
@@ -541,7 +809,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 67,
-    "icon": "CR68.svg"
+    "icon": "CR68.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "渝万"
   },
   "CR69": {
     "name": "Danda Railway",
@@ -549,15 +821,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 68,
-    "icon": "CR69.svg"
+    "icon": "CR69.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "丹大"
   },
   "CR70": {
     "name": "Ganruilong Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 69,
-    "icon": "CR70.svg"
+    "icon": "CR70.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "赣瑞龙"
   },
   "CR71": {
     "name": "Zhangjihuai High-Speed Railway",
@@ -565,7 +845,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 70,
-    "icon": "CR71.svg"
+    "icon": "CR71.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "张吉怀"
   },
   "CR72": {
     "name": "Chengyi High-Speed Railway",
@@ -573,7 +857,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 71,
-    "icon": "CR72.svg"
+    "icon": "CR72.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "成宜"
   },
   "CR73": {
     "name": "Weiyan High-Speed Railway",
@@ -581,7 +869,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 72,
-    "icon": "CR73.svg"
+    "icon": "CR73.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "潍烟"
   },
   "CR74": {
     "name": "Liunan Passenger Railway",
@@ -589,15 +881,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 73,
-    "icon": "CR74.svg"
+    "icon": "CR74.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "柳南"
   },
   "CR75": {
     "name": "Yukun High-Speed Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 74,
-    "icon": "CR75.svg"
+    "icon": "CR75.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "渝昆"
   },
   "CR76": {
     "name": "Wujiu Passenger Railway",
@@ -605,7 +905,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 75,
-    "icon": "CR76.svg"
+    "icon": "CR76.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "武九客专"
   },
   "CR77": {
     "name": "Shendan Passenger Railway",
@@ -613,7 +917,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 76,
-    "icon": "CR77.svg"
+    "icon": "CR77.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "沈丹客专"
   },
   "CR78": {
     "name": "Shitai Passenger Railway",
@@ -621,7 +929,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 77,
-    "icon": "CR78.svg"
+    "icon": "CR78.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "石太客专"
   },
   "CR79": {
     "name": "Nanping High-Speed Railway",
@@ -629,7 +941,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 78,
-    "icon": "CR79.svg"
+    "icon": "CR79.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "南凭"
   },
   "CR80": {
     "name": "Xintong Passenger Railway",
@@ -637,7 +953,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 79,
-    "icon": "CR80.svg"
+    "icon": "CR80.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "新通"
   },
   "CR81": {
     "name": "Lanzhang High-Speed Railway",
@@ -645,7 +965,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 80,
-    "icon": "CR81.svg"
+    "icon": "CR81.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "兰张"
   },
   "CR82": {
     "name": "Jinwen Railway",
@@ -653,23 +977,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 81,
-    "icon": "CR82.svg"
+    "icon": "CR82.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "金温"
   },
   "CR83": {
     "name": "Zhengfu High-Speed Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 82,
-    "icon": "CR83.svg"
+    "icon": "CR83.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "郑阜"
   },
   "CR84": {
     "name": "Xulian High-Speed Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 83,
-    "icon": "CR84.svg"
+    "icon": "CR84.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "徐连"
   },
   "CR85": {
     "name": "Nanlong Railway",
@@ -677,15 +1013,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 84,
-    "icon": "CR85.svg"
+    "icon": "CR85.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "南龙"
   },
   "CR86": {
     "name": "Chuda Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 85,
-    "icon": "CR86.svg"
+    "icon": "CR86.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "楚大"
   },
   "CR87": {
     "name": "Xiyu High-Speed Railway",
@@ -693,7 +1037,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 86,
-    "icon": "CR87.svg"
+    "icon": "CR87.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "西渝"
   },
   "CR88": {
     "name": "Jingjin Intercity Railway",
@@ -701,7 +1049,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 87,
-    "icon": "CR88.svg"
+    "icon": "CR88.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "京津"
   },
   "CR89": {
     "name": "Husuhu High-Speed Railway",
@@ -709,15 +1061,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 88,
-    "icon": "CR89.svg"
+    "icon": "CR89.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "沪苏湖"
   },
   "CR90": {
     "name": "Longlong High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 89,
-    "icon": "CR90.svg"
+    "icon": "CR90.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "龙龙"
   },
   "CR91": {
     "name": "Yantong High-Speed Railway",
@@ -725,7 +1085,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 90,
-    "icon": "CR91.svg"
+    "icon": "CR91.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "盐通"
   },
   "CR92": {
     "name": "Jingtang Intercity Railway",
@@ -733,7 +1097,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 91,
-    "icon": "CR92.svg"
+    "icon": "CR92.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "京唐"
   },
   "CR93": {
     "name": "Husutong Railway",
@@ -741,7 +1109,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 92,
-    "icon": "CR93.svg"
+    "icon": "CR93.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "沪苏通"
   },
   "CR94": {
     "name": "Banan High-Speed Railway",
@@ -749,15 +1121,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 93,
-    "icon": "CR94.svg"
+    "icon": "CR94.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "巴南"
   },
   "CR95": {
     "name": "Chuancang Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 94,
-    "icon": "CR95.svg"
+    "icon": "CR95.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "川藏线"
   },
   "CR96": {
     "name": "Changjiu Intercity Railway",
@@ -765,7 +1145,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 95,
-    "icon": "CR96.svg"
+    "icon": "CR96.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "昌九"
   },
   "CR97": {
     "name": "Hexin High-Speed Railway",
@@ -773,7 +1157,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 96,
-    "icon": "CR97.svg"
+    "icon": "CR97.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "合新"
   },
   "CR98": {
     "name": "Hebang Passenger Railway",
@@ -781,7 +1169,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 97,
-    "icon": "CR98.svg"
+    "icon": "CR98.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "合蚌"
   },
   "CR99": {
     "name": "Mianlu High-Speed Railway",
@@ -789,7 +1181,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 98,
-    "icon": "CR99.svg"
+    "icon": "CR99.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "绵泸"
   },
   "CR100": {
     "name": "Yongbei Railway",
@@ -797,7 +1193,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 99,
-    "icon": "CR100.svg"
+    "icon": "CR100.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "邕北"
   },
   "CR101": {
     "name": "Meishan Railway",
@@ -805,7 +1205,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 100,
-    "icon": "CR101.svg"
+    "icon": "CR101.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "梅汕"
   },
   "CR102": {
     "name": "Anliu Passenger Railway",
@@ -813,23 +1217,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 101,
-    "icon": "CR102.svg"
+    "icon": "CR102.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "安六"
   },
   "CR103": {
     "name": "Longzhang Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 102,
-    "icon": "CR103.svg"
+    "icon": "CR103.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "龙漳"
   },
   "CR104": {
     "name": "Henggang High-Speed Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 103,
-    "icon": "CR104.svg"
+    "icon": "CR104.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "衡港"
   },
   "CR105": {
     "name": "Guangzhu Intercity Railway",
@@ -837,15 +1253,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 104,
-    "icon": "CR105.svg"
+    "icon": "CR105.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "广珠"
   },
   "CR106": {
     "name": "Guangshengang High-Speed Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 105,
-    "icon": "CR106.svg"
+    "icon": "CR106.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "广深港"
   },
   "CR107": {
     "name": "Jilai High-Speed Railway",
@@ -853,7 +1277,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 106,
-    "icon": "CR107.svg"
+    "icon": "CR107.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "济莱"
   },
   "CR108": {
     "name": "Guangkun Railway",
@@ -861,7 +1289,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 107,
-    "icon": "CR108.svg"
+    "icon": "CR108.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "广昆"
   },
   "CR109": {
     "name": "Xuanji High-Speed Railway",
@@ -869,15 +1301,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 108,
-    "icon": "CR109.svg"
+    "icon": "CR109.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "宣绩"
   },
   "CR110": {
     "name": "Mimeng High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 109,
-    "icon": "CR110.svg"
+    "icon": "CR110.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "弥蒙"
   },
   "CR111": {
     "name": "Chaoling High-Speed Railway",
@@ -885,7 +1325,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 110,
-    "icon": "CR111.svg"
+    "icon": "CR111.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "朝凌"
   },
   "CR112": {
     "name": "Yixing High-Speed Railway",
@@ -893,7 +1337,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 111,
-    "icon": "CR112.svg"
+    "icon": "CR112.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "宜兴"
   },
   "CR113": {
     "name": "Fuhuang High-Speed Railway",
@@ -901,7 +1349,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 112,
-    "icon": "CR113.svg"
+    "icon": "CR113.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "阜黄"
   },
   "CR114": {
     "name": "Yizhan Railway",
@@ -909,15 +1361,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 113,
-    "icon": "CR114.svg"
+    "icon": "CR114.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "益湛线"
   },
   "CR115": {
     "name": "Huaibang High-Speed Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 114,
-    "icon": "CR115.svg"
+    "icon": "CR115.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "淮蚌"
   },
   "CR116": {
     "name": "Zhangda Passenger Railway",
@@ -925,7 +1385,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 115,
-    "icon": "CR116.svg"
+    "icon": "CR116.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "张大"
   },
   "CR117": {
     "name": "Jingxiong Intercity Railway",
@@ -933,7 +1397,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 116,
-    "icon": "CR117.svg"
+    "icon": "CR117.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "京雄"
   },
   "CR118": {
     "name": "Hangqu High-Speed Railway",
@@ -941,7 +1409,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 117,
-    "icon": "CR118.svg"
+    "icon": "CR118.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "杭衢"
   },
   "CR119": {
     "name": "Panying High-Speed Railway",
@@ -949,7 +1421,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 118,
-    "icon": "CR119.svg"
+    "icon": "CR119.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "盘营"
   },
   "CR120": {
     "name": "Fuping Railway",
@@ -957,7 +1433,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 119,
-    "icon": "CR120.svg"
+    "icon": "CR120.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "福平"
   },
   "CR121": {
     "name": "Xiangjing High-Speed Railway",
@@ -965,7 +1445,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 120,
-    "icon": "CR121.svg"
+    "icon": "CR121.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "襄荆"
   },
   "CR122": {
     "name": "Jibin High-Speed Railway",
@@ -973,23 +1457,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 121,
-    "icon": "CR122.svg"
+    "icon": "CR122.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "济滨"
   },
   "CR123": {
     "name": "Kachi Passenger Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 122,
-    "icon": "CR123.svg"
+    "icon": "CR123.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "喀赤"
   },
   "CR124": {
     "name": "Tianpu Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 123,
-    "icon": "CR124.svg"
+    "icon": "CR124.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "天蒲"
   },
   "CR125": {
     "name": "Wuxiao Intercity Railway",
@@ -997,15 +1493,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 124,
-    "icon": "CR125.svg"
+    "icon": "CR125.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "武孝"
   },
   "CR126": {
     "name": "Wuda High-Speed Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 125,
-    "icon": "CR126.svg"
+    "icon": "CR126.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "乌大"
   },
   "CR127": {
     "name": "Huaifu High-Speed Railway",
@@ -1013,7 +1517,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 126,
-    "icon": "CR127.svg"
+    "icon": "CR127.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "淮阜"
   },
   "CR128": {
     "name": "Jingjing High-Speed Railway",
@@ -1021,7 +1529,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 127,
-    "icon": "CR128.svg"
+    "icon": "CR128.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "荆荆"
   },
   "CR129": {
     "name": "Zhonglaokunwan Railway",
@@ -1029,15 +1541,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 128,
-    "icon": "CR129.svg"
+    "icon": "CR129.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "中老昆万"
   },
   "CR130": {
     "name": "Wuxian Intercity Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 129,
-    "icon": "CR130.svg"
+    "icon": "CR130.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "武咸"
   },
   "CR131": {
     "name": "Chihuang High-Speed Railway",
@@ -1045,7 +1565,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 130,
-    "icon": "CR131.svg"
+    "icon": "CR131.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "池黄"
   },
   "CR132": {
     "name": "Jinba Passenger Railway",
@@ -1053,7 +1577,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 131,
-    "icon": "CR132.svg"
+    "icon": "CR132.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "津霸"
   },
   "CR133": {
     "name": "Jinxing Intercity Railway",
@@ -1061,7 +1589,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 132,
-    "icon": "CR133.svg"
+    "icon": "CR133.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "津兴"
   },
   "CR134": {
     "name": "Baxu Railway",
@@ -1069,15 +1601,23 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 133,
-    "icon": "CR134.svg"
+    "icon": "CR134.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "霸徐"
   },
   "CR135": {
     "name": "Chengguan Railway",
     "color": "#E65100",
     "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 134,
-    "icon": "CR135.svg"
+    "icon": "CR135.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "成灌"
   },
   "CR136": {
     "name": "Chaoma High-Speed Railway",
@@ -1085,7 +1625,11 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 135,
-    "icon": "CR136.svg"
+    "icon": "CR136.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "巢马"
   },
   "CR137": {
     "name": "Chongli Railway",
@@ -1093,7 +1637,11 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 136,
-    "icon": "CR137.svg"
+    "icon": "CR137.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "崇礼"
   },
   "CR138": {
     "name": "Yongpu Railway",
@@ -1101,7 +1649,11 @@
     "backgroundColor": "#33691E",
     "textColor": "#FFFFFF",
     "order": 137,
-    "icon": "CR138.svg"
+    "icon": "CR138.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "永莆"
   },
   "CR139": {
     "name": "Yinba Railway",
@@ -1109,7 +1661,11 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 138,
-    "icon": "CR139.svg"
+    "icon": "CR139.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "银巴"
   },
   "CR140": {
     "name": "Jingbin Intercity Railway",
@@ -1117,7 +1673,11 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 139,
-    "icon": "CR140.svg"
+    "icon": "CR140.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "京滨"
   },
   "CR141": {
     "name": "Panxing High-Speed Railway",
@@ -1125,7 +1685,11 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 140,
-    "icon": "CR141.svg"
+    "icon": "CR141.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "盘兴"
   },
   "CR142": {
     "name": "Wugang Intercity Railway",
@@ -1133,23 +1697,35 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 141,
-    "icon": "CR142.svg"
+    "icon": "CR142.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "武冈"
   },
   "CR143": {
     "name": "Qinfang Railway",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 142,
-    "icon": "CR143.svg"
+    "icon": "CR143.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "钦防"
   },
   "CR144": {
     "name": "Huaixing Intercity Railway",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111111",
     "order": 143,
-    "icon": "CR144.svg"
+    "icon": "CR144.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "怀兴"
   },
   "CR145": {
     "name": "Fangdong Railway",
@@ -1157,15 +1733,23 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 144,
-    "icon": "CR145.svg"
+    "icon": "CR145.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "防东"
   },
   "CR146": {
     "name": "Jiangmen Railway",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 145,
-    "icon": "CR146.svg"
+    "icon": "CR146.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "江门"
   },
   "CR147": {
     "name": "Emeishan Railway",
@@ -1173,7 +1757,11 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 146,
-    "icon": "CR147.svg"
+    "icon": "CR147.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "峨眉山"
   },
   "CR148": {
     "name": "Jiyu Railway",
@@ -1181,7 +1769,11 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 147,
-    "icon": "CR148.svg"
+    "icon": "CR148.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "吉玉"
   },
   "CR149": {
     "name": "Guangshenganggaosutielu Guangzhou–Shenzhen–Hong Kong High Speed Rail Railway",
@@ -1189,15 +1781,23 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 148,
-    "icon": "CR149.svg"
+    "icon": "CR149.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.375,
+    "badgeLabel": "廣深港"
   },
   "CR150": {
     "name": "Jinjian High-Speed Railway",
     "color": "#F26522",
     "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "textColor": "#111111",
     "order": 149,
-    "icon": "CR150.svg"
+    "icon": "CR150.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "金建"
   },
   "CR151": {
     "name": "Pipeng Railway",
@@ -1205,7 +1805,11 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 150,
-    "icon": "CR151.svg"
+    "icon": "CR151.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "郫彭"
   },
   "CR152": {
     "name": "Qingyanzhitong Railway",
@@ -1213,7 +1817,11 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 151,
-    "icon": "CR152.svg"
+    "icon": "CR152.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 3.0,
+    "badgeLabel": "青烟直通"
   },
   "CR153": {
     "name": "Yongquan Railway",
@@ -1221,7 +1829,11 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 152,
-    "icon": "CR153.svg"
+    "icon": "CR153.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "永全"
   },
   "CR154": {
     "name": "Xiantao Intercity Railway",
@@ -1229,7 +1841,11 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 153,
-    "icon": "CR154.svg"
+    "icon": "CR154.svg",
+    "badgeShape": "capsule",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.75,
+    "badgeLabel": "仙桃"
   },
   "HS1": {
     "name": "Suishenchengji (穗深城际铁路)",
@@ -1237,7 +1853,9 @@
     "order": 154,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "穗深"
+    "badgeLabel": "穗深",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS2": {
     "name": "Guanghui Intercity Line (广惠城际线)",
@@ -1245,7 +1863,9 @@
     "order": 155,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广惠"
+    "badgeLabel": "广惠",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS3": {
     "name": "Changsha–Zhuzhou Intercity Railway (长株城际线)",
@@ -1253,7 +1873,9 @@
     "order": 156,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "长株"
+    "badgeLabel": "长株",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS4": {
     "name": "Guangzhoudonghuanchengji (广州东环城际线)",
@@ -1261,7 +1883,9 @@
     "order": 157,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广州东"
+    "badgeLabel": "广州东环",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0
   },
   "HS5": {
     "name": "Guanzhou–Qingyuan Intercity Railway (广清城际铁路)",
@@ -1269,7 +1893,9 @@
     "order": 158,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广清"
+    "badgeLabel": "广清",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS6": {
     "name": "Xiongxingaosu (雄忻高速线)",
@@ -1277,7 +1903,9 @@
     "order": 159,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "雄忻"
+    "badgeLabel": "雄忻",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS7": {
     "name": "Guangzhou–Foshan–Zhaoqing Intercity Railway (广肇城际线)",
@@ -1285,7 +1913,9 @@
     "order": 160,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广肇"
+    "badgeLabel": "广肇",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS8": {
     "name": "Lanxin High-Speed Line (兰新客专线)",
@@ -1293,7 +1923,9 @@
     "order": 161,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "兰新客专"
+    "badgeLabel": "兰新客专",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0
   },
   "HS9": {
     "name": "Xiangtan Intercity Line (湘潭城际线)",
@@ -1301,7 +1933,9 @@
     "order": 162,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "湘潭"
+    "badgeLabel": "湘潭",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS10": {
     "name": "Zhujichengji (珠机城际铁路)",
@@ -1309,7 +1943,9 @@
     "order": 163,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "珠机"
+    "badgeLabel": "珠机",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS11": {
     "name": "Changshaxichengji (长沙西城际线)",
@@ -1317,7 +1953,9 @@
     "order": 164,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "长沙西"
+    "badgeLabel": "长沙西",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "HS12": {
     "name": "Foshan–Dongguan Intercity Railway (佛莞城际铁路)",
@@ -1325,7 +1963,9 @@
     "order": 165,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "佛莞"
+    "badgeLabel": "佛莞",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS13": {
     "name": "Guangfuhuan (广佛环线)",
@@ -1333,7 +1973,9 @@
     "order": 166,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广佛环"
+    "badgeLabel": "广佛环",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "HS14": {
     "name": "Zhengkai Inter-City Line (郑开城际线)",
@@ -1341,7 +1983,9 @@
     "order": 167,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "郑开"
+    "badgeLabel": "郑开",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "HS15": {
     "name": "Other high-speed and intercity lines",
@@ -1349,7 +1993,9 @@
     "order": 168,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "城际"
+    "badgeLabel": "城际",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN1": {
     "name": "Beijing–Guangzhou Railway (京广线)",
@@ -1357,7 +2003,9 @@
     "order": 169,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京广"
+    "badgeLabel": "京广",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN2": {
     "name": "Shanghai–Kunming Railway (沪昆线)",
@@ -1365,7 +2013,9 @@
     "order": 170,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "沪昆"
+    "badgeLabel": "沪昆",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN3": {
     "name": "Longhai Line (陇海线)",
@@ -1373,7 +2023,9 @@
     "order": 171,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "陇海"
+    "badgeLabel": "陇海",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN4": {
     "name": "Jiaoliu Line (焦柳线)",
@@ -1381,7 +2033,9 @@
     "order": 172,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "焦柳"
+    "badgeLabel": "焦柳",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN5": {
     "name": "Beijing–Shanghai Railway (京沪线)",
@@ -1389,7 +2043,9 @@
     "order": 173,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京沪"
+    "badgeLabel": "京沪",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN6": {
     "name": "Beijing–Kowloon Railway (京九线)",
@@ -1397,7 +2053,9 @@
     "order": 174,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京九"
+    "badgeLabel": "京九",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN7": {
     "name": "Chengdu–Kunming railway (成昆线)",
@@ -1405,7 +2063,9 @@
     "order": 175,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "成昆"
+    "badgeLabel": "成昆",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN8": {
     "name": "Lanzhou–Xinjiang Railway (兰新线)",
@@ -1413,7 +2073,9 @@
     "order": 176,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "兰新"
+    "badgeLabel": "兰新",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN9": {
     "name": "Xianggui Line (湘桂线)",
@@ -1421,7 +2083,9 @@
     "order": 177,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "湘桂"
+    "badgeLabel": "湘桂",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN10": {
     "name": "Jingtong Line (京通线)",
@@ -1429,7 +2093,9 @@
     "order": 178,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京通"
+    "badgeLabel": "京通",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN11": {
     "name": "Baolan Line (包兰线)",
@@ -1437,7 +2103,9 @@
     "order": 179,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "包兰"
+    "badgeLabel": "包兰",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN12": {
     "name": "Geku (格库线)",
@@ -1445,7 +2113,9 @@
     "order": 180,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "格库"
+    "badgeLabel": "格库",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN13": {
     "name": "Yingtan–Xiamen Railway (鹰厦线)",
@@ -1453,7 +2123,9 @@
     "order": 181,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "鹰厦"
+    "badgeLabel": "鹰厦",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN14": {
     "name": "Haoji Railway (浩吉线)",
@@ -1461,7 +2133,9 @@
     "order": 182,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "浩吉"
+    "badgeLabel": "浩吉",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN15": {
     "name": "Qinghai–Tibet Railway (青藏线)",
@@ -1469,7 +2143,9 @@
     "order": 183,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "青藏"
+    "badgeLabel": "青藏",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN16": {
     "name": "Beijing–Harbin Railway (京哈线)",
@@ -1477,7 +2153,9 @@
     "order": 184,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京哈"
+    "badgeLabel": "京哈",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN17": {
     "name": "Nankun Line (南昆线)",
@@ -1485,7 +2163,9 @@
     "order": 185,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "南昆"
+    "badgeLabel": "南昆",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN18": {
     "name": "Binzhou railway line (滨洲线)",
@@ -1493,7 +2173,9 @@
     "order": 186,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "滨洲"
+    "badgeLabel": "滨洲",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN19": {
     "name": "Baocheng Line (宝成线)",
@@ -1501,7 +2183,9 @@
     "order": 187,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宝成"
+    "badgeLabel": "宝成",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN20": {
     "name": "Chengdu–Chongqing railway (成渝线)",
@@ -1509,7 +2193,9 @@
     "order": 188,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "成渝"
+    "badgeLabel": "成渝",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN21": {
     "name": "Wan'gan Railway (皖赣线)",
@@ -1517,7 +2203,9 @@
     "order": 189,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "皖赣"
+    "badgeLabel": "皖赣",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN22": {
     "name": "Chuanqian Railway (川黔线)",
@@ -1525,7 +2213,9 @@
     "order": 190,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "川黔"
+    "badgeLabel": "川黔",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN23": {
     "name": "Yizhan (益湛线)",
@@ -1533,7 +2223,9 @@
     "order": 191,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "益湛"
+    "badgeLabel": "益湛",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN24": {
     "name": "Xiangyang-Chongqing Railway (襄渝线)",
@@ -1541,7 +2233,9 @@
     "order": 192,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "襄渝"
+    "badgeLabel": "襄渝",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN25": {
     "name": "Jingbao Line (京包线)",
@@ -1549,7 +2243,9 @@
     "order": 193,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京包"
+    "badgeLabel": "京包",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN26": {
     "name": "Neiliu (内六线)",
@@ -1557,7 +2253,9 @@
     "order": 194,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "内六"
+    "badgeLabel": "内六",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN27": {
     "name": "Nantongpu Line (南同蒲线)",
@@ -1565,7 +2263,9 @@
     "order": 195,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "南同蒲"
+    "badgeLabel": "南同蒲",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "CN28": {
     "name": "Changchun–Tumen Railway (长图线)",
@@ -1573,7 +2273,9 @@
     "order": 196,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "长图"
+    "badgeLabel": "长图",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN29": {
     "name": "Jingyuan Line (京原线)",
@@ -1581,7 +2283,9 @@
     "order": 197,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京原"
+    "badgeLabel": "京原",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN30": {
     "name": "Nanjiang Line (南疆线)",
@@ -1589,7 +2293,9 @@
     "order": 198,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "南疆"
+    "badgeLabel": "南疆",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN31": {
     "name": "Ningxi (宁西线)",
@@ -1597,7 +2303,9 @@
     "order": 199,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宁西"
+    "badgeLabel": "宁西",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN32": {
     "name": "Tangbao Line (唐包线)",
@@ -1605,7 +2313,9 @@
     "order": 200,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "唐包"
+    "badgeLabel": "唐包",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN33": {
     "name": "Tujia Railway (图佳线)",
@@ -1613,7 +2323,9 @@
     "order": 201,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "图佳"
+    "badgeLabel": "图佳",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN34": {
     "name": "Taijiao Line (太焦线)",
@@ -1621,7 +2333,9 @@
     "order": 202,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "太焦"
+    "badgeLabel": "太焦",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN35": {
     "name": "Shenyang-Jilin Railway (沈吉线)",
@@ -1629,7 +2343,9 @@
     "order": 203,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "沈吉"
+    "badgeLabel": "沈吉",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN36": {
     "name": "Linha Railway (临哈线)",
@@ -1637,7 +2353,9 @@
     "order": 204,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "临哈"
+    "badgeLabel": "临哈",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN37": {
     "name": "Fuyu-Xilinji Railway (嫩林线)",
@@ -1645,7 +2363,9 @@
     "order": 205,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "嫩林"
+    "badgeLabel": "嫩林",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN38": {
     "name": "Baozhong railway (宝中线)",
@@ -1653,7 +2373,9 @@
     "order": 206,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宝中"
+    "badgeLabel": "宝中",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN39": {
     "name": "Shenda Railway (沈大线)",
@@ -1661,7 +2383,9 @@
     "order": 207,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "沈大"
+    "badgeLabel": "沈大",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN40": {
     "name": "Watang–Rizhao Railway (瓦日线)",
@@ -1669,7 +2393,9 @@
     "order": 208,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "瓦日"
+    "badgeLabel": "瓦日",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN41": {
     "name": "Yuhuai Railway (渝怀线)",
@@ -1677,7 +2403,9 @@
     "order": 209,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "渝怀"
+    "badgeLabel": "渝怀",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN42": {
     "name": "Jitong Line (集通线)",
@@ -1685,7 +2413,9 @@
     "order": 210,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "集通"
+    "badgeLabel": "集通",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN43": {
     "name": "Guangmao Line (广茂线)",
@@ -1693,7 +2423,9 @@
     "order": 211,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广茂"
+    "badgeLabel": "广茂",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN44": {
     "name": "Baoxi Railway (包西线)",
@@ -1701,7 +2433,9 @@
     "order": 212,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "包西"
+    "badgeLabel": "包西",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN45": {
     "name": "Xingquan (兴泉线)",
@@ -1709,7 +2443,9 @@
     "order": 213,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "兴泉"
+    "badgeLabel": "兴泉",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN46": {
     "name": "Beitongpu Line (北同蒲线)",
@@ -1717,7 +2453,9 @@
     "order": 214,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "北同蒲"
+    "badgeLabel": "北同蒲",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "CN47": {
     "name": "Dunhuang Railway (敦煌线)",
@@ -1725,7 +2463,9 @@
     "order": 215,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "敦煌"
+    "badgeLabel": "敦煌",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN48": {
     "name": "Shuohuang Line (朔黄线)",
@@ -1733,7 +2473,9 @@
     "order": 216,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "朔黄"
+    "badgeLabel": "朔黄",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN49": {
     "name": "Jincheng Railway (锦承线)",
@@ -1741,7 +2483,9 @@
     "order": 217,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "锦承"
+    "badgeLabel": "锦承",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN50": {
     "name": "Taizhong Line (太中线)",
@@ -1749,7 +2493,9 @@
     "order": 218,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "太中"
+    "badgeLabel": "太中",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN51": {
     "name": "Fengfu Line (峰福线)",
@@ -1757,7 +2503,9 @@
     "order": 219,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "峰福"
+    "badgeLabel": "峰福",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN52": {
     "name": "Jiaoji Line (胶济线)",
@@ -1765,7 +2513,9 @@
     "order": 220,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "胶济"
+    "badgeLabel": "胶济",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN53": {
     "name": "Vladivostok - Harbin (滨绥线)",
@@ -1773,7 +2523,9 @@
     "order": 221,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "滨绥"
+    "badgeLabel": "滨绥",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN54": {
     "name": "Shitai Railway (石太线)",
@@ -1781,7 +2533,9 @@
     "order": 222,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "石太"
+    "badgeLabel": "石太",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN55": {
     "name": "Quning (衢宁线)",
@@ -1789,7 +2543,9 @@
     "order": 223,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "衢宁"
+    "badgeLabel": "衢宁",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN56": {
     "name": "Dacheng Railway (达成线)",
@@ -1797,7 +2553,9 @@
     "order": 224,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "达成"
+    "badgeLabel": "达成",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN57": {
     "name": "Hanhuang (邯黄线)",
@@ -1805,7 +2563,9 @@
     "order": 225,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "邯黄"
+    "badgeLabel": "邯黄",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN58": {
     "name": "Jier Railway (集二线)",
@@ -1813,7 +2573,9 @@
     "order": 226,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "集二"
+    "badgeLabel": "集二",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN59": {
     "name": "Xinyi–Changxing Railway (新长线)",
@@ -1821,7 +2583,9 @@
     "order": 227,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "新长"
+    "badgeLabel": "新长",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN60": {
     "name": "Shenshan (沈山线)",
@@ -1829,7 +2593,9 @@
     "order": 228,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "沈山"
+    "badgeLabel": "沈山",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN61": {
     "name": "Qiangui Railway (黔桂线)",
@@ -1837,7 +2603,9 @@
     "order": 229,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "黔桂"
+    "badgeLabel": "黔桂",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN62": {
     "name": "Jingcheng Line (京承线)",
@@ -1845,7 +2613,9 @@
     "order": 230,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "京承"
+    "badgeLabel": "京承",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN63": {
     "name": "Jinshan Line (津山线)",
@@ -1853,7 +2623,9 @@
     "order": 231,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "津山"
+    "badgeLabel": "津山",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN64": {
     "name": "Zhanglong (漳龙线)",
@@ -1861,7 +2633,9 @@
     "order": 232,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "漳龙"
+    "badgeLabel": "漳龙",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN65": {
     "name": "Jiaoxin Railway (胶新线)",
@@ -1869,7 +2643,9 @@
     "order": 233,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "胶新"
+    "badgeLabel": "胶新",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN66": {
     "name": "Yang'an Line (阳安线)",
@@ -1877,7 +2653,9 @@
     "order": 234,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "阳安"
+    "badgeLabel": "阳安",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN67": {
     "name": "Suijia Railway (绥佳线)",
@@ -1885,7 +2663,9 @@
     "order": 235,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "绥佳"
+    "badgeLabel": "绥佳",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN68": {
     "name": "Xiwu (锡乌线)",
@@ -1893,7 +2673,9 @@
     "order": 236,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "锡乌"
+    "badgeLabel": "锡乌",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN69": {
     "name": "Shuangyashan Mining Railways (双鸭山矿区铁路系统)",
@@ -1901,7 +2683,9 @@
     "order": 237,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "双鸭山"
+    "badgeLabel": "双鸭山",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "CN70": {
     "name": "Emei-Guangtong Railway (峨广线)",
@@ -1909,7 +2693,9 @@
     "order": 238,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "峨广"
+    "badgeLabel": "峨广",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN71": {
     "name": "Shendan Line (沈丹线)",
@@ -1917,7 +2703,9 @@
     "order": 239,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "沈丹"
+    "badgeLabel": "沈丹",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN72": {
     "name": "Handan–Changzhi Railway (邯长线)",
@@ -1925,7 +2713,9 @@
     "order": 240,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "邯长"
+    "badgeLabel": "邯长",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN73": {
     "name": "Kunming–Mohan railway (中老昆万线)",
@@ -1933,7 +2723,9 @@
     "order": 241,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "中老昆"
+    "badgeLabel": "昆万",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN74": {
     "name": "Siping-Qiqihar railway (平齐线)",
@@ -1941,7 +2733,9 @@
     "order": 242,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "平齐"
+    "badgeLabel": "平齐",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN75": {
     "name": "Yunnan–Tibet Railway (滇藏铁路)",
@@ -1949,7 +2743,9 @@
     "order": 243,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "滇藏"
+    "badgeLabel": "滇藏",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN76": {
     "name": "Hongnao (红淖线)",
@@ -1957,7 +2753,9 @@
     "order": 244,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "红淖"
+    "badgeLabel": "红淖",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN77": {
     "name": "Guangda (广达线)",
@@ -1965,7 +2763,9 @@
     "order": 245,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广达"
+    "badgeLabel": "广达",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN78": {
     "name": "Handan Railway (汉丹线)",
@@ -1973,7 +2773,9 @@
     "order": 246,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "汉丹"
+    "badgeLabel": "汉丹",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN79": {
     "name": "Binbei Railway (滨北线)",
@@ -1981,7 +2783,9 @@
     "order": 247,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "滨北"
+    "badgeLabel": "滨北",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN80": {
     "name": "Houxi Railway (侯西线)",
@@ -1989,7 +2793,9 @@
     "order": 248,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "侯西"
+    "badgeLabel": "侯西",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN81": {
     "name": "Guangzhou–Shenzhen Railway (广深线)",
@@ -1997,7 +2803,9 @@
     "order": 249,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广深"
+    "badgeLabel": "广深",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN82": {
     "name": "Yuhe (玉河线)",
@@ -2005,7 +2813,9 @@
     "order": 250,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "玉河"
+    "badgeLabel": "玉河",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN83": {
     "name": "Daqin Line (大秦线)",
@@ -2013,7 +2823,9 @@
     "order": 251,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "大秦"
+    "badgeLabel": "大秦",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN84": {
     "name": "Ningqi Railway (宁启线)",
@@ -2021,7 +2833,9 @@
     "order": 252,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宁启"
+    "badgeLabel": "宁启",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN85": {
     "name": "Ganquanbei - Zhongjiacun Railway (甘钟线)",
@@ -2029,7 +2843,9 @@
     "order": 253,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "甘钟"
+    "badgeLabel": "甘钟",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN86": {
     "name": "Jinwenhuo Line (金温货线)",
@@ -2037,7 +2853,9 @@
     "order": 254,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "金温货"
+    "badgeLabel": "金温货",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "CN87": {
     "name": "Ningwu (宁芜线)",
@@ -2045,7 +2863,9 @@
     "order": 255,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宁芜"
+    "badgeLabel": "宁芜",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN88": {
     "name": "Xinyan Railway (新兖线)",
@@ -2053,7 +2873,9 @@
     "order": 256,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "新兖"
+    "badgeLabel": "新兖",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN89": {
     "name": "Meiji (梅集线)",
@@ -2061,7 +2883,9 @@
     "order": 257,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "梅集"
+    "badgeLabel": "梅集",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN90": {
     "name": "Wujiu Railway (武九线)",
@@ -2069,7 +2893,9 @@
     "order": 258,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "武九"
+    "badgeLabel": "武九",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN91": {
     "name": "Jingyihuo Line (精霍线)",
@@ -2077,7 +2903,9 @@
     "order": 259,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "精霍"
+    "badgeLabel": "精霍",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN92": {
     "name": "Xi'an-Pingliang Railway (西平线)",
@@ -2085,7 +2913,9 @@
     "order": 260,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "西平"
+    "badgeLabel": "西平",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN93": {
     "name": "Tongrang Railway (通让线)",
@@ -2093,7 +2923,9 @@
     "order": 261,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "通让"
+    "badgeLabel": "通让",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN94": {
     "name": "Yanshi Line (兖石线)",
@@ -2101,7 +2933,9 @@
     "order": 262,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "兖石"
+    "badgeLabel": "兖石",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN95": {
     "name": "Dazheng Railway (大郑线)",
@@ -2109,7 +2943,9 @@
     "order": 263,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "大郑"
+    "badgeLabel": "大郑",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN96": {
     "name": "Kuibei Railway (奎北线)",
@@ -2117,7 +2953,9 @@
     "order": 264,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "奎北"
+    "badgeLabel": "奎北",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN97": {
     "name": "Deda Line (德大线)",
@@ -2125,7 +2963,9 @@
     "order": 265,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "德大"
+    "badgeLabel": "德大",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN98": {
     "name": "Hunbai (浑白线)",
@@ -2133,7 +2973,9 @@
     "order": 266,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "浑白"
+    "badgeLabel": "浑白",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN99": {
     "name": "Ruohe (若和线)",
@@ -2141,7 +2983,9 @@
     "order": 267,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "若和"
+    "badgeLabel": "若和",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN100": {
     "name": "Chidabai Line (赤大白线)",
@@ -2149,7 +2993,9 @@
     "order": 268,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "赤大白"
+    "badgeLabel": "赤大白",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.375
   },
   "CN101": {
     "name": "Hefei-Jiujiang Railway (合九线)",
@@ -2157,7 +3003,9 @@
     "order": 269,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "合九"
+    "badgeLabel": "合九",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN102": {
     "name": "Huainan Line (淮南线)",
@@ -2165,7 +3013,9 @@
     "order": 270,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "淮南"
+    "badgeLabel": "淮南",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN103": {
     "name": "Yalin Railway (牙林线)",
@@ -2173,7 +3023,9 @@
     "order": 271,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "牙林"
+    "badgeLabel": "牙林",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN104": {
     "name": "Shenshuo Railway (神朔线)",
@@ -2181,7 +3033,9 @@
     "order": 272,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "神朔"
+    "badgeLabel": "神朔",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN105": {
     "name": "Hanji Line (邯济线)",
@@ -2189,7 +3043,9 @@
     "order": 273,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "邯济"
+    "badgeLabel": "邯济",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN106": {
     "name": "Tongjiu Railway (铜九线)",
@@ -2197,7 +3053,9 @@
     "order": 274,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "铜九"
+    "badgeLabel": "铜九",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN107": {
     "name": "Changchun–Baicheng Railway (长白线)",
@@ -2205,7 +3063,9 @@
     "order": 275,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "长白"
+    "badgeLabel": "长白",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN108": {
     "name": "Lizhan Railway (黎湛线)",
@@ -2213,7 +3073,9 @@
     "order": 276,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "黎湛"
+    "badgeLabel": "黎湛",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN109": {
     "name": "Beihei Railway (北黑线)",
@@ -2221,7 +3083,9 @@
     "order": 277,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "北黑"
+    "badgeLabel": "北黑",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN110": {
     "name": "Nanfang Line (南防线)",
@@ -2229,7 +3093,9 @@
     "order": 278,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "南防"
+    "badgeLabel": "南防",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN111": {
     "name": "Ji'an–Hengyang Railway (吉衡线)",
@@ -2237,7 +3103,9 @@
     "order": 279,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "吉衡"
+    "badgeLabel": "吉衡",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN112": {
     "name": "Hajia (哈佳线)",
@@ -2245,7 +3113,9 @@
     "order": 280,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "哈佳"
+    "badgeLabel": "哈佳",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN113": {
     "name": "Dazhun railway (大准铁路)",
@@ -2253,7 +3123,9 @@
     "order": 281,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "大准"
+    "badgeLabel": "大准",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN114": {
     "name": "Ganquan (甘泉线)",
@@ -2261,7 +3133,9 @@
     "order": 282,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "甘泉"
+    "badgeLabel": "甘泉",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN115": {
     "name": "Bai'a railway line (白阿线)",
@@ -2269,7 +3143,9 @@
     "order": 283,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "白阿"
+    "badgeLabel": "白阿",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN116": {
     "name": "Fuqian (福前线)",
@@ -2277,7 +3153,9 @@
     "order": 284,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "福前"
+    "badgeLabel": "福前",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN117": {
     "name": "Baoshen (包神线)",
@@ -2285,7 +3163,9 @@
     "order": 285,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "包神"
+    "badgeLabel": "包神",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN118": {
     "name": "Funen (富嫩线)",
@@ -2293,7 +3173,9 @@
     "order": 286,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "富嫩"
+    "badgeLabel": "富嫩",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN119": {
     "name": "Sichuan–Tibet Railway (川藏线)",
@@ -2301,7 +3183,9 @@
     "order": 287,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "川藏"
+    "badgeLabel": "川藏",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN120": {
     "name": "Baxin (巴新铁路)",
@@ -2309,7 +3193,9 @@
     "order": 288,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "巴新"
+    "badgeLabel": "巴新",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN121": {
     "name": "Labin Railway (拉滨线)",
@@ -2317,7 +3203,9 @@
     "order": 289,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "拉滨"
+    "badgeLabel": "拉滨",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN122": {
     "name": "Shuihong Railway (水红线)",
@@ -2325,7 +3213,9 @@
     "order": 290,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "水红"
+    "badgeLabel": "水红",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN123": {
     "name": "Ganlong Railway (赣龙线)",
@@ -2333,7 +3223,9 @@
     "order": 291,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "赣龙"
+    "badgeLabel": "赣龙",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN124": {
     "name": "Jinchi (锦赤线)",
@@ -2341,7 +3233,9 @@
     "order": 292,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "锦赤"
+    "badgeLabel": "锦赤",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN125": {
     "name": "Wujiang Line (乌将线)",
@@ -2349,7 +3243,9 @@
     "order": 293,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "乌将"
+    "badgeLabel": "乌将",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN126": {
     "name": "Kahe (喀和线)",
@@ -2357,7 +3253,9 @@
     "order": 294,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "喀和"
+    "badgeLabel": "喀和",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN127": {
     "name": "Xuancheng–Hangzhou Railway (宣杭线)",
@@ -2365,7 +3263,9 @@
     "order": 295,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "宣杭"
+    "badgeLabel": "宣杭",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN128": {
     "name": "Guangda Railway (广大线)",
@@ -2373,7 +3273,9 @@
     "order": 296,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "广大"
+    "badgeLabel": "广大",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN129": {
     "name": "Linmi (林密线)",
@@ -2381,7 +3283,9 @@
     "order": 297,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "林密"
+    "badgeLabel": "林密",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN130": {
     "name": "Xikang Railway (西康线)",
@@ -2389,7 +3293,9 @@
     "order": 298,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "西康"
+    "badgeLabel": "西康",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN131": {
     "name": "Xintai Railway (辛泰线)",
@@ -2397,7 +3303,9 @@
     "order": 299,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "辛泰"
+    "badgeLabel": "辛泰",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN132": {
     "name": "Yangshe Railway (阳涉线)",
@@ -2405,7 +3313,9 @@
     "order": 300,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "阳涉"
+    "badgeLabel": "阳涉",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN133": {
     "name": "Fengsha Line (丰沙线)",
@@ -2413,7 +3323,9 @@
     "order": 301,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "丰沙"
+    "badgeLabel": "丰沙",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN134": {
     "name": "Lanqing (兰青线)",
@@ -2421,7 +3333,9 @@
     "order": 302,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "兰青"
+    "badgeLabel": "兰青",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN135": {
     "name": "Fengshang Line (凤上线)",
@@ -2429,7 +3343,9 @@
     "order": 303,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "凤上"
+    "badgeLabel": "凤上",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN136": {
     "name": "Xiantong Line (咸铜线)",
@@ -2437,7 +3353,9 @@
     "order": 304,
     "backgroundColor": "#9A275A",
     "textColor": "#FFFFFF",
-    "badgeLabel": "咸铜"
+    "badgeLabel": "咸铜",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN137": {
     "name": "Fushundiantie (抚顺电铁)",
@@ -2445,7 +3363,9 @@
     "order": 305,
     "backgroundColor": "#397041",
     "textColor": "#FFFFFF",
-    "badgeLabel": "抚顺电"
+    "badgeLabel": "抚顺电铁",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0
   },
   "CN138": {
     "name": "TangLin Line (汤林线)",
@@ -2453,7 +3373,9 @@
     "order": 306,
     "backgroundColor": "#915415",
     "textColor": "#FFFFFF",
-    "badgeLabel": "汤林"
+    "badgeLabel": "汤林",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN139": {
     "name": "Hainanxihuanhuo (海南西环货线)",
@@ -2461,7 +3383,9 @@
     "order": 307,
     "backgroundColor": "#3C5189",
     "textColor": "#FFFFFF",
-    "badgeLabel": "海南西"
+    "badgeLabel": "西环货线",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0
   },
   "CN140": {
     "name": "Luohe-Fuyang Railway (漯阜线)",
@@ -2469,7 +3393,9 @@
     "order": 308,
     "backgroundColor": "#047F67",
     "textColor": "#FFFFFF",
-    "badgeLabel": "漯阜"
+    "badgeLabel": "漯阜",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN141": {
     "name": "Shichang Railway (石长线)",
@@ -2477,7 +3403,9 @@
     "order": 309,
     "backgroundColor": "#A22427",
     "textColor": "#FFFFFF",
-    "badgeLabel": "石长"
+    "badgeLabel": "石长",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN142": {
     "name": "Guiyang Orbital (贵阳环线)",
@@ -2485,7 +3413,9 @@
     "order": 310,
     "backgroundColor": "#705483",
     "textColor": "#FFFFFF",
-    "badgeLabel": "贵阳环"
+    "badgeLabel": "贵阳环线",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0
   },
   "CN143": {
     "name": "Dawan Railway (达万线)",
@@ -2493,7 +3423,9 @@
     "order": 311,
     "backgroundColor": "#006891",
     "textColor": "#FFFFFF",
-    "badgeLabel": "达万"
+    "badgeLabel": "达万",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN144": {
     "name": "Tonghuo (通霍线)",
@@ -2501,7 +3433,9 @@
     "order": 312,
     "backgroundColor": "#006C78",
     "textColor": "#FFFFFF",
-    "badgeLabel": "通霍"
+    "badgeLabel": "通霍",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN145": {
     "name": "Jintai (金台线)",
@@ -2509,7 +3443,9 @@
     "order": 313,
     "backgroundColor": "#B44726",
     "textColor": "#FFFFFF",
-    "badgeLabel": "金台"
+    "badgeLabel": "金台",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN146": {
     "name": "Jingshen (靖神线)",
@@ -2517,7 +3453,9 @@
     "order": 314,
     "backgroundColor": "#594397",
     "textColor": "#FFFFFF",
-    "badgeLabel": "靖神"
+    "badgeLabel": "靖神",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   },
   "CN147": {
     "name": "Other conventional and freight lines",
@@ -2525,6 +3463,8 @@
     "order": 315,
     "backgroundColor": "#0064A2",
     "textColor": "#FFFFFF",
-    "badgeLabel": "支线"
+    "badgeLabel": "支线",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75
   }
 }

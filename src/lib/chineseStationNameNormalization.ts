@@ -358,6 +358,7 @@ const STATION_NAME_RULES: StationNameRule[] = [
   },
   {
     chineseSuffixes: ['山'],
+    excludedChineseSuffixes: ['台山', '臺山', '泰山'],
     latinSuffixes: ['shan'],
     replacement: 'Mountain',
     compactOnly: true,

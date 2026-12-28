@@ -53,3 +53,31 @@ test('longitude sweep preserves radius boundary, duplicate coordinates and input
   assert.deepEqual(actual.sort(), expected.sort())
   assert.deepEqual(points, original)
 })
+
+test('Chinese railway badges fit on one line and match their SVG labels', () => {
+  const lines = data('lines') as Record<string, {
+    badgeLabel: string
+    badgeShape: string
+    badgeAspectRatio: number
+    icon?: string
+  }>
+  for (const [id, line] of Object.entries(lines)) {
+    assert.match(line.badgeLabel, /^[\u3400-\u9fff]{2,4}$/, id)
+    assert.equal(line.badgeShape, 'capsule', id)
+    assert.ok(line.badgeAspectRatio * 24 >= line.badgeLabel.length * 15 + 10, id)
+    if (line.icon) {
+      const svg = readFileSync('public/images/asia/china/china-railway/' + line.icon, 'utf8')
+      assert.ok(svg.includes('<title>' + line.badgeLabel + '</title>'), id)
+    }
+  }
+})
+
+test('both Taishan stations retain their romanized proper name', async () => {
+  const { normalizeChineseStationDisplayName } = await import('../../src/lib/chineseStationNameNormalization.ts')
+  for (const name of ['台山', '臺山', '泰山']) {
+    const label = 'Taishan (' + name + ')'
+    assert.equal(normalizeChineseStationDisplayName(label), label)
+    assert.equal(normalizeChineseStationDisplayName('Taishan', name), 'Taishan')
+  }
+  assert.equal(normalizeChineseStationDisplayName('Xiangshanshan (香山山)'), 'Xiangshan Mountain (香山山)')
+})
