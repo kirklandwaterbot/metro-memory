@@ -5,15 +5,21 @@
     "backgroundColor": "#1C5FA8",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KRGyeongbuHighSpeed.svg"
+    "badgeLabel": "경부고속선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KRHonamHighSpeed": {
     "name": "Honam High-Speed Line",
     "color": "#E3A100",
     "backgroundColor": "#E3A100",
-    "textColor": "#FFFFFF",
+    "textColor": "#111827",
     "order": 1,
-    "icon": "KRHonamHighSpeed.svg"
+    "badgeLabel": "호남고속선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KRSuseoPyeongtaekHig": {
     "name": "Suseo–Pyeongtaek High-Speed Line",
@@ -21,7 +27,10 @@
     "backgroundColor": "#6B2C91",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KRSuseoPyeongtaekHig.svg"
+    "badgeLabel": "수서평택고속선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 4.88,
+    "badgeFit": "contain"
   },
   "KRGyeongbu": {
     "name": "Gyeongbu Line",
@@ -29,15 +38,21 @@
     "backgroundColor": "#0052A4",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "KRGyeongbu.svg"
+    "badgeLabel": "경부선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRHonam": {
     "name": "Honam Line",
     "color": "#F5A200",
     "backgroundColor": "#F5A200",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 4,
-    "icon": "KRHonam.svg"
+    "badgeLabel": "호남선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRJeolla": {
     "name": "Jeolla Line",
@@ -45,7 +60,10 @@
     "backgroundColor": "#C7581C",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "KRJeolla.svg"
+    "badgeLabel": "전라선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeongjeon": {
     "name": "Gyeongjeon Line",
@@ -53,15 +71,21 @@
     "backgroundColor": "#2E8B57",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "KRGyeongjeon.svg"
+    "badgeLabel": "경전선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRJungang": {
     "name": "Jungang Line",
     "color": "#77C4A3",
     "backgroundColor": "#77C4A3",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 7,
-    "icon": "KRJungang.svg"
+    "badgeLabel": "중앙선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRDonghae": {
     "name": "Donghae Line",
@@ -69,7 +93,10 @@
     "backgroundColor": "#0065B3",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "KRDonghae.svg"
+    "badgeLabel": "동해선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeonggang": {
     "name": "Gyeonggang Line",
@@ -77,7 +104,10 @@
     "backgroundColor": "#003DA5",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "KRGyeonggang.svg"
+    "badgeLabel": "경강선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRJanghang": {
     "name": "Janghang Line",
@@ -85,15 +115,21 @@
     "backgroundColor": "#7A5C3E",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "KRJanghang.svg"
+    "badgeLabel": "장항선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRSeohae": {
     "name": "Seohae Line",
     "color": "#8FC31F",
     "backgroundColor": "#8FC31F",
-    "textColor": "#FFFFFF",
+    "textColor": "#111827",
     "order": 11,
-    "icon": "KRSeohae.svg"
+    "badgeLabel": "서해선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRChungbuk": {
     "name": "Chungbuk Line",
@@ -101,7 +137,10 @@
     "backgroundColor": "#B0469B",
     "textColor": "#FFFFFF",
     "order": 12,
-    "icon": "KRChungbuk.svg"
+    "badgeLabel": "충북선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRYeongdong": {
     "name": "Yeongdong Line",
@@ -109,7 +148,10 @@
     "backgroundColor": "#4C6A92",
     "textColor": "#FFFFFF",
     "order": 13,
-    "icon": "KRYeongdong.svg"
+    "badgeLabel": "영동선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRTaebaek": {
     "name": "Taebaek Line",
@@ -117,7 +159,10 @@
     "backgroundColor": "#5E5E5E",
     "textColor": "#FFFFFF",
     "order": 14,
-    "icon": "KRTaebaek.svg"
+    "badgeLabel": "태백선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeongbuk": {
     "name": "Gyeongbuk Line",
@@ -125,7 +170,10 @@
     "backgroundColor": "#A0522D",
     "textColor": "#FFFFFF",
     "order": 15,
-    "icon": "KRGyeongbuk.svg"
+    "badgeLabel": "경북선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRJungbuNaeryuk": {
     "name": "Jungbu Naeryuk Line",
@@ -133,7 +181,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 16,
-    "icon": "KRJungbuNaeryuk.svg"
+    "badgeLabel": "중부내륙선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KRGyeongchun": {
     "name": "Gyeongchun Line",
@@ -141,7 +192,10 @@
     "backgroundColor": "#0C8E72",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "KRGyeongchun.svg"
+    "badgeLabel": "경춘선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeongwon": {
     "name": "Gyeongwon Line",
@@ -149,15 +203,21 @@
     "backgroundColor": "#263C96",
     "textColor": "#FFFFFF",
     "order": 18,
-    "icon": "KRGyeongwon.svg"
+    "badgeLabel": "경원선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeongui": {
     "name": "Gyeongui Line (incl. Yongsan Line)",
     "color": "#77C4A3",
     "backgroundColor": "#77C4A3",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 19,
-    "icon": "KRGyeongui.svg"
+    "badgeLabel": "경의선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyeongin": {
     "name": "Gyeongin Line",
@@ -165,23 +225,32 @@
     "backgroundColor": "#0D3692",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "KRGyeongin.svg"
+    "badgeLabel": "경인선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRBundang": {
     "name": "Bundang Line",
     "color": "#F5A200",
     "backgroundColor": "#F5A200",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 21,
-    "icon": "KRBundang.svg"
+    "badgeLabel": "분당선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRSuin": {
     "name": "Suin Line",
     "color": "#FABE00",
     "backgroundColor": "#FABE00",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 22,
-    "icon": "KRSuin.svg"
+    "badgeLabel": "수인선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRAnsan": {
     "name": "Ansan Line",
@@ -189,7 +258,10 @@
     "backgroundColor": "#00A5DE",
     "textColor": "#FFFFFF",
     "order": 23,
-    "icon": "KRAnsan.svg"
+    "badgeLabel": "안산선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGwacheon": {
     "name": "Gwacheon Line",
@@ -197,7 +269,10 @@
     "backgroundColor": "#00A5DE",
     "textColor": "#FFFFFF",
     "order": 24,
-    "icon": "KRGwacheon.svg"
+    "badgeLabel": "과천선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRIlsan": {
     "name": "Ilsan Line",
@@ -205,7 +280,10 @@
     "backgroundColor": "#EF7C1C",
     "textColor": "#FFFFFF",
     "order": 25,
-    "icon": "KRIlsan.svg"
+    "badgeLabel": "일산선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRGyooe": {
     "name": "Gyooe Line",
@@ -213,7 +291,10 @@
     "backgroundColor": "#8B5A2B",
     "textColor": "#FFFFFF",
     "order": 26,
-    "icon": "KRGyooe.svg"
+    "badgeLabel": "교외선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRDaegu": {
     "name": "Daegu Line",
@@ -221,7 +302,10 @@
     "backgroundColor": "#D62828",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "KRDaegu.svg"
+    "badgeLabel": "대구선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRJeongseon": {
     "name": "Jeongseon Line",
@@ -229,7 +313,10 @@
     "backgroundColor": "#6D6875",
     "textColor": "#FFFFFF",
     "order": 28,
-    "icon": "KRJeongseon.svg"
+    "badgeLabel": "정선선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KRMokpoBoseong": {
     "name": "Mokpo–Boseong Line",
@@ -237,7 +324,10 @@
     "backgroundColor": "#00897B",
     "textColor": "#FFFFFF",
     "order": 29,
-    "icon": "KRMokpoBoseong.svg"
+    "badgeLabel": "목포보성선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KRGwangju": {
     "name": "Gwangju Line",
@@ -245,6 +335,9 @@
     "backgroundColor": "#009688",
     "textColor": "#FFFFFF",
     "order": 30,
-    "icon": "KRGwangju.svg"
+    "badgeLabel": "광주선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   }
 }

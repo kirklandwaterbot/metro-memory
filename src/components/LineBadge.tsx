@@ -268,12 +268,17 @@ const LineBadge = ({
   const [failedSrc, setFailedSrc] = useState<string | null>(null)
   const handleImageError = () => setFailedSrc(src)
 
-  if (failedSrc === src) {
-    const label = getLineBadgeFallbackLabel(lineId, line)
-    const fontSize = Math.max(
-      7,
-      Math.round(renderedHeight * (label.length >= 3 ? 0.36 : label.length === 2 ? 0.42 : 0.52)),
-    )
+  if ((line?.badgeLabel && !line.icon) || failedSrc === src) {
+    const label = line?.badgeLabel || getLineBadgeFallbackLabel(lineId, line)
+    const fitText = shape === 'capsule' || shape === 'wide'
+    const fontSize = fitText
+      ? Math.round(renderedHeight * 0.58)
+      : line?.badgeLabel
+        ? Math.floor(Math.min(renderedHeight * 0.625, renderedWidth / (label.length + 0.5)))
+        : Math.max(
+            7,
+            Math.round(renderedHeight * (label.length >= 3 ? 0.36 : label.length === 2 ? 0.42 : 0.52)),
+          )
     return (
       <div
         role="img"
@@ -283,12 +288,16 @@ const LineBadge = ({
           className,
         )}
         style={{
-          width: renderedWidth,
+          width: fitText ? 'max-content' : renderedWidth,
+          minWidth: fitText ? renderedHeight : undefined,
+          maxWidth: fitText ? maxWidth : undefined,
+          paddingInline: fitText ? Math.round(renderedHeight * 0.25) : undefined,
           height: renderedHeight,
           borderRadius: renderedRadius,
           backgroundColor: line?.backgroundColor || line?.color || '#71717a',
           color: line?.textColor || '#ffffff',
           fontSize,
+          whiteSpace: 'nowrap',
         }}
       >
         {label}

@@ -160,3 +160,30 @@ test('GBA manual complex selectors can match Tai Koo and Kornhill by repaired al
     false,
   )
 })
+
+test('GBA transfer guesses reveal exactly the linked intercity, maglev and metro stops', () => {
+  const { features } = JSON.parse(fs.readFileSync(gbaFeaturesPath, 'utf8')) as {
+    features: DataFeature[]
+  }
+  const cases: [string[], number[]][] = [
+    [['Yinzhan', '银盏', '銀盞', 'Qingyuan Chimelong'], [91773, 91850]],
+    [
+      ['Shitan', '石潭', 'Guangzhou Baiyun Railway Station', '广州白云站'],
+      [90220, 90309, 90566, 90582, 91780],
+    ],
+    [['Taojin', '淘金', 'Jianshe 6th Road', '建设六马路'], [90134, 91609, 91620]],
+  ]
+
+  for (const [guesses, ids] of cases) {
+    for (const guess of guesses) {
+      const matches = findExactStationMatches(features, normalize(guess), normalize, (v) => v)
+      assert.ok(matches.length > 0, guess)
+      for (const { id } of matches) {
+        const key = features.find((f) => f.id === id)?.properties.cluster_key
+        assert.ok(key, guess)
+        const linked = features.filter((f) => f.properties.cluster_key === key)
+        assert.deepEqual(linked.map((f) => Number(f.id)).sort((a, b) => a - b), ids, guess)
+      }
+    }
+  }
+})

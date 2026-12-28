@@ -1,0 +1,79 @@
+{
+  "KTM1": {
+    "name": "West Coast · Padang Besar – JB Sentral",
+    "color": "#15488A",
+    "backgroundColor": "#15488A",
+    "textColor": "#FFFFFF",
+    "order": 0,
+    "badgeLabel": "Barat",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.58,
+    "badgeFit": "contain"
+  },
+  "KTM2": {
+    "name": "East Coast · Gemas – Tumpat",
+    "color": "#B23931",
+    "backgroundColor": "#B23931",
+    "textColor": "#FFFFFF",
+    "order": 1,
+    "badgeLabel": "Timur",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.58,
+    "badgeFit": "contain"
+  },
+  "KTM3": {
+    "name": "Komuter · Tanjung Malim – Port Klang",
+    "color": "#C03842",
+    "backgroundColor": "#C03842",
+    "textColor": "#FFFFFF",
+    "order": 2,
+    "badgeLabel": "Klang",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.58,
+    "badgeFit": "contain"
+  },
+  "KTM4": {
+    "name": "Komuter · Batu Caves – Pulau Sebang",
+    "color": "#2467B4",
+    "backgroundColor": "#2467B4",
+    "textColor": "#FFFFFF",
+    "order": 3,
+    "badgeLabel": "Seremban",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.83,
+    "badgeFit": "contain"
+  },
+  "KTM5": {
+    "name": "Komuter · Butterworth – Padang Besar",
+    "color": "#2F7944",
+    "backgroundColor": "#2F7944",
+    "textColor": "#FFFFFF",
+    "order": 4,
+    "badgeLabel": "Utara",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.58,
+    "badgeFit": "contain"
+  },
+  "KTM6": {
+    "name": "Komuter · Ipoh – Butterworth",
+    "color": "#9D5B15",
+    "backgroundColor": "#9D5B15",
+    "textColor": "#FFFFFF",
+    "order": 5,
+    "badgeLabel": "Ipoh",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.17,
+    "badgeFit": "contain"
+  },
+  "KTM7": {
+    "name": "Shuttle Tebrau · JB Sentral – Woodlands",
+    "color": "#603E90",
+    "backgroundColor": "#603E90",
+    "textColor": "#FFFFFF",
+    "order": 6,
+    "badgeLabel": "Tebrau",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0,
+    "badgeFit": "contain"
+  }
+}

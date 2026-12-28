@@ -358,6 +358,7 @@ const STATION_NAME_RULES: StationNameRule[] = [
   },
   {
     chineseSuffixes: ['山'],
+    excludedChineseSuffixes: ['台山', '臺山', '泰山'],
     latinSuffixes: ['shan'],
     replacement: 'Mountain',
     compactOnly: true,
@@ -795,3 +796,10 @@ export const normalizeChineseStationDisplayName = (
 }
 
 export const extractChineseStationNameContext = extractChineseContext
+
+// China Railway labels already distinguish proper names (Dandong) from
+// directions (Beijing South). Suffix guesses are for search aliases only.
+export const stationDisplayNameForMap = (value: string, parentSlug: string) =>
+  parentSlug === 'china-railway'
+    ? repairMojibakeString(value)
+    : normalizeChineseStationDisplayName(value)

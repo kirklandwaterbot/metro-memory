@@ -5882,7 +5882,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90309
     },
@@ -7362,7 +7363,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90582
     },
@@ -9017,7 +9019,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90566
     },
@@ -11101,7 +11104,8 @@
         ],
         "line": "gzline5",
         "order": 7,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 90134
     },
@@ -13663,7 +13667,8 @@
         "connections": [
           "Guangzhou Baiyun",
           "Guangzhou Baiyun Railway Station"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 90220
     },
@@ -60363,7 +60368,8 @@
         ],
         "line": "gzline12",
         "order": 20,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 91609
     },
@@ -60690,7 +60696,8 @@
         ],
         "line": "gzline13",
         "order": 11,
-        "original_city": "gz"
+        "original_city": "gz",
+        "cluster_key": "gba_taojin_jianshe_6th_road"
       },
       "id": 91620
     },
@@ -64959,7 +64966,8 @@
         "connections": [
           "Qingyuan Chimelong (清远长隆)",
           "Qingyuan Chimelong"
-        ]
+        ],
+        "cluster_key": "gba_yinzhan_qingyuan_chimelong"
       },
       "id": 91773
     },
@@ -65172,7 +65180,8 @@
         "connections": [
           "Guangzhou Baiyun Railway Station",
           "Shitan"
-        ]
+        ],
+        "cluster_key": "gba_shitan_guangzhou_baiyun"
       },
       "id": 91780
     },
@@ -66706,7 +66715,8 @@
         "connections": [
           "Yinzhan (银盏)",
           "Yinzhan"
-        ]
+        ],
+        "cluster_key": "gba_yinzhan_qingyuan_chimelong"
       },
       "id": 91850
     },
@@ -70149,23 +70159,201 @@
         "status": "future"
       },
       "id": 92053
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5753918,
+          22.2674019
+        ]
+      },
+      "properties": {
+        "id": 92054,
+        "name": "Jingshan Park (景山公园)",
+        "long_name": "景山公园 Jingshan Park",
+        "alternate_names": [
+          "Jingshan Park",
+          "景山公园",
+          "景山公園",
+          "景山索道下站",
+          "景山观光索道下站",
+          "景山觀光索道下站",
+          "山下站",
+          "Jingshan Lower Station",
+          "Jingshan Cableway Lower Station",
+          "Zhuhai Cable Car Lower Station",
+          "Jingshan Park Lower Station",
+          "Shijingshan Park",
+          "jing shan gong yuan",
+          "jing shan suo dao xia zhan",
+          "ging2 saan1 gung1 jyun4",
+          "ging saan gung jyun"
+        ],
+        "line": "zh_jingshan",
+        "order": 0,
+        "original_city": "zh"
+      },
+      "id": 92054
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5731652,
+          22.2687062
+        ]
+      },
+      "properties": {
+        "id": 92055,
+        "name": "Shijingshan Summit (石景山山顶)",
+        "long_name": "石景山山顶 Shijingshan Summit",
+        "alternate_names": [
+          "Shijingshan Summit",
+          "石景山山顶",
+          "石景山山頂",
+          "石景山",
+          "景山山顶",
+          "景山山頂",
+          "景山索道上站",
+          "景山观光索道上站",
+          "景山觀光索道上站",
+          "山上站",
+          "Shijingshan",
+          "Jingshan Summit",
+          "Jingshan Upper Station",
+          "Jingshan Cableway Upper Station",
+          "Zhuhai Cable Car Upper Station",
+          "shi jing shan shan ding",
+          "jing shan shan ding",
+          "jing shan suo dao shang zhan",
+          "sek6 ging2 saan1 saan1 ding2",
+          "sek ging saan saan ding"
+        ],
+        "line": "zh_jingshan",
+        "order": 1,
+        "original_city": "zh"
+      },
+      "id": 92055
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.15641777,
+          23.57122407
+        ]
+      },
+      "properties": {
+        "id": 92056,
+        "name": "Train Town (火车小镇)",
+        "long_name": "火车小镇 Train Town",
+        "alternate_names": [
+          "Train Town",
+          "火车小镇",
+          "火車小鎮",
+          "蒸汽火车",
+          "蒸汽火車",
+          "蒸汽火车穿越大非洲",
+          "蒸汽火车穿越地球村",
+          "Steam Train",
+          "Train Town Station",
+          "Steam Train Station",
+          "Qingyuan Chimelong Steam Train",
+          "huo che xiao zhen",
+          "zheng qi huo che",
+          "fo2 ce1 siu2 zan3",
+          "fo ce siu zan"
+        ],
+        "line": "qy_steam",
+        "order": 0,
+        "original_city": "qy"
+      },
+      "id": 92056
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.1553765,
+          23.5723427
+        ]
+      },
+      "properties": {
+        "id": 92057,
+        "name": "Giraffe (长颈鹿站)",
+        "long_name": "长颈鹿站 Giraffe",
+        "alternate_names": [
+          "Giraffe",
+          "长颈鹿站",
+          "長頸鹿站",
+          "长颈鹿",
+          "長頸鹿",
+          "Giraffe Station",
+          "Giraffe Cable Car Station",
+          "chang jing lu",
+          "chang jing lu zhan",
+          "coeng4 geng2 luk2",
+          "coeng geng luk"
+        ],
+        "line": "qy_cable",
+        "order": 0,
+        "original_city": "qy"
+      },
+      "id": 92057
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.160273,
+          23.5374657
+        ]
+      },
+      "properties": {
+        "id": 92058,
+        "name": "Pelican (鹈鹕站)",
+        "long_name": "鹈鹕站 Pelican",
+        "alternate_names": [
+          "Pelican",
+          "鹈鹕站",
+          "鵜鶘站",
+          "鹈鹕",
+          "鵜鶘",
+          "Pelican Station",
+          "Pelican Cable Car Station",
+          "ti hu",
+          "ti hu zhan",
+          "tai4 wu4",
+          "tai wu"
+        ],
+        "line": "qy_cable",
+        "order": 1,
+        "original_city": "qy"
+      },
+      "id": 92058
     }
   ],
   "properties": {
-    "totalStations": 1893,
+    "totalStations": 2017,
     "stationsPerLine": {
       "AEL": 5,
       "dongguanline1": 25,
       "dongguanline2": 24,
       "DRL": 2,
       "EAL": 17,
-      "fs_line3": 38,
+      "fs_line3": 37,
       "gzapm": 9,
       "gzline1": 16,
       "gzline10": 18,
       "gzline11": 31,
-      "gzline14": 32,
       "gzline12": 25,
+      "gzline14": 30,
       "gzline18": 28,
       "gzline24": 18,
       "gzline2": 24,
@@ -70203,7 +70391,7 @@
       "MTR751": 23,
       "MTR751P": 9,
       "MTR761P": 14,
-      "NOL": 5,
+      "NOL": 8,
       "SIL": 5,
       "SPV": 2,
       "TCL": 11,
@@ -70231,7 +70419,7 @@
       "szline32": 5,
       "szline9": 32,
       "szline10": 24,
-      "szline11": 21,
+      "szline11": 22,
       "szline12": 39,
       "szline13": 30,
       "szline14": 18,
@@ -70247,15 +70435,30 @@
       "szbyd1": 11,
       "szline22": 21,
       "moeast": 7,
-      "prdir_guangzhu": 25,
+      "prdir_guangzhu": 24,
       "prdir_suishen": 28,
       "prdir_zhuji": 11,
       "prdir_guanghui": 25,
       "prdir_guangzhao": 16,
       "prdir_guangqing": 14,
-      "prdir_guangforing": 22,
+      "prdir_guangforing": 21,
       "prdir_guangshen": 9,
-      "qymaglev": 3
+      "qymaglev": 3,
+      "szairportapm": 2,
+      "wynnskycab": 2,
+      "mab_guia": 2,
+      "SILW": 8,
+      "HKWRL": 5,
+      "EKSG": 9,
+      "KTSG": 7,
+      "szline19": 12,
+      "gzline28": 10,
+      "fs_line4": 33,
+      "fs_line11": 18,
+      "fs_tnh2": 12,
+      "zh_jingshan": 2,
+      "qy_steam": 1,
+      "qy_cable": 2
     }
   }
 }

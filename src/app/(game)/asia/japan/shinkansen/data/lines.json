@@ -4,69 +4,109 @@
     "color": "#0072BC",
     "backgroundColor": "#0072BC",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "東海道",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "SKSY": {
     "name": "San'yō Shinkansen",
     "color": "#253C8B",
     "backgroundColor": "#253C8B",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "山陽",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKKY": {
     "name": "Kyūshū Shinkansen",
     "color": "#E60012",
     "backgroundColor": "#E60012",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "九州",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKNK": {
     "name": "Nishi-Kyūshū Shinkansen",
     "color": "#B6111E",
     "backgroundColor": "#B6111E",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "西九州",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "SKTH": {
     "name": "Tōhoku Shinkansen",
     "color": "#00A960",
     "backgroundColor": "#00A960",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "東北",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKHD": {
     "name": "Hokkaidō Shinkansen",
     "color": "#6CBB3C",
     "backgroundColor": "#6CBB3C",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "badgeLabel": "北海道",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "SKJE": {
     "name": "Jōetsu Shinkansen",
     "color": "#EC6C9B",
     "backgroundColor": "#EC6C9B",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "badgeLabel": "上越",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKHR": {
     "name": "Hokuriku Shinkansen",
     "color": "#9B5CA7",
     "backgroundColor": "#9B5CA7",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "badgeLabel": "北陸",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKYM": {
     "name": "Yamagata Shinkansen",
     "color": "#F39800",
     "backgroundColor": "#F39800",
-    "textColor": "#FFFFFF",
-    "order": 8
+    "textColor": "#111827",
+    "order": 8,
+    "badgeLabel": "山形",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   },
   "SKAK": {
     "name": "Akita Shinkansen",
     "color": "#E4007F",
     "backgroundColor": "#E4007F",
     "textColor": "#FFFFFF",
-    "order": 9
+    "order": 9,
+    "badgeLabel": "秋田",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.75,
+    "badgeFit": "contain"
   }
 }

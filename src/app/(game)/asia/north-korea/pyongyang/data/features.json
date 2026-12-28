@@ -255,7 +255,8 @@
           "Hwanggŭmbŏl"
         ],
         "line": "pyongyang-hyoksin",
-        "order": 2
+        "order": 2,
+        "cluster_key": "pyt-황금벌"
       },
       "id": 11
     },
@@ -375,6 +376,483 @@
         "order": 7
       },
       "id": 16
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "id": 17,
+        "name": "Mangyongdae (만경대)",
+        "line": "PYT1",
+        "order": 0,
+        "alternate_names": [
+          "만경대",
+          "Mangyongdae"
+        ],
+        "cluster_key": "pyt-만경대"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.654034,
+          39.01077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "properties": {
+        "id": 18,
+        "name": "Kallimgil 2 dong (갈림길2동)",
+        "line": "PYT1",
+        "order": 1,
+        "alternate_names": [
+          "갈림길2동",
+          "Kallimgil 2 dong",
+          "Kallimgil-2-dong"
+        ],
+        "cluster_key": "pyt-갈림길2동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.661201,
+          39.017505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "properties": {
+        "id": 19,
+        "name": "Kallimgil (갈림길)",
+        "line": "PYT1",
+        "order": 2,
+        "alternate_names": [
+          "갈림길",
+          "Kallimgil",
+          "Crossroads"
+        ],
+        "cluster_key": "pyt-갈림길"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.669428,
+          39.021527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "properties": {
+        "id": 20,
+        "name": "Kumsong dong (금성동)",
+        "line": "PYT1",
+        "order": 3,
+        "alternate_names": [
+          "금성동",
+          "Kumsong dong",
+          "Kumsong-dong",
+          "Keumsung district"
+        ],
+        "cluster_key": "pyt-금성동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.674504,
+          39.024009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "properties": {
+        "id": 21,
+        "name": "Circus Theatre (교예극장)",
+        "line": "PYT1",
+        "order": 4,
+        "alternate_names": [
+          "교예극장",
+          "Circus Theatre",
+          "Circus-Theatre",
+          "Gyoye Theater",
+          "Gyoye Theatre",
+          "Pyongyang Circus"
+        ],
+        "cluster_key": "pyt-교예극장"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.68911,
+          39.031135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "properties": {
+        "id": 22,
+        "name": "Tangsang 1 dong (당상1동)",
+        "line": "PYT1",
+        "order": 5,
+        "alternate_names": [
+          "당상1동",
+          "Tangsang 1 dong",
+          "Tangsang-1-dong",
+          "1 Dangsang"
+        ],
+        "cluster_key": "pyt-당상1동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.691989,
+          39.032539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "properties": {
+        "id": 23,
+        "name": "Unha dong (운하동)",
+        "line": "PYT1",
+        "order": 6,
+        "alternate_names": [
+          "운하동",
+          "Unha dong",
+          "Unha-dong",
+          "Unha District"
+        ],
+        "cluster_key": "pyt-운하동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.713955,
+          39.030416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "properties": {
+        "id": 24,
+        "name": "Tongsong dong (동성동)",
+        "line": "PYT1",
+        "order": 7,
+        "alternate_names": [
+          "동성동",
+          "Tongsong dong",
+          "Tongsong-dong",
+          "Dangsang district"
+        ],
+        "cluster_key": "pyt-동성동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.728996,
+          39.016347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "properties": {
+        "id": 25,
+        "name": "Pyongyang Station (평양역)",
+        "line": "PYT1",
+        "order": 8,
+        "alternate_names": [
+          "평양역",
+          "Pyongyang Station",
+          "Pyongyang-Station",
+          "Pyongyang",
+          "평양"
+        ],
+        "cluster_key": "pyt-평양역"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.735466,
+          39.006862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "properties": {
+        "id": 26,
+        "name": "Hwanggŭmbŏl (황금벌)",
+        "line": "PYT1",
+        "order": 9,
+        "alternate_names": [
+          "황금벌",
+          "Hwanggumbol",
+          "Hwanggŭmbŏl"
+        ],
+        "cluster_key": "pyt-황금벌"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.723112,
+          39.027191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "properties": {
+        "id": 27,
+        "name": "Munsu (문수)",
+        "line": "PYT2",
+        "order": 10,
+        "alternate_names": [
+          "문수",
+          "Munsu"
+        ],
+        "cluster_key": "pyt-문수"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.780777,
+          39.037492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "properties": {
+        "id": 28,
+        "name": "Songyo 1 dong (선교1동)",
+        "line": "PYT2",
+        "order": 11,
+        "alternate_names": [
+          "선교1동",
+          "Songyo 1 dong",
+          "Songyo-1-dong"
+        ],
+        "cluster_key": "pyt-선교1동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.768941,
+          39.00895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "properties": {
+        "id": 29,
+        "name": "Songyo 2 dong (선교2동)",
+        "line": "PYT2",
+        "order": 12,
+        "alternate_names": [
+          "선교2동",
+          "Songyo 2 dong",
+          "Songyo-2-dong"
+        ],
+        "cluster_key": "pyt-선교2동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.76857,
+          39.007683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "properties": {
+        "id": 30,
+        "name": "Tosong (토성)",
+        "line": "PYT2",
+        "order": 13,
+        "alternate_names": [
+          "토성",
+          "Tosong"
+        ],
+        "cluster_key": "pyt-토성"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.707656,
+          38.978316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "properties": {
+        "id": 31,
+        "name": "Rangrang (락랑)",
+        "line": "PYT3",
+        "order": 14,
+        "alternate_names": [
+          "락랑",
+          "Rangrang",
+          "Rakrang",
+          "Ragrang",
+          "낙랑"
+        ],
+        "cluster_key": "pyt-락랑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.715441,
+          38.977223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "properties": {
+        "id": 32,
+        "name": "Haeun dong (해운동)",
+        "line": "PYT3",
+        "order": 15,
+        "alternate_names": [
+          "해운동",
+          "Haeun dong",
+          "Haeun-dong"
+        ],
+        "cluster_key": "pyt-해운동"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.722572,
+          38.995769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "properties": {
+        "id": 33,
+        "name": "Hwanggŭmbŏl (황금벌)",
+        "line": "PYT3",
+        "order": 16,
+        "alternate_names": [
+          "황금벌",
+          "Hwanggumbol",
+          "Hwanggŭmbŏl"
+        ],
+        "cluster_key": "pyt-황금벌"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.725535,
+          39.0288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "properties": {
+        "id": 34,
+        "name": "West Pyongyang (서평양역)",
+        "line": "PYT3",
+        "order": 17,
+        "alternate_names": [
+          "서평양역",
+          "West Pyongyang",
+          "West-Pyongyang",
+          "Sopyongyang Station",
+          "Sopyongyang",
+          "서평양"
+        ],
+        "cluster_key": "pyt-서평양역"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.726818,
+          39.05328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "properties": {
+        "id": 35,
+        "name": "Ryomyong Street (려명거리)",
+        "line": "PYT4",
+        "order": 18,
+        "alternate_names": [
+          "려명거리",
+          "Ryomyong Street",
+          "Ryomyong-Street",
+          "Samheung",
+          "삼흥역"
+        ],
+        "cluster_key": "pyt-려명거리"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.761698,
+          39.061152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "properties": {
+        "id": 36,
+        "name": "Kumsusan Palace (금수산)",
+        "line": "PYT4",
+        "order": 19,
+        "alternate_names": [
+          "금수산",
+          "Kumsusan Palace",
+          "Kumsusan-Palace",
+          "Kwangmyong Station",
+          "Kumsusan",
+          "금수산태양궁전",
+          "Kwangmyong"
+        ],
+        "cluster_key": "pyt-금수산"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.789124,
+          39.067945
+        ]
+      }
     }
   ]
 }

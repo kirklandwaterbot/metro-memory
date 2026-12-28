@@ -5,7 +5,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KSR1.svg"
+    "badgeLabel": "평의선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR2": {
     "name": "Pyongbu Line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "KSR2.svg"
+    "badgeLabel": "평부선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR3": {
     "name": "Pyongna Line",
@@ -21,15 +27,21 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KSR3.svg"
+    "badgeLabel": "평라선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR4": {
     "name": "Kangwon Line",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 3,
-    "icon": "KSR4.svg"
+    "badgeLabel": "강원선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR5": {
     "name": "Manpo Line",
@@ -37,7 +49,10 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "KSR5.svg"
+    "badgeLabel": "만포선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR6": {
     "name": "Paektusan Ch'ŏngnyŏn Line",
@@ -45,7 +60,10 @@
     "backgroundColor": "#00A7B5",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "KSR6.svg"
+    "badgeLabel": "백두산청년선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 4.25,
+    "badgeFit": "contain"
   },
   "KSR7": {
     "name": "Hambuk Line",
@@ -53,7 +71,10 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "KSR7.svg"
+    "badgeLabel": "함북선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR8": {
     "name": "P'yŏngdŏk Line",
@@ -61,7 +82,10 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "KSR8.svg"
+    "badgeLabel": "평덕선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR9": {
     "name": "Chongnyon Ichon Line",
@@ -69,7 +93,10 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "KSR9.svg"
+    "badgeLabel": "청년이천선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KSR10": {
     "name": "Hwanghae Chongnyon Line",
@@ -77,7 +104,10 @@
     "backgroundColor": "#F26522",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "KSR10.svg"
+    "badgeLabel": "황해청년선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KSR11": {
     "name": "Pyongnam Line",
@@ -85,7 +115,10 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "KSR11.svg"
+    "badgeLabel": "평남선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR12": {
     "name": "Kanggye Line",
@@ -93,7 +126,10 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 11,
-    "icon": "KSR12.svg"
+    "badgeLabel": "강계선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR15": {
     "name": "Kumgangsan Chongnyon Line",
@@ -101,7 +137,10 @@
     "backgroundColor": "#E65100",
     "textColor": "#FFFFFF",
     "order": 12,
-    "icon": "KSR15.svg"
+    "badgeLabel": "금강산청년선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 4.25,
+    "badgeFit": "contain"
   },
   "KSR16": {
     "name": "Geumgol Line",
@@ -109,7 +148,10 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 13,
-    "icon": "KSR16.svg"
+    "badgeLabel": "금골선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR19": {
     "name": "Daegeon Line",
@@ -117,7 +159,10 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 14,
-    "icon": "KSR19.svg"
+    "badgeLabel": "대건선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR20": {
     "name": "Deokseong Line",
@@ -125,7 +170,10 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 15,
-    "icon": "KSR20.svg"
+    "badgeLabel": "덕성선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR21": {
     "name": "Deokhyeon Line",
@@ -133,7 +181,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 16,
-    "icon": "KSR21.svg"
+    "badgeLabel": "덕현선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR22": {
     "name": "Tojiri Line",
@@ -141,7 +192,10 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "KSR22.svg"
+    "badgeLabel": "도지리선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0,
+    "badgeFit": "contain"
   },
   "KSR23": {
     "name": "Dumangang Line",
@@ -149,15 +203,21 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 18,
-    "icon": "KSR23.svg"
+    "badgeLabel": "두만강선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0,
+    "badgeFit": "contain"
   },
   "KSR24": {
     "name": "Dueon Line",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#111827",
     "order": 19,
-    "icon": "KSR24.svg"
+    "badgeLabel": "두언선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR25": {
     "name": "Ryonggang Line",
@@ -165,7 +225,10 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "KSR25.svg"
+    "badgeLabel": "룡강선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR26": {
     "name": "Ryongsong Line",
@@ -173,7 +236,10 @@
     "backgroundColor": "#00A7B5",
     "textColor": "#FFFFFF",
     "order": 21,
-    "icon": "KSR26.svg"
+    "badgeLabel": "룡성선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR27": {
     "name": "Mandeok Line",
@@ -181,7 +247,10 @@
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
     "order": 22,
-    "icon": "KSR27.svg"
+    "badgeLabel": "만덕선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR28": {
     "name": "Musan Line",
@@ -189,7 +258,10 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 23,
-    "icon": "KSR28.svg"
+    "badgeLabel": "무산선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR30": {
     "name": "Paechon Line",
@@ -197,7 +269,10 @@
     "backgroundColor": "#F26522",
     "textColor": "#FFFFFF",
     "order": 24,
-    "icon": "KSR30.svg"
+    "badgeLabel": "배천선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR31": {
     "name": "Paengmu Line",
@@ -205,7 +280,10 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 25,
-    "icon": "KSR31.svg"
+    "badgeLabel": "백무선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR32": {
     "name": "Bupo Line",
@@ -213,7 +291,10 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 26,
-    "icon": "KSR32.svg"
+    "badgeLabel": "부포선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR33": {
     "name": "Pukbunaeryuk Line",
@@ -221,7 +302,10 @@
     "backgroundColor": "#0D47A1",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "KSR33.svg"
+    "badgeLabel": "북부내륙선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KSR34": {
     "name": "Pinallon Line",
@@ -229,7 +313,10 @@
     "backgroundColor": "#4A148C",
     "textColor": "#FFFFFF",
     "order": 28,
-    "icon": "KSR34.svg"
+    "badgeLabel": "비날론선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0,
+    "badgeFit": "contain"
   },
   "KSR35": {
     "name": "Samjiyon Line",
@@ -237,7 +324,10 @@
     "backgroundColor": "#E65100",
     "textColor": "#FFFFFF",
     "order": 29,
-    "icon": "KSR35.svg"
+    "badgeLabel": "삼지연선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.0,
+    "badgeFit": "contain"
   },
   "KSR36": {
     "name": "Sohae Kammun Line",
@@ -245,7 +335,10 @@
     "backgroundColor": "#006064",
     "textColor": "#FFFFFF",
     "order": 30,
-    "icon": "KSR36.svg"
+    "badgeLabel": "서해갑문선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 3.62,
+    "badgeFit": "contain"
   },
   "KSR37": {
     "name": "Sechŏn Line",
@@ -253,7 +346,10 @@
     "backgroundColor": "#880E4F",
     "textColor": "#FFFFFF",
     "order": 31,
-    "icon": "KSR37.svg"
+    "badgeLabel": "세천선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR39": {
     "name": "Songrim Line",
@@ -261,7 +357,10 @@
     "backgroundColor": "#3E2723",
     "textColor": "#FFFFFF",
     "order": 32,
-    "icon": "KSR39.svg"
+    "badgeLabel": "송림선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR40": {
     "name": "Sinhung Line",
@@ -269,7 +368,10 @@
     "backgroundColor": "#263238",
     "textColor": "#FFFFFF",
     "order": 33,
-    "icon": "KSR40.svg"
+    "badgeLabel": "신흥선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR41": {
     "name": "Ongjin Line",
@@ -277,7 +379,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 34,
-    "icon": "KSR41.svg"
+    "badgeLabel": "옹진선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR43": {
     "name": "Unnyul Line",
@@ -285,7 +390,10 @@
     "backgroundColor": "#00A651",
     "textColor": "#FFFFFF",
     "order": 35,
-    "icon": "KSR43.svg"
+    "badgeLabel": "은률선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR45": {
     "name": "Changyon Line",
@@ -293,7 +401,10 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 36,
-    "icon": "KSR45.svg"
+    "badgeLabel": "장연선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR46": {
     "name": "Jangjin Line",
@@ -301,7 +412,10 @@
     "backgroundColor": "#00A7B5",
     "textColor": "#FFFFFF",
     "order": 37,
-    "icon": "KSR46.svg"
+    "badgeLabel": "장진선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR48": {
     "name": "Cheongnam Line",
@@ -309,7 +423,10 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 38,
-    "icon": "KSR48.svg"
+    "badgeLabel": "청남선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR49": {
     "name": "Pyeongbuk Line",
@@ -317,7 +434,10 @@
     "backgroundColor": "#5C6670",
     "textColor": "#FFFFFF",
     "order": 39,
-    "icon": "KSR49.svg"
+    "badgeLabel": "평북선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR50": {
     "name": "Heocheon Line",
@@ -325,7 +445,10 @@
     "backgroundColor": "#F26522",
     "textColor": "#FFFFFF",
     "order": 40,
-    "icon": "KSR50.svg"
+    "badgeLabel": "허천선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR51": {
     "name": "Hongui Line",
@@ -333,7 +456,10 @@
     "backgroundColor": "#1B5E20",
     "textColor": "#FFFFFF",
     "order": 41,
-    "icon": "KSR51.svg"
+    "badgeLabel": "홍의선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   },
   "KSR52": {
     "name": "Husan Line",
@@ -341,6 +467,9 @@
     "backgroundColor": "#B71C1C",
     "textColor": "#FFFFFF",
     "order": 42,
-    "icon": "KSR52.svg"
+    "badgeLabel": "후산선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   }
 }

@@ -342,6 +342,26 @@ export const LINE_GROUPS: LineGroup[] = [
         items: [{ type: 'separator' }]
     },
     {
+        title: 'Qingyuan Chimelong Forest Kingdom',
+        titleImage: 'Chimelong.png',
+        items: [
+            {
+                type: 'lines',
+                lines: ['qy_steam', 'qy_cable']
+            }
+        ]
+    },
+    {
+        items: [{ type: 'separator' }]
+    },
+    {
+        title: 'Zhuhai Jingshan Cableway',
+        items: [{ type: 'lines', lines: ['zh_jingshan'] }]
+    },
+    {
+        items: [{ type: 'separator' }]
+    },
+    {
         title: 'Guangzhou Chimelong Safari Park',
         titleImage: 'Chimelong.png',
         items: [

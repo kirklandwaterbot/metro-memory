@@ -360,7 +360,7 @@ These Wikimedia Commons photographs are cropped and resized to 3:2. Each adaptat
 - `asia/japan/sapporo-streetcar/opengraph-image.jpg` — [(JPN-Hokkaido) Sapporo Streetcar No.1109 Inner Loop 2026-06-04.jpg](https://commons.wikimedia.org/wiki/File:(JPN-Hokkaido)_Sapporo_Streetcar_No.1109_Inner_Loop_2026-06-04.jpg) by S5A-0043, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 - `north-america/usa/seattle-airport/opengraph-image.jpg` — [SEA Underground refurbished car.jpg](https://commons.wikimedia.org/wiki/File:SEA_Underground_refurbished_car.jpg) by RickyCourtney, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `north-america/usa/seattle-kcm/opengraph-image.jpg` — [Streetcar 301 in South Lake Union, Seattle.jpg](https://commons.wikimedia.org/wiki/File:Streetcar_301_in_South_Lake_Union,_Seattle.jpg) by Dllu, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- `north-america/usa/seattle-sound-transit/opengraph-image.jpg` — [Link Light Rail Line 1 Siemens S700 Mount Baker Station (52232826261).jpg](https://commons.wikimedia.org/wiki/File:Link_Light_Rail_Line_1_Siemens_S700_Mount_Baker_Station_(52232826261).jpg) by Han Zheng, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- `north-america/usa/seattle-sound-transit/opengraph-image.jpg` — [Sounder N Line trainset near Brackett's Landing in Edmonds, WA](https://commons.wikimedia.org/wiki/File:Sounder_N_Line_trainset_near_Brackett%27s_Landing_in_Edmonds,_WA.jpg) by SounderBruce, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed.
 - `asia/china/shanghai-airport-authority/opengraph-image.jpg` — [20230130 PVG Satellite Terminal Rail to T2.jpg](https://commons.wikimedia.org/wiki/File:20230130_PVG_Satellite_Terminal_Rail_to_T2.jpg) by Slzkud, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai-metro/opengraph-image.jpg` — [SHM 07A02 in Meilan Lake Station.jpg](https://commons.wikimedia.org/wiki/File:SHM_07A02_in_Meilan_Lake_Station.jpg) by DCInfo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai-songjiang-tram/opengraph-image.jpg` — [Citadis 302 Tram (SJ0102) leaving Songjiang University Town Station, Songjiang Tram 20260516.jpg](https://commons.wikimedia.org/wiki/File:Citadis_302_Tram_(SJ0102)_leaving_Songjiang_University_Town_Station,_Songjiang_Tram_20260516.jpg) by Tim Wu, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
@@ -428,3 +428,24 @@ Unmodified Wikimedia Commons PNG renders. Trademark rights may apply. The Qingda
 - `asia/china/shanghai/shanghai21-commons.png` — [shanghai21](https://commons.wikimedia.org/wiki/File:Shmetro_Line_21_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai/shanghai22-commons.png` — [shanghai22](https://commons.wikimedia.org/wiki/File:Shmetro_Line_22_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - `asia/china/shanghai/shanghai23-commons.png` — [shanghai23](https://commons.wikimedia.org/wiki/File:Shmetro_Line_23_Logo.svg) by Kmchang28, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+
+## China Railway mini maps
+
+- [CR400AF-A-1004 on G1302](https://commons.wikimedia.org/wiki/File:20241014_CR400AF-A-1004@G1302.jpg) by TrainGuyHK102, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed for the high-speed map.
+- [HXD3D 0651 with K28 at Liucun](https://commons.wikimedia.org/wiki/File:HXD3D_0651_with_K28_at_Liucun_(20261023082914).jpg) by N509FZ, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed for the conventional map.
+
+## Japan Railways, Pyongyang Tram, Vietnam Railways and KTMB
+
+Images resized and compressed from Wikimedia Commons.
+
+- [japan-railways](https://commons.wikimedia.org/wiki/File:021_%E6%96%B0%E5%B9%B9%E7%B7%9A_N700_Series_Shinkansen_high_speed_train_arriving_at_Kyoto_Station%2C_Japan.jpg) by Marek Ślusarczyk (Tupungato), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [jr-hokkaido](https://commons.wikimedia.org/wiki/File:Kiha-283_Nemuro-Main-Line.jpg) by MaedaAkihiko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [jr-east](https://commons.wikimedia.org/wiki/File:Series-E5-U15_Yamabiko-50.jpg) by MaedaAkihiko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [jr-central](https://commons.wikimedia.org/wiki/File:Series-N700A-F20.jpg) by MaedaAkihiko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [jr-west](https://commons.wikimedia.org/wiki/File:JRW_Tsuyama_express_train.jpg) by Mitsuki-2368, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [jr-shikoku](https://commons.wikimedia.org/wiki/File:JR_shikoku_kiha185_blue_uzushio_1989.jpg) by spaceaero2, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [jr-kyushu](https://commons.wikimedia.org/wiki/File:JR-K_885-01.jpg) by UE-PON2600, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [jr-freight](https://commons.wikimedia.org/wiki/File:Freight_DF200_105.JPG) by 221.20, public domain.
+- [vietnam-railways](https://commons.wikimedia.org/wiki/File:D11H-345_k%C3%A9o_t%C3%A0u_kh%C3%A1ch_di_s%E1%BA%A3n_H%C4%901_%28Hu%E1%BA%BF_-_%C4%90%C3%A0_N%E1%BA%B5ng%29_%C4%91%C3%B3n_kh%C3%A1ch_tr%C3%AAn_%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_s%E1%BB%91_2_ga_Hu%E1%BA%BF_l%C3%BAc_06h44_s%C3%A1ng_ng%C3%A0y_Qu%E1%BB%91c_kh%C3%A1nh_02.09.2026.jpg) by Nguyenbaotrung725, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [ktmb](https://commons.wikimedia.org/wiki/File:KTM_train_heading_north%2C_Singapore_-_20101113.jpg) by kiampa, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- [pyongyang-tram](https://commons.wikimedia.org/wiki/File:Tatra_T6B5K_1162%2C_Pyongyang%2C_2005.jpg) by AgainErick, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).

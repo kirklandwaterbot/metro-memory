@@ -2,6 +2,9 @@ import { formatLocalizedCityName } from '@/lib/cityNameDisplay'
 import { CITY_PATH_MAP } from '@/lib/cityPathMap'
 
 const EXACT_SIMPLIFIED_TITLES: Record<string, string> = {
+  'China Railway – All Stations': '中国铁路全站',
+  'China High-Speed Railway': '中国高铁',
+  'China Conventional Railway': '中国普速铁路',
   'Additional Lines': '\u9644\u52a0\u7ebf\u8def',
   'Line Group': '\u7ebf\u8def\u7ec4',
   Lines: '\u7ebf\u8def',
@@ -43,6 +46,9 @@ const EXACT_SIMPLIFIED_TITLES: Record<string, string> = {
 }
 
 const EXACT_TRADITIONAL_TITLES: Record<string, string> = {
+  'China Railway – All Stations': '中國鐵路全站',
+  'China High-Speed Railway': '中國高鐵',
+  'China Conventional Railway': '中國普速鐵路',
   'Additional Lines': '\u9644\u52a0\u7dda\u8def',
   'Line Group': '\u7dda\u8def\u7d44',
   Lines: '\u7dda\u8def',

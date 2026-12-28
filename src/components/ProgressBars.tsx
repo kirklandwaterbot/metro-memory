@@ -15,7 +15,7 @@ import { getCompletionColor } from '@/lib/progressColors'
 import clsx from 'clsx'
 import Image from 'next/image'
 import { useTheme } from 'next-themes'
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { CircularProgressbar, buildStyles } from 'react-circular-progressbar'
 import LineBadge, { getLineBadgeLayout, getLineBadgeShape } from './LineBadge'
 
@@ -53,7 +53,7 @@ const diamondPath = (x: number, y: number, w: number, h: number) =>
  */
 const BadgeProgressRing = ({
   shape,
-  width,
+  width: fixedWidth,
   height,
   badgeRadius,
   ringWidth,
@@ -76,6 +76,20 @@ const BadgeProgressRing = ({
   contrastOutline?: boolean
   className?: string
 }) => {
+  // The label determines the shell width, even when a web font loads later.
+  const fluid = shape === 'capsule' || shape === 'wide'
+  const svgRef = useRef<SVGSVGElement>(null)
+  const [measuredWidth, setMeasuredWidth] = useState(0)
+  useEffect(() => {
+    const shell = svgRef.current?.parentElement
+    if (!fluid || !shell) return
+    const observer = new ResizeObserver(([entry]) => {
+      setMeasuredWidth(entry.borderBoxSize?.[0]?.inlineSize ?? shell.offsetWidth)
+    })
+    observer.observe(shell)
+    return () => observer.disconnect()
+  }, [fluid])
+  const width = fluid && measuredWidth ? measuredWidth : fixedWidth
   const half = ringWidth / 2
   // Centre line of the stroke: concentric with the badge corners. A diamond's
   // ring sits ringWidth out from its edges, i.e. ringWidth·√2 out at the tips.
@@ -88,7 +102,8 @@ const BadgeProgressRing = ({
   return (
     <svg
       className={className}
-      width={width}
+      ref={svgRef}
+      width={fluid ? '100%' : width}
       height={height}
       viewBox={`0 0 ${width} ${height}`}
       aria-hidden="true"
@@ -413,6 +428,7 @@ const ProgressBars = ({
     const ringWidth = 3
     // a diamond's ring reaches √2 further out at its tips
     const ringOut = badgeShape === 'diamond' ? Math.ceil(ringWidth * Math.SQRT2) : ringWidth
+    const fluid = badgeShape === 'capsule' || badgeShape === 'wide'
     const shellWidth = badgeMetrics.width + ringOut * 2
     const shellHeight = badgeMetrics.height + ringOut * 2
 
@@ -440,7 +456,8 @@ const ProgressBars = ({
           title={title}
           className="relative flex shrink-0 items-center justify-center"
           style={{
-            width: usesFramedShell ? shellWidth : 32,
+            width: fluid ? 'max-content' : usesFramedShell ? shellWidth : 32,
+            paddingInline: fluid ? ringOut : undefined,
             height: usesFramedShell ? shellHeight : 32,
           }}
         >

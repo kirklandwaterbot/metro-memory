@@ -46,6 +46,7 @@ import { generateChineseDirectionalAlternates } from '@/lib/chineseDirectionalAl
 import {
     extractChineseStationNameContext,
     normalizeChineseStationDisplayName,
+    stationDisplayNameForMap,
 } from '@/lib/chineseStationNameNormalization'
 import {
     generateChineseStreetAlternates,
@@ -59,6 +60,8 @@ import {
     repairManualComplexGroups,
     type ManualComplexSelector,
 } from '@/lib/manualComplexes'
+import { forEachNearbyStationPair } from '@/lib/nearbyStationPairs'
+import { linkStationTransfers } from '@/lib/stationTransfers'
 import { disableMapboxTelemetry } from '@/lib/mapboxTelemetry'
 import { configureMapboxRuntime } from '@/lib/mapboxRuntime'
 import { loadMiniCityStationIdSet } from '@/lib/miniCityProgress'
@@ -879,7 +882,7 @@ const MANUAL_COMPLEX_GROUPS: ManualComplexSelector[][] = repairManualComplexGrou
   ],
   [
     { name: 'Hub Building', line: 'HubTram' },
-    { name: 'Terminal 2-Humphrey', line: 'MAXBlue' },
+    { name: 'Terminal 1-Lindbergh', line: 'MAXBlue' },
   ],
   [
     { name: 'Terminal 1', line: 'HubTram' },
@@ -2143,28 +2146,28 @@ function GamePageContent({
         name:
           typeof feature.properties.name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.name),
+                stationDisplayNameForMap(feature.properties.name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.name,
         display_name:
           typeof feature.properties.display_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.display_name),
+                stationDisplayNameForMap(feature.properties.display_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.display_name,
         long_name:
           typeof feature.properties.long_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.long_name),
+                stationDisplayNameForMap(feature.properties.long_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.long_name,
         short_name:
           typeof feature.properties.short_name === 'string'
             ? formatLocalizedStationDisplayName(
-                normalizeChineseStationDisplayName(feature.properties.short_name),
+                stationDisplayNameForMap(feature.properties.short_name, customLayoutParentSlug),
                 settings.language,
               )
             : feature.properties.short_name,
@@ -2290,54 +2293,17 @@ function GamePageContent({
       rest.forEach((id) => union(first, id))
     })
 
-    for (let i = 0; i < pointFeatures.length; i++) {
-      const current = pointFeatures[i]
-      for (let j = i + 1; j < pointFeatures.length; j++) {
-        const other = pointFeatures[j]
-        const distance = Math.hypot(current.lng - other.lng, current.lat - other.lat)
-        if (
-          distance <= COMPLEX_THRESHOLD &&
-          !isAutoComplexExcluded(current, other) &&
-          autoClusterAliasSetsOverlap(
-            current.autoClusterAliases,
-            other.autoClusterAliases,
-          )
-        ) {
-          union(current.id, other.id)
-        }
+    forEachNearbyStationPair(pointFeatures, COMPLEX_THRESHOLD, (current, other) => {
+      if (
+        !isAutoComplexExcluded(current, other) &&
+        autoClusterAliasSetsOverlap(current.autoClusterAliases, other.autoClusterAliases)
+      ) {
+        union(current.id, other.id)
       }
-    }
-
-    const pointFeaturesByName = new Map<string, PointFeatureEntry[]>()
-    pointFeatures.forEach((entry) => {
-      const key = entry.name.trim().toLowerCase()
-      if (!key) {
-        return
-      }
-      if (!pointFeaturesByName.has(key)) {
-        pointFeaturesByName.set(key, [])
-      }
-      pointFeaturesByName.get(key)!.push(entry)
     })
 
-    const collectMatches = (selector: ManualComplexSelector) => {
-      const key = selector.name.trim().toLowerCase()
-      const candidates = pointFeaturesByName.get(key) ?? []
-      return candidates.filter((entry) => matchesManualSelector(entry, selector))
-    }
-
-    MANUAL_COMPLEX_GROUPS.forEach((group) => {
-      const memberIds = new Set<number>()
-      group.forEach((selector) => {
-        collectMatches(selector).forEach((entry) => memberIds.add(entry.id))
-      })
-      const ids = Array.from(memberIds)
-      if (ids.length <= 1) {
-        return
-      }
-      const [first, ...rest] = ids
-      rest.forEach((id) => union(first, id))
-    })
+    // Match on the source names before localization or generated guess aliases.
+    linkStationTransfers(fc.features, customLayoutParentSlug, MANUAL_COMPLEX_GROUPS, union)
 
     const clusters = new Map<number, PointFeatureEntry[]>()
     pointFeatures.forEach((entry) => {
@@ -2468,7 +2434,7 @@ function GamePageContent({
       clusterGroups,
       clusterMembersById,
     }
-  }, [CITY_NAME, fc, normalizeString, settings.language])
+  }, [CITY_NAME, customLayoutParentSlug, fc, normalizeString, settings.language])
 
   const displayLines = LINES
 
@@ -3644,32 +3610,42 @@ function GamePageContent({
   }, [foundTimestamps, scopeFound, submitProgress, user])
 
   useEffect(() => {
-    if (progressScopeSlug === CITY_NAME) {
+    // Tram IDs 0–19 overlapped metro IDs 1–16 before the maps were combined.
+    const importingTrams = progressScopeSlug === 'pyongyang' &&
+      (CITY_NAME === 'pyongyang' || CITY_NAME === 'pyongyang-tram')
+    const legacySlug = importingTrams ? 'pyongyang-tram' : CITY_NAME
+    if (progressScopeSlug === legacySlug) {
       return
     }
     if (typeof window === 'undefined') {
       return
     }
 
-    const migrationScopeKey = `${progressScopeSlug}->${CITY_NAME}`
+    const migrationScopeKey = `${progressScopeSlug}->${legacySlug}`
     if (legacyMiniCityMigrationRef.current === migrationScopeKey) {
       return
     }
     legacyMiniCityMigrationRef.current = migrationScopeKey
 
     try {
-      const legacyFoundRaw = window.localStorage.getItem(`${CITY_NAME}-stations`)
+      const legacyFoundRaw = window.localStorage.getItem(`${legacySlug}-stations`)
       const legacyTimestampsRaw = window.localStorage.getItem(
-        `${CITY_NAME}-stations-found-at`,
+        `${legacySlug}-stations-found-at`,
       )
       const legacyIsNewPlayerRaw = window.localStorage.getItem(
-        `${CITY_NAME}-stations-is-new-player`,
+        `${legacySlug}-stations-is-new-player`,
       )
 
       const legacyFound = legacyFoundRaw ? JSON.parse(legacyFoundRaw) : null
-      const legacyTimestamps = legacyTimestampsRaw
+      let legacyTimestamps = legacyTimestampsRaw
         ? (JSON.parse(legacyTimestampsRaw) as Record<string, string>)
         : null
+
+      if (importingTrams && legacyTimestamps) {
+        legacyTimestamps = Object.fromEntries(
+          Object.entries(legacyTimestamps).map(([id, time]) => [Number(id) + 17, time]),
+        )
+      }
 
       const hasLegacyFound =
         Array.isArray(legacyFound) &&
@@ -3683,11 +3659,14 @@ function GamePageContent({
       }
 
       if (hasLegacyFound) {
-        const merged = mergeScopeFoundIds(
-          legacyFound.filter((id): id is number => typeof id === 'number'),
-          localFound,
-        )
-        setStoredFound(merged)
+        const ids = legacyFound.filter((id): id is number => typeof id === 'number')
+        if (importingTrams) {
+          const trams = ids.filter((id) => Number.isInteger(id) && id >= 0 && id < 20)
+            .map((id) => id + 17)
+          setStoredFound((prev) => Array.from(new Set([...(prev ?? []), ...trams])))
+        } else {
+          setStoredFound(mergeScopeFoundIds(ids, localFound))
+        }
       }
 
       if (hasLegacyTimestamps) {
@@ -3701,9 +3680,9 @@ function GamePageContent({
         setStoredIsNewPlayer(false)
       }
 
-      window.localStorage.removeItem(`${CITY_NAME}-stations`)
-      window.localStorage.removeItem(`${CITY_NAME}-stations-found-at`)
-      window.localStorage.removeItem(`${CITY_NAME}-stations-is-new-player`)
+      window.localStorage.removeItem(`${legacySlug}-stations`)
+      window.localStorage.removeItem(`${legacySlug}-stations-found-at`)
+      window.localStorage.removeItem(`${legacySlug}-stations-is-new-player`)
     } catch {
       // ignore storage migration errors
     }

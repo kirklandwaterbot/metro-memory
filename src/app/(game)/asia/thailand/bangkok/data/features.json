@@ -7919,6 +7919,810 @@
         "order": 28
       },
       "id": 370
+    },
+    {
+      "type": "Feature",
+      "id": 371,
+      "properties": {
+        "id": 371,
+        "name": "Wongwian Yai (วงเวียนใหญ่)",
+        "line": "BangkokSRTMahaChai",
+        "order": 370,
+        "alternate_names": [
+          "Wongwian Yai",
+          "วงเวียนใหญ่",
+          "WongwianYai"
+        ],
+        "cluster_key": "srt-วงเวียนใหญ่"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.491238,
+          13.724368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 372,
+      "properties": {
+        "id": 372,
+        "name": "Talat Phlu (ตลาดพลู)",
+        "line": "BangkokSRTMahaChai",
+        "order": 371,
+        "alternate_names": [
+          "Talat Phlu",
+          "ตลาดพลู",
+          "TalatPhlu"
+        ],
+        "cluster_key": "srt-ตลาดพลู"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.478032,
+          13.720778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 373,
+      "properties": {
+        "id": 373,
+        "name": "Wutthakat (วุฒากาศ)",
+        "line": "BangkokSRTMahaChai",
+        "order": 372,
+        "alternate_names": [
+          "Wutthakat",
+          "วุฒากาศ"
+        ],
+        "cluster_key": "srt-วุฒากาศ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.472632,
+          13.712545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 374,
+      "properties": {
+        "id": 374,
+        "name": "Khlong Ton Sai (คลองต้นไทร)",
+        "line": "BangkokSRTMahaChai",
+        "order": 373,
+        "alternate_names": [
+          "Khlong Ton Sai",
+          "คลองต้นไทร",
+          "KhlongTonSai"
+        ],
+        "cluster_key": "srt-คลองต้นไทร"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.469752,
+          13.706495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 375,
+      "properties": {
+        "id": 375,
+        "name": "Chom Thong (จอมทอง)",
+        "line": "BangkokSRTMahaChai",
+        "order": 374,
+        "alternate_names": [
+          "Chom Thong",
+          "จอมทอง",
+          "ChomThong"
+        ],
+        "cluster_key": "srt-จอมทอง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.465149,
+          13.701794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 376,
+      "properties": {
+        "id": 376,
+        "name": "Wat Sai (วัดไทร)",
+        "line": "BangkokSRTMahaChai",
+        "order": 375,
+        "alternate_names": [
+          "Wat Sai",
+          "วัดไทร",
+          "WatSai"
+        ],
+        "cluster_key": "srt-วัดไทร"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.45756,
+          13.691558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 377,
+      "properties": {
+        "id": 377,
+        "name": "Wat Sing (วัดสิงห์)",
+        "line": "BangkokSRTMahaChai",
+        "order": 376,
+        "alternate_names": [
+          "Wat Sing",
+          "วัดสิงห์",
+          "WatSing"
+        ],
+        "cluster_key": "srt-วัดสิงห์"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.447667,
+          13.683237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 378,
+      "properties": {
+        "id": 378,
+        "name": "Bang Bon (บางบอน)",
+        "line": "BangkokSRTMahaChai",
+        "order": 377,
+        "alternate_names": [
+          "Bang Bon",
+          "บางบอน",
+          "BangBon"
+        ],
+        "cluster_key": "srt-บางบอน"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.428847,
+          13.666486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 379,
+      "properties": {
+        "id": 379,
+        "name": "Kan Kheha (การเคหะ)",
+        "line": "BangkokSRTMahaChai",
+        "order": 378,
+        "alternate_names": [
+          "Kan Kheha",
+          "การเคหะ",
+          "KanKheha"
+        ],
+        "cluster_key": "srt-การเคหะ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.413263,
+          13.652561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 380,
+      "properties": {
+        "id": 380,
+        "name": "Rang Sakae (รางสะแก)",
+        "line": "BangkokSRTMahaChai",
+        "order": 379,
+        "alternate_names": [
+          "Rang Sakae",
+          "รางสะแก",
+          "RangSakae"
+        ],
+        "cluster_key": "srt-รางสะแก"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.40976,
+          13.649431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 381,
+      "properties": {
+        "id": 381,
+        "name": "Rang Pho (รางโพธิ์)",
+        "line": "BangkokSRTMahaChai",
+        "order": 380,
+        "alternate_names": [
+          "Rang Pho",
+          "รางโพธิ์",
+          "RangPho"
+        ],
+        "cluster_key": "srt-รางโพธิ์"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.398235,
+          13.639132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 382,
+      "properties": {
+        "id": 382,
+        "name": "Sam Yaek (สามแยก)",
+        "line": "BangkokSRTMahaChai",
+        "order": 381,
+        "alternate_names": [
+          "Sam Yaek",
+          "สามแยก",
+          "SamYaek"
+        ],
+        "cluster_key": "srt-สามแยก"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.388342,
+          13.630292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 383,
+      "properties": {
+        "id": 383,
+        "name": "Phrom Daen (พรมแดน)",
+        "line": "BangkokSRTMahaChai",
+        "order": 382,
+        "alternate_names": [
+          "Phrom Daen",
+          "พรมแดน",
+          "PhromDaen"
+        ],
+        "cluster_key": "srt-พรมแดน"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.377979,
+          13.621022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 384,
+      "properties": {
+        "id": 384,
+        "name": "Thung Si Thong (ทุ่งสีทอง)",
+        "line": "BangkokSRTMahaChai",
+        "order": 383,
+        "alternate_names": [
+          "Thung Si Thong",
+          "ทุ่งสีทอง",
+          "ThungSiThong"
+        ],
+        "cluster_key": "srt-ทุ่งสีทอง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.368701,
+          13.612668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 385,
+      "properties": {
+        "id": 385,
+        "name": "Bang Nam Chuet (บางน้ำจืด)",
+        "line": "BangkokSRTMahaChai",
+        "order": 384,
+        "alternate_names": [
+          "Bang Nam Chuet",
+          "บางน้ำจืด",
+          "BangNamChuet"
+        ],
+        "cluster_key": "srt-บางน้ำจืด"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.360291,
+          13.605095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 386,
+      "properties": {
+        "id": 386,
+        "name": "Khok Khwai (คอกควาย)",
+        "line": "BangkokSRTMahaChai",
+        "order": 385,
+        "alternate_names": [
+          "Khok Khwai",
+          "คอกควาย",
+          "KhokKhwai"
+        ],
+        "cluster_key": "srt-คอกควาย"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.340123,
+          13.586934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 387,
+      "properties": {
+        "id": 387,
+        "name": "Ban Khom (บ้านขอม)",
+        "line": "BangkokSRTMahaChai",
+        "order": 386,
+        "alternate_names": [
+          "Ban Khom",
+          "บ้านขอม",
+          "BanKhom"
+        ],
+        "cluster_key": "srt-บ้านขอม"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.313547,
+          13.563003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 388,
+      "properties": {
+        "id": 388,
+        "name": "Khlong Chak (คลองจาก)",
+        "line": "BangkokSRTMahaChai",
+        "order": 387,
+        "alternate_names": [
+          "Khlong Chak",
+          "คลองจาก",
+          "KhlongChak"
+        ],
+        "cluster_key": "srt-คลองจาก"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.28883,
+          13.55162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 389,
+      "properties": {
+        "id": 389,
+        "name": "Nikhom Rotfai Maha Chai (นิคมรถไฟมหาชัย)",
+        "line": "BangkokSRTMahaChai",
+        "order": 388,
+        "alternate_names": [
+          "Nikhom Rotfai Maha Chai",
+          "นิคมรถไฟมหาชัย",
+          "NikhomRotfaiMahaChai"
+        ],
+        "cluster_key": "srt-นิคมรถไฟมหาชัย"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.282087,
+          13.548643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 390,
+      "properties": {
+        "id": 390,
+        "name": "Maha Chai (มหาชัย)",
+        "line": "BangkokSRTMahaChai",
+        "order": 389,
+        "alternate_names": [
+          "Maha Chai",
+          "มหาชัย",
+          "MahaChai"
+        ],
+        "cluster_key": "srt-มหาชัย"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.276631,
+          13.546234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 391,
+      "properties": {
+        "id": 391,
+        "name": "Ban Laem (บ้านแหลม)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 390,
+        "alternate_names": [
+          "Ban Laem",
+          "บ้านแหลม",
+          "BanLaem"
+        ],
+        "cluster_key": "srt-บ้านแหลม"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.269939,
+          13.541917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 392,
+      "properties": {
+        "id": 392,
+        "name": "Thachalom City Hospital (โรงพยาบาลท่าฉลอม)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 391,
+        "alternate_names": [
+          "Thachalom City Hospital",
+          "โรงพยาบาลท่าฉลอม",
+          "ThachalomCityHospital"
+        ],
+        "cluster_key": "srt-โรงพยาบาลท่าฉลอม"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.267697,
+          13.536078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 393,
+      "properties": {
+        "id": 393,
+        "name": "Ta Chalom (ท่าฉลอม)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 392,
+        "alternate_names": [
+          "Ta Chalom",
+          "ท่าฉลอม",
+          "TaChalom"
+        ],
+        "cluster_key": "srt-ท่าฉลอม"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.263512,
+          13.531431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 394,
+      "properties": {
+        "id": 394,
+        "name": "Ban Chi Pha Khao (บ้านชีผ้าขาว)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 393,
+        "alternate_names": [
+          "Ban Chi Pha Khao",
+          "บ้านชีผ้าขาว",
+          "BanChiPhaKhao"
+        ],
+        "cluster_key": "srt-บ้านชีผ้าขาว"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.240268,
+          13.524756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 395,
+      "properties": {
+        "id": 395,
+        "name": "Khlong Nok Lek (คลองนกเล็ก)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 394,
+        "alternate_names": [
+          "Khlong Nok Lek",
+          "คลองนกเล็ก",
+          "KhlongNokLek"
+        ],
+        "cluster_key": "srt-คลองนกเล็ก"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.222175,
+          13.519099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 396,
+      "properties": {
+        "id": 396,
+        "name": "Bang Si Khot (บางสีคต)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 395,
+        "alternate_names": [
+          "Bang Si Khot",
+          "บางสีคต",
+          "BangSiKhot"
+        ],
+        "cluster_key": "srt-บางสีคต"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.214312,
+          13.515792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 397,
+      "properties": {
+        "id": 397,
+        "name": "Bang Krachao (บางกระเจ้า)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 396,
+        "alternate_names": [
+          "Bang Krachao",
+          "บางกระเจ้า",
+          "BangKrachao"
+        ],
+        "cluster_key": "srt-บางกระเจ้า"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.197496,
+          13.508721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 398,
+      "properties": {
+        "id": 398,
+        "name": "Ban Bo (บ้านบ่อ)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 397,
+        "alternate_names": [
+          "Ban Bo",
+          "บ้านบ่อ",
+          "BanBo"
+        ],
+        "cluster_key": "srt-บ้านบ่อ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.180441,
+          13.501548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 399,
+      "properties": {
+        "id": 399,
+        "name": "Bang Tho Rat (บางโทรัด)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 398,
+        "alternate_names": [
+          "Bang Tho Rat",
+          "บางโทรัด",
+          "BangThoRat"
+        ],
+        "cluster_key": "srt-บางโทรัด"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.16009,
+          13.494244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 400,
+      "properties": {
+        "id": 400,
+        "name": "Ban Kalong (บ้านกาหลง)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 399,
+        "alternate_names": [
+          "Ban Kalong",
+          "บ้านกาหลง",
+          "BanKalong"
+        ],
+        "cluster_key": "srt-บ้านกาหลง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.137701,
+          13.487256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 401,
+      "properties": {
+        "id": 401,
+        "name": "Ban Na Khwang (บ้านนาขวาง)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 400,
+        "alternate_names": [
+          "Ban Na Khwang",
+          "บ้านนาขวาง",
+          "BanNaKhwang"
+        ],
+        "cluster_key": "srt-บ้านนาขวาง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.121119,
+          13.486089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 402,
+      "properties": {
+        "id": 402,
+        "name": "Ban Na Khok (บ้านนาโคก)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 401,
+        "alternate_names": [
+          "Ban Na Khok",
+          "บ้านนาโคก",
+          "BanNaKhok"
+        ],
+        "cluster_key": "srt-บ้านนาโคก"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.102531,
+          13.476867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 403,
+      "properties": {
+        "id": 403,
+        "name": "Khet Mueang (เขตเมือง)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 402,
+        "alternate_names": [
+          "Khet Mueang",
+          "เขตเมือง",
+          "KhetMueang"
+        ],
+        "cluster_key": "srt-เขตเมือง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.074529,
+          13.456693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 404,
+      "properties": {
+        "id": 404,
+        "name": "Lat Yai (ลาดใหญ่)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 403,
+        "alternate_names": [
+          "Lat Yai",
+          "ลาดใหญ่",
+          "LatYai"
+        ],
+        "cluster_key": "srt-ลาดใหญ่"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.04518,
+          13.435891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 405,
+      "properties": {
+        "id": 405,
+        "name": "Mae Klong (แม่กลอง)",
+        "line": "BangkokSRTMaeKlong",
+        "order": 404,
+        "alternate_names": [
+          "Mae Klong",
+          "แม่กลอง",
+          "MaeKlong"
+        ],
+        "cluster_key": "srt-แม่กลอง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.998429,
+          13.407492
+        ]
+      }
     }
   ]
 }

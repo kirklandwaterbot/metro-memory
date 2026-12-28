@@ -1160,5 +1160,32 @@
     "backgroundColor": "#E85298",
     "textColor": "#FFFFFF",
     "order": 150
+  },
+  "zh_jingshan": {
+    "name": "Jingshan Cableway",
+    "color": "#0C7169",
+    "progressOutlineColor": "#0C7169",
+    "backgroundColor": "#0C7169",
+    "textColor": "#FFFFFF",
+    "order": 151,
+    "badgeShape": "square"
+  },
+  "qy_steam": {
+    "name": "Steam Train",
+    "color": "#A64520",
+    "progressOutlineColor": "#A64520",
+    "backgroundColor": "#A64520",
+    "textColor": "#FFFFFF",
+    "order": 152,
+    "badgeShape": "square"
+  },
+  "qy_cable": {
+    "name": "Feiyue Cable Car",
+    "color": "#4F57B8",
+    "progressOutlineColor": "#4F57B8",
+    "backgroundColor": "#4F57B8",
+    "textColor": "#FFFFFF",
+    "order": 153,
+    "badgeShape": "square"
   }
 }

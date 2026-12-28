@@ -14,5 +14,49 @@
     "textColor": "#ffffff",
     "order": 2,
     "icon": "asia/north-korea/pyongyang/nkhyok.png"
+  },
+  "PYT1": {
+    "name": "Mangyongdae – Pyongyang Station",
+    "color": "#AE3727",
+    "backgroundColor": "#AE3727",
+    "textColor": "#FFFFFF",
+    "order": 3,
+    "badgeLabel": "1호선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.17,
+    "badgeFit": "contain"
+  },
+  "PYT2": {
+    "name": "Munsu – Tosong",
+    "color": "#156AAD",
+    "backgroundColor": "#156AAD",
+    "textColor": "#FFFFFF",
+    "order": 4,
+    "badgeLabel": "2호선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.17,
+    "badgeFit": "contain"
+  },
+  "PYT3": {
+    "name": "Rangrang – West Pyongyang",
+    "color": "#257C4A",
+    "backgroundColor": "#257C4A",
+    "textColor": "#FFFFFF",
+    "order": 5,
+    "badgeLabel": "3호선",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.17,
+    "badgeFit": "contain"
+  },
+  "PYT4": {
+    "name": "Kumsusan Palace Tram",
+    "color": "#774691",
+    "backgroundColor": "#774691",
+    "textColor": "#FFFFFF",
+    "order": 6,
+    "badgeLabel": "금수산",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.38,
+    "badgeFit": "contain"
   }
 }

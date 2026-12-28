@@ -832,7 +832,7 @@ const rawCities: CityBase[] = [
     continent: 'Asia',
   },
   {
-    name: 'China Railway High-speed (中国高铁), CN',
+    name: 'China Railway – All Stations (中国铁路全站), CN',
     link: '/asia/china/china-railway',
     continent: 'Asia',
   },
@@ -996,6 +996,7 @@ const rawCities: CityBase[] = [
   },
   {
     name: 'Pyongyang (평양), KP',
+    keywords: ['Pyongyang Metro', 'Pyongyang Tram', '평양 궤도전차'],
     link: '/asia/north-korea/pyongyang',
     continent: 'Asia',
   },
@@ -1056,6 +1057,27 @@ const rawCities: CityBase[] = [
     link: '/asia/china/shijiazhuang',
     continent: 'Asia',
     hideInStats: true,
+  },
+  {
+    name: 'JR Freight Terminals (JR貨物), JP',
+    link: '/asia/japan/jr-freight',
+    continent: 'Asia',
+    hideInStats: true,
+  },
+  {
+    name: 'Japan Railways (JRグループ), JP',
+    link: '/asia/japan/japan-railways',
+    continent: 'Asia',
+  },
+  {
+    name: 'KTMB (Keretapi Tanah Melayu), MY',
+    link: '/asia/malaysia/ktmb',
+    continent: 'Asia',
+  },
+  {
+    name: 'Vietnam Railways (Đường sắt Việt Nam), VN',
+    link: '/asia/vietnam/vietnam-railways',
+    continent: 'Asia',
   },
   {
     name: 'Shinkansen (新幹線), JP',
