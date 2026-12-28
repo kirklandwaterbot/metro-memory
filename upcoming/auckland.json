@@ -1,0 +1,72 @@
+{
+  "city": "auckland",
+  "entries": [
+    {
+      "id": "osm:way/1093267199",
+      "refs": [
+        "osm:way/1093267199",
+        "wd:Q112317002"
+      ],
+      "name": "Ngākōroa",
+      "alternateNames": [],
+      "coordinates": [
+        174.9357,
+        -37.1229
+      ],
+      "line": "AKSC",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": {
+        "raw": "2027",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "expected": {
+        "raw": "2027",
+        "source": "osm",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "expected 2027",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1093267199"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112317002"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-28",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027",
+        "url": "https://www.kiwirail.co.nz/network-investment/communities/auckland-network/current-projects/drury-rail-stations/",
+        "tier": 1,
+        "quote": "Early works on Ngākōroa Railway Station began in late 2025, with ..."
+      },
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

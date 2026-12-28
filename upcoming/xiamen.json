@@ -50,8 +50,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-09-16; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/xiamen/lines/line-4)",
       "sources": [
         {
           "type": "wikidata",
@@ -59,17 +59,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-05",
+        "checkedOn": "2026-12-28",
         "opened": true,
         "openedOn": "2026-09-16",
         "announcedDate": "2026-09-16",
-        "url": "https://commons.wikimedia.org/wiki/Category:Bingzhou_Station",
-        "tier": 3,
-        "quote": "Date of official opening 16 September 2026"
+        "url": "https://www.metroman.cn/en/cities/xiamen/lines/line-4",
+        "tier": 1,
+        "quote": "Xiamen Metro Line 4: ... Opened September 16, 2026"
       },
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-28",
+      "featureId": 90,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q108057107",

@@ -32,7 +32,13 @@
         "latest": "2026-12-26",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-12-26",
+        "source": "web",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-12-26",
         "source": "wikidata",
@@ -49,7 +55,15 @@
           "url": "https://www.wikidata.org/wiki/Q18209229"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-28",
+        "opened": true,
+        "openedOn": "2026-12-26",
+        "announcedDate": "2026-12-26",
+        "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+        "tier": 3,
+        "quote": "Cheers rang out as the shutters rolled open at Bedok South MRT station at noon on Dec 26"
+      },
       "firstSeen": "2026-12-03",
       "promotedOn": null,
       "featureId": null
@@ -334,8 +348,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-07-12; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://landtransportguru.net/prince-edward-road-station/)",
       "sources": [
         {
           "type": "wikidata",
@@ -343,17 +357,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-28",
         "opened": true,
         "openedOn": "2026-07-12",
         "announcedDate": "2026-07-12",
-        "url": "https://www.straitstimes.com/singapore/transport/keppel-cantonment-prince-edward-road-mrt-stations-on-circle-line-to-open-on-july-12",
-        "tier": 3,
-        "quote": "Keppel, Cantonment, Prince Edward Road MRT stations on Circle Line to open on July 12"
+        "url": "https://landtransportguru.net/prince-edward-road-station/",
+        "tier": 1,
+        "quote": "Opened 12 Jul 2026"
       },
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-28",
+      "featureId": 255,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q54086765",
@@ -397,11 +412,11 @@
         "wd:Q54086819",
         "osm:node/5629904494"
       ],
-      "name": "Choa Chu Kang West",
+      "name": "Choa Chu Kang West MRT",
       "alternateNames": [],
       "coordinates": [
-        103.74,
-        1.379215
+        103.740796,
+        1.379755
       ],
       "line": null,
       "lineOverride": null,
