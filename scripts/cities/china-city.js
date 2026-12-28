@@ -51,6 +51,7 @@ function haversine([lon1, lat1], [lon2, lat2]) {
 // ------------------------------------------------------------------ names
 
 const HAN = /[㐀-鿿]/
+const { assignColors } = require('./line-colors')
 const PALETTE = [
   '#E4002B',
   '#0072CE',
@@ -687,6 +688,7 @@ function main() {
   const features = []
   const routes = []
   const lines = {}
+  const fallbackIds = new Set()
   const report = []
   const used = new Set()
   // Saved progress stores station ids, so keep every existing station's id
@@ -790,9 +792,9 @@ function main() {
     const osmColour = rels
       .map((r) => r.tags.colour)
       .find((c) => /^#[0-9a-f]{6}$/i.test(c || ''))
-    const color =
-      line.color || old.color || osmColour || PALETTE[order % PALETTE.length]
-    line.color = color
+    const supplied = line.color || old.color || osmColour
+    if (!supplied) fallbackIds.add(line.id)
+    const color = supplied || PALETTE[order % PALETTE.length]
     lines[line.id] = {
       ...old,
       name: line.name || old.name,
@@ -830,7 +832,7 @@ function main() {
         properties: {
           line: line.id,
           name: line.name,
-          color: line.color,
+          color,
           order: order + 1,
         },
       })
@@ -844,6 +846,7 @@ function main() {
     )
     report.push(`  ${stops.map((s) => s.zh).join(' · ')}`)
   })
+  assignColors(lines, routes, fallbackIds)
   const unused = probe.relations
     .filter(
       (r) =>

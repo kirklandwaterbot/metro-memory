@@ -220,6 +220,7 @@ const round = ([x, y]) => [Math.round(x * 1e6) / 1e6, Math.round(y * 1e6) / 1e6]
 
 // ------------------------------------------------------------------ build
 
+const { assignColors } = require('./line-colors')
 const PALETTE = [
   '#E4002B',
   '#0072CE',
@@ -1579,6 +1580,7 @@ async function buildCity(spec, args, osmCache) {
   const features = []
   const routes = []
   const lines = {}
+  const fallbackIds = new Set()
   const used = new Set()
   let id = 0
   const claimed = new Set(
@@ -1613,8 +1615,9 @@ async function buildCity(spec, args, osmCache) {
       }
     }
     rels.forEach((r) => used.add(r.id))
-    const color =
-      line.color || osmColour(rels) || PALETTE[order % PALETTE.length]
+    const supplied = line.color || osmColour(rels)
+    if (!supplied) fallbackIds.add(line.id)
+    const color = supplied || PALETTE[order % PALETTE.length]
     lines[line.id] = {
       name: line.name,
       color,
@@ -1669,6 +1672,7 @@ async function buildCity(spec, args, osmCache) {
       report.push(`  - ${built.stations.map((s) => s.name).join(' · ')}`)
   })
 
+  assignColors(lines, routes, fallbackIds)
   // An answer shared by differently named stations ("Tijuca" for four
   // stations in Tijuca) would find all of them at once: drop it.
   const owners = new Map()
