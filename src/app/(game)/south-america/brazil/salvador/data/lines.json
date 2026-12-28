@@ -4,13 +4,19 @@
     "color": "#E2231A",
     "backgroundColor": "#E2231A",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "SSA2": {
     "name": "Linha 2",
     "color": "#00A859",
     "backgroundColor": "#00A859",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

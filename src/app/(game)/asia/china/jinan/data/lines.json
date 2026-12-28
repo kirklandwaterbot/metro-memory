@@ -82,6 +82,9 @@
     "textColor": "#ffffff",
     "statsColor": "#89579E",
     "order": 9,
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeLabel": "7号线",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.03
   }
 }

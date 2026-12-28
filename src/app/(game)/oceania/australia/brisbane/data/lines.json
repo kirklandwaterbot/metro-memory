@@ -3,84 +3,132 @@
     "name": "Airport Line",
     "color": "#FFC425",
     "backgroundColor": "#FFC425",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "Airport",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "BBEE": {
     "name": "Beenleigh Line",
     "color": "#D53E45",
     "backgroundColor": "#D53E45",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Beenleigh",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   },
   "BCAB": {
     "name": "Caboolture Line",
     "color": "#27855A",
     "backgroundColor": "#27855A",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "Caboolture",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "BCLE": {
     "name": "Cleveland Line",
     "color": "#4778B2",
     "backgroundColor": "#4778B2",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "Cleveland",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   },
   "BDOO": {
     "name": "Doomben Line",
     "color": "#9B60A6",
     "backgroundColor": "#9B60A6",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "Doomben",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   },
   "BFER": {
     "name": "Ferny Grove Line",
     "color": "#D53E45",
     "backgroundColor": "#D53E45",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "badgeLabel": "Ferny Grove",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "BGOL": {
     "name": "Gold Coast Line",
     "color": "#FFC425",
     "backgroundColor": "#FFC425",
-    "textColor": "#FFFFFF",
-    "order": 6
+    "textColor": "#000000",
+    "order": 6,
+    "badgeLabel": "Gold Coast",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "BIPS": {
     "name": "Ipswich/Rosewood Line",
     "color": "#27855A",
     "backgroundColor": "#27855A",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "badgeLabel": "Rosewood",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "BRED": {
     "name": "Redcliffe Peninsula Line",
     "color": "#6CC6E9",
     "backgroundColor": "#6CC6E9",
-    "textColor": "#FFFFFF",
-    "order": 8
+    "textColor": "#000000",
+    "order": 8,
+    "badgeLabel": "Redcliffe",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   },
   "BSHO": {
     "name": "Shorncliffe Line",
     "color": "#4778B2",
     "backgroundColor": "#4778B2",
     "textColor": "#FFFFFF",
-    "order": 9
+    "order": 9,
+    "badgeLabel": "Shorncliffe",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "BSPR": {
     "name": "Springfield Line",
     "color": "#6CC6E9",
     "backgroundColor": "#6CC6E9",
-    "textColor": "#FFFFFF",
-    "order": 10
+    "textColor": "#000000",
+    "order": 10,
+    "badgeLabel": "Springfield",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   },
   "BSUN": {
     "name": "Sunshine Coast Line",
     "color": "#27855A",
     "backgroundColor": "#27855A",
     "textColor": "#FFFFFF",
-    "order": 11
+    "order": 11,
+    "badgeLabel": "Sunshine Coast",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.3
   }
 }

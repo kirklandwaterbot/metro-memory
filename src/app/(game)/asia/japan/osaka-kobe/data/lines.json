@@ -76,35 +76,55 @@
     "color": "#E5171F",
     "backgroundColor": "#E5171F",
     "textColor": "#FFFFFF",
-    "order": 9
+    "order": 9,
+    "badgeLabel": "北大阪急行",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.4
   },
   "OMM": {
     "name": "Osaka Monorail Main Line",
     "color": "#2E4FB5",
     "backgroundColor": "#2E4FB5",
     "textColor": "#FFFFFF",
-    "order": 10
+    "order": 10,
+    "badgeLabel": "本線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.66
   },
   "OMS": {
     "name": "Osaka Monorail Saito Line",
     "color": "#5B7FD6",
     "backgroundColor": "#5B7FD6",
-    "textColor": "#FFFFFF",
-    "order": 11
+    "textColor": "#000000",
+    "order": 11,
+    "badgeLabel": "彩都線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "HKH": {
     "name": "Hankai Line",
     "color": "#00873C",
     "backgroundColor": "#00873C",
     "textColor": "#FFFFFF",
-    "order": 12
+    "order": 12,
+    "badgeLabel": "阪堺線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "HKU": {
     "name": "Uemachi Line",
     "color": "#E8941A",
     "backgroundColor": "#E8941A",
-    "textColor": "#FFFFFF",
-    "order": 13
+    "textColor": "#000000",
+    "order": 13,
+    "badgeLabel": "上町線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "KBS": {
     "name": "Seishin-Yamate & Hokushin Line",
@@ -131,13 +151,21 @@
     "color": "#3573BD",
     "backgroundColor": "#3573BD",
     "textColor": "#FFFFFF",
-    "order": 16
+    "order": 16,
+    "badgeLabel": "ポートライナー",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.56
   },
   "KBR": {
     "name": "Rokkō Liner",
     "color": "#3E754E",
     "backgroundColor": "#3E754E",
     "textColor": "#FFFFFF",
-    "order": 17
+    "order": 17,
+    "badgeLabel": "六甲ライナー",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.98
   }
 }

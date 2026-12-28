@@ -52,13 +52,21 @@
     "color": "#00008B",
     "backgroundColor": "#00008B",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "badgeLabel": "あおなみ線",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.4
   },
   "NGL": {
     "name": "Linimo",
     "color": "#0067C0",
     "backgroundColor": "#0067C0",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "badgeLabel": "リニモ",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   }
 }

@@ -4,111 +4,175 @@
     "color": "#152C6B",
     "backgroundColor": "#152C6B",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "Alamein",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   },
   "MBELG": {
     "name": "Belgrave Line",
     "color": "#152C6B",
     "backgroundColor": "#152C6B",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Belgrave",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "MCRAI": {
     "name": "Craigieburn Line",
     "color": "#FFBE00",
     "backgroundColor": "#FFBE00",
-    "textColor": "#FFFFFF",
-    "order": 2
+    "textColor": "#000000",
+    "order": 2,
+    "badgeLabel": "Craigieburn",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "MCRAN": {
     "name": "Cranbourne Line",
     "color": "#279FD5",
     "backgroundColor": "#279FD5",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "Cranbourne",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.2
   },
   "MFRAN": {
     "name": "Frankston Line",
     "color": "#028430",
     "backgroundColor": "#028430",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "Frankston",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.83
   },
   "MGLEN": {
     "name": "Glen Waverley Line",
     "color": "#152C6B",
     "backgroundColor": "#152C6B",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "badgeLabel": "Glen Waverley",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.92
   },
   "MHURS": {
     "name": "Hurstbridge Line",
     "color": "#BE1014",
     "backgroundColor": "#BE1014",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "badgeLabel": "Hurstbridge",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MLILY": {
     "name": "Lilydale Line",
     "color": "#152C6B",
     "backgroundColor": "#152C6B",
     "textColor": "#FFFFFF",
-    "order": 7
+    "order": 7,
+    "badgeLabel": "Lilydale",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.89
   },
   "MMERN": {
     "name": "Mernda Line",
     "color": "#BE1014",
     "backgroundColor": "#BE1014",
     "textColor": "#FFFFFF",
-    "order": 8
+    "order": 8,
+    "badgeLabel": "Mernda",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "MPAKE": {
     "name": "Pakenham Line",
     "color": "#34ACE1",
     "backgroundColor": "#34ACE1",
-    "textColor": "#FFFFFF",
-    "order": 9
+    "textColor": "#000000",
+    "order": 9,
+    "badgeLabel": "Pakenham",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "MSAND": {
     "name": "Sandringham Line",
     "color": "#F178AF",
     "backgroundColor": "#F178AF",
-    "textColor": "#FFFFFF",
-    "order": 10
+    "textColor": "#000000",
+    "order": 10,
+    "badgeLabel": "Sandringham",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MSTON": {
     "name": "Stony Point Line",
     "color": "#028430",
     "backgroundColor": "#028430",
     "textColor": "#FFFFFF",
-    "order": 11
+    "order": 11,
+    "badgeLabel": "Stony Point",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "MSUNB": {
     "name": "Sunbury Line",
     "color": "#279FD5",
     "backgroundColor": "#279FD5",
-    "textColor": "#FFFFFF",
-    "order": 12
+    "textColor": "#000000",
+    "order": 12,
+    "badgeLabel": "Sunbury",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   },
   "MUPFI": {
     "name": "Upfield Line",
     "color": "#FFBE00",
     "backgroundColor": "#FFBE00",
-    "textColor": "#FFFFFF",
-    "order": 13
+    "textColor": "#000000",
+    "order": 13,
+    "badgeLabel": "Upfield",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   },
   "MWERR": {
     "name": "Werribee Line",
     "color": "#F178AF",
     "backgroundColor": "#F178AF",
-    "textColor": "#FFFFFF",
-    "order": 14
+    "textColor": "#000000",
+    "order": 14,
+    "badgeLabel": "Werribee",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   },
   "MWILL": {
     "name": "Williamstown Line",
     "color": "#F178AF",
     "backgroundColor": "#F178AF",
-    "textColor": "#FFFFFF",
-    "order": 15
+    "textColor": "#000000",
+    "order": 15,
+    "badgeLabel": "Williamstown",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.36
   }
 }

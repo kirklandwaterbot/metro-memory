@@ -4,13 +4,20 @@
     "color": "#000080",
     "backgroundColor": "#000080",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "POAAM": {
     "name": "Aeromóvel",
     "color": "#555555",
     "backgroundColor": "#555555",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Aeromóvel",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   }
 }

@@ -3,42 +3,66 @@
     "name": "Kāpiti Line",
     "color": "#D4D152",
     "backgroundColor": "#D4D152",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "Kāpiti",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "WHUT": {
     "name": "Hutt Valley Line",
     "color": "#FF6600",
     "backgroundColor": "#FF6600",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "Hutt Valley",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   },
   "WMEL": {
     "name": "Melling Line",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
-    "order": 2
+    "textColor": "#000000",
+    "order": 2,
+    "badgeLabel": "Melling",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.7
   },
   "WJOH": {
     "name": "Johnsonville Line",
     "color": "#29C2CE",
     "backgroundColor": "#29C2CE",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "Johnsonville",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.37
   },
   "WWAI": {
     "name": "Wairarapa Line",
     "color": "#FFCC00",
     "backgroundColor": "#FFCC00",
-    "textColor": "#FFFFFF",
-    "order": 4
+    "textColor": "#000000",
+    "order": 4,
+    "badgeLabel": "Wairarapa",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "WCAB": {
     "name": "Wellington Cable Car",
     "color": "#C8102E",
     "backgroundColor": "#C8102E",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "badgeLabel": "Cable Car",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   }
 }

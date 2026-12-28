@@ -163,6 +163,9 @@
     "textColor": "#ffffff",
     "statsColor": "#BC4563",
     "order": 20,
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeLabel": "S5",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 1.24
   }
 }

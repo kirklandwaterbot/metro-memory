@@ -4,34 +4,52 @@
     "color": "#1F4FA0",
     "backgroundColor": "#1F4FA0",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "SDQ2": {
     "name": "Línea 2",
     "color": "#E31E24",
     "backgroundColor": "#E31E24",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "SDQT1": {
     "name": "Teleférico Línea 1",
     "color": "#F39200",
     "backgroundColor": "#F39200",
-    "textColor": "#FFFFFF",
-    "order": 2
+    "textColor": "#000000",
+    "order": 2,
+    "badgeLabel": "T1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "SDQT2": {
     "name": "Teleférico Línea 2",
     "color": "#009A44",
     "backgroundColor": "#009A44",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "T2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "SDQT3": {
     "name": "Teleférico Línea 3",
     "color": "#7B3F98",
     "backgroundColor": "#7B3F98",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "T3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   }
 }

@@ -108,21 +108,33 @@
     "color": "#0A57A3",
     "backgroundColor": "#052C52",
     "textColor": "#FFFFFF",
-    "order": 15
+    "order": 15,
+    "badgeLabel": "FV",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BarcelonaFunicularMm": {
     "name": "MM",
     "color": "#0B610B",
     "backgroundColor": "#063106",
     "textColor": "#FFFFFF",
-    "order": 16
+    "order": 16,
+    "badgeLabel": "MM",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.6
   },
   "BarcelonaFunicularL1": {
     "name": "L1",
     "color": "#044b84",
     "backgroundColor": "#022542",
     "textColor": "#FFFFFF",
-    "order": 17
+    "order": 17,
+    "badgeLabel": "L1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TramCatT1": {
     "name": "T1",

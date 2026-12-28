@@ -4,20 +4,32 @@
     "color": "#0075C9",
     "backgroundColor": "#0075C9",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "Northern",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "MRWI": {
     "name": "Wirral Line",
     "color": "#00A94F",
     "backgroundColor": "#00A94F",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "Wirral",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.52
   },
   "MRCL": {
     "name": "City Line",
     "color": "#E2231A",
     "backgroundColor": "#E2231A",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "City",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.79
   }
 }

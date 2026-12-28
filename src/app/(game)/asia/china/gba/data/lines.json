@@ -1094,24 +1094,36 @@
     "color": "#F08300",
     "progressOutlineColor": "#F08300",
     "backgroundColor": "#F08300",
-    "textColor": "#FFFFFF",
-    "order": 142
+    "textColor": "#000000",
+    "order": 142,
+    "badgeLabel": "4号线",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.03
   },
   "fs_line11": {
     "name": "Line 11",
     "color": "#00A0E9",
     "progressOutlineColor": "#00A0E9",
     "backgroundColor": "#00A0E9",
-    "textColor": "#FFFFFF",
-    "order": 143
+    "textColor": "#000000",
+    "order": 143,
+    "badgeLabel": "11号线",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.4
   },
   "SILW": {
     "name": "South Island Line (West)",
     "color": "#7AC143",
     "progressOutlineColor": "#7AC143",
     "backgroundColor": "#7AC143",
-    "textColor": "#FFFFFF",
-    "order": 144
+    "textColor": "#000000",
+    "order": 144,
+    "badgeLabel": "南港島西",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.82
   },
   "HKWRL": {
     "name": "Hong Kong–Shenzhen Western Rail Link",
@@ -1119,47 +1131,71 @@
     "progressOutlineColor": "#5E2D79",
     "backgroundColor": "#5E2D79",
     "textColor": "#FFFFFF",
-    "order": 145
+    "order": 145,
+    "badgeLabel": "港深西部",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.82
   },
   "EKSG": {
     "name": "East Kowloon Smart and Green Mass Transit",
     "color": "#00A4A6",
     "progressOutlineColor": "#00A4A6",
     "backgroundColor": "#00A4A6",
-    "textColor": "#FFFFFF",
-    "order": 146
+    "textColor": "#000000",
+    "order": 146,
+    "badgeLabel": "東九龍",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "KTSG": {
     "name": "Kai Tak Smart and Green Mass Transit",
     "color": "#E95295",
     "progressOutlineColor": "#E95295",
     "backgroundColor": "#E95295",
-    "textColor": "#FFFFFF",
-    "order": 147
+    "textColor": "#000000",
+    "order": 147,
+    "badgeLabel": "啟德",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.66
   },
   "szline19": {
     "name": "Line 19",
     "color": "#B0A8D5",
     "progressOutlineColor": "#B0A8D5",
     "backgroundColor": "#B0A8D5",
-    "textColor": "#FFFFFF",
-    "order": 148
+    "textColor": "#000000",
+    "order": 148,
+    "badgeLabel": "19号线",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.4
   },
   "gzline28": {
     "name": "Line 28",
     "color": "#5C9E31",
     "progressOutlineColor": "#5C9E31",
     "backgroundColor": "#5C9E31",
-    "textColor": "#FFFFFF",
-    "order": 149
+    "textColor": "#000000",
+    "order": 149,
+    "badgeLabel": "28号线",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.4
   },
   "fs_tnh2": {
     "name": "Nanhai Tram Line 2",
     "color": "#E85298",
     "progressOutlineColor": "#E85298",
     "backgroundColor": "#E85298",
-    "textColor": "#FFFFFF",
-    "order": 150
+    "textColor": "#000000",
+    "order": 150,
+    "badgeLabel": "南海2号线",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.19
   },
   "zh_jingshan": {
     "name": "Jingshan Cableway",
@@ -1168,7 +1204,10 @@
     "backgroundColor": "#0C7169",
     "textColor": "#FFFFFF",
     "order": 151,
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeLabel": "景山索道",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.82
   },
   "qy_steam": {
     "name": "Steam Train",
@@ -1177,7 +1216,10 @@
     "backgroundColor": "#A64520",
     "textColor": "#FFFFFF",
     "order": 152,
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeLabel": "蒸汽火车",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.82
   },
   "qy_cable": {
     "name": "Feiyue Cable Car",
@@ -1186,6 +1228,9 @@
     "backgroundColor": "#4F57B8",
     "textColor": "#FFFFFF",
     "order": 153,
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeLabel": "飞越缆车",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.82
   }
 }

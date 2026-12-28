@@ -3,14 +3,21 @@
     "name": "Ligne 1",
     "color": "#659ACD",
     "backgroundColor": "#659ACD",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "ALGT1": {
     "name": "Tramway T1",
     "color": "#0363FF",
     "backgroundColor": "#0363FF",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "T1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   }
 }

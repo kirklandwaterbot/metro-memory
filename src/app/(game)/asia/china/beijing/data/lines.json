@@ -414,6 +414,9 @@
     "textColor": "#ffffff",
     "statsColor": "#476205",
     "order": 36,
-    "badgeShape": "wide"
+    "badgeShape": "capsule",
+    "badgeLabel": "28号线",
+    "badgeFit": "contain",
+    "badgeAspectRatio": 2.4
   }
 }

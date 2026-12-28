@@ -68,7 +68,11 @@
     "color": "#008752",
     "backgroundColor": "#008752",
     "textColor": "#FFFFFF",
-    "order": 8
+    "order": 8,
+    "badgeLabel": "Green",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "MAXBlue": {
     "name": "Blue",
@@ -76,7 +80,10 @@
     "backgroundColor": "#0069AA",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "north-america/usa/seattle/MAXBlue.svg"
+    "badgeLabel": "Blue",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.79
   },
   "MAXYellow": {
     "name": "Yellow",
@@ -84,6 +91,9 @@
     "backgroundColor": "#FFC424",
     "textColor": "#111827",
     "order": 10,
-    "icon": "north-america/usa/seattle/MAXYellow.svg"
+    "badgeLabel": "Yellow",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   }
 }
