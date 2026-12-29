@@ -1,0 +1,53 @@
+{
+  "city": "brussels",
+  "entries": [
+    {
+      "id": "osm:node/8083996713",
+      "refs": [
+        "osm:node/8083996713"
+      ],
+      "name": "Toots Thielemans",
+      "alternateNames": [],
+      "coordinates": [
+        4.343026,
+        50.840622
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "proposed",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2032",
+        "source": "osm",
+        "date": "2032-01-01",
+        "latest": "2032-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2032",
+        "source": "osm",
+        "date": "2032-01-01",
+        "latest": "2032-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/8083996713"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

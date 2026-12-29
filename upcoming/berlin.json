@@ -1,0 +1,46 @@
+{
+  "city": "berlin",
+  "entries": [
+    {
+      "id": "osm:node/13372302868",
+      "refs": [
+        "osm:node/13372302868"
+      ],
+      "name": "Berlin-Köpenick",
+      "alternateNames": [],
+      "coordinates": [
+        13.581483,
+        52.458404
+      ],
+      "line": "S3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "S3",
+          "score": 12
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13372302868"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

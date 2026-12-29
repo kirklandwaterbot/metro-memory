@@ -1,0 +1,1801 @@
+{
+  "city": "bengaluru",
+  "entries": [
+    {
+      "id": "osm:node/9906325547",
+      "refs": [
+        "osm:node/9906325547",
+        "wd:Q123914103",
+        "osm:node/10121124397"
+      ],
+      "name": "N.S. Palya - J.P. Nagar 4th Phase",
+      "alternateNames": [],
+      "coordinates": [
+        77.600139,
+        12.909771
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 10
+        }
+      ],
+      "kind": "subway",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2026-11-14",
+        "source": "osm:start_date",
+        "date": "2026-11-14",
+        "latest": "2026-11-14",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2026-11-13",
+        "source": "wikidata",
+        "date": "2026-11-13",
+        "latest": "2026-11-13",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-11-14",
+        "source": "web",
+        "date": "2026-11-14",
+        "latest": "2026-11-14",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-11-14",
+        "source": "osm:start_date",
+        "date": "2026-11-14",
+        "latest": "2026-11-14",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9906325547"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914103"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10121124397"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-29",
+        "opened": true,
+        "openedOn": "2026-11-14",
+        "announcedDate": "2026-11-14",
+        "url": "https://stationseekers.com/bengaluru/stations/jp-nagar-4th-phase-metro-station",
+        "tier": 3,
+        "quote": "NS Palya-JP Nagar 4th Phase Metro Station opened on 14 November 2026."
+      },
+      "firstSeen": "2026-12-29",
+      "promotedOn": "2026-12-29",
+      "featureId": 92,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:node/4969383807",
+      "refs": [
+        "osm:node/4969383807",
+        "wd:Q125242076"
+      ],
+      "name": "Dairy Circle",
+      "alternateNames": [
+        "Dairy Circle (u/c)"
+      ],
+      "coordinates": [
+        77.602429,
+        12.941223
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 5
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4969383807"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125242076"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955262",
+      "refs": [
+        "osm:node/9918955262",
+        "wd:Q123914077"
+      ],
+      "name": "HSR Layout",
+      "alternateNames": [
+        "HSR Layout (u/c)"
+      ],
+      "coordinates": [
+        77.633148,
+        12.916461
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955262"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914077"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955261",
+      "refs": [
+        "osm:node/9918955261"
+      ],
+      "name": "Agara Lake (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.643729,
+        12.920682
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955261"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955260",
+      "refs": [
+        "osm:node/9918955260",
+        "wd:Q126202985"
+      ],
+      "name": "Ibbaluru",
+      "alternateNames": [
+        "InMobi Ibbaluru (u/c)"
+      ],
+      "coordinates": [
+        77.663146,
+        12.921026
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955260"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126202985"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955259",
+      "refs": [
+        "osm:node/9918955259",
+        "wd:Q123914071"
+      ],
+      "name": "Bellandur",
+      "alternateNames": [
+        "Prestige Bellandur (u/c)"
+      ],
+      "coordinates": [
+        77.680355,
+        12.927801
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955259"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914071"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955258",
+      "refs": [
+        "osm:node/9918955258",
+        "wd:Q123914075"
+      ],
+      "name": "Kadubeesanahalli",
+      "alternateNames": [
+        "Embassy Tech Village Kadubeesanahalli (u/c)"
+      ],
+      "coordinates": [
+        77.687553,
+        12.932209
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955258"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914075"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955257",
+      "refs": [
+        "osm:node/9918955257"
+      ],
+      "name": "Kodibisanahalli (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.698107,
+        12.945212
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955257"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1578382496",
+      "refs": [
+        "osm:node/1578382496",
+        "wd:Q126209378"
+      ],
+      "name": "Lakkasandra",
+      "alternateNames": [
+        "Lakkasandra (u/c)"
+      ],
+      "coordinates": [
+        77.603035,
+        12.949486
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1578382496"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126209378"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4969391953",
+      "refs": [
+        "osm:node/4969391953",
+        "wd:Q131437466"
+      ],
+      "name": "Langford Town",
+      "alternateNames": [
+        "Langford Town (u/c)"
+      ],
+      "coordinates": [
+        77.605864,
+        12.956231
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 5
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4969391953"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131437466"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1578382785",
+      "refs": [
+        "osm:node/1578382785"
+      ],
+      "name": "Rashtriya Military School Metro Station (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.606948,
+        12.965276
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1578382785"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4698518654",
+      "refs": [
+        "osm:node/4698518654"
+      ],
+      "name": "Mahatma Gandhi Road (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.608382,
+        12.976235
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4698518654"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1579059716",
+      "refs": [
+        "osm:node/1579059716",
+        "wd:Q125292396"
+      ],
+      "name": "Shivaji Nagar",
+      "alternateNames": [
+        "Shivajinagar (u/c)"
+      ],
+      "coordinates": [
+        77.602035,
+        12.983849
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1579059716"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292396"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13800769520",
+      "refs": [
+        "osm:node/13800769520"
+      ],
+      "name": "Cantonment (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.60622,
+        12.991794
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13800769520"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13800769513",
+      "refs": [
+        "osm:node/13800769513",
+        "wd:Q125292399"
+      ],
+      "name": "Pottery Town",
+      "alternateNames": [
+        "Pottery Town (u/c)"
+      ],
+      "coordinates": [
+        77.609432,
+        13.000652
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13800769513"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292399"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1578382143",
+      "refs": [
+        "osm:node/1578382143",
+        "wd:Q125292401"
+      ],
+      "name": "Tannery Road",
+      "alternateNames": [
+        "Tannery Road (u/c)"
+      ],
+      "coordinates": [
+        77.613949,
+        13.00959
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1578382143"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292401"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1579059713",
+      "refs": [
+        "osm:node/1579059713"
+      ],
+      "name": "Venkateshapura (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.618018,
+        13.017306
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1579059713"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651220",
+      "refs": [
+        "osm:node/9919651220"
+      ],
+      "name": "Hebbal (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.593163,
+        13.043953
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651220"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919741631",
+      "refs": [
+        "osm:node/9919741631",
+        "wd:Q123965149"
+      ],
+      "name": "Kodigehalli",
+      "alternateNames": [
+        "Kodigehalli (u/c)"
+      ],
+      "coordinates": [
+        77.593676,
+        13.056741
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919741631"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965149"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/11023074908",
+      "refs": [
+        "osm:node/11023074908",
+        "wd:Q123965174"
+      ],
+      "name": "Jakkur Cross",
+      "alternateNames": [
+        "Jakkur Cross (u/c)"
+      ],
+      "coordinates": [
+        77.593119,
+        13.070053
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/11023074908"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965174"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651242",
+      "refs": [
+        "osm:node/9919651242",
+        "wd:Q126202987"
+      ],
+      "name": "Kempapura",
+      "alternateNames": [
+        "Kempapura (u/c)"
+      ],
+      "coordinates": [
+        77.605156,
+        13.043704
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651242"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126202987"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651243",
+      "refs": [
+        "osm:node/9919651243",
+        "wd:Q126202986"
+      ],
+      "name": "Veerannapalya",
+      "alternateNames": [
+        "Veerannapalya (u/c)"
+      ],
+      "coordinates": [
+        77.618046,
+        13.040996
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651243"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126202986"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955254",
+      "refs": [
+        "osm:node/9918955254"
+      ],
+      "name": "Doddanakundi (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.697034,
+        12.97561
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955254"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955253",
+      "refs": [
+        "osm:node/9918955253",
+        "wd:Q123914081"
+      ],
+      "name": "DRDO Sports Complex",
+      "alternateNames": [
+        "Bagmane DRDO Sports Complex (u/c)"
+      ],
+      "coordinates": [
+        77.690758,
+        12.985918
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955253"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914081"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651248",
+      "refs": [
+        "osm:node/9919651248",
+        "wd:Q123858020"
+      ],
+      "name": "Horamavu",
+      "alternateNames": [
+        "Horamavu (u/c)"
+      ],
+      "coordinates": [
+        77.659565,
+        13.017388
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651248"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123858020"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651249",
+      "refs": [
+        "osm:node/9919651249",
+        "wd:Q123846553"
+      ],
+      "name": "Kasturinagara",
+      "alternateNames": [
+        "Kasturinagara (u/c)"
+      ],
+      "coordinates": [
+        77.662634,
+        13.008031
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651249"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123846553"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955252",
+      "refs": [
+        "osm:node/9918955252"
+      ],
+      "name": "Saraswathi Nagar (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.685502,
+        12.993711
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955252"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955256",
+      "refs": [
+        "osm:node/9918955256",
+        "wd:Q123914078"
+      ],
+      "name": "Marathahalli",
+      "alternateNames": [
+        "Marathahalli (u/c)"
+      ],
+      "coordinates": [
+        77.70133,
+        12.957963
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955256"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914078"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9918955255",
+      "refs": [
+        "osm:node/9918955255",
+        "wd:Q123914069"
+      ],
+      "name": "ISRO",
+      "alternateNames": [
+        "ISRO (u/c)"
+      ],
+      "coordinates": [
+        77.70112,
+        12.968982
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9918955255"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914069"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651247",
+      "refs": [
+        "osm:node/9919651247",
+        "wd:Q123858017"
+      ],
+      "name": "HRBR Layout",
+      "alternateNames": [
+        "HRBR Layout (u/c)"
+      ],
+      "coordinates": [
+        77.647368,
+        13.022575
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651247"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123858017"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/1579059710",
+      "refs": [
+        "osm:node/1579059710",
+        "wd:Q125292405"
+      ],
+      "name": "Kadugundanahalli",
+      "alternateNames": [
+        "Kadugundanahalli (u/c)"
+      ],
+      "coordinates": [
+        77.620727,
+        13.029958
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/1579059710"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292405"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651246",
+      "refs": [
+        "osm:node/9919651246",
+        "wd:Q123914090"
+      ],
+      "name": "Kalyan Nagar",
+      "alternateNames": [
+        "Kalyan Nagar (u/c)"
+      ],
+      "coordinates": [
+        77.638066,
+        13.026213
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651246"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914090"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9919651245",
+      "refs": [
+        "osm:node/9919651245",
+        "wd:Q124714280"
+      ],
+      "name": "HBR Layout",
+      "alternateNames": [
+        "HBR Layout (u/c)"
+      ],
+      "coordinates": [
+        77.629815,
+        13.032517
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651245"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124714280"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4975616695",
+      "refs": [
+        "osm:node/4975616695",
+        "wd:Q123914158",
+        "osm:node/9919651244"
+      ],
+      "name": "Nagawara (u/c)",
+      "alternateNames": [],
+      "coordinates": [
+        77.62477,
+        13.039564
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 2
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4975616695"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914158"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9919651244"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123914073",
+      "refs": [
+        "wd:Q123914073"
+      ],
+      "name": "Doddanekundi",
+      "alternateNames": [],
+      "coordinates": [
+        77.69712,
+        12.97563
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914073"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123914080",
+      "refs": [
+        "wd:Q123914080"
+      ],
+      "name": "Agara",
+      "alternateNames": [],
+      "coordinates": [
+        77.64359,
+        12.92053
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914080"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123914096",
+      "refs": [
+        "wd:Q123914096"
+      ],
+      "name": "Sarasvathi Nagara",
+      "alternateNames": [],
+      "coordinates": [
+        77.68559,
+        12.99375
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123914096"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123965179",
+      "refs": [
+        "wd:Q123965179"
+      ],
+      "name": "Kodibeesanahalli",
+      "alternateNames": [],
+      "coordinates": [
+        77.6981,
+        12.94504
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965179"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125292393",
+      "refs": [
+        "wd:Q125292393"
+      ],
+      "name": "National Military School",
+      "alternateNames": [],
+      "coordinates": [
+        77.60704,
+        12.96443
+      ],
+      "line": "BENGPINK",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BENGPINK",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292393"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125292398",
+      "refs": [
+        "wd:Q125292398"
+      ],
+      "name": "Cantonment Railway Station",
+      "alternateNames": [],
+      "coordinates": [
+        77.60606,
+        12.99142
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292398"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q125292403",
+      "refs": [
+        "wd:Q125292403"
+      ],
+      "name": "Venkateshpura",
+      "alternateNames": [],
+      "coordinates": [
+        77.61789,
+        13.01757
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125292403"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q126209138",
+      "refs": [
+        "wd:Q126209138"
+      ],
+      "name": "Hebbala",
+      "alternateNames": [],
+      "coordinates": [
+        77.592666,
+        13.044287
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126209138"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

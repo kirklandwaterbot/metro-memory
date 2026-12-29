@@ -335,24 +335,45 @@
         "latest": "2026-12-31",
         "precision": "year"
       },
-      "webAnnounced": null,
-      "expected": {
-        "raw": "2026",
-        "source": "wikidata",
-        "date": "2026-01-01",
-        "latest": "2026-12-31",
-        "precision": "year"
+      "webAnnounced": {
+        "raw": "2027-01",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-01-31",
+        "precision": "month"
       },
-      "dateHistory": [],
-      "status": "due",
-      "statusReason": "opening window started 2026-01-01",
+      "expected": {
+        "raw": "2027-01",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-01-31",
+        "precision": "month"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-29",
+          "from": "2026",
+          "to": "2027-01",
+          "source": "web"
+        }
+      ],
+      "status": "scheduled",
+      "statusReason": "expected 2027-01",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q16413573"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-29",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027-01",
+        "url": "https://en.apa.az/infrastructure/baku-metro-plans-to-open-20-september-station-in-first-half-of-2027-539354",
+        "tier": 3,
+        "quote": "\"The 20 September station, currently under construction on the Purple Line of Baku Metro, is scheduled to open in the first half of next year\""
+      },
       "firstSeen": "2026-12-28",
       "promotedOn": null,
       "featureId": null
