@@ -43,7 +43,7 @@ import { CITY_COORDINATES } from '@/lib/cityCoordinates'
 import { formatDisplayCountryLabel } from '@/lib/countryNameDisplay'
 import { getCountryCodeFromSlug, getFlagEmojiFromCountryCode } from '@/lib/countryFlags'
 import { GLOBAL_ACHIEVEMENTS } from '@/lib/globalAchievements'
-import { resolveI18nLocaleCode } from '@/lib/i18n'
+import { normalizeLanguageCode } from '@/lib/i18n'
 import {
   UNAVAILABLE_CITY_ACCESS_EVENT,
   isPreviewUnlockableCity,
@@ -1146,14 +1146,23 @@ const SearcheableCitiesList = ({
 
   const achievementFuse = useMemo(
     () =>
-      new Fuse(combinedAchievementCatalog, {
-        keys: ['cityName', 'title', 'description', 'slug', 'continent', 'country'],
+      new Fuse(combinedAchievementCatalog.map((entry) => {
+        const localized = formatAchievementDisplayMeta(entry, settings.language)
+        return {
+          ...entry,
+          localizedName: localized.cityName,
+          localizedTitle: localized.title,
+          localizedDescription: localized.description,
+        }
+      }), {
+        keys: ['cityName', 'title', 'description', 'slug', 'continent', 'country',
+          'localizedName', 'localizedTitle', 'localizedDescription'],
         minMatchCharLength: 1,
         threshold: 0.35,
         distance: 100,
         ignoreLocation: true,
       }),
-    [combinedAchievementCatalog],
+    [combinedAchievementCatalog, settings.language],
   )
 
   const computeCityProgress = useCallback(() => {
@@ -3173,7 +3182,7 @@ const SearcheableCitiesList = ({
       {shouldShowContinentNav && (
         <>
           <nav
-            aria-label="Continent shortcuts"
+            aria-label={t('mapContinentLinks')}
             className={classNames(
               'fixed right-0 top-0 bottom-0 z-50 hidden w-64 bg-white/80 backdrop-blur-md transition-transform duration-300 dark:bg-zinc-900/80 lg:flex lg:flex-col border-l border-zinc-200 dark:border-zinc-800',
               continentNavOpen
@@ -3195,7 +3204,7 @@ const SearcheableCitiesList = ({
                 activeTab === 'achievements'
                   ? formatAchievementContinentLabel(continent, t)
                   : continent === 'Favorites'
-                    ? t('favoriteCities') || 'Favorite Cities'
+                    ? t('mapFavorites')
                     : CONTINENT_LABEL_KEYS[continent] !== undefined
                       ? t(CONTINENT_LABEL_KEYS[continent])
                       : continent
@@ -3697,7 +3706,7 @@ const SearcheableCitiesList = ({
                 )}
               >
                 {showFavoritesOnly ? <MdFavorite className="h-5 w-5" /> : <MdFavoriteBorder className="h-5 w-5" />}
-                <span className="sr-only">Favorites</span>
+                <span className="sr-only">{t('mapFavorites')}</span>
               </button>
               <button
                 type="button"
@@ -3808,7 +3817,7 @@ const SearcheableCitiesList = ({
                 const cityGrid = renderCountryGroups(continent, cities)
                 const translatedContinent =
                   continent === 'Favorites'
-                    ? t('favoriteCities') || 'Favorite Cities'
+                    ? t('mapFavorites')
                     : CONTINENT_LABEL_KEYS[continent] !== undefined
                       ? t(CONTINENT_LABEL_KEYS[continent])
                       : continent
@@ -4426,7 +4435,7 @@ const Achievements = ({
     const formatAchievementDate = (timestamp: number) => {
       if (!timestamp) return ''
       try {
-        return new Intl.DateTimeFormat(resolveI18nLocaleCode(language), {
+        return new Intl.DateTimeFormat(normalizeLanguageCode(language) ?? 'en', {
           dateStyle: 'medium',
           timeStyle: 'short',
           timeZone: timezone,

@@ -6222,7 +6222,7 @@ function GamePageContent({
                 onClick={() => void copyMapCoords()}
                 className="flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left text-xs font-medium text-zinc-900 transition hover:bg-zinc-100 dark:text-zinc-100 dark:hover:bg-zinc-800"
               >
-                <span>Copy coords</span>
+                <span>{t('mapCopyCoordinates')}</span>
                 <span className="ml-3 text-[10px] text-zinc-500 dark:text-zinc-400">
                   {mapCoordsMenu.lat.toFixed(4)}, {mapCoordsMenu.lng.toFixed(4)}
                 </span>
@@ -6269,8 +6269,8 @@ function GamePageContent({
                 })
               }
               className="flex h-10 w-10 items-center justify-center border-b border-zinc-200/80 bg-transparent text-zinc-700 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:border-zinc-700/80 dark:text-zinc-100 dark:hover:bg-zinc-800/80"
-              aria-label="Reset orientation"
-              title="Reset orientation"
+              aria-label={t('mapResetOrientation')}
+              title={t('mapResetOrientation')}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -6338,8 +6338,8 @@ function GamePageContent({
                 })
               }}
               className="flex h-10 w-10 items-center justify-center border-b border-zinc-200/80 bg-transparent text-zinc-700 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:border-zinc-700/80 dark:text-zinc-100 dark:hover:bg-zinc-800/80"
-              aria-label="Reset zoom"
-              title="Reset zoom"
+              aria-label={t('mapResetZoom')}
+              title={t('mapResetZoom')}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -6354,7 +6354,7 @@ function GamePageContent({
               type="button"
               onClick={() => map.zoomIn()}
               className="flex h-10 w-10 items-center justify-center border-b border-zinc-200/80 bg-transparent text-lg font-semibold text-zinc-700 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:border-zinc-700/80 dark:text-zinc-100 dark:hover:bg-zinc-800/80"
-              aria-label="Zoom in"
+              aria-label={t('mapZoomIn')}
             >
               +
             </button>
@@ -6362,7 +6362,7 @@ function GamePageContent({
               type="button"
               onClick={() => map.zoomOut()}
               className="flex h-10 w-10 items-center justify-center border-b border-zinc-200/80 bg-transparent text-lg font-semibold text-zinc-700 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:border-zinc-700/80 dark:text-zinc-100 dark:hover:bg-zinc-800/80"
-              aria-label="Zoom out"
+              aria-label={t('mapZoomOut')}
             >
               -
             </button>
@@ -6371,15 +6371,15 @@ function GamePageContent({
               onClick={() => void handleOfflineDownload()}
               disabled={offlineDownloadStatus === 'downloading'}
               className="flex h-10 w-10 items-center justify-center bg-transparent text-zinc-700 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] disabled:cursor-wait disabled:opacity-60 dark:text-zinc-100 dark:hover:bg-zinc-800/80"
-              aria-label="Download city for offline use"
+              aria-label={t('mapDownload')}
               title={
                 offlineDownloadStatus === 'downloaded'
-                  ? 'Downloaded for offline use. Click to update'
+                  ? t('mapDownloaded')
                   : offlineDownloadStatus === 'downloading'
-                    ? 'Downloading for offline use…'
+                    ? t('mapDownloading')
                     : offlineDownloadStatus === 'error'
-                      ? `Download failed${offlineDownloadError ? `: ${offlineDownloadError}` : ''}. Try again`
-                      : 'Download city for offline use'
+                      ? [t('mapDownloadError'), offlineDownloadError].filter(Boolean).join(' ')
+                      : t('mapDownload')
               }
             >
               {offlineDownloadStatus === 'downloading' ? (
@@ -6416,7 +6416,7 @@ function GamePageContent({
                 type="button"
                 onClick={() => setMobileSidebarOpen((open) => !open)}
                 className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-3 text-sm font-semibold text-zinc-700 shadow-lg transition hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700 lg:hidden shrink-0"
-                aria-label={`${mobileSidebarOpen ? 'Hide sidebar' : 'Show sidebar'} (${foundStationKeys.size} found)`}
+                aria-label={`${mobileSidebarOpen ? t('mapHideSidebar') : t('mapShowSidebar')} (${foundStationKeys.size} ${t('stationsFound')})`}
               >
                 <span className="flex flex-col items-start leading-none">
                   <span className="text-sm font-bold">{foundStationKeys.size}</span>
@@ -6537,12 +6537,12 @@ function GamePageContent({
                   type="button"
                   onClick={() => void shareCustomMap()}
                   className="group inline-flex h-12 min-w-[3rem] items-center justify-center overflow-hidden rounded-full bg-white px-3 text-zinc-700 shadow-lg transition hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700"
-                  aria-label="Share custom map"
-                  title="Share custom map"
+                  aria-label={t('mapShareCustom')}
+                  title={t('mapShareCustom')}
                 >
                   <MdShare className="h-5 w-5 shrink-0" aria-hidden="true" />
-                  <ControlHoverLabel>Share custom map</ControlHoverLabel>
-                  <span className="sr-only">Share custom map</span>
+                  <ControlHoverLabel>{t('mapShareCustom')}</ControlHoverLabel>
+                  <span className="sr-only">{t('mapShareCustom')}</span>
                 </button>
               ) : null}
 
@@ -6574,7 +6574,7 @@ function GamePageContent({
             type="button"
             onClick={() => setSidebarOpen((open) => !open)}
             className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-zinc-700 shadow-lg transition hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700"
-            aria-label={sidebarOpen ? 'Hide sidebar' : 'Show sidebar'}
+            aria-label={sidebarOpen ? t('mapHideSidebar') : t('mapShowSidebar')}
           >
             {sidebarOpen ? '<' : '>'}
           </button>
@@ -6582,7 +6582,7 @@ function GamePageContent({
             <button
               type="button"
               onClick={scrollSidebarToTop}
-              aria-label="Back to top"
+              aria-label={t('mapBackTop')}
               className={`flex h-10 w-10 items-center justify-center rounded-full bg-white text-zinc-700 shadow-lg transition hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700 ${
                 sidebarScrolled ? 'opacity-100' : 'opacity-0 pointer-events-none translate-y-2'
               }`}
@@ -6646,7 +6646,7 @@ function GamePageContent({
                   type="button"
                   onClick={() => setMobileSidebarOpen(false)}
                   className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-zinc-100 text-zinc-600 transition hover:bg-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
-                  aria-label="Hide sidebar"
+                  aria-label={t('mapHideSidebar')}
                 >
                   <svg
                     viewBox="0 0 24 24"
