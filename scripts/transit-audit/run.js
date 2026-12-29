@@ -21,7 +21,18 @@ function source(slug, rel) {
   const tracks = readJson('data-sources/' + slug + '/osm-relation-tracks.json')
   const lines = inventory(data.features, meta, spec, tracks)
   if (!lines.length) throw Error('No mapped stations')
-  return { lines, q: query(lines, bboxOfFeatures(data.features)) }
+  const bbox = bboxOfFeatures(data.features)
+  const pinned = lines.filter(l => l.ids.size)
+  const rest = lines.filter(l => !l.ids.size)
+  const queries = []
+  if (lines.length > 45 && pinned.length) queries.push(query(pinned, bbox, true))
+  const remaining = queries.length ? rest : lines
+  const large = (bbox[2] - bbox[0]) * (bbox[3] - bbox[1]) > 0.55
+  const size = large ? 45 : remaining.length || 1
+  for (let i = 0; i < remaining.length; i += size) {
+    queries.push(query(remaining.slice(i, i + size), bbox))
+  }
+  return { lines, queries }
 }
 
 function safe(value) {
@@ -41,6 +52,7 @@ function summary(results) {
       rows.push('Scan unavailable — ' + safe(r.error))
       continue
     }
+    if (r.errors?.length) rows.push('Partial coverage — ' + safe(r.errors.join(' / ')))
     rows.push(r.compared + ' lines compared, ' + r.skipped.length + ' unmatched or incomplete.')
     for (const f of r.findings.slice(0, 25)) {
       const link = f.node ? 'node/' + Number(f.node) : 'relation/' + Number(f.relation)
@@ -62,10 +74,31 @@ async function main() {
     if (results.length) await sleep(3000)
     console.log('Checking ' + slug)
     try {
-      const { lines, q } = source(slug, map[slug])
-      const json = await queryOverpass(q, { retries: 2, deadline: Date.now() + 110000 })
-      const result = compare(lines, json)
-      results.push({ slug, osmTimestamp: json.osm3s?.timestamp_osm_base, ...result })
+      const { lines, queries } = source(slug, map[slug])
+      const elements = new Map()
+      const errors = []
+      const timestamps = []
+      const deadline = Date.now() + 115000
+      for (const [i, q] of queries.entries()) {
+        if (i) await sleep(3000)
+        try {
+          const json = await queryOverpass(q, { retries: 2, deadline: Math.min(deadline, Date.now() + 65000) })
+          if (json.remark || !json.elements?.length) throw Error('Empty or partial response')
+          timestamps.push(json.osm3s?.timestamp_osm_base)
+          for (const el of json.elements) elements.set(el.type + el.id, el)
+        } catch (error) {
+          errors.push(error.message)
+        }
+      }
+      if (!elements.size) throw Error(errors.join(' / '))
+      // A failed shard can hide service variants. Suppress negative evidence.
+      const result = compare(lines, { elements: [...elements.values()] })
+      if (errors.length) {
+        result.findings = result.findings.filter(f => !['Missing route relation', 'Stop absent from route', 'Possible new route', 'Route mismatch'].includes(f.kind))
+        console.log('::warning::' + slug + ' — partial coverage')
+      }
+      console.log(slug + ' — ' + result.compared + ' compared, ' + result.skipped.length + ' skipped')
+      results.push({ slug, timestamps, errors, ...result })
       if (result.findings.length) console.log('::warning::' + slug + ' — ' + result.findings.length + ' transit changes to review')
     } catch (err) {
       results.push({ slug, error: err.message })

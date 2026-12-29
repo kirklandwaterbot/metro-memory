@@ -6,6 +6,15 @@ const modes = 'subway|tram|light_rail|monorail|funicular|train'
 const rail = new RegExp('^(' + modes + ')$')
 const valid = xy => Array.isArray(xy) && xy.length >= 2 && xy.slice(0, 2).every(Number.isFinite)
 
+// Compare accented Korean syllables before NFKD decomposes the station suffix.
+function aliases(names) {
+  const variants = names.flatMap(name => {
+    const base = name.normalize('NFC').replace(/역$/u, '').replace(/,\s*[A-Z]{2}$/, '')
+    return [name, base, base.replace(/\bSt\.?$/i, 'Street'), base.replace(/^St\. /, 'Saint ')]
+  })
+  return keysForNames(variants)
+}
+
 function inventory(features, lines, spec, tracks) {
   const map = new Map()
   for (const { properties: p, geometry } of features) {
@@ -21,12 +30,12 @@ function inventory(features, lines, spec, tracks) {
       const name = lines?.[id]?.name || rule?.name || id
       map.set(id, { id, name, ref: normalizeLineText(name), ids, stops: [] })
     }
-    map.get(id).stops.push({ name: p.name, order: p.order, keys: stationKeys(p), xy: geometry.coordinates })
+    map.get(id).stops.push({ name: p.name, order: p.order, keys: new Set([...stationKeys(p), ...aliases([p.name])]), xy: geometry.coordinates })
   }
   return [...map.values()]
 }
 
-function query(lines, bbox) {
+function query(lines, bbox, pinnedOnly = false) {
   const [s, w, n, e] = bbox
   const ids = [...new Set(lines.flatMap(l => [...l.ids]))].filter(Number.isSafeInteger)
   const filter = '["type"="route"]["route"~"^(' + modes + ')$"]'
@@ -44,32 +53,44 @@ function query(lines, bbox) {
     ? '(' + [...samples].join('') + ')->.anchors; rel(bn.anchors)' + filter
     : 'rel' + filter + '(' + bbox.join(',') + ')'
   const pinned = ids.length ? 'rel(id:' + ids.join(',') + ');' : ''
-  return '[out:json][timeout:50];' + source + '->.local;(.local;' + pinned + ')->.routes;' +
+  const select = pinnedOnly ? '(' + pinned + ')' : source + '->.local;(.local;' + pinned + ')'
+  return '[out:json][timeout:50];' + select + '->.routes;' +
     '.routes out body; (node(r.routes:"stop");node(r.routes:"stop_entry_only");' +
-    'node(r.routes:"stop_exit_only");node(r.routes:""););out body;'
+    'node(r.routes:"stop_exit_only");node(r.routes:"");node(r.routes:"platform");' +
+    'way(r.routes:"platform"););out center;'
 }
 
 function parse(json) {
   if (json?.remark || !json?.elements?.length) throw Error('Empty or partial Overpass response')
-  const nodes = new Map(json.elements.filter(x => x.type === 'node').map(x => [x.id, x]))
+  const objects = new Map(json.elements.map(x => [x.type + x.id, x]))
   const routes = []
   for (const { type, id, members, tags } of json.elements) {
     if (type !== 'relation' || !rail.test(tags?.route) || stateOf(tags) !== 'operational') continue
     const stops = []
     let complete = true
-    for (const m of members || []) {
-      if (!/^stop(_entry_only|_exit_only)?$/.test(m.role) && !(m.type === 'node' && !m.role)) continue
-      const node = m.type === 'node' && nodes.get(m.ref)
+    const platforms = new Map()
+    const entries = members || []
+    for (const [i, m] of entries.entries()) {
+      if (m.role === 'platform') platforms.set(i, objects.get(m.type + m.ref))
+    }
+    const platformOnly = platforms.size && !entries.some(m => m.role?.startsWith('stop'))
+    for (const [i, m] of entries.entries()) {
+      if (platformOnly ? m.role !== 'platform' :
+        !/^stop(_entry_only|_exit_only)?$/.test(m.role) && !(m.type === 'node' && !m.role)) continue
+      let node = objects.get(m.type + m.ref)
+      if (node && !node.tags?.name && m.role === 'stop' && platforms.get(i + 1)?.tags?.name) {
+        node = platforms.get(i + 1)
+      }
       const t = node?.tags || {}
       if (!m.role && node && !/^(station|stop|halt|tram_stop)$/.test(t.railway)) continue
-      const xy = [node?.lon, node?.lat]
+      const xy = [node?.lon ?? node?.center?.lon, node?.lat ?? node?.center?.lat]
       const names = Object.entries(t).filter(([k]) => /^(name(:.+)?|alt_name|official_name|short_name)$/.test(k))
         .flatMap(([, value]) => value.split(';')).filter(Boolean)
       if (!names.length || !valid(xy)) {
         complete = false
         continue
       }
-      if (stateOf(t) === 'operational') stops.push({ name: t.name || names[0], xy, keys: keysForNames(names), node: m.ref })
+      if (stateOf(t) === 'operational') stops.push({ name: t.name || names[0], xy, keys: aliases(names), node: node.type === 'node' ? node.id : undefined })
     }
     routes.push({ id, tags, stops, complete: complete && stops.length >= 2 })
   }
@@ -82,8 +103,10 @@ function nearest(stop, candidates) {
   let best
   for (const candidate of candidates) {
     if (Math.abs(stop.xy[1] - candidate.xy[1]) > 0.019) continue
-    const same = namesOverlap(stop.keys, candidate.keys)
     const distance = haversine(stop.xy, candidate.xy)
+    const same = namesOverlap(stop.keys, candidate.keys) || (distance < 350 && /, [A-Z]{2}$/.test(candidate.name) &&
+      [...stop.keys].some(a => a.length >= 5 && [...candidate.keys].some(b =>
+        b.length >= 5 && (a.startsWith(b + ' ') || b.startsWith(a + ' ')))))
     if (distance > (same ? 2000 : 85)) continue
     const score = distance + (same ? 0 : 2100)
     if (!best || score < best.score) best = { candidate, score, same, distance }
@@ -173,6 +196,8 @@ function compare(lines, json) {
   }
   for (const r of unknown) {
     const ref = normalizeLineText(r.tags.ref)
+    // Intercity refs often identify individual trains, not the service.
+    if (r.tags.route === 'train' && /^\d+$/.test(ref)) continue
     if (!ref || !networks.has(network(r)) || lines.some(l => l.ref === ref)) continue
     if (routes.some(other => !unknown.includes(other) && network(other) === network(r) && normalizeLineText(other.tags.ref) === ref)) continue
     if (r.stops.length < 3 || !r.stops.some(s => lines.some(l => nearest(s, l.stops)))) continue

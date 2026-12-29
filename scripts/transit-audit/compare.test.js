@@ -45,7 +45,22 @@ test('rotation covers the full list and reports escape external text', () => {
   assert.doesNotMatch(summary([{ slug: 'x', error: '<img> @person' }]), /<img>|@person/)
 })
 test('Adana uses its curated relation IDs', () => {
-  const { q, lines } = source('adana', 'europe/turkey/adana')
+  const { queries: [q], lines } = source('adana', 'europe/turkey/adana')
   assert.equal(lines.length, 1)
   assert.match(q, /rel\(id:7838816,7838817\)/)
+})
+
+test('Korean station suffix and US state abbreviations', () => {
+  const local = inventory(['Puhŭng (부흥)', 'Windsor, CT', 'Philadelphia, PA'].map((name, i) => ({
+    properties: { name, line: 'A' }, geometry: { coordinates: [0, (i + 1) / 100] },
+  })), { A: { name: '1' } })
+  const elements = [node(1, '부흥역'), node(2, 'Windsor'), node(3, 'Philadelphia 30th Street Station'), route(5, [1, 2, 3])]
+  assert.deepEqual(compare(local, { elements }), { compared: 1, skipped: [], findings: [] })
+})
+test('named platforms can supply missing stop names', () => {
+  const unnamed = { ...nodes[0], tags: {} }
+  const r = route(10, [1, 2, 3, 4, 5])
+  r.members.splice(1, 0, { type: 'way', ref: 20, role: 'platform' })
+  const platform = { type: 'way', id: 20, center: { lon: 0, lat: 0.01 }, tags: { name: 'Stop 1' } }
+  assert.deepEqual(scan(r, unnamed, platform), { compared: 1, skipped: [], findings: [] })
 })
