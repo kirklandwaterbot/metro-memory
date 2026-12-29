@@ -1060,7 +1060,7 @@ const CityStatsPanel = ({
     if (!stats || stats.timeline.length === 0) {
       return (
         <p className="text-sm text-zinc-600 dark:text-zinc-400">
-          No timestamped stations yet. Play the city to start building your history.
+          {t('noStationHistory')}
         </p>
       )
     }
@@ -1131,7 +1131,7 @@ const CityStatsPanel = ({
             event.stopPropagation()
             onNavigatePrevious()
           }}
-          aria-label="View previous city stats"
+          aria-label={t('prevStats')}
         >
           &lt;
         </button>
@@ -1144,7 +1144,7 @@ const CityStatsPanel = ({
             event.stopPropagation()
             onNavigateNext()
           }}
-          aria-label="View next city stats"
+          aria-label={t('nextStats')}
         >
           &gt;
         </button>

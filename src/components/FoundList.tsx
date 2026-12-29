@@ -545,8 +545,8 @@ const FoundList = ({
           />
           <button
             type="button"
-            aria-label="Show found station search history"
-            title="Show found station search history"
+            aria-label={t('showHistory')}
+            title={t('showHistory')}
             disabled={disabled}
             onMouseDown={(event) => event.preventDefault()}
             onClick={() => setSearchHistoryOpen((prev) => !prev)}
@@ -558,13 +558,13 @@ const FoundList = ({
             <div className="absolute right-0 top-full z-50 mt-2 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-zinc-800 dark:bg-zinc-950">
               <div className="flex items-center justify-between border-b border-zinc-200 px-4 py-3 dark:border-zinc-800">
                 <p className="text-sm font-black text-zinc-950 dark:text-zinc-50">
-                  Search history
+                  {t('searchHistory')}
                 </p>
                 <button
                   type="button"
                   onClick={() => setSearchHistoryOpen(false)}
-                  aria-label="Close found station search history"
-                  title="Close found station search history"
+                  aria-label={t('hideHistory')}
+                  title={t('hideHistory')}
                   className="flex h-8 w-8 items-center justify-center rounded-full text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
                 >
                   <MdClose className="h-5 w-5" aria-hidden="true" />
@@ -576,7 +576,7 @@ const FoundList = ({
               >
                 {searchHistory.length === 0 ? (
                   <p className="rounded-xl border border-dashed border-zinc-300 p-4 text-sm text-zinc-600 dark:border-zinc-700 dark:text-zinc-400">
-                    No searches yet.
+                    {t('noHistory')}
                   </p>
                 ) : (
                   <div className="space-y-2">
