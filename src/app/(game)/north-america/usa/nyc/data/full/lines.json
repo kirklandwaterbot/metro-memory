@@ -240,7 +240,12 @@
     "backgroundColor": "#0442A0",
     "textColor": "#000000",
     "order": 30,
-    "icon": "north-america/usa/nyc/NewYorkSubwayPATHHob33.png"
+    "badgeLabel": "HOB–33",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.85,
+    "badgeBackgroundColor": "#0082C6",
+    "badgeTextColor": "#FFFFFF"
   },
   "NewYorkSubwayPATHHobwtc": {
     "name": "HOB-WTC",
@@ -248,7 +253,12 @@
     "backgroundColor": "#336100",
     "textColor": "#000000",
     "order": 31,
-    "icon": "north-america/usa/nyc/NewYorkSubwayPATHHobwtc.png"
+    "badgeLabel": "HOB–WTC",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.6,
+    "badgeBackgroundColor": "#65C100",
+    "badgeTextColor": "#000000"
   },
   "NewYorkSubwayPATHJsq33": {
     "name": "JSQ-33",
@@ -256,7 +266,12 @@
     "backgroundColor": "#804D00",
     "textColor": "#000000",
     "order": 32,
-    "icon": "north-america/usa/nyc/NewYorkSubwayPATHJsq33.png"
+    "badgeLabel": "JSQ–33",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.75,
+    "badgeBackgroundColor": "#FF9900",
+    "badgeTextColor": "#000000"
   },
   "NewYorkSubwayPATHNwkwtc": {
     "name": "NWK-WTC",
@@ -264,7 +279,12 @@
     "backgroundColor": "#701A15",
     "textColor": "#ffffff",
     "order": 34,
-    "icon": "north-america/usa/nyc/NewYorkSubwayPATHNwkwtc.png"
+    "badgeLabel": "NWK–WTC",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.72,
+    "badgeBackgroundColor": "#D93A30",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRBabylon": {
     "name": "LIRR Babylon",
@@ -724,12 +744,11 @@
     "backgroundColor": "#A2BD55",
     "textColor": "#006194",
     "order": 77,
+    "icon": "north-america/usa/nyc/commons-NJTLRGlassboroCamden.png",
     "badgeLabel": "Glassboro–Camden",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 6.05,
-    "badgeBackgroundColor": "#A2BD55",
-    "badgeTextColor": "#006194"
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.92
   },
   "AirTrainEWR": {
     "name": "EWR Airtrain",
@@ -737,7 +756,12 @@
     "backgroundColor": "#6F032A",
     "textColor": "#FFFFFF",
     "order": 78,
-    "icon": "north-america/usa/nyc/AirTrainEWR.png"
+    "badgeLabel": "Newark",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.8,
+    "badgeBackgroundColor": "#C6014B",
+    "badgeTextColor": "#FFFFFF"
   },
   "AirTrainJFKHowardBeach": {
     "name": "AirTrain JFK – Howard Beach",
@@ -745,7 +769,12 @@
     "backgroundColor": "#005630",
     "textColor": "#FFFFFF",
     "order": 79,
-    "icon": "north-america/usa/nyc/AirTrainJFKHowardBeach.png"
+    "badgeLabel": "Howard Beach",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.85,
+    "badgeBackgroundColor": "#049052",
+    "badgeTextColor": "#FFFFFF"
   },
   "AirTrainJFKJamaica": {
     "name": "AirTrain JFK – Jamaica",
@@ -753,7 +782,12 @@
     "backgroundColor": "#831F23",
     "textColor": "#FFFFFF",
     "order": 80,
-    "icon": "north-america/usa/nyc/AirTrainJFKJamaica.png"
+    "badgeLabel": "Jamaica",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 2.88,
+    "badgeBackgroundColor": "#EE3E34",
+    "badgeTextColor": "#FFFFFF"
   },
   "AirTrainJFKAllTerminals": {
     "name": "AirTrain JFK – All Terminals Loop",
@@ -761,7 +795,12 @@
     "backgroundColor": "#8B6515",
     "textColor": "#000000",
     "order": 81,
-    "icon": "north-america/usa/nyc/AirTrainJFKAllTerminals.png"
+    "badgeLabel": "All Terminals",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.25,
+    "badgeBackgroundColor": "#FEC422",
+    "badgeTextColor": "#000000"
   },
   "IBX": {
     "name": "IBX",
@@ -803,7 +842,12 @@
     "backgroundColor": "#800000",
     "textColor": "#000000",
     "order": 85,
-    "icon": "north-america/usa/nyc/RIOCRooseveltIslandTram.png"
+    "badgeLabel": "Roosevelt Island",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.02,
+    "badgeBackgroundColor": "#FF0000",
+    "badgeTextColor": "#000000"
   },
   "NJTLackawannaCutOff": {
     "name": "NJT Lackawanna Cut-Off",
@@ -823,7 +867,11 @@
     "color": "#04507C",
     "backgroundColor": "#04507C",
     "textColor": "#FFFFFF",
-    "icon": "north-america/usa/nyc/Amtrak.png",
-    "order": 90
+    "icon": "north-america/usa/nyc/commons-Amtrak.png",
+    "order": 90,
+    "badgeLabel": "Amtrak",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.391
   }
 }
