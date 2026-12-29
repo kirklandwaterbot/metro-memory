@@ -294,8 +294,8 @@ const LineBadge = ({
           paddingInline: fitText ? Math.round(renderedHeight * 0.25) : undefined,
           height: renderedHeight,
           borderRadius: renderedRadius,
-          backgroundColor: line?.backgroundColor || line?.color || '#71717a',
-          color: line?.textColor || '#ffffff',
+          backgroundColor: line?.badgeBackgroundColor || line?.backgroundColor || line?.color || '#71717a',
+          color: line?.badgeTextColor || line?.textColor || '#ffffff',
           fontSize,
           whiteSpace: 'nowrap',
         }}

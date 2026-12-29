@@ -43,6 +43,8 @@ export interface Line {
   backgroundColor: string
   textColor: string
   badgeLabel?: string
+  badgeBackgroundColor?: string
+  badgeTextColor?: string
   badgeShape?: 'circle' | 'capsule' | 'square' | 'wide' | 'diamond'
   badgeFit?: 'contain' | 'cover'
   badgeAspectRatio?: number

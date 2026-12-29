@@ -5,11 +5,12 @@
     "backgroundColor": "#1D5122",
     "textColor": "#FFFFFF",
     "order": 35,
-    "icon": "north-america/usa/nyc/commons-LIRRBabylon.png",
     "badgeLabel": "Babylon",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.85,
+    "badgeBackgroundColor": "#36943F",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRBelmont": {
     "name": "Belmont Park",
@@ -20,7 +21,9 @@
     "badgeLabel": "Belmont Park",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 4.36
+    "badgeAspectRatio": 4.41,
+    "badgeBackgroundColor": "#60269E",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRAtlantic": {
     "name": "LIRR Atlantic",
@@ -28,11 +31,12 @@
     "backgroundColor": "#999999",
     "textColor": "#FFFFFF",
     "order": 37.5,
-    "icon": "north-america/usa/nyc/commons-LIRRAtlantic.png",
     "badgeLabel": "Atlantic",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.78,
+    "badgeBackgroundColor": "#999999",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRFarRockaway": {
     "name": "LIRR Far Rockaway",
@@ -40,11 +44,12 @@
     "backgroundColor": "#4D3427",
     "textColor": "#FFFFFF",
     "order": 38,
-    "icon": "north-america/usa/nyc/commons-LIRRFarRockaway.png",
     "badgeLabel": "Far Rockaway",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 4.68,
+    "badgeBackgroundColor": "#8C5F47",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRGreenport": {
     "name": "LIRR Greenport",
@@ -55,7 +60,9 @@
     "badgeLabel": "Greenport",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.65
+    "badgeAspectRatio": 3.26,
+    "badgeBackgroundColor": "#A626AA",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRHempstead": {
     "name": "LIRR Hempstead",
@@ -63,11 +70,12 @@
     "backgroundColor": "#724D1D",
     "textColor": "#FFFFFF",
     "order": 40,
-    "icon": "north-america/usa/nyc/commons-LIRRHempstead.png",
     "badgeLabel": "Hempstead",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.71,
+    "badgeBackgroundColor": "#D18C36",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRLongBeach": {
     "name": "LIRR Long Beach",
@@ -75,11 +83,12 @@
     "backgroundColor": "#8C3C28",
     "textColor": "#FFFFFF",
     "order": 41,
-    "icon": "north-america/usa/nyc/commons-LIRRLongBeach.png",
     "badgeLabel": "Long Beach",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.96,
+    "badgeBackgroundColor": "#FF6E49",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRMontauk": {
     "name": "LIRR Montauk",
@@ -87,11 +96,12 @@
     "backgroundColor": "#00615C",
     "textColor": "#FFFFFF",
     "order": 42,
-    "icon": "north-america/usa/nyc/commons-LIRRMontauk.png",
     "badgeLabel": "Montauk",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.94,
+    "badgeBackgroundColor": "#00B2A9",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRROysterBay": {
     "name": "LIRR Oyster Bay",
@@ -99,11 +109,12 @@
     "backgroundColor": "#1D6429",
     "textColor": "#FFFFFF",
     "order": 43,
-    "icon": "north-america/usa/nyc/commons-LIRROysterBay.png",
     "badgeLabel": "Oyster Bay",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.69,
+    "badgeBackgroundColor": "#36B64B",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRPortJefferson": {
     "name": "LIRR Port Jefferson",
@@ -111,11 +122,12 @@
     "backgroundColor": "#00345E",
     "textColor": "#FFFFFF",
     "order": 44,
-    "icon": "north-america/usa/nyc/commons-LIRRPortJefferson.png",
     "badgeLabel": "Port Jefferson",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 4.65,
+    "badgeBackgroundColor": "#0060AC",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRPortWashington": {
     "name": "LIRR Port Washington",
@@ -123,11 +135,12 @@
     "backgroundColor": "#8A181F",
     "textColor": "#FFFFFF",
     "order": 45,
-    "icon": "north-america/usa/nyc/commons-LIRRPortWashington.png",
     "badgeLabel": "Port Washington",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 5.22,
+    "badgeBackgroundColor": "#FC2D3A",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRRonkonkoma": {
     "name": "LIRR Ronkonkoma",
@@ -135,11 +148,12 @@
     "backgroundColor": "#5B145D",
     "textColor": "#FFFFFF",
     "order": 46,
-    "icon": "north-america/usa/nyc/commons-LIRRRonkonkoma.png",
     "badgeLabel": "Ronkonkoma",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 4.18,
+    "badgeBackgroundColor": "#A626AA",
+    "badgeTextColor": "#FFFFFF"
   },
   "LIRRWestHempstead": {
     "name": "LIRR West Hempstead",
@@ -147,11 +161,12 @@
     "backgroundColor": "#165575",
     "textColor": "#FFFFFF",
     "order": 47,
-    "icon": "north-america/usa/nyc/commons-LIRRWestHempstead.png",
     "badgeLabel": "West Hempstead",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 5.32,
+    "badgeBackgroundColor": "#299BD6",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRHarlem": {
     "name": "MNRR Harlem",
@@ -159,11 +174,12 @@
     "backgroundColor": "#001F5B",
     "textColor": "#FFFFFF",
     "order": 49,
-    "icon": "north-america/usa/nyc/commons-MNRRHarlem.png",
     "badgeLabel": "Harlem",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.54,
+    "badgeBackgroundColor": "#0039A6",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRHudson": {
     "name": "MNRR Hudson",
@@ -171,11 +187,12 @@
     "backgroundColor": "#00551F",
     "textColor": "#FFFFFF",
     "order": 50,
-    "icon": "north-america/usa/nyc/commons-MNRRHudson.png",
     "badgeLabel": "Hudson",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.64,
+    "badgeBackgroundColor": "#009B3A",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRNewHaven": {
     "name": "MNRR New Haven",
@@ -183,11 +200,12 @@
     "backgroundColor": "#82001C",
     "textColor": "#FFFFFF",
     "order": 51,
-    "icon": "north-america/usa/nyc/commons-MNRRNewHaven.png",
     "badgeLabel": "New Haven",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.78,
+    "badgeBackgroundColor": "#EE0034",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRNewCanaan": {
     "name": "MNRR New Canaan",
@@ -195,11 +213,12 @@
     "backgroundColor": "#82001C",
     "textColor": "#FFFFFF",
     "order": 53,
-    "icon": "north-america/usa/nyc/commons-MNRRNewCanaan.png",
     "badgeLabel": "New Canaan",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 4.13,
+    "badgeBackgroundColor": "#EE0034",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRDanbury": {
     "name": "MNRR Danbury",
@@ -207,11 +226,12 @@
     "backgroundColor": "#82001C",
     "textColor": "#FFFFFF",
     "order": 54,
-    "icon": "north-america/usa/nyc/commons-MNRRDanbury.png",
     "badgeLabel": "Danbury",
     "badgeFit": "contain",
-    "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.85,
+    "badgeBackgroundColor": "#EE0034",
+    "badgeTextColor": "#FFFFFF"
   },
   "MNRRWaterbury": {
     "name": "MNRR Waterbury",
@@ -219,11 +239,12 @@
     "backgroundColor": "#82001C",
     "textColor": "#FFFFFF",
     "order": 55,
-    "icon": "north-america/usa/nyc/commons-MNRRWaterbury.png",
     "badgeLabel": "Waterbury",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.35,
+    "badgeBackgroundColor": "#EE0034",
+    "badgeTextColor": "#FFFFFF"
   },
   "NJTAtlanticCity": {
     "name": "NJT Atlantic City",
@@ -322,7 +343,9 @@
     "badgeLabel": "Meadowlands",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 4.37
+    "badgeAspectRatio": 4.48,
+    "badgeBackgroundColor": "#B7A673",
+    "badgeTextColor": "#000000"
   },
   "NJTPortJervis": {
     "name": "NJT Port Jervis",
@@ -330,11 +353,12 @@
     "backgroundColor": "#8C4200",
     "textColor": "#FFFFFF",
     "order": 69,
-    "icon": "north-america/usa/nyc/commons-NJTPortJervis.png",
     "badgeLabel": "Port Jervis",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 3.76,
+    "badgeBackgroundColor": "#FF7900",
+    "badgeTextColor": "#FFFFFF"
   },
   "CTRailShoreLineEast": {
     "name": "CTrail Shore Line East",
@@ -342,11 +366,12 @@
     "backgroundColor": "#832224",
     "textColor": "#000000",
     "order": 83,
-    "icon": "north-america/usa/nyc/commons-CTRailShoreLineEast.png",
     "badgeLabel": "Shore Line East",
     "badgeFit": "contain",
     "badgeShape": "wide",
-    "badgeAspectRatio": 3.957
+    "badgeAspectRatio": 5.21,
+    "badgeBackgroundColor": "#EF3C40",
+    "badgeTextColor": "#000000"
   },
   "CTRailHartfordLine": {
     "name": "CTrail Hartford Line",
@@ -354,9 +379,11 @@
     "backgroundColor": "#832224",
     "textColor": "#000000",
     "order": 84,
-    "icon": "north-america/usa/nyc/commons-CTRailHartfordLine.png",
-    "badgeLabel": "Hartford Line",
+    "badgeLabel": "Hartford",
     "badgeFit": "contain",
-    "badgeShape": "square"
+    "badgeShape": "capsule",
+    "badgeBackgroundColor": "#EF3C40",
+    "badgeTextColor": "#000000",
+    "badgeAspectRatio": 2.78
   }
 }
