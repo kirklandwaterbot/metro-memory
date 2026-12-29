@@ -10,6 +10,8 @@ import {
 } from '@/lib/missedGuesses'
 import { Dialog, Transition } from '@headlessui/react'
 import { FormEvent, Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import useTranslation from '@/hooks/useTranslation'
+import { useSettings } from '@/context/SettingsContext'
 import CloseButton from './CloseButton'
 
 type MissedGuessInputsModalProps = {
@@ -20,10 +22,10 @@ type MissedGuessInputsModalProps = {
   onClose: () => void
 }
 
-const formatTimestamp = (value: string) => {
+const formatTimestamp = (value: string, locale: string) => {
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return value
-  return date.toLocaleString()
+  return date.toLocaleString(locale)
 }
 
 type TopInput = { rawInput: string; normalizedInput: string; count: number; lastSeenAt: string }
@@ -38,6 +40,9 @@ export default function MissedGuessInputsModal({
   scope = 'all',
   onClose,
 }: MissedGuessInputsModalProps) {
+  const { t } = useTranslation()
+  const { settings } = useSettings()
+  const locale = settings.language === 'jp' ? 'ja' : settings.language
   const scopedCity = scope === 'city' ? city : undefined
   const [localEntries, setLocalEntries] = useState<MissedGuessEntry[]>([])
   // Live (everyone's) entries are kept separately from the local log, so a new
@@ -144,20 +149,17 @@ export default function MissedGuessInputsModal({
   }
 
   const statusText = (() => {
-    const where = scope === 'city' ? 'for this city' : 'across all cities'
     switch (liveStatus) {
       case 'ok':
-        return `Everyone's wrong guesses ${where} · updated ${lastLoadedAt ? lastLoadedAt.toLocaleTimeString() : 'just now'}`
+        return [t('missesShared'), lastLoadedAt?.toLocaleTimeString(locale)].filter(Boolean).join(' · ')
       case 'loading':
-        return `Loading everyone's wrong guesses ${where}…`
+        return t('missesLoading')
       case 'locked':
-        return `Only your own wrong guesses ${where} — unlock below to see other players'`
+        return t('missesLocal')
       case 'unavailable':
-        return `Only your own wrong guesses ${where} — the shared log isn't set up on this server`
+        return [t('missesLocal'), t('missesUnavailable')].join(' · ')
       default:
-        return liveEntries.length
-          ? `Couldn't refresh just now — showing the last loaded list ${where}`
-          : `Couldn't load other players' guesses — showing your own ${where}`
+        return liveEntries.length ? t('missesStale') : t('missesFailed')
     }
   })()
 
@@ -191,14 +193,14 @@ export default function MissedGuessInputsModal({
                 <div className="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-zinc-800">
                   <div className="min-w-0">
                     <Dialog.Title className="text-xl font-black text-zinc-950 dark:text-zinc-50">
-                      Missed guess inputs
+                      {t('missesTitle')}
                     </Dialog.Title>
                     <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
-                      {statusText}
+                      {scope === 'city' ? t('missesCity') : t('missesAll')} · {statusText}
                     </p>
                   </div>
                   <CloseButton
-                    ariaLabel="Close missed guess inputs"
+                    ariaLabel={t('closeLabel')}
                     onClick={onClose}
                     className="h-10 w-10 bg-zinc-100 text-zinc-600 hover:bg-zinc-200 focus:ring-zinc-300 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800 dark:focus:ring-zinc-700"
                   />
@@ -211,8 +213,7 @@ export default function MissedGuessInputsModal({
                       className="mb-5 rounded-2xl border border-amber-200 bg-amber-50 p-4 dark:border-amber-500/30 dark:bg-amber-500/10"
                     >
                       <p className="mb-3 text-sm font-bold text-amber-900 dark:text-amber-200">
-                        Enter the solutions password to see what other players typed. You
-                        only need to do this once per browser.
+                        {t('missesHint')}
                       </p>
                       <div className="flex gap-2">
                         <input
@@ -222,39 +223,39 @@ export default function MissedGuessInputsModal({
                             setUnlockPassword(event.target.value)
                             setUnlockError(false)
                           }}
-                          aria-label="Solutions password"
+                          aria-label={t('password')}
                           className="min-w-0 flex-1 rounded-full border border-amber-300 bg-white px-4 py-2 text-sm text-zinc-900 outline-none focus:ring-2 focus:ring-amber-400 dark:border-amber-500/40 dark:bg-zinc-950 dark:text-zinc-100"
                         />
                         <button
                           type="submit"
                           className="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-white transition hover:bg-amber-600"
                         >
-                          Unlock
+                      {t('unlock')}
                         </button>
                       </div>
                       {unlockError && (
                         <p className="mt-2 text-xs font-bold text-red-600 dark:text-red-300">
-                          That password didn&apos;t work.
+                      {t('incorrectPassword')}
                         </p>
                       )}
                     </form>
                   )}
                   {liveStatus === 'error' && (
                     <div className="mb-5 flex items-center justify-between gap-3 rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700 dark:border-red-500/30 dark:bg-red-500/10 dark:text-red-200">
-                      <span>The shared log didn&apos;t load. It retries every 30 seconds.</span>
+                      <span>{t('missesRetry')}</span>
                       <button
                         type="button"
                         onClick={() => void loadLive()}
                         className="shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold text-red-700 ring-1 ring-red-200 hover:bg-red-100 dark:bg-zinc-950 dark:text-red-200 dark:ring-red-500/30"
                       >
-                        Retry now
+                      {t('missesRefresh')}
                       </button>
                     </div>
                   )}
                   {topInputs.length > 0 && (
                     <div className="mb-5 rounded-2xl border border-zinc-200 bg-zinc-50 p-4 dark:border-zinc-800 dark:bg-zinc-900/70">
                       <p className="mb-3 text-sm font-black text-zinc-950 dark:text-zinc-50">
-                        Most common missed inputs
+                      {t('missesTop')}
                       </p>
                       <div className="flex flex-wrap gap-2">
                         {topInputs.slice(0, 15).map((entry) => (
@@ -270,9 +271,7 @@ export default function MissedGuessInputsModal({
                   )}
                   {entries.length === 0 ? (
                     <div className="rounded-2xl border border-dashed border-zinc-300 p-6 text-sm text-zinc-600 dark:border-zinc-700 dark:text-zinc-400">
-                      {scope === 'city'
-                        ? 'No missed guesses logged for this city yet.'
-                        : 'No missed guesses logged across all cities yet.'}
+                      {t('missesNone')}
                     </div>
                   ) : (
                     <div className="space-y-3">
@@ -287,7 +286,7 @@ export default function MissedGuessInputsModal({
                                 ❌ {entry.rawInput}
                                 {entry.mine && (
                                   <span className="ml-2 rounded-full bg-sky-100 px-2 py-0.5 align-middle text-[10px] font-black uppercase tracking-wide text-sky-700 dark:bg-sky-500/15 dark:text-sky-300">
-                                    You
+                      {t('missesYou')}
                                   </span>
                                 )}
                               </p>
@@ -298,11 +297,11 @@ export default function MissedGuessInputsModal({
                               )}
                             </div>
                             <p className="text-xs font-semibold text-zinc-500 dark:text-zinc-500">
-                              {formatTimestamp(entry.createdAt)}
+                              {formatTimestamp(entry.createdAt, locale)}
                             </p>
                           </div>
                           <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-500">
-                            Normalized: {entry.normalizedInput || 'empty'}
+                            {t('missesNormalized')} · {entry.normalizedInput || t('missesEmpty')}
                           </p>
                           {entry.suggestions.length > 0 && (
                             <div className="mt-3 flex flex-wrap gap-2">
@@ -336,14 +335,14 @@ export default function MissedGuessInputsModal({
                     }}
                     className="rounded-full px-4 py-2 text-sm font-bold text-red-600 transition hover:bg-red-50 dark:text-red-300 dark:hover:bg-red-500/10"
                   >
-                    {scope === 'city' ? 'Clear my log for this city' : 'Clear my local log'}
+                    {scope === 'city' ? t('missesClearCity') : t('missesClearLocal')}
                   </button>
                   <button
                     type="button"
                     onClick={() => void loadLive()}
                     className="rounded-full bg-zinc-100 px-4 py-2 text-sm font-bold text-zinc-700 transition hover:bg-zinc-200 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
                   >
-                    Refresh
+                      {t('missesRefresh')}
                   </button>
                 </div>
               </Dialog.Panel>
