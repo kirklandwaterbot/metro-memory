@@ -64,3 +64,11 @@ test('named platforms can supply missing stop names', () => {
   const platform = { type: 'way', id: 20, center: { lon: 0, lat: 0.01 }, tags: { name: 'Stop 1' } }
   assert.deepEqual(scan(r, unnamed, platform), { compared: 1, skipped: [], findings: [] })
 })
+
+test('NYC ordinals and abbreviated street names', () => {
+  const local = inventory(['86 St', 'Crown Hts - Utica Av', '14 St - Union Sq'].map((name, i) => ({
+    properties: { name, line: 'A' }, geometry: { coordinates: [0, (i + 1) / 100] },
+  })), { A: { name: '1' } })
+  const elements = [node(1, '86th Street'), node(2, 'Crown Heights–Utica Avenue'), node(3, '14th Street–Union Square'), route(5, [1, 2, 3])]
+  assert.deepEqual(compare(local, { elements }), { compared: 1, skipped: [], findings: [] })
+})

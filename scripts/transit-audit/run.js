@@ -82,7 +82,7 @@ async function main() {
       for (const [i, q] of queries.entries()) {
         if (i) await sleep(3000)
         try {
-          const json = await queryOverpass(q, { retries: 2, deadline: Math.min(deadline, Date.now() + 65000) })
+          const json = await queryOverpass(q, { retries: 3, deadline })
           if (json.remark || !json.elements?.length) throw Error('Empty or partial response')
           timestamps.push(json.osm3s?.timestamp_osm_base)
           for (const el of json.elements) elements.set(el.type + el.id, el)

@@ -7,10 +7,19 @@ const rail = new RegExp('^(' + modes + ')$')
 const valid = xy => Array.isArray(xy) && xy.length >= 2 && xy.slice(0, 2).every(Number.isFinite)
 
 // Compare accented Korean syllables before NFKD decomposes the station suffix.
+const expansions = {
+  av: 'avenue', ave: 'avenue', st: 'street', hts: 'heights', ctr: 'center',
+  sq: 'square', mt: 'mount', rd: 'road', blvd: 'boulevard', pkwy: 'parkway',
+  e: 'east', w: 'west', n: 'north', s: 'south', pl: 'place', jct: 'junction',
+  expy: 'expressway', ft: 'fort', pk: 'park',
+}
+
 function aliases(names) {
   const variants = names.flatMap(name => {
     const base = name.normalize('NFC').replace(/역$/u, '').replace(/,\s*[A-Z]{2}$/, '')
-    return [name, base, base.replace(/\bSt\.?$/i, 'Street'), base.replace(/^St\. /, 'Saint ')]
+    const expanded = base.toLowerCase().replace(/\b(\d+)(?:st|nd|rd|th)\b/g, '$1')
+      .replace(/\b[a-z]+\b/g, word => Object.hasOwn(expansions, word) ? expansions[word] : word)
+    return [name, base, expanded, base.replace(/\bSt\.?$/i, 'Street'), base.replace(/^St\. /, 'Saint ')]
   })
   return keysForNames(variants)
 }
@@ -55,9 +64,8 @@ function query(lines, bbox, pinnedOnly = false) {
   const pinned = ids.length ? 'rel(id:' + ids.join(',') + ');' : ''
   const select = pinnedOnly ? '(' + pinned + ')' : source + '->.local;(.local;' + pinned + ')'
   return '[out:json][timeout:50];' + select + '->.routes;' +
-    '.routes out body; (node(r.routes:"stop");node(r.routes:"stop_entry_only");' +
-    'node(r.routes:"stop_exit_only");node(r.routes:"");node(r.routes:"platform");' +
-    'way(r.routes:"platform"););out center;'
+    '.routes out body;node(r.routes);out body;' +
+    (lines.length <= 5 && !samples.size ? 'way(r.routes:"platform");out center;' : '')
 }
 
 function parse(json) {
