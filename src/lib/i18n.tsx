@@ -5796,7 +5796,7 @@ const ROSETTA_LANGUAGE_CODE_MAP = {
   ja: 'jp',
 } as const
 
-export const normalizeLanguageCode = (value?: string | null) => {
+export const normalizeLanguageCode = (value?: string | null): string | null => {
   if (typeof value !== 'string') {
     return null
   }
@@ -5809,7 +5809,7 @@ export const normalizeLanguageCode = (value?: string | null) => {
   return LEGACY_LANGUAGE_CODE_MAP[trimmed as keyof typeof LEGACY_LANGUAGE_CODE_MAP] ?? trimmed
 }
 
-export const resolveI18nLocaleCode = (value?: string | null) => {
+export const resolveI18nLocaleCode = (value?: string | null): string => {
   const normalized = normalizeLanguageCode(value)
   if (!normalized) {
     return 'en'
