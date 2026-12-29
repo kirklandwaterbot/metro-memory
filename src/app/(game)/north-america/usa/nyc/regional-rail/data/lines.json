@@ -316,7 +316,12 @@
     "backgroundColor": "#832224",
     "textColor": "#FFFFFF",
     "order": 65,
-    "icon": "north-america/usa/nyc/NJTPrinceton.svg"
+    "badgeLabel": "Princeton Shuttle",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.45,
+    "badgeBackgroundColor": "#EF3C40",
+    "badgeTextColor": "#000000"
   },
   "NJTPascackValley": {
     "name": "NJT Pascack Valley",
