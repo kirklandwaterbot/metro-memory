@@ -5,7 +5,10 @@
     "backgroundColor": "#FF4040",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "DELH1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH1.png",
+    "badgeShape": "circle"
   },
   "DELH2": {
     "name": "Yellow Line",
@@ -13,7 +16,10 @@
     "backgroundColor": "#FFDF00",
     "textColor": "#222222",
     "order": 1,
-    "icon": "DELH2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH2.png",
+    "badgeShape": "circle"
   },
   "DELH3": {
     "name": "Blue Line",
@@ -21,7 +27,10 @@
     "backgroundColor": "#4169E1",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "DELH3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH3.png",
+    "badgeShape": "circle"
   },
   "DELH4": {
     "name": "Blue Line Branch",
@@ -29,7 +38,10 @@
     "backgroundColor": "#4169E1",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "DELH4.svg"
+    "badgeLabel": "4",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH4.png",
+    "badgeShape": "circle"
   },
   "DELH5": {
     "name": "Green Line",
@@ -37,7 +49,10 @@
     "backgroundColor": "#008000",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "DELH5.svg"
+    "badgeLabel": "5",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH5.png",
+    "badgeShape": "circle"
   },
   "DELH6": {
     "name": "Violet Line",
@@ -45,15 +60,20 @@
     "backgroundColor": "#553592",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "DELH6.svg"
+    "badgeLabel": "6",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH6.png",
+    "badgeShape": "circle"
   },
   "DELH7": {
     "name": "Pink Line",
     "color": "#FC8EAC",
     "backgroundColor": "#FC8EAC",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 6,
-    "icon": "DELH7.svg"
+    "badgeLabel": "7",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "DELH8": {
     "name": "Magenta Line",
@@ -61,38 +81,52 @@
     "backgroundColor": "#CC338B",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "DELH8.svg"
+    "badgeLabel": "8",
+    "badgeFit": "contain",
+    "icon": "asia/india/delhi/commons-DELH8.png",
+    "badgeShape": "circle"
   },
   "DELH9": {
     "name": "Grey Line",
     "color": "#838996",
     "backgroundColor": "#838996",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 8,
-    "icon": "DELH9.svg"
+    "badgeLabel": "9",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "DELHAEX": {
     "name": "Airport Express Line",
     "color": "#FF8C00",
     "backgroundColor": "#FF8C00",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 9,
-    "icon": "DELHAEX.svg"
+    "badgeLabel": "एयरपोर्ट",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   },
   "DELHAQUALINE": {
     "name": "Aqua Line (Noida Metro)",
     "color": "#00B3E3",
     "backgroundColor": "#00B3E3",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 10,
-    "icon": "DELHAQUALINE.svg"
+    "badgeLabel": "एक्वा",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "DELHRMGL": {
     "name": "Rapid Metro Gurgaon",
     "color": "#8C8C8C",
     "backgroundColor": "#8C8C8C",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 11,
-    "icon": "DELHRMGL.svg"
+    "badgeLabel": "रैपिड",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

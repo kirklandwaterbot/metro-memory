@@ -5,14 +5,18 @@
     "backgroundColor": "#E4282B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "NSK1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "NSK2": {
     "name": "Dzerzhinskaya line",
     "color": "#00A650",
     "backgroundColor": "#00A650",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "NSK2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

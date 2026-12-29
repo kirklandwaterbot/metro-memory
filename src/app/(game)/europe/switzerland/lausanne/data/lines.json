@@ -5,7 +5,10 @@
     "backgroundColor": "#E2007A",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "LAUSM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "icon": "europe/switzerland/lausanne/commons-LAUSM1.png",
+    "badgeShape": "circle"
   },
   "LAUSM2": {
     "name": "M2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#E2007A",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "LAUSM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "icon": "europe/switzerland/lausanne/commons-LAUSM2.png",
+    "badgeShape": "circle"
   }
 }

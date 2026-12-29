@@ -1,0 +1,129 @@
+# Wikimedia Commons line badges
+
+These PNGs are original files or Wikimedia raster previews. Each source page links to its complete history and terms. Marks belong to their respective owners.
+
+- `asia/india/delhi/commons-DELH1.png` — [Delhi Metro Line 1.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_1.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH2.png` — [Delhi Metro Line 2.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_2.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH3.png` — [Delhi Metro Line 3.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_3.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH4.png` — [Delhi Metro Line 4.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_4.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH5.png` — [Delhi Metro Line 5.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_5.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH6.png` — [Delhi Metro Line 6.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_6.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/india/delhi/commons-DELH8.png` — [Delhi Metro Line 8.svg](https://commons.wikimedia.org/wiki/File:Delhi_Metro_Line_8.svg) — Crimson Hades — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `asia/japan/tokyo-area/commons-TOKYNS.png` — [New Shuttle Line symbol.svg](https://commons.wikimedia.org/wiki/File:New_Shuttle_Line_symbol.svg) — Saitama New Urban Transit Co., Ltd. — Public domain
+- `asia/japan/tokyo-area/commons-TOKYR.png` — [Rinkai Line symbol.svg](https://commons.wikimedia.org/wiki/File:Rinkai_Line_symbol.svg) — Kaze315 — Public domain
+- `europe/belgium/brussels/commons-BRUS1.png` — [STIB-MIVB Line 1.svg](https://commons.wikimedia.org/wiki/File:STIB-MIVB_Line_1.svg) — See file history — Public domain
+- `europe/belgium/brussels/commons-BRUS2.png` — [STIB-MIVB Line 2.svg](https://commons.wikimedia.org/wiki/File:STIB-MIVB_Line_2.svg) — See file history — Public domain
+- `europe/belgium/brussels/commons-BRUS5.png` — [STIB-MIVB Line 5.svg](https://commons.wikimedia.org/wiki/File:STIB-MIVB_Line_5.svg) — See file history — Public domain
+- `europe/belgium/brussels/commons-BRUS6.png` — [STIB-MIVB Line 6.svg](https://commons.wikimedia.org/wiki/File:STIB-MIVB_Line_6.svg) — See file history — Public domain
+- `europe/bulgaria/sofia/commons-SOFIM1.png` — [Sofia-metro-lines-01.svg](https://commons.wikimedia.org/wiki/File:Sofia-metro-lines-01.svg) — Gergin Borisov — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/bulgaria/sofia/commons-SOFIM2.png` — [Sofia-metro-lines-02.svg](https://commons.wikimedia.org/wiki/File:Sofia-metro-lines-02.svg) — Gergin Borisov — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/bulgaria/sofia/commons-SOFIM3.png` — [Sofia-metro-lines-03.svg](https://commons.wikimedia.org/wiki/File:Sofia-metro-lines-03.svg) — Gergin Borisov — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/bulgaria/sofia/commons-SOFIM4.png` — [Sofia-metro-lines-04.svg](https://commons.wikimedia.org/wiki/File:Sofia-metro-lines-04.svg) — Gergin Borisov — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/france/lille/commons-LILL1.png` — [Symbole Lille 1.svg](https://commons.wikimedia.org/wiki/File:Symbole_Lille_1.svg) — See file history — Public domain
+- `europe/france/lille/commons-LILL2.png` — [Symbole Lille 2.svg](https://commons.wikimedia.org/wiki/File:Symbole_Lille_2.svg) — Vascer — Public domain
+- `europe/france/marseille/commons-MARSM1.png` — [Icône Métro M1 Marseille.svg](https://commons.wikimedia.org/wiki/File:Ic%C3%B4ne_M%C3%A9tro_M1_Marseille.svg) — Régie des transports métropolitains — Public domain
+- `europe/france/marseille/commons-MARSM2.png` — [Icône Métro M2 Marseille.svg](https://commons.wikimedia.org/wiki/File:Ic%C3%B4ne_M%C3%A9tro_M2_Marseille.svg) — Régie des transports métropolitains — Public domain
+- `europe/france/toulouse/commons-TOULB.png` — [Toulouse line B symbol.svg](https://commons.wikimedia.org/wiki/File:Toulouse_line_B_symbol.svg) — PinkCityBoy — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- `europe/germany/nuremberg/commons-NUREU1.png` — [Nürnberg U1.svg](https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_U1.svg) — NordNordWest — Public domain
+- `europe/germany/nuremberg/commons-NUREU2.png` — [Nürnberg U2.svg](https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_U2.svg) — NordNordWest — Public domain
+- `europe/germany/nuremberg/commons-NUREU3.png` — [Nürnberg U3.svg](https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_U3.svg) — See file history — Public domain
+- `europe/greece/athens/commons-ATHE1.png` — [Athens Metro Line 1.svg](https://commons.wikimedia.org/wiki/File:Athens_Metro_Line_1.svg) — See file history — Public domain
+- `europe/greece/athens/commons-ATHE2.png` — [Athens Metro Line 2.svg](https://commons.wikimedia.org/wiki/File:Athens_Metro_Line_2.svg) — See file history — Public domain
+- `europe/greece/athens/commons-ATHE3.png` — [Athens Metro Line 3.svg](https://commons.wikimedia.org/wiki/File:Athens_Metro_Line_3.svg) — See file history — Public domain
+- `europe/italy/milan/commons-MILAM1.png` — [Milano linea M1.svg](https://commons.wikimedia.org/wiki/File:Milano_linea_M1.svg) — See file history — Public domain
+- `europe/italy/milan/commons-MILAM2.png` — [Milano linea M2.svg](https://commons.wikimedia.org/wiki/File:Milano_linea_M2.svg) — See file history — Public domain
+- `europe/italy/milan/commons-MILAM3.png` — [Milano linea M3.svg](https://commons.wikimedia.org/wiki/File:Milano_linea_M3.svg) — See file history — Public domain
+- `europe/italy/milan/commons-MILAM4.png` — [Milano linea M4.svg](https://commons.wikimedia.org/wiki/File:Milano_linea_M4.svg) — See file history — Public domain
+- `europe/italy/milan/commons-MILAM5.png` — [Milano linea M5.svg](https://commons.wikimedia.org/wiki/File:Milano_linea_M5.svg) — See file history — Public domain
+- `europe/netherlands/amsterdam/commons-AMST50.png` — [Amsterdam transit icons - Metro 50.svg](https://commons.wikimedia.org/wiki/File:Amsterdam_transit_icons_-_Metro_50.svg) — GVB — Public domain
+- `europe/netherlands/amsterdam/commons-AMST51.png` — [Amsterdam transit icons - Metro 51.svg](https://commons.wikimedia.org/wiki/File:Amsterdam_transit_icons_-_Metro_51.svg) — GVB — Public domain
+- `europe/netherlands/amsterdam/commons-AMST52.png` — [Amsterdam transit icons - Metro 52.svg](https://commons.wikimedia.org/wiki/File:Amsterdam_transit_icons_-_Metro_52.svg) — GVB — Public domain
+- `europe/netherlands/amsterdam/commons-AMST53.png` — [Amsterdam transit icons - Metro 53.svg](https://commons.wikimedia.org/wiki/File:Amsterdam_transit_icons_-_Metro_53.svg) — GVB — Public domain
+- `europe/netherlands/amsterdam/commons-AMST54.png` — [Amsterdam transit icons - Metro 54.svg](https://commons.wikimedia.org/wiki/File:Amsterdam_transit_icons_-_Metro_54.svg) — See file history — Public domain
+- `europe/netherlands/rotterdam/commons-ROTTA.png` — [Rotterdam transit icons - Metro A.svg](https://commons.wikimedia.org/wiki/File:Rotterdam_transit_icons_-_Metro_A.svg) — RET — Public domain
+- `europe/netherlands/rotterdam/commons-ROTTB.png` — [Rotterdam transit icons - Metro B.svg](https://commons.wikimedia.org/wiki/File:Rotterdam_transit_icons_-_Metro_B.svg) — RET — Public domain
+- `europe/netherlands/rotterdam/commons-ROTTC.png` — [Rotterdam transit icons - Metro C.svg](https://commons.wikimedia.org/wiki/File:Rotterdam_transit_icons_-_Metro_C.svg) — See file history — Public domain
+- `europe/netherlands/rotterdam/commons-ROTTD.png` — [Rotterdam transit icons - Metro D.svg](https://commons.wikimedia.org/wiki/File:Rotterdam_transit_icons_-_Metro_D.svg) — RET — Public domain
+- `europe/netherlands/rotterdam/commons-ROTTE.png` — [Rotterdam transit icons - Metro E.svg](https://commons.wikimedia.org/wiki/File:Rotterdam_transit_icons_-_Metro_E.svg) — RET — Public domain
+- `europe/norway/oslo/commons-OSLO1.png` — [Oslo Metro 1 2016.svg](https://commons.wikimedia.org/wiki/File:Oslo_Metro_1_2016.svg) — BjørnN — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/norway/oslo/commons-OSLO2.png` — [Oslo Metro 2 2016.svg](https://commons.wikimedia.org/wiki/File:Oslo_Metro_2_2016.svg) — BjørnN — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/norway/oslo/commons-OSLO4.png` — [Oslo Metro 4 2016.svg](https://commons.wikimedia.org/wiki/File:Oslo_Metro_4_2016.svg) — BjørnN — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/norway/oslo/commons-OSLO5.png` — [Oslo Metro 5 2016.svg](https://commons.wikimedia.org/wiki/File:Oslo_Metro_5_2016.svg) — BjørnN — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/portugal/lisbon/commons-LISBAMARELA.png` — [MetroLisboa-linha-amarela.svg](https://commons.wikimedia.org/wiki/File:MetroLisboa-linha-amarela.svg) — EmojiOne contributors and Tuvalkin — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `europe/portugal/lisbon/commons-LISBAZUL.png` — [MetroLisboa-linha-azul.svg](https://commons.wikimedia.org/wiki/File:MetroLisboa-linha-azul.svg) — See file history — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `europe/portugal/lisbon/commons-LISBVERDE.png` — [MetroLisboa-linha-verde.svg](https://commons.wikimedia.org/wiki/File:MetroLisboa-linha-verde.svg) — Jimmy44 — Public domain
+- `europe/portugal/lisbon/commons-LISBVERMELHA.png` — [MetroLisboa-linha-vermelha.svg](https://commons.wikimedia.org/wiki/File:MetroLisboa-linha-vermelha.svg) — Alvesgaspar and Tuvalkin — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- `europe/russia/moscow/commons-MOS1.png` — [Moskwa Metro Line 1.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_1.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS2.png` — [Moskwa Metro Line 2.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_2.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS3.png` — [Moskwa Metro Line 3.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_3.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS4.png` — [Moskwa Metro Line 4.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_4.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS5.png` — [Moskwa Metro Line 5.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_5.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS6.png` — [Moskwa Metro Line 6.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_6.svg) — NordNordWest and SkyBon — Public domain
+- `europe/russia/moscow/commons-MOS7.png` — [Moskwa Metro Line 7.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_7.svg) — NordNordWest \ SkyBon^{Talk\Contributions} — Public domain
+- `europe/russia/moscow/commons-MOS8.png` — [Moskwa Metro Line 8.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_8.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS9.png` — [Moskwa Metro Line 9.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_9.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS10.png` — [Moskwa Metro Line 10.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_10.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS11.png` — [Moskwa Metro Line 11.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_11.svg) — NordNordWest — Public domain
+- `europe/russia/moscow/commons-MOS12.png` — [Moskwa Metro Line 12.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_12.svg) — Туча — Public domain
+- `europe/russia/moscow/commons-MOS15.png` — [Moskwa Metro Line 15.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_15.svg) — Александр Мотин — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `europe/russia/moscow/commons-MOS16.png` — [Moskwa Metro Line 16.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_16.svg) — Crimson Hades — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `europe/russia/moscow/commons-MOS17.png` — [Moskwa Metro Line 17.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_17.svg) — ØM — Public domain
+- `europe/russia/moscow/commons-MOS14.png` — [Moskwa Metro Line 14.svg](https://commons.wikimedia.org/wiki/File:Moskwa_Metro_Line_14.svg) — Туча — Public domain
+- `europe/russia/saint-petersburg/commons-SPB1.png` — [Symbol SPB-Metro L1.svg](https://commons.wikimedia.org/wiki/File:Symbol_SPB-Metro_L1.svg) — Fremantleboy — [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- `europe/russia/saint-petersburg/commons-SPB2.png` — [Symbol SPB-Metro L2.svg](https://commons.wikimedia.org/wiki/File:Symbol_SPB-Metro_L2.svg) — Fremantleboy — [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- `europe/russia/saint-petersburg/commons-SPB3.png` — [Symbol SPB-Metro L3.svg](https://commons.wikimedia.org/wiki/File:Symbol_SPB-Metro_L3.svg) — Fremantleboy — [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- `europe/russia/saint-petersburg/commons-SPB4.png` — [Symbol SPB-Metro L4.svg](https://commons.wikimedia.org/wiki/File:Symbol_SPB-Metro_L4.svg) — Fremantleboy — [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- `europe/switzerland/lausanne/commons-LAUSM1.png` — [Logo du M1 de Lausanne.svg](https://commons.wikimedia.org/wiki/File:Logo_du_M1_de_Lausanne.svg) — Transports publics de la région lausannoise (TL) — Public domain
+- `europe/switzerland/lausanne/commons-LAUSM2.png` — [Logo du M2 de Lausanne.svg](https://commons.wikimedia.org/wiki/File:Logo_du_M2_de_Lausanne.svg) — Transports publics de la région lausannoise (TL) — Public domain
+- `europe/ukraine/kyiv/commons-KYIVM1.png` — [Kyiv Metro Line 1.svg](https://commons.wikimedia.org/wiki/File:Kyiv_Metro_Line_1.svg) — Агенти Змін — Public domain
+- `europe/ukraine/kyiv/commons-KYIVM2.png` — [Kyiv Metro Line 2.svg](https://commons.wikimedia.org/wiki/File:Kyiv_Metro_Line_2.svg) — Агенти Змін — Public domain
+- `europe/ukraine/kyiv/commons-KYIVM3.png` — [Kyiv Metro Line 3.svg](https://commons.wikimedia.org/wiki/File:Kyiv_Metro_Line_3.svg) — Агенти Змін — Public domain
+- `north-america/mexico/mexico-city/commons-DFCablebus1.png` — [CablebúsCDMX Línea 1.svg](https://commons.wikimedia.org/wiki/File:Cableb%C3%BAsCDMX_L%C3%ADnea_1.svg) — SEMOVI — Mexico City Open Government License (see source)
+- `north-america/mexico/mexico-city/commons-DFCablebus2.png` — [CablebúsCDMX Línea 2.svg](https://commons.wikimedia.org/wiki/File:Cableb%C3%BAsCDMX_L%C3%ADnea_2.svg) — SEMOVI — Mexico City Open Government License (see source)
+- `north-america/mexico/mexico-city/commons-DFCablebus3.png` — [CablebúsCDMX Línea 3.svg](https://commons.wikimedia.org/wiki/File:Cableb%C3%BAsCDMX_L%C3%ADnea_3.svg) — SEMOVI — Mexico City Open Government License (see source)
+- `north-america/usa/amtrak/commons-VTR.png` — [Amtrak Vermonter icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Vermonter_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-BLW.png` — [Amtrak Blue Water icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Blue_Water_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-IAS.png` — [Amtrak Illini and Saluki icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Illini_and_Saluki_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-KSS.png` — [Amtrak Keystone Service icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Keystone_Service_icon.png) — Peter Fitzgerald — Public domain
+- `north-america/usa/amtrak/commons-LCS.png` — [Amtrak Lincoln Service icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Lincoln_Service_icon.png) — Peter Fitzgerald — Public domain
+- `north-america/usa/amtrak/commons-MPL.png` — [Amtrak Maple Leaf icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Maple_Leaf_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-PAN.png` — [Amtrak Pennsylvanian icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Pennsylvanian_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-PDM.png` — [Amtrak Piedmont icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Piedmont_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-CAZ.png` — [Amtrak California Zephyr icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_California_Zephyr_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-CRD.png` — [Amtrak Cardinal icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Cardinal_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-CRS.png` — [Amtrak Crescent icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Crescent_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-EMB.png` — [Amtrak Empire Builder icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Empire_Builder_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-LSL.png` — [Amtrak Lake Shore Limited icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Lake_Shore_Limited_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `north-america/usa/amtrak/commons-CST.png` — [Amtrak Coast Starlight icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Coast_Starlight_icon.png) — Mx. Granger — Public domain
+- `north-america/usa/amtrak/commons-PSL.png` — [Amtrak Pacific Surfliner Icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Pacific_Surfliner_Icon.png) — Peter Fitzgerald — Public domain
+
+## New York regional rail and light rail
+
+Original route icons by AndreCarrotflower are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The remaining logos are Wikimedia PNG previews marked public domain on their file pages. Trademarks remain with their owners.
+
+- `north-america/usa/nyc/commons-LIRRAtlantic.png` — [LIRR Atlantic icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Atlantic_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRBabylon.png` — [LIRR Babylon icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Babylon_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRFarRockaway.png` — [LIRR Far Rockaway icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Far_Rockaway_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRHempstead.png` — [LIRR Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Hempstead_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRLongBeach.png` — [LIRR Long Beach icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Long_Beach_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRMontauk.png` — [LIRR Montauk icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Montauk_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRROysterBay.png` — [LIRR Oyster Bay icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Oyster_Bay_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRPortJefferson.png` — [LIRR Port Jefferson icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Jefferson_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRPortWashington.png` — [LIRR Port Washington icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Washington_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRRonkonkoma.png` — [LIRR Ronkonkoma icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Ronkonkoma_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRWestHempstead.png` — [LIRR West Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_West_Hempstead_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRHarlem.png` — [Metro-North Harlem icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Harlem_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRHudson.png` — [Metro-North Hudson icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Hudson_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRNewHaven.png` — [Metro-North New Haven icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Haven_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTPortJervis.png` — [Metro-North Port Jervis icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Port_Jervis_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLR8thStHoboken.png` — [HBLR Blue.png](https://commons.wikimedia.org/wiki/File:HBLR_Blue.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRHobokenTonnelle.png` — [HBLR Green.png](https://commons.wikimedia.org/wiki/File:HBLR_Green.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRWestSideTonnelle.png` — [HBLR Yellow.png](https://commons.wikimedia.org/wiki/File:HBLR_Yellow.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRRiverLine.png` — [River Line icon.png](https://commons.wikimedia.org/wiki/File:River_Line_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRDanbury.png` — [Metro-North Danbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Danbury_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRNewCanaan.png` — [Metro-North New Canaan icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Canaan_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRWaterbury.png` — [Metro-North Waterbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Waterbury_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-CTRailShoreLineEast.png` — [Shore Line East icon.png](https://commons.wikimedia.org/wiki/File:Shore_Line_East_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-Amtrak.png` — [Amtrak logo 2.svg](https://commons.wikimedia.org/wiki/File:Amtrak_logo_2.svg) — Amtrak, artist unknown
+- `north-america/usa/nyc/commons-CTRailHartfordLine.png` — [Hartford Line logo.svg](https://commons.wikimedia.org/wiki/File:Hartford_Line_logo.svg) — Connecticut Department of Transportation
+- `north-america/usa/nyc/commons-NJTLRGlassboroCamden.png` — [Logo Glassboro–Camden Line.png](https://commons.wikimedia.org/wiki/File:Logo_Glassboro%E2%80%93Camden_Line.png) — Glassboro–Camden Line / NJ Transit

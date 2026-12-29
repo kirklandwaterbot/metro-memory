@@ -1,0 +1,44 @@
+name: Transit change review
+on:
+  schedule:
+    - cron: '47 4 * * *'
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: 'Optional parent city slugs, comma-separated (up to 20)'
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/transit-audit/**'
+      - '.github/workflows/transit-audit.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: transit-audit
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 48
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node --test scripts/transit-audit/compare.test.js
+      - run: node scripts/transit-audit/run.js
+        env:
+          AUDIT_CITIES: ${{ github.event_name == 'push' && 'adana,nyc,amtrak,pyongyang' || inputs.cities }}
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: transit-audit
+          path: transit-audit.json
+          retention-days: 30

@@ -380,6 +380,12 @@ export const SettingsProvider = ({
     language: defaultLanguage,
   }))
   useEffect(() => {
+    const language = normalizeLanguageCode(settings.language) ?? 'en'
+    document.documentElement.lang = language
+    document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
+  }, [settings.language])
+
+  useEffect(() => {
     if (process.env.NEXT_PUBLIC_CLOUDFLARE_WEB !== '1') return
     const controller = new AbortController()
     fetch('/api/geo/china-map-style', {signal: controller.signal})

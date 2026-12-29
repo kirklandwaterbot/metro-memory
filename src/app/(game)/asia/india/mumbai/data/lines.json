@@ -5,7 +5,9 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "MUMB1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MUMB2": {
     "name": "Line 2A",
@@ -13,7 +15,10 @@
     "backgroundColor": "#FFD100",
     "textColor": "#222222",
     "order": 1,
-    "icon": "MUMB2.svg"
+    "badgeLabel": "2A",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "MUMB2B": {
     "name": "Line 2B",
@@ -21,15 +26,20 @@
     "backgroundColor": "#FFD100",
     "textColor": "#222222",
     "order": 2,
-    "icon": "MUMB2B.svg"
+    "badgeLabel": "2B",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "MUMB3": {
     "name": "Line 3",
     "color": "#00B3E3",
     "backgroundColor": "#00B3E3",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 3,
-    "icon": "MUMB3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MUMB7": {
     "name": "Line 7",
@@ -37,7 +47,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "MUMB7.svg"
+    "badgeLabel": "7",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MUMB9": {
     "name": "Line 9",
@@ -45,7 +57,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "MUMB9.svg"
+    "badgeLabel": "9",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MUMBN1": {
     "name": "Navi Mumbai Line 1",
@@ -53,6 +67,9 @@
     "backgroundColor": "#77248B",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "MUMBN1.svg"
+    "badgeLabel": "Navi 1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   }
 }

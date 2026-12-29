@@ -5,7 +5,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "ICE1.svg"
+    "badgeLabel": "ICE 1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.97
   },
   "ICE2": {
     "name": "ICE 2: München – Düsseldorf",
@@ -13,23 +16,32 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "ICE2.svg"
+    "badgeLabel": "ICE 2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.97
   },
   "ICE4": {
     "name": "ICE 4: Frankfurt – Hamburg",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "ICE4.svg"
+    "badgeLabel": "ICE 4",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.97
   },
   "ICE8": {
     "name": "ICE 8: München – Berlin",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#000000",
     "order": 3,
-    "icon": "ICE8.svg"
+    "badgeLabel": "ICE 8",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.97
   },
   "ICE10": {
     "name": "ICE 10: Köln/Bonn Flughafen – Berlin-Gesundbrunnen",
@@ -37,23 +49,32 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "ICE10.svg"
+    "badgeLabel": "ICE 10",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE11": {
     "name": "ICE 11: Berlin – München",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 5,
-    "icon": "ICE11.svg"
+    "badgeLabel": "ICE 11",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE12": {
     "name": "ICE 12: Berlin Ostbahnhof – Interlaken Ost",
-    "color": "#D4006A",
-    "backgroundColor": "#D4006A",
-    "textColor": "#FFFFFF",
+    "color": "#FF88FF",
+    "backgroundColor": "#FF88FF",
+    "textColor": "#000000",
     "order": 6,
-    "icon": "ICE12.svg"
+    "badgeLabel": "ICE 12",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE13": {
     "name": "ICE 13: Berlin – Frankfurt",
@@ -61,230 +82,317 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "ICE13.svg"
+    "badgeLabel": "ICE 13",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE15": {
     "name": "ICE 15: Ostseebad Binz – Frankfurt",
-    "color": "#5C6670",
-    "backgroundColor": "#5C6670",
+    "color": "#114411",
+    "backgroundColor": "#114411",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "ICE15.svg"
+    "badgeLabel": "ICE 15",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE16": {
     "name": "ICE 16",
-    "color": "#F26522",
-    "backgroundColor": "#F26522",
+    "color": "#0011AA",
+    "backgroundColor": "#0011AA",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "ICE16.svg"
+    "badgeLabel": "ICE 16",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE18": {
     "name": "ICE 18: München – Hamburg Hbf",
-    "color": "#1B5E20",
-    "backgroundColor": "#1B5E20",
+    "color": "#770011",
+    "backgroundColor": "#770011",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "ICE18.svg"
+    "badgeLabel": "ICE 18",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE19": {
     "name": "ICE 19: Koblenz – Berlin",
-    "color": "#B71C1C",
-    "backgroundColor": "#B71C1C",
-    "textColor": "#FFFFFF",
+    "color": "#CC00FF",
+    "backgroundColor": "#CC00FF",
+    "textColor": "#000000",
     "order": 11,
-    "icon": "ICE19.svg"
+    "badgeLabel": "ICE 19",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE20": {
     "name": "ICE 20: Hamburg – Basel",
-    "color": "#0D47A1",
-    "backgroundColor": "#0D47A1",
-    "textColor": "#FFFFFF",
+    "color": "#88DD00",
+    "backgroundColor": "#88DD00",
+    "textColor": "#000000",
     "order": 12,
-    "icon": "ICE20.svg"
+    "badgeLabel": "ICE 20",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE22": {
     "name": "ICE 22: Hamburg-Altona – Stuttgart",
-    "color": "#4A148C",
-    "backgroundColor": "#4A148C",
+    "color": "#6600FF",
+    "backgroundColor": "#6600FF",
     "textColor": "#FFFFFF",
     "order": 13,
-    "icon": "ICE22.svg"
+    "badgeLabel": "ICE 22",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE25": {
     "name": "ICE 25: München – Hamburg-Altona",
-    "color": "#E65100",
-    "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "color": "#FF11AA",
+    "backgroundColor": "#FF11AA",
+    "textColor": "#000000",
     "order": 14,
-    "icon": "ICE25.svg"
+    "badgeLabel": "ICE 25",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE26": {
     "name": "ICE 26: Karlsruhe – Hamburg-Altona",
-    "color": "#006064",
-    "backgroundColor": "#006064",
-    "textColor": "#FFFFFF",
+    "color": "#AABBEE",
+    "backgroundColor": "#AABBEE",
+    "textColor": "#000000",
     "order": 15,
-    "icon": "ICE26.svg"
+    "badgeLabel": "ICE 26",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE28": {
     "name": "ICE 28: München – Hamburg",
-    "color": "#880E4F",
-    "backgroundColor": "#880E4F",
-    "textColor": "#FFFFFF",
+    "color": "#AA77CC",
+    "backgroundColor": "#AA77CC",
+    "textColor": "#000000",
     "order": 16,
-    "icon": "ICE28.svg"
+    "badgeLabel": "ICE 28",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE29": {
     "name": "ICE 29: Berlin – München",
-    "color": "#33691E",
-    "backgroundColor": "#33691E",
-    "textColor": "#FFFFFF",
+    "color": "#FF7777",
+    "backgroundColor": "#FF7777",
+    "textColor": "#000000",
     "order": 17,
-    "icon": "ICE29.svg"
+    "badgeLabel": "ICE 29",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE33": {
     "name": "ICE 33: Binz – Hamburg",
-    "color": "#3E2723",
-    "backgroundColor": "#3E2723",
-    "textColor": "#FFFFFF",
+    "color": "#22DDBB",
+    "backgroundColor": "#22DDBB",
+    "textColor": "#000000",
     "order": 18,
-    "icon": "ICE33.svg"
+    "badgeLabel": "ICE 33",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE39": {
     "name": "ICE 39: Passau – Hamburg",
-    "color": "#263238",
-    "backgroundColor": "#263238",
+    "color": "#005577",
+    "backgroundColor": "#005577",
     "textColor": "#FFFFFF",
     "order": 19,
-    "icon": "ICE39.svg"
+    "badgeLabel": "ICE 39",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE41": {
     "name": "ICE 41: München – Essen",
-    "color": "#E4002B",
-    "backgroundColor": "#E4002B",
+    "color": "#550077",
+    "backgroundColor": "#550077",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "ICE41.svg"
+    "badgeLabel": "ICE 41",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE42": {
     "name": "ICE 42: Dortmund – München",
-    "color": "#0072CE",
-    "backgroundColor": "#0072CE",
+    "color": "#007700",
+    "backgroundColor": "#007700",
     "textColor": "#FFFFFF",
     "order": 21,
-    "icon": "ICE42.svg"
+    "badgeLabel": "ICE 42",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE43": {
     "name": "ICE 43: Hannover – Basel",
-    "color": "#00A651",
-    "backgroundColor": "#00A651",
+    "color": "#AA0055",
+    "backgroundColor": "#AA0055",
     "textColor": "#FFFFFF",
     "order": 22,
-    "icon": "ICE43.svg"
+    "badgeLabel": "ICE 43",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE45": {
     "name": "ICE 45: Mainz – Köln",
-    "color": "#F7A800",
-    "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "color": "#5599FF",
+    "backgroundColor": "#5599FF",
+    "textColor": "#000000",
     "order": 23,
-    "icon": "ICE45.svg"
+    "badgeLabel": "ICE 45",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE47": {
     "name": "ICE 47: Dortmund – München",
-    "color": "#7D3F98",
-    "backgroundColor": "#7D3F98",
-    "textColor": "#FFFFFF",
+    "color": "#99AA77",
+    "backgroundColor": "#99AA77",
+    "textColor": "#000000",
     "order": 24,
-    "icon": "ICE47.svg"
+    "badgeLabel": "ICE 47",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE49": {
     "name": "ICE 49: Köln Hbf – Frankfurt (Main) Hbf",
-    "color": "#00A7B5",
-    "backgroundColor": "#00A7B5",
+    "color": "#BB00AA",
+    "backgroundColor": "#BB00AA",
     "textColor": "#FFFFFF",
     "order": 25,
-    "icon": "ICE49.svg"
+    "badgeLabel": "ICE 49",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE50": {
     "name": "ICE 50: Frankfurt Flughafen – Leipzig",
-    "color": "#D4006A",
-    "backgroundColor": "#D4006A",
+    "color": "#664400",
+    "backgroundColor": "#664400",
     "textColor": "#FFFFFF",
     "order": 26,
-    "icon": "ICE50.svg"
+    "badgeLabel": "ICE 50",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE60": {
     "name": "ICE 60: Basel Bad Bf – München",
-    "color": "#8C6E4A",
-    "backgroundColor": "#8C6E4A",
+    "color": "#0000FF",
+    "backgroundColor": "#0000FF",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "ICE60.svg"
+    "badgeLabel": "ICE 60",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE78": {
     "name": "ICE 78: Amsterdam – Frankfurt",
-    "color": "#5C6670",
-    "backgroundColor": "#5C6670",
-    "textColor": "#FFFFFF",
+    "color": "#CC7700",
+    "backgroundColor": "#CC7700",
+    "textColor": "#000000",
     "order": 28,
-    "icon": "ICE78.svg"
+    "badgeLabel": "ICE 78",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE79": {
     "name": "ICE 79: Bruxelles-Midi – Frankfurt",
-    "color": "#F26522",
-    "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "color": "#7766FF",
+    "backgroundColor": "#7766FF",
+    "textColor": "#000000",
     "order": 29,
-    "icon": "ICE79.svg"
+    "badgeLabel": "ICE 79",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE82": {
     "name": "ICE/TGV 82: Paris Est – Frankfurt (Main) Hbf",
-    "color": "#1B5E20",
-    "backgroundColor": "#1B5E20",
-    "textColor": "#FFFFFF",
+    "color": "#CC5588",
+    "backgroundColor": "#CC5588",
+    "textColor": "#000000",
     "order": 30,
-    "icon": "ICE82.svg"
+    "badgeLabel": "ICE 82",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE83": {
     "name": "ICE/TGV 83: München Hbf – Paris Est",
-    "color": "#B71C1C",
-    "backgroundColor": "#B71C1C",
+    "color": "#447788",
+    "backgroundColor": "#447788",
     "textColor": "#FFFFFF",
     "order": 31,
-    "icon": "ICE83.svg"
+    "badgeLabel": "ICE 83",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE84": {
     "name": "ICE/TGV 84: Frankfurt (Main) Hbf – Marseille Saint-Charles",
-    "color": "#0D47A1",
-    "backgroundColor": "#0D47A1",
+    "color": "#AA3300",
+    "backgroundColor": "#AA3300",
     "textColor": "#FFFFFF",
     "order": 32,
-    "icon": "ICE84.svg"
+    "badgeLabel": "ICE 84",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE90": {
     "name": "ICE 90: München – Budapest",
-    "color": "#4A148C",
-    "backgroundColor": "#4A148C",
-    "textColor": "#FFFFFF",
+    "color": "#DDAA99",
+    "backgroundColor": "#DDAA99",
+    "textColor": "#000000",
     "order": 33,
-    "icon": "ICE90.svg"
+    "badgeLabel": "ICE 90",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE91": {
     "name": "ICE 91: Dortmund – Wien Hauptbahnhof",
-    "color": "#E65100",
-    "backgroundColor": "#E65100",
+    "color": "#3344BB",
+    "backgroundColor": "#3344BB",
     "textColor": "#FFFFFF",
     "order": 34,
-    "icon": "ICE91.svg"
+    "badgeLabel": "ICE 91",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "ICE9590": {
     "name": "ICE/TGV 9590: Berlin – Paris Est",
-    "color": "#006064",
-    "backgroundColor": "#006064",
-    "textColor": "#FFFFFF",
+    "color": "#FF44FF",
+    "backgroundColor": "#FF44FF",
+    "textColor": "#000000",
     "order": 35,
-    "icon": "ICE9590.svg"
+    "badgeLabel": "ICE 9590",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.08
   }
 }

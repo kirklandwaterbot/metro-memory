@@ -5,7 +5,10 @@
     "backgroundColor": "#0B3B8D",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "north-america/usa/lv/LVM.svg"
+    "badgeLabel": "Monorail",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.26
   },
   "LVGreen": {
     "name": "Green",

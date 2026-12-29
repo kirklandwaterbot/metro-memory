@@ -101,15 +101,21 @@
     "backgroundColor": "#E30A16",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "KRLBogor.svg"
+    "badgeLabel": "Bogor",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "KRLCikarang": {
     "name": "KRL Cikarang Loop Line",
     "color": "#0084D8",
     "backgroundColor": "#0084D8",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 9,
-    "icon": "KRLCikarang.svg"
+    "badgeLabel": "Cikarang",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "KRLRangkasbitung": {
     "name": "KRL Rangkasbitung Line",
@@ -117,7 +123,10 @@
     "backgroundColor": "#16812B",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "KRLRangkasbitung.svg"
+    "badgeLabel": "Rangkasbitung",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.12
   },
   "KRLTangerang": {
     "name": "KRL Tangerang Line",
@@ -125,7 +134,10 @@
     "backgroundColor": "#623814",
     "textColor": "#FFFFFF",
     "order": 11,
-    "icon": "KRLTangerang.svg"
+    "badgeLabel": "Tangerang",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.83
   },
   "KRLTanjungPriok": {
     "name": "KRL Tanjung Priok Line",
@@ -133,6 +145,9 @@
     "backgroundColor": "#DD0067",
     "textColor": "#FFFFFF",
     "order": 12,
-    "icon": "KRLTanjungPriok.svg"
+    "badgeLabel": "Tanjung Priok",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.93
   }
 }

@@ -3,8 +3,11 @@
     "name": "Pink Line",
     "color": "#FF748C",
     "backgroundColor": "#FF748C",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "JAIPPINKLINE.svg"
+    "badgeLabel": "गुलाबी",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

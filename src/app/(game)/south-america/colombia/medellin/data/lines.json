@@ -4,13 +4,19 @@
     "color": "#00579C",
     "backgroundColor": "#00579C",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MDEB": {
     "name": "Línea B",
     "color": "#F7931D",
     "backgroundColor": "#F7931D",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

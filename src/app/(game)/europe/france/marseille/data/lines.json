@@ -5,7 +5,10 @@
     "backgroundColor": "#0075BE",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "MARSM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "icon": "europe/france/marseille/commons-MARSM1.png",
+    "badgeShape": "square"
   },
   "MARSM2": {
     "name": "Line M2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#E30513",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "MARSM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "icon": "europe/france/marseille/commons-MARSM2.png",
+    "badgeShape": "square"
   }
 }

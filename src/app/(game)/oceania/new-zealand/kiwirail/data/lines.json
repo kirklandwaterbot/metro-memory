@@ -5,15 +5,21 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KRNorthernExplorer.svg"
+    "badgeLabel": "Northern Explorer",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 6.41
   },
   "KRCoastalPacific": {
     "name": "Coastal Pacific",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "KRCoastalPacific.svg"
+    "badgeLabel": "Coastal Pacific",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.29
   },
   "KRTranzAlpine": {
     "name": "TranzAlpine",
@@ -21,7 +27,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "KRTranzAlpine.svg"
+    "badgeLabel": "TranzAlpine",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "KRCapitalConnection": {
     "name": "Capital Connection",
@@ -29,7 +38,10 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "KRCapitalConnection.svg"
+    "badgeLabel": "Capital Connect",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.48
   },
   "KRTeHuia": {
     "name": "Te Huia",
@@ -37,6 +49,9 @@
     "backgroundColor": "#F7A800",
     "textColor": "#222222",
     "order": 4,
-    "icon": "KRTeHuia.svg"
+    "badgeLabel": "Te Huia",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   }
 }

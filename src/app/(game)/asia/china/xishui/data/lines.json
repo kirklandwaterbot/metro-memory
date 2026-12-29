@@ -3,7 +3,11 @@
     "name": "Xishui Forest Train",
     "color": "#2E8B57",
     "backgroundColor": "#2E8B57",
-    "textColor": "#ffffff",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "森林小火车",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.4
   }
 }

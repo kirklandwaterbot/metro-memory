@@ -3,8 +3,11 @@
     "name": "KC Streetcar",
     "color": "#2880CC",
     "backgroundColor": "#2880CC",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "north-america/usa/kc/KCStreetcar.svg"
+    "badgeLabel": "KC Streetcar",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   }
 }

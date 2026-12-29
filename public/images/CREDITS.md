@@ -1,5 +1,7 @@
 # Image credits
 
+[Wikimedia Commons route badge credits](LINE-CREDITS.md)
+
 City images from Wikimedia Commons.
 - `oceania/australia/adelaide/opengraph-image.jpg`: [4000 Class EMU.jpg](https://commons.wikimedia.org/wiki/File:4000_Class_EMU.jpg) by Adelaide Trains and Trams, CC BY-SA 4.0
 - `oceania/australia/brisbane/opengraph-image.jpg`: [NGR arrives at Roma Street station.jpg](https://commons.wikimedia.org/wiki/File:NGR_arrives_at_Roma_Street_station.jpg) by Mint0ri, CC BY-SA 4.0
@@ -449,3 +451,26 @@ Images resized and compressed from Wikimedia Commons.
 - [vietnam-railways](https://commons.wikimedia.org/wiki/File:D11H-345_k%C3%A9o_t%C3%A0u_kh%C3%A1ch_di_s%E1%BA%A3n_H%C4%901_%28Hu%E1%BA%BF_-_%C4%90%C3%A0_N%E1%BA%B5ng%29_%C4%91%C3%B3n_kh%C3%A1ch_tr%C3%AAn_%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_s%E1%BB%91_2_ga_Hu%E1%BA%BF_l%C3%BAc_06h44_s%C3%A1ng_ng%C3%A0y_Qu%E1%BB%91c_kh%C3%A1nh_02.09.2026.jpg) by Nguyenbaotrung725, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [ktmb](https://commons.wikimedia.org/wiki/File:KTM_train_heading_north%2C_Singapore_-_20101113.jpg) by kiampa, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 - [pyongyang-tram](https://commons.wikimedia.org/wiki/File:Tatra_T6B5K_1162%2C_Pyongyang%2C_2005.jpg) by AgainErick, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- `north-america/usa/nyc/commons-LIRRAtlantic.png` — [LIRR Atlantic icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Atlantic_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRBabylon.png` — [LIRR Babylon icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Babylon_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRFarRockaway.png` — [LIRR Far Rockaway icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Far_Rockaway_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRHempstead.png` — [LIRR Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Hempstead_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRLongBeach.png` — [LIRR Long Beach icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Long_Beach_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRMontauk.png` — [LIRR Montauk icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Montauk_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRROysterBay.png` — [LIRR Oyster Bay icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Oyster_Bay_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRPortJefferson.png` — [LIRR Port Jefferson icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Jefferson_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRPortWashington.png` — [LIRR Port Washington icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Washington_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRRonkonkoma.png` — [LIRR Ronkonkoma icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Ronkonkoma_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-LIRRWestHempstead.png` — [LIRR West Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_West_Hempstead_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRHarlem.png` — [Metro-North Harlem icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Harlem_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRHudson.png` — [Metro-North Hudson icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Hudson_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRNewHaven.png` — [Metro-North New Haven icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Haven_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-NJTPortJervis.png` — [Metro-North Port Jervis icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Port_Jervis_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-NJTLR8thStHoboken.png` — [HBLR Blue.png](https://commons.wikimedia.org/wiki/File:HBLR_Blue.png) — see source for author and license
+- `north-america/usa/nyc/commons-NJTLRHobokenTonnelle.png` — [HBLR Green.png](https://commons.wikimedia.org/wiki/File:HBLR_Green.png) — see source for author and license
+- `north-america/usa/nyc/commons-NJTLRWestSideTonnelle.png` — [HBLR Yellow.png](https://commons.wikimedia.org/wiki/File:HBLR_Yellow.png) — see source for author and license
+- `north-america/usa/nyc/commons-NJTLRRiverLine.png` — [River Line icon.png](https://commons.wikimedia.org/wiki/File:River_Line_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRDanbury.png` — [Metro-North Danbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Danbury_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRNewCanaan.png` — [Metro-North New Canaan icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Canaan_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-MNRRWaterbury.png` — [Metro-North Waterbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Waterbury_icon.png) — see source for author and license
+- `north-america/usa/nyc/commons-CTRailShoreLineEast.png` — [Shore Line East icon.png](https://commons.wikimedia.org/wiki/File:Shore_Line_East_icon.png) — see source for author and license

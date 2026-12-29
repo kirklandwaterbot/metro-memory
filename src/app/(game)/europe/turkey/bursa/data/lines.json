@@ -5,7 +5,10 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "BURSB1.svg"
+    "badgeLabel": "B1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "BURSB2": {
     "name": "Line B2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#333333",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "BURSB2.svg"
+    "badgeLabel": "B2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   }
 }

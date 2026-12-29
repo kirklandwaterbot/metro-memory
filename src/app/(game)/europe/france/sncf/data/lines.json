@@ -3,25 +3,34 @@
     "name": "TGV Atlantique (Bretagne & Pays de la Loire)",
     "color": "#0088CE",
     "backgroundColor": "#0088CE",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "SNCFTGVAtlantiqueBretagn.svg"
+    "badgeLabel": "TGV Bretagne",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   },
   "SNCFTGVAtlantiqueSudOues": {
     "name": "TGV Atlantique (Sud-Ouest)",
     "color": "#00A1A6",
     "backgroundColor": "#00A1A6",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "SNCFTGVAtlantiqueSudOues.svg"
+    "badgeLabel": "TGV Sud-Ouest",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.12
   },
   "SNCFTGVSudEst": {
     "name": "TGV Sud-Est",
     "color": "#E05206",
     "backgroundColor": "#E05206",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "SNCFTGVSudEst.svg"
+    "badgeLabel": "TGV Sud-Est",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "SNCFTGVEst": {
     "name": "TGV Est",
@@ -29,7 +38,10 @@
     "backgroundColor": "#A1006B",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "SNCFTGVEst.svg"
+    "badgeLabel": "TGV Est",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "SNCFTGVNord": {
     "name": "TGV Nord",
@@ -37,7 +49,10 @@
     "backgroundColor": "#6E2C8F",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "SNCFTGVNord.svg"
+    "badgeLabel": "TGV Nord",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "SNCFTGVIntersecteurs": {
     "name": "TGV Intersecteurs",
@@ -45,7 +60,10 @@
     "backgroundColor": "#C1002A",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "SNCFTGVIntersecteurs.svg"
+    "badgeLabel": "Intersecteurs",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.12
   },
   "SNCFTGVLyria": {
     "name": "TGV Lyria",
@@ -53,7 +71,10 @@
     "backgroundColor": "#B2003A",
     "textColor": "#FFFFFF",
     "order": 6,
-    "icon": "SNCFTGVLyria.svg"
+    "badgeLabel": "Lyria",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.16
   },
   "SNCFOuigo": {
     "name": "Ouigo",
@@ -61,7 +82,10 @@
     "backgroundColor": "#E6007E",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "SNCFOuigo.svg"
+    "badgeLabel": "OUIGO",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.16
   },
   "SNCFIntercits": {
     "name": "Intercités",
@@ -69,7 +93,10 @@
     "backgroundColor": "#5E6A71",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "SNCFIntercits.svg"
+    "badgeLabel": "Intercités",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "SNCFInternational": {
     "name": "International",
@@ -77,6 +104,9 @@
     "backgroundColor": "#2E7D32",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "SNCFInternational.svg"
+    "badgeLabel": "International",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.74
   }
 }

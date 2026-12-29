@@ -5,7 +5,9 @@
     "backgroundColor": "#E50B00",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "NN1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "NN2": {
     "name": "Sormovsko-Meshcherskaya line",
@@ -13,6 +15,8 @@
     "backgroundColor": "#006ABC",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "NN2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

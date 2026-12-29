@@ -5,7 +5,9 @@
     "backgroundColor": "#056D2E",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "ANKAA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "ANKAM1": {
     "name": "Line M1",
@@ -13,7 +15,10 @@
     "backgroundColor": "#BF0E1C",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "ANKAM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "ANKAM2": {
     "name": "Line M2",
@@ -21,7 +26,10 @@
     "backgroundColor": "#BF0E1C",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "ANKAM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "ANKAM3": {
     "name": "Line M3",
@@ -29,7 +37,10 @@
     "backgroundColor": "#BF0E1C",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "ANKAM3.svg"
+    "badgeLabel": "M3",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "ANKAM4": {
     "name": "Line M4",
@@ -37,6 +48,9 @@
     "backgroundColor": "#EDAF2E",
     "textColor": "#222222",
     "order": 4,
-    "icon": "ANKAM4.svg"
+    "badgeLabel": "M4",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

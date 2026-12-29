@@ -3,8 +3,10 @@
     "name": "Meerut Metro",
     "color": "#D8514D",
     "backgroundColor": "#D8514D",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "MEER1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

@@ -3,16 +3,22 @@
     "name": "Aqua Line",
     "color": "#00B3E3",
     "backgroundColor": "#00B3E3",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "NAGPAQUALINE.svg"
+    "badgeLabel": "अ‍ॅक्वा",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "NAGPORANGELI": {
     "name": "Orange Line",
     "color": "#F7941D",
     "backgroundColor": "#F7941D",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "NAGPORANGELI.svg"
+    "badgeLabel": "नारंगी",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   }
 }

@@ -3,9 +3,12 @@
     "name": "Green Line",
     "color": "#00CC00",
     "backgroundColor": "#00CC00",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "DUBAGREEN.svg"
+    "badgeLabel": "أخضر",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "DUBARED": {
     "name": "Red Line",
@@ -13,6 +16,9 @@
     "backgroundColor": "#CC0000",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "DUBARED.svg"
+    "badgeLabel": "أحمر",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   }
 }

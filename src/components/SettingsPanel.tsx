@@ -279,7 +279,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
       reader.onload = () => {
         const dataUrl = typeof reader.result === 'string' ? reader.result : null
         if (!dataUrl) {
-          setCustomFontStatus('Could not read that font file.')
+          setCustomFontStatus(t('fontReadError'))
           return
         }
         void setCustomFont({
@@ -304,7 +304,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
         })
       }
       reader.onerror = () => {
-        setCustomFontStatus('Could not read that font file.')
+        setCustomFontStatus(t('fontReadError'))
       }
       reader.readAsDataURL(file)
     },
@@ -583,7 +583,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
                 onChange={(event) => applyCustomAccent(event.target.value)}
                 onClick={(event) => event.stopPropagation()}
                 className="h-11 w-full cursor-pointer rounded-xl border border-zinc-200 bg-white p-1 dark:border-zinc-700 dark:bg-zinc-900 sm:w-16"
-                aria-label="Choose a custom accent color"
+                aria-label={t('accentPicker')}
               />
               <input
                 type="text"
@@ -593,7 +593,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
                 placeholder="#33c0ff"
                 spellCheck={false}
                 className="w-full rounded-xl border border-zinc-200 bg-white px-3 py-2 text-sm font-semibold text-zinc-900 shadow-sm focus:border-[var(--accent-500)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-ring)] dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100"
-                aria-label="Custom accent hex color"
+                aria-label={t('accentValue')}
               />
             </div>
           </button>
@@ -652,7 +652,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
                     ? 'border-[var(--accent-600)] dark:border-[var(--accent-500)]'
                     : 'border-zinc-200 dark:border-zinc-700',
                 )}
-                aria-label="Custom font size in pixels"
+                aria-label={t('fontPixels')}
               />
               <span className="shrink-0 text-sm font-semibold text-zinc-500 dark:text-zinc-400">{t('pixelsAbbrev')}</span>
             </div>
@@ -745,7 +745,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
                   onClick={() => {
                     void setCustomFont(null).then((result) => {
                       if (result.ok) {
-                        setCustomFontStatus('Custom font removed from this browser.')
+                        setCustomFontStatus(t('fontRemoved'))
                         return
                       }
                       setCustomFontStatus(
@@ -870,7 +870,7 @@ const SettingsPanel = ({ className, showHeading = true, disableScroll = false }:
       {showMobileOffline && (
         <div className="space-y-3">
           <p className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-            Mobile and offline
+            {t('mobileOffline')}
           </p>
           <MobileOfflinePanel />
         </div>
@@ -931,9 +931,11 @@ const SettingToggle = ({
 )
 
 const MobileOfflinePanel = () => {
+  const { t } = useTranslation()
+  const { settings } = useSettings()
   const [autoDownloadDataUpdates, setAutoDownloadDataUpdates] = useState(false)
   const [offlineCities, setOfflineCities] = useState<OfflineCityRecord[]>([])
-  const [syncStatus, setSyncStatus] = useState<string>('Not synced in this session')
+  const [syncStatus, setSyncStatus] = useState<string>(t('syncIdle'))
 
   useEffect(() => {
     if (typeof window === 'undefined') {
@@ -947,7 +949,7 @@ const MobileOfflinePanel = () => {
     const refreshSyncStatus = () => {
       const raw = window.localStorage.getItem('mm-progress-sync-status')
       if (!raw) {
-        setSyncStatus('Not synced in this session')
+        setSyncStatus(t('syncIdle'))
         return
       }
       try {
@@ -958,15 +960,15 @@ const MobileOfflinePanel = () => {
         }
         setSyncStatus(
           parsed.state === 'synced' && parsed.lastSyncedAt
-            ? `Last synced ${new Date(parsed.lastSyncedAt).toLocaleString()}`
+            ? `${t('syncLast')} · ${new Date(parsed.lastSyncedAt).toLocaleString(settings.language === 'jp' ? 'ja' : settings.language)}`
             : parsed.state === 'error'
-              ? `Sync error${parsed.error ? `: ${parsed.error}` : ''}`
+              ? `${t('syncFail')}${parsed.error ? `: ${parsed.error}` : ''}`
               : parsed.state === 'syncing'
-                ? 'Syncing progress...'
-                : 'Not synced in this session',
+                ? t('syncNow')
+                : t('syncIdle'),
         )
       } catch {
-        setSyncStatus('Not synced in this session')
+        setSyncStatus(t('syncIdle'))
       }
     }
     refreshSyncStatus()
@@ -976,7 +978,7 @@ const MobileOfflinePanel = () => {
       window.removeEventListener('metro-offline-cities-change', refreshOfflineCities)
       window.removeEventListener('metro-progress-sync-status', refreshSyncStatus)
     }
-  }, [])
+  }, [settings.language, t])
 
   const toggleAutoDownload = useCallback((next: boolean) => {
     setAutoDownloadDataUpdates(next)
@@ -986,21 +988,21 @@ const MobileOfflinePanel = () => {
   return (
     <div className="space-y-3 rounded-2xl border border-zinc-200 bg-zinc-50 p-4 dark:border-[#18181b] dark:bg-zinc-900/40">
       <SettingToggle
-        label="Auto-download city data updates"
-        description="When a downloaded city has a newer data pack, refresh its data while online."
+        label={t('autoData')}
+        description={t('autoDataHint')}
         checked={autoDownloadDataUpdates}
         onChange={toggleAutoDownload}
       />
       <div className="rounded-xl border border-zinc-200 bg-white p-3 text-sm dark:border-zinc-800 dark:bg-zinc-950">
-        <p className="font-semibold text-zinc-900 dark:text-zinc-100">Progress sync</p>
+        <p className="font-semibold text-zinc-900 dark:text-zinc-100">{t('syncHeading')}</p>
         <p className="mt-1 text-zinc-600 dark:text-zinc-400">{syncStatus}</p>
       </div>
       <div className="rounded-xl border border-zinc-200 bg-white p-3 text-sm dark:border-zinc-800 dark:bg-zinc-950">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="font-semibold text-zinc-900 dark:text-zinc-100">App updates</p>
+            <p className="font-semibold text-zinc-900 dark:text-zinc-100">{t('appUpdates')}</p>
             <p className="text-zinc-600 dark:text-zinc-400">
-              Checks the mobile update manifest and prompts for store updates.
+              {t('appUpdateHint')}
             </p>
           </div>
           <button
@@ -1008,15 +1010,15 @@ const MobileOfflinePanel = () => {
             className="rounded-xl bg-[var(--accent-600)] px-4 py-2 text-sm font-semibold text-white"
             onClick={() => window.dispatchEvent(new Event('metro-check-mobile-updates'))}
           >
-            Check updates
+            {t('checkUpdates')}
           </button>
         </div>
       </div>
       <div className="rounded-xl border border-zinc-200 bg-white p-3 text-sm dark:border-zinc-800 dark:bg-zinc-950">
-        <p className="font-semibold text-zinc-900 dark:text-zinc-100">Downloaded cities</p>
+        <p className="font-semibold text-zinc-900 dark:text-zinc-100">{t('offlineCities')}</p>
         {offlineCities.length === 0 ? (
           <p className="mt-1 text-zinc-600 dark:text-zinc-400">
-            No cities have been downloaded for offline use on this device.
+            {t('offlineEmpty')}
           </p>
         ) : (
           <div className="mt-3 space-y-2">
@@ -1030,7 +1032,7 @@ const MobileOfflinePanel = () => {
                     {city.citySlug}
                   </p>
                   <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                    {city.assetCount} assets, map {city.mapDownloaded ? 'downloaded' : 'pending native support'}
+                    {t('assetCount')} {city.assetCount} · {city.mapDownloaded ? t('mapReady') : t('mapPending')}
                   </p>
                 </div>
                 <button
@@ -1038,7 +1040,7 @@ const MobileOfflinePanel = () => {
                   className="rounded-lg px-3 py-1 text-xs font-semibold text-red-600 hover:bg-red-50 dark:text-red-300 dark:hover:bg-red-950/40"
                   onClick={() => void deleteOfflineCity(city.citySlug)}
                 >
-                  Delete
+                  {t('deleteOffline')}
                 </button>
               </div>
             ))}
@@ -1174,7 +1176,7 @@ const SolutionsAccessPanel = ({ onSettingsChange }: { onSettingsChange?: () => v
         })
         const payload = await response.json().catch(() => ({}))
         if (!response.ok || !payload?.success) {
-          setPasswordError('Incorrect password. Try again.')
+          setPasswordError(t('incorrectPassword'))
           return
         }
         setHasAccess(true)
@@ -1187,7 +1189,7 @@ const SolutionsAccessPanel = ({ onSettingsChange }: { onSettingsChange?: () => v
         onSettingsChange?.()
         applySolutionsProgress(solutionsMode, solutionsCities)
       } catch (error) {
-        setPasswordError('Unable to verify password. Please try again.')
+        setPasswordError(t('verifyPassphraseError'))
         if (process.env.NODE_ENV !== 'production') {
           console.error(error)
         }
@@ -1383,7 +1385,7 @@ const UnavailableCitiesAccessPanel = ({ onSettingsChange }: { onSettingsChange?:
         setPasswordError(null)
         onSettingsChange?.()
       } catch (error) {
-        setPasswordError('Unable to verify password. Please try again.')
+        setPasswordError(t('verifyPassphraseError'))
         if (process.env.NODE_ENV !== 'production') {
           console.error(error)
         }
@@ -1404,23 +1406,23 @@ const UnavailableCitiesAccessPanel = ({ onSettingsChange }: { onSettingsChange?:
     <div className="space-y-3 rounded-2xl border border-zinc-200 bg-zinc-50 p-4 dark:border-[#18181b] dark:bg-zinc-900/40">
       <div>
         <p className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-          Preview unavailable cities
+          {t('previewCities')}
         </p>
         <p className="text-sm text-zinc-600 dark:text-zinc-300">
-          Enter the password to play unavailable cities that are still being prepared.
+          {t('previewHint')}
         </p>
       </div>
       {hasAccess ? (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300">
-            Preview access is enabled on this browser.
+            {t('previewEnabled')}
           </p>
           <button
             type="button"
             onClick={handleLock}
             className="rounded-xl border border-zinc-200 bg-white px-4 py-2 text-sm font-semibold text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 dark:hover:border-zinc-600 dark:hover:bg-zinc-800"
           >
-            Lock unavailable cities
+            {t('lockPreview')}
           </button>
         </div>
       ) : (

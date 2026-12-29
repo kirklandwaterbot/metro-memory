@@ -116,7 +116,7 @@ export const transferGroups: Record<string, (string | ManualComplexSelector)[][]
     ['Grand Central - 42 St', 'Grand Central Madison', 'Grand Central'],
     ['Woodside - 61 St', 'Woodside'],
     ['Atlantic Av - Barclays Ctr', 'Atlantic Terminal'],
-    ['Brooklyn Bridge - City Hall', { name: 'Chambers St', line: 'NewYorkSubwayJ' }, { name: 'Chambers St', line: 'NewYorkSubwayZ' }],
+    ['Brooklyn Bridge - City Hall', { name: 'Chambers St', line: 'NewYorkSubwayJ' }],
     ['Newark Airport', 'RailLink Station'],
     ['New Haven', 'New Haven Union Station'],
     ['14 St', '6 Av - 14 St'],

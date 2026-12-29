@@ -5,22 +5,28 @@
     "backgroundColor": "#0000FF",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "CAIR1.svg"
+    "badgeLabel": "١",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "CAIR2": {
     "name": "Line 2",
     "color": "#FF7000",
     "backgroundColor": "#FF7000",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "CAIR2.svg"
+    "badgeLabel": "٢",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "CAIR3": {
     "name": "Line 3",
     "color": "#00AF23",
     "backgroundColor": "#00AF23",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "CAIR3.svg"
+    "badgeLabel": "٣",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

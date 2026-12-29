@@ -15,7 +15,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "north-america/usa/amtrak/crn-v2.png"
+    "badgeLabel": "Carolinian",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.63
   },
   "NER": {
     "name": "Northeast Regional",
@@ -31,7 +34,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "north-america/usa/amtrak/vtr-v2.png"
+    "badgeLabel": "Vermonter",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-VTR.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "ADR": {
     "name": "Adirondack",
@@ -39,7 +46,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "north-america/usa/amtrak/adr-v2.png"
+    "badgeLabel": "Adirondack",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "ACS": {
     "name": "Amtrak Cascades",
@@ -67,7 +77,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "north-america/usa/amtrak/bkf-v2.png"
+    "badgeLabel": "Berkshire Flyer",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.48
   },
   "BLW": {
     "name": "Blue Water",
@@ -75,7 +88,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "north-america/usa/amtrak/blw-v2.png"
+    "badgeLabel": "Blue Water",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-BLW.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "BRS": {
     "name": "Borealis",
@@ -83,7 +100,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "north-america/usa/amtrak/brs-v2.png"
+    "badgeLabel": "Borealis",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.08
   },
   "CPC": {
     "name": "Capitol Corridor",
@@ -131,7 +151,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 15,
-    "icon": "north-america/usa/amtrak/hwa-v2.png"
+    "badgeLabel": "Hiawatha",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "IAS": {
     "name": "Illini and Saluki",
@@ -139,7 +162,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 16,
-    "icon": "north-america/usa/amtrak/ias-v2.png"
+    "badgeLabel": "Illini and Saluki",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-IAS.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "IZC": {
     "name": "Illinois Zephyr and Carl Sandburg",
@@ -147,7 +174,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "north-america/usa/amtrak/izc-v2.png"
+    "badgeLabel": "Zephyr / Sandburg",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 6.41
   },
   "KSS": {
     "name": "Keystone Service",
@@ -155,7 +185,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 18,
-    "icon": "north-america/usa/amtrak/kss-v2.png"
+    "badgeLabel": "Keystone Service",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-KSS.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.868
   },
   "LCS": {
     "name": "Lincoln Service",
@@ -163,7 +197,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 19,
-    "icon": "north-america/usa/amtrak/lcs-v2.png"
+    "badgeLabel": "Lincoln Service",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-LCS.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "MPL": {
     "name": "Maple Leaf",
@@ -171,7 +209,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "north-america/usa/amtrak/mpl-v2.png"
+    "badgeLabel": "Maple Leaf",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-MPL.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "MGS": {
     "name": "Mardi Gras Service",
@@ -179,7 +221,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 21,
-    "icon": "north-america/usa/amtrak/mgs-v2.png"
+    "badgeLabel": "Mardi Gras",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   },
   "MRR": {
     "name": "Missouri River Runner",
@@ -195,7 +240,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 23,
-    "icon": "north-america/usa/amtrak/pan-v2.png"
+    "badgeLabel": "Pennsylvanian",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-PAN.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "PMQ": {
     "name": "Pere Marquette",
@@ -203,7 +252,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 24,
-    "icon": "north-america/usa/amtrak/pmq-v2.png"
+    "badgeLabel": "Pere Marquette",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.67
   },
   "PDM": {
     "name": "Piedmont",
@@ -211,7 +263,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 25,
-    "icon": "north-america/usa/amtrak/pdm-v2.png"
+    "badgeLabel": "Piedmont",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-PDM.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "VLF": {
     "name": "Valley Flyer",
@@ -219,7 +275,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 26,
-    "icon": "north-america/usa/amtrak/vlf-v2.png"
+    "badgeLabel": "Valley Flyer",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.18
   },
   "WPX": {
     "name": "Winter Park Express",
@@ -227,7 +286,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "north-america/usa/amtrak/wpx-v2.png"
+    "badgeLabel": "Winter Park",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.37
   },
   "WLR": {
     "name": "Wolverine",
@@ -235,7 +297,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 28,
-    "icon": "north-america/usa/amtrak/wlr-v2.png"
+    "badgeLabel": "Wolverine",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.63
   },
   "AUT": {
     "name": "Auto Train",
@@ -243,7 +308,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 29,
-    "icon": "north-america/usa/amtrak/aut-v2.png"
+    "badgeLabel": "Auto Train",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "CAZ": {
     "name": "California Zephyr",
@@ -251,7 +319,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 30,
-    "icon": "north-america/usa/amtrak/caz-v2.png"
+    "badgeLabel": "California Zephyr",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-CAZ.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "CRD": {
     "name": "Cardinal",
@@ -259,7 +331,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 31,
-    "icon": "north-america/usa/amtrak/crd-v2.png"
+    "badgeLabel": "Cardinal",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-CRD.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "CNO": {
     "name": "City of New Orleans",
@@ -267,7 +343,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 32,
-    "icon": "north-america/usa/amtrak/cno-v2.png"
+    "badgeLabel": "New Orleans",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "CRS": {
     "name": "Crescent",
@@ -275,7 +354,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 33,
-    "icon": "north-america/usa/amtrak/crs-v2.png"
+    "badgeLabel": "Crescent",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-CRS.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "EMB": {
     "name": "Empire Builder",
@@ -283,7 +366,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 34,
-    "icon": "north-america/usa/amtrak/emb-v2.png"
+    "badgeLabel": "Empire Builder",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-EMB.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "FLN": {
     "name": "Floridian",
@@ -291,7 +378,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 35,
-    "icon": "north-america/usa/amtrak/fln-v2.png"
+    "badgeLabel": "Floridian",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.26
   },
   "LSL": {
     "name": "Lake Shore Limited",
@@ -299,7 +389,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 36,
-    "icon": "north-america/usa/amtrak/lsl-v2.png"
+    "badgeLabel": "Lake Shore Limited",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-LSL.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.957
   },
   "PMT": {
     "name": "Palmetto",
@@ -307,7 +401,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 37,
-    "icon": "north-america/usa/amtrak/pmt-v2.png"
+    "badgeLabel": "Palmetto",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "SLM": {
     "name": "Silver Meteor",
@@ -315,7 +412,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 38,
-    "icon": "north-america/usa/amtrak/slm-v2.png"
+    "badgeLabel": "Silver Meteor",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.92
   },
   "SWC": {
     "name": "Southwest Chief",
@@ -323,7 +423,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 39,
-    "icon": "north-america/usa/amtrak/swc-v2.png"
+    "badgeLabel": "Southwest Chief",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.67
   },
   "SSL": {
     "name": "Sunset Limited",
@@ -331,7 +434,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 40,
-    "icon": "north-america/usa/amtrak/ssl-v2.png"
+    "badgeLabel": "Sunset Limited",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.11
   },
   "TXE": {
     "name": "Texas Eagle",
@@ -339,7 +445,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 41,
-    "icon": "north-america/usa/amtrak/txe-v2.png"
+    "badgeLabel": "Texas Eagle",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "CPL": {
     "name": "Capitol Limited",
@@ -347,7 +456,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 42,
-    "icon": "north-america/usa/amtrak/cpl.png"
+    "badgeLabel": "Capitol Limited",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.1
   },
   "CST": {
     "name": "Coast Starlight",
@@ -355,7 +467,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 43,
-    "icon": "north-america/usa/amtrak/csl-v2.png"
+    "badgeLabel": "Coast Starlight",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-CST.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.837
   },
   "EAX": {
     "name": "Ethan Allen Express",
@@ -363,7 +479,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 44,
-    "icon": "north-america/usa/amtrak/eax-v2.png"
+    "badgeLabel": "Ethan Allen",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   },
   "HOS": {
     "name": "Hoosier State",
@@ -371,7 +490,10 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 45,
-    "icon": "north-america/usa/amtrak/hos.png"
+    "badgeLabel": "Hoosier State",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.93
   },
   "PSL": {
     "name": "Pacific Surfliner",
@@ -379,7 +501,11 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 46,
-    "icon": "north-america/usa/amtrak/psl-v2.png"
+    "badgeLabel": "Pacific Surfliner",
+    "badgeFit": "contain",
+    "icon": "north-america/usa/amtrak/commons-PSL.png",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.929
   },
   "SLS": {
     "name": "Silver Star",
@@ -387,6 +513,9 @@
     "backgroundColor": "#024C6E",
     "textColor": "#FFFFFF",
     "order": 47,
-    "icon": "north-america/usa/amtrak/sls.png"
+    "badgeLabel": "Silver Star",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   }
 }

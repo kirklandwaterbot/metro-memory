@@ -3,9 +3,12 @@
     "name": "Chollima",
     "color": "#FF0000",
     "backgroundColor": "#FF0000",
-    "textColor": "#ffffff",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "asia/north-korea/pyongyang/nkchol.png"
+    "badgeLabel": "천리마선",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.82
   },
   "pyongyang-hyoksin": {
     "name": "Hyoksin",
@@ -13,13 +16,16 @@
     "backgroundColor": "#008008",
     "textColor": "#ffffff",
     "order": 2,
-    "icon": "asia/north-korea/pyongyang/nkhyok.png"
+    "badgeLabel": "혁신선",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "PYT1": {
     "name": "Mangyongdae – Pyongyang Station",
-    "color": "#AE3727",
-    "backgroundColor": "#AE3727",
-    "textColor": "#FFFFFF",
+    "color": "#E8A000",
+    "backgroundColor": "#E8A000",
+    "textColor": "#101820",
     "order": 3,
     "badgeLabel": "1호선",
     "badgeShape": "capsule",
@@ -39,9 +45,9 @@
   },
   "PYT3": {
     "name": "Rangrang – West Pyongyang",
-    "color": "#257C4A",
-    "backgroundColor": "#257C4A",
-    "textColor": "#FFFFFF",
+    "color": "#00B8C8",
+    "backgroundColor": "#00B8C8",
+    "textColor": "#101820",
     "order": 5,
     "badgeLabel": "3호선",
     "badgeShape": "capsule",

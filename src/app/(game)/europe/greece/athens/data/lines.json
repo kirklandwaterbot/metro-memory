@@ -5,7 +5,10 @@
     "backgroundColor": "#007A33",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "ATHE1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/greece/athens/commons-ATHE1.png",
+    "badgeShape": "square"
   },
   "ATHE2": {
     "name": "Line 2",
@@ -13,7 +16,10 @@
     "backgroundColor": "#DA291C",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "ATHE2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/greece/athens/commons-ATHE2.png",
+    "badgeShape": "square"
   },
   "ATHE3": {
     "name": "Line 3",
@@ -21,6 +27,9 @@
     "backgroundColor": "#10069F",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "ATHE3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "icon": "europe/greece/athens/commons-ATHE3.png",
+    "badgeShape": "square"
   }
 }

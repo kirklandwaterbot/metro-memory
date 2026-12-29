@@ -5,22 +5,31 @@
     "backgroundColor": "#DF2937",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "PANAL1.svg"
+    "badgeLabel": "L1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "PANAL2": {
     "name": "Line 2",
     "color": "#48A23E",
     "backgroundColor": "#48A23E",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "PANAL2.svg"
+    "badgeLabel": "L2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "PANARAMALLNE": {
     "name": "Line 2 Airport Branch",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "PANARAMALLNE.svg"
+    "badgeLabel": "L2 Aéreo",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   }
 }

@@ -5,14 +5,18 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TBS1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "TBS2": {
     "name": "Saburtalo line",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "TBS2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

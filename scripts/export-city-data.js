@@ -33,6 +33,39 @@ function getSlugFromMatch(relPath) {
   return segments[segments.length - 3]
 }
 
+// These maps used a repeating synthetic palette. Keep tracks and generated
+// two-fill badges aligned with lines.json in both parent and mini exports.
+const generatedRailMaps = new Set([
+  'europe/germany/ice',
+  'africa/south-africa/metrorail',
+  'asia/north-korea/korean-state-railway',
+  'asia/china/china-railway',
+])
+
+async function syncRailColors(baseDir, routes) {
+  const city = path.relative(SOURCE_ROOT, path.dirname(baseDir)).split(path.sep).join('/')
+  if (!generatedRailMaps.has(city)) return
+  const lines = JSON.parse(await fs.readFile(path.join(baseDir, 'lines.json'), 'utf8'))
+  for (const { properties } of routes.features) {
+    const line = lines[properties.line]
+    if (line) properties.color = line.color
+  }
+  for (const line of Object.values(lines)) {
+    if (!/^(ICE|MR|CR)\w+\.svg$/.test(line.icon)) continue
+    const file = path.join('public', 'images', city, line.icon)
+    const svg = await fs.readFile(file, 'utf8').catch(err => {
+      if (err.code !== 'ENOENT') throw err
+    })
+    if (!svg) continue
+    const fills = svg.match(/fill="#[a-f0-9]{6}"/gi)
+    if (fills?.length !== 2) continue
+    let index = 0
+    const colors = [line.backgroundColor, line.textColor]
+    const updated = svg.replace(/fill="#[a-f0-9]{6}"/gi, () => `fill="${colors[index++]}"`)
+    if (svg !== updated) await fs.writeFile(file, updated)
+  }
+}
+
 async function buildCityPayload(baseDir) {
   const featuresPath = path.join(baseDir, 'features.json')
   const routesPath = path.join(baseDir, 'routes.json')
@@ -42,9 +75,17 @@ async function buildCityPayload(baseDir) {
     fs.readFile(routesPath, 'utf-8'),
   ])
 
+  const routes = JSON.parse(routesRaw)
+  // The archived NYC geometry also contains retired services.
+  const nycData = path.join(SOURCE_ROOT, 'north-america', 'usa', 'nyc', 'data')
+  if (baseDir === nycData || baseDir === path.join(nycData, 'full')) {
+    const lines = JSON.parse(await fs.readFile(path.join(nycData, 'lines.json'), 'utf8'))
+    routes.features = routes.features.filter(route => Object.hasOwn(lines, route.properties.line))
+  }
+  await syncRailColors(baseDir, routes)
   return {
     features: JSON.parse(featuresRaw),
-    routes: JSON.parse(routesRaw),
+    routes,
   }
 }
 

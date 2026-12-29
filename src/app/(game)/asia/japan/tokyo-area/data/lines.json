@@ -5,15 +5,22 @@
     "backgroundColor": "#10A899",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TOKYNS.svg"
+    "badgeLabel": "NS",
+    "badgeFit": "contain",
+    "icon": "asia/japan/tokyo-area/commons-TOKYNS.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.152
   },
   "TOKYNT": {
     "name": "Nippori-Toneri Liner",
     "color": "#FF69B4",
     "backgroundColor": "#FF69B4",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "TOKYNT.svg"
+    "badgeLabel": "NT",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TOKYR": {
     "name": "Rinkai Line",
@@ -21,7 +28,10 @@
     "backgroundColor": "#00389E",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "TOKYR.svg"
+    "badgeLabel": "R",
+    "badgeFit": "contain",
+    "icon": "asia/japan/tokyo-area/commons-TOKYR.png",
+    "badgeShape": "circle"
   },
   "TOKYSR": {
     "name": "Saitama Rapid Railway Line",
@@ -29,15 +39,21 @@
     "backgroundColor": "#3564AF",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "TOKYSR.svg"
+    "badgeLabel": "SR",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TOKYTR": {
     "name": "Tōyō Rapid Railway Line",
     "color": "#02AC39",
     "backgroundColor": "#02AC39",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 4,
-    "icon": "TOKYTR.svg"
+    "badgeLabel": "TR",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.24
   },
   "TOKYU": {
     "name": "Yurikamome",
@@ -45,6 +61,8 @@
     "backgroundColor": "#1662B8",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "TOKYU.svg"
+    "badgeLabel": "U",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

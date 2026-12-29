@@ -5,7 +5,10 @@
     "backgroundColor": "#FFD400",
     "textColor": "#222222",
     "order": 0,
-    "icon": "LILL1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "icon": "europe/france/lille/commons-LILL1.png",
+    "badgeShape": "circle"
   },
   "LILL2": {
     "name": "Line 2",
@@ -13,6 +16,9 @@
     "backgroundColor": "#ED1D24",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "LILL2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "icon": "europe/france/lille/commons-LILL2.png",
+    "badgeShape": "circle"
   }
 }

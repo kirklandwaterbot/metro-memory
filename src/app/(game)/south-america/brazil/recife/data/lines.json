@@ -3,35 +3,55 @@
     "name": "Linha Centro (Camaragibe)",
     "color": "#E77405",
     "backgroundColor": "#E77405",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "Camaragibe",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "REC2": {
     "name": "Linha Centro (Jaboatão)",
     "color": "#D9001C",
     "backgroundColor": "#D9001C",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Jaboatão",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "RECS": {
     "name": "Linha Sul",
     "color": "#1A5BA3",
     "backgroundColor": "#1A5BA3",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "Sul",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "RECVC": {
     "name": "VLT Cajueiro Seco–Cabo",
     "color": "#008000",
     "backgroundColor": "#008000",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "Cabo",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "RECVK": {
     "name": "VLT Cajueiro Seco–Curado",
     "color": "#999E9E",
     "backgroundColor": "#999E9E",
-    "textColor": "#FFFFFF",
-    "order": 4
+    "textColor": "#000000",
+    "order": 4,
+    "badgeLabel": "Curado",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   }
 }

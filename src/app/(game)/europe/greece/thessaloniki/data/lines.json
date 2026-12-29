@@ -3,16 +3,20 @@
     "name": "Line 1",
     "color": "#FF0000",
     "backgroundColor": "#FF0000",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "THES1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "THES2": {
     "name": "Line 2 (Kalamaria)",
     "color": "#0070FF",
     "backgroundColor": "#0070FF",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "THES2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

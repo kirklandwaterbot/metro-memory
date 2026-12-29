@@ -3,8 +3,11 @@
     "name": "Skyline",
     "color": "#00AD83",
     "backgroundColor": "#00AD83",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "north-america/usa/honolulu/SKY.svg"
+    "badgeLabel": "Skyline",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   }
 }

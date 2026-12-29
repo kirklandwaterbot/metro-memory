@@ -5,7 +5,9 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "AHME1.svg"
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "AHME2": {
     "name": "Red Line",
@@ -13,7 +15,9 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "AHME2.svg"
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "AHME3": {
     "name": "Yellow Line",
@@ -21,7 +25,9 @@
     "backgroundColor": "#FFFF00",
     "textColor": "#222222",
     "order": 2,
-    "icon": "AHME3.svg"
+    "badgeLabel": "3",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "AHME4": {
     "name": "Violet Line",
@@ -29,6 +35,8 @@
     "backgroundColor": "#8E44AD",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "AHME4.svg"
+    "badgeLabel": "4",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

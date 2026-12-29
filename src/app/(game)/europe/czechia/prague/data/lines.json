@@ -3,9 +3,11 @@
     "name": "Line A",
     "color": "#75AC40",
     "backgroundColor": "#75AC40",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "PRAGA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "PRAGB": {
     "name": "Line B",
@@ -13,14 +15,18 @@
     "backgroundColor": "#F5D30F",
     "textColor": "#222222",
     "order": 1,
-    "icon": "PRAGB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "PRAGC": {
     "name": "Line C",
     "color": "#E63323",
     "backgroundColor": "#E63323",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "PRAGC.svg"
+    "badgeLabel": "C",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

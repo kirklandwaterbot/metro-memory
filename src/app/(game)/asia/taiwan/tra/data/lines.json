@@ -5,31 +5,43 @@
     "backgroundColor": "#1F5DA0",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "TRAWestern.svg"
+    "badgeLabel": "西部幹線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.82
   },
   "TRATaichung": {
     "name": "Taichung Line",
     "color": "#4CAF50",
     "backgroundColor": "#4CAF50",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "TRATaichung.svg"
+    "badgeLabel": "臺中線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRACoast": {
     "name": "Coast Line",
     "color": "#00A0C8",
     "backgroundColor": "#00A0C8",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "TRACoast.svg"
+    "badgeLabel": "海岸線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAYilan": {
     "name": "Yilan Line",
     "color": "#E6A23C",
     "backgroundColor": "#E6A23C",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 3,
-    "icon": "TRAYilan.svg"
+    "badgeLabel": "宜蘭線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRANorthLink": {
     "name": "North-link Line",
@@ -37,7 +49,10 @@
     "backgroundColor": "#8E44AD",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "TRANorthLink.svg"
+    "badgeLabel": "北迴線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRATaitung": {
     "name": "Taitung Line",
@@ -45,15 +60,21 @@
     "backgroundColor": "#D32F2F",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "TRATaitung.svg"
+    "badgeLabel": "臺東線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRASouthLink": {
     "name": "South-link Line",
     "color": "#F57C00",
     "backgroundColor": "#F57C00",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 6,
-    "icon": "TRASouthLink.svg"
+    "badgeLabel": "南迴線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAPingtung": {
     "name": "Pingtung Line",
@@ -61,7 +82,10 @@
     "backgroundColor": "#795548",
     "textColor": "#FFFFFF",
     "order": 7,
-    "icon": "TRAPingtung.svg"
+    "badgeLabel": "屏東線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAPingxi": {
     "name": "Pingxi Line",
@@ -69,15 +93,21 @@
     "backgroundColor": "#8BC34A",
     "textColor": "#222222",
     "order": 8,
-    "icon": "TRAPingxi.svg"
+    "badgeLabel": "平溪線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAShenao": {
     "name": "Shen'ao Line",
     "color": "#607D8B",
     "backgroundColor": "#607D8B",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 9,
-    "icon": "TRAShenao.svg"
+    "badgeLabel": "深澳線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRANeiwan": {
     "name": "Neiwan Line",
@@ -85,38 +115,53 @@
     "backgroundColor": "#3F51B5",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "TRANeiwan.svg"
+    "badgeLabel": "內灣線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRALiujia": {
     "name": "Liujia Line",
     "color": "#009688",
     "backgroundColor": "#009688",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 11,
-    "icon": "TRALiujia.svg"
+    "badgeLabel": "六家線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAJiji": {
     "name": "Jiji Line",
     "color": "#C0A000",
     "backgroundColor": "#C0A000",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 12,
-    "icon": "TRAJiji.svg"
+    "badgeLabel": "集集線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAShalun": {
     "name": "Shalun Line",
     "color": "#E91E63",
     "backgroundColor": "#E91E63",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 13,
-    "icon": "TRAShalun.svg"
+    "badgeLabel": "沙崙線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   },
   "TRAChengzhui": {
     "name": "Chengzhui Line",
     "color": "#FF9800",
     "backgroundColor": "#FF9800",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 14,
-    "icon": "TRAChengzhui.svg"
+    "badgeLabel": "成追線",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.24
   }
 }

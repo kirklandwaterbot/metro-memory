@@ -5,7 +5,10 @@
     "backgroundColor": "#1964B7",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "KomuterUtaraButterworthIpoh.svg"
+    "badgeLabel": "Ipoh",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.79
   },
   "KomuterUtaraPadangBesar": {
     "name": "Butterworth–Padang Besar Line",
@@ -13,6 +16,9 @@
     "backgroundColor": "#E0115F",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "KomuterUtaraPadangBesar.svg"
+    "badgeLabel": "Padang Besar",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   }
 }

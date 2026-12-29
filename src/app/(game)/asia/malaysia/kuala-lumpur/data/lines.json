@@ -135,7 +135,10 @@
     "backgroundColor": "#1964B7",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "KualaLumpurKTMSeremban.svg"
+    "badgeLabel": "Seremban",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "KualaLumpurKTMPortKlang": {
     "name": "KTM Tanjung Malim–Port Klang",
@@ -143,14 +146,20 @@
     "backgroundColor": "#E0115F",
     "textColor": "#FFFFFF",
     "order": 11,
-    "icon": "KualaLumpurKTMPortKlang.svg"
+    "badgeLabel": "Pelabuhan Klang",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.48
   },
   "KualaLumpurKTMSkypark": {
     "name": "KTM Skypark Link",
     "color": "#F58220",
     "backgroundColor": "#F58220",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 12,
-    "icon": "KualaLumpurKTMSkypark.svg"
+    "badgeLabel": "Skypark",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   }
 }

@@ -3,9 +3,11 @@
     "name": "Line A",
     "color": "#E03F89",
     "backgroundColor": "#E03F89",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "LYONA.svg"
+    "badgeLabel": "A",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYONB": {
     "name": "Line B",
@@ -13,22 +15,28 @@
     "backgroundColor": "#2575BC",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "LYONB.svg"
+    "badgeLabel": "B",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYONC": {
     "name": "Line C",
     "color": "#EB6736",
     "backgroundColor": "#EB6736",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "LYONC.svg"
+    "badgeLabel": "C",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "LYOND": {
     "name": "Line D",
     "color": "#489E43",
     "backgroundColor": "#489E43",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 3,
-    "icon": "LYOND.svg"
+    "badgeLabel": "D",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

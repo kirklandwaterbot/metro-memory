@@ -28,7 +28,11 @@
     "color": "#746661",
     "backgroundColor": "#3A3331",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "SeaBus",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   },
   "VancouverWestCoastExpressWce": {
     "name": "West Coast Express",

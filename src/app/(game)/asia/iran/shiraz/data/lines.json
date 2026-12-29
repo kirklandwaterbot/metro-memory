@@ -3,16 +3,20 @@
     "name": "Line 1",
     "color": "#EE3C3C",
     "backgroundColor": "#EE3C3C",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "SHIR1.svg"
+    "badgeLabel": "۱",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "SHIR2": {
     "name": "Line 2",
     "color": "#229954",
     "backgroundColor": "#229954",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "SHIR2.svg"
+    "badgeLabel": "۲",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

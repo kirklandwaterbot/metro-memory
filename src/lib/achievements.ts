@@ -2128,6 +2128,58 @@ export const ACHIEVEMENTS: Record<string, AchievementDefinition> = {
     title: "REM Rapid Rider",
     description: "Driverless over the Champlain Bridge and out to Brossard: the REM is fully memorized.",
   },
+  'jr-freight': {
+    title: "Freight Dispatcher",
+    description: "Every JR freight terminal is accounted for.",
+  },
+  'japan-railways': {
+    title: "Six Regions, One Ticket",
+    description: "You found every station across all six JR regions.",
+  },
+  'ktmb': {
+    title: "Malayan Rail Explorer",
+    description: "You traced the entire KTMB network.",
+  },
+  'vietnam-railways': {
+    title: "Reunification Express",
+    description: "You named every station on the Vietnam Railways map.",
+  },
+  'china-railway-high-speed': {
+    title: "At Full Speed",
+    description: "You mastered China’s high-speed rail network.",
+  },
+  'china-railway-conventional': {
+    title: "The Scenic Route",
+    description: "You found every station on China’s conventional rail map.",
+  },
+  'jr-hokkaido': {
+    title: "Snow Country Conductor",
+    description: "You covered every JR Hokkaido line.",
+  },
+  'jr-east': {
+    title: "Eastern Express",
+    description: "You found every JR East station.",
+  },
+  'jr-central': {
+    title: "Tokaido Trailblazer",
+    description: "You completed the JR Central map.",
+  },
+  'jr-west': {
+    title: "Westbound",
+    description: "You mapped every JR West station from memory.",
+  },
+  'jr-shikoku': {
+    title: "Four Provinces",
+    description: "You found every JR Shikoku station.",
+  },
+  'jr-kyushu': {
+    title: "Volcanic Rails",
+    description: "You mastered every JR Kyushu line.",
+  },
+  'pyongyang-tram': {
+    title: "Pyongyang Streetcars",
+    description: "You named every stop on all four tram lines.",
+  },
 }
 
 export const getAchievementForCity = (

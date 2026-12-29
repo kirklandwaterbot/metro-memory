@@ -3,49 +3,77 @@
     "name": "Belair Line",
     "color": "#509E2F",
     "backgroundColor": "#509E2F",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "Belair",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "AFLI": {
     "name": "Flinders Line",
     "color": "#FE5000",
     "backgroundColor": "#FE5000",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "Flinders",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.08
   },
   "AGAW": {
     "name": "Gawler Line",
     "color": "#C23B33",
     "backgroundColor": "#C23B33",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "Gawler",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.53
   },
   "AGRA": {
     "name": "Grange Line",
     "color": "#007DC3",
     "backgroundColor": "#007DC3",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "Grange",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   },
   "AOUT": {
     "name": "Outer Harbor Line",
     "color": "#007DC3",
     "backgroundColor": "#007DC3",
-    "textColor": "#FFFFFF",
-    "order": 4
+    "textColor": "#000000",
+    "order": 4,
+    "badgeLabel": "Outer Harbor",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   },
   "ASEA": {
     "name": "Seaford Line",
     "color": "#FE5000",
     "backgroundColor": "#FE5000",
-    "textColor": "#FFFFFF",
-    "order": 5
+    "textColor": "#000000",
+    "order": 5,
+    "badgeLabel": "Seaford",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   },
   "ATRM": {
     "name": "Glenelg Tram",
     "color": "#DB0032",
     "backgroundColor": "#DB0032",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "badgeLabel": "Glenelg",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   }
 }

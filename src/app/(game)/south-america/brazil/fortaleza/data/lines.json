@@ -4,27 +4,43 @@
     "color": "#E30613",
     "backgroundColor": "#E30613",
     "textColor": "#FFFFFF",
-    "order": 0
+    "order": 0,
+    "badgeLabel": "Sul",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "FORO": {
     "name": "Linha Oeste",
     "color": "#008000",
     "backgroundColor": "#008000",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Oeste",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "FORPM": {
     "name": "VLT Parangaba–Mucuripe",
     "color": "#6B297E",
     "backgroundColor": "#6B297E",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "Mucuripe",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.45
   },
   "FORAE": {
     "name": "Ramal Aeroporto",
     "color": "#FF6100",
     "backgroundColor": "#FF6100",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "Aeroporto",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.83
   }
 }

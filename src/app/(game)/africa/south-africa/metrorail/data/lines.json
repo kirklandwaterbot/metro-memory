@@ -5,23 +5,32 @@
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "MRSouthernLine.svg"
+    "badgeLabel": "Southern",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "MRCapeFlatsLine": {
     "name": "Cape Flats Line",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "MRCapeFlatsLine.svg"
+    "badgeLabel": "Cape Flats",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "MRCentralLine": {
     "name": "Central Line",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "MRCentralLine.svg"
+    "badgeLabel": "Central",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "MRNorthernLine": {
     "name": "Northern Line",
@@ -29,7 +38,10 @@
     "backgroundColor": "#0072CE",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "MRNorthernLine.svg"
+    "badgeLabel": "Northern",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "MRWorcesterLine": {
     "name": "Worcester Line",
@@ -37,7 +49,10 @@
     "backgroundColor": "#8C6E4A",
     "textColor": "#FFFFFF",
     "order": 4,
-    "icon": "MRWorcesterLine.svg"
+    "badgeLabel": "Worcester",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "MRMalmesburyLine": {
     "name": "Malmesbury Line",
@@ -45,262 +60,361 @@
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
     "order": 5,
-    "icon": "MRMalmesburyLine.svg"
+    "badgeLabel": "Malmesbury",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.19
   },
   "MRDaveytonJohannesburg": {
     "name": "Daveyton – Johannesburg",
-    "color": "#D4006A",
-    "backgroundColor": "#D4006A",
-    "textColor": "#FFFFFF",
+    "color": "#FF88FF",
+    "backgroundColor": "#FF88FF",
+    "textColor": "#000000",
     "order": 6,
-    "icon": "MRDaveytonJohannesburg.svg"
+    "badgeLabel": "Daveyton",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "MRJohannesburgPretoria": {
     "name": "Johannesburg – Pretoria",
-    "color": "#8C6E4A",
-    "backgroundColor": "#8C6E4A",
-    "textColor": "#FFFFFF",
+    "color": "#55CCFF",
+    "backgroundColor": "#55CCFF",
+    "textColor": "#000000",
     "order": 7,
-    "icon": "MRJohannesburgPretoria.svg"
+    "badgeLabel": "JHB–Pretoria",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   },
   "MRJohannesburgLeralla": {
     "name": "Johannesburg – Leralla",
-    "color": "#5C6670",
-    "backgroundColor": "#5C6670",
+    "color": "#114411",
+    "backgroundColor": "#114411",
     "textColor": "#FFFFFF",
     "order": 8,
-    "icon": "MRJohannesburgLeralla.svg"
+    "badgeLabel": "Leralla",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.71
   },
   "MRFaradayNaledi": {
     "name": "Faraday – Naledi",
-    "color": "#F26522",
-    "backgroundColor": "#F26522",
+    "color": "#0011AA",
+    "backgroundColor": "#0011AA",
     "textColor": "#FFFFFF",
     "order": 9,
-    "icon": "MRFaradayNaledi.svg"
+    "badgeLabel": "Faraday",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   },
   "MRGeorgeGochNaledi": {
     "name": "George Goch – Naledi",
-    "color": "#1B5E20",
-    "backgroundColor": "#1B5E20",
+    "color": "#770011",
+    "backgroundColor": "#770011",
     "textColor": "#FFFFFF",
     "order": 10,
-    "icon": "MRGeorgeGochNaledi.svg"
+    "badgeLabel": "George–Naledi",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.93
   },
   "MRNalediWestgate": {
     "name": "Naledi – Westgate",
-    "color": "#B71C1C",
-    "backgroundColor": "#B71C1C",
-    "textColor": "#FFFFFF",
+    "color": "#CC00FF",
+    "backgroundColor": "#CC00FF",
+    "textColor": "#000000",
     "order": 11,
-    "icon": "MRNalediWestgate.svg"
+    "badgeLabel": "Westgate",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   },
   "MRGermistonKwesine": {
     "name": "Germiston – Kwesine",
-    "color": "#0D47A1",
-    "backgroundColor": "#0D47A1",
-    "textColor": "#FFFFFF",
+    "color": "#88DD00",
+    "backgroundColor": "#88DD00",
+    "textColor": "#000000",
     "order": 12,
-    "icon": "MRGermistonKwesine.svg"
+    "badgeLabel": "Kwesine",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "MRGermistonVereeniging": {
     "name": "Germiston – Vereeniging",
-    "color": "#4A148C",
-    "backgroundColor": "#4A148C",
+    "color": "#6600FF",
+    "backgroundColor": "#6600FF",
     "textColor": "#FFFFFF",
     "order": 13,
-    "icon": "MRGermistonVereeniging.svg"
+    "badgeLabel": "Germ.–Vereen.",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.93
   },
   "MRGermistonNewCanada": {
     "name": "Germiston – New Canada",
-    "color": "#E65100",
-    "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "color": "#FF11AA",
+    "backgroundColor": "#FF11AA",
+    "textColor": "#000000",
     "order": 14,
-    "icon": "MRGermistonNewCanada.svg"
+    "badgeLabel": "New Canada",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "MRHerculesPienaarspoor": {
     "name": "Hercules – Pienaarspoort",
-    "color": "#006064",
-    "backgroundColor": "#006064",
-    "textColor": "#FFFFFF",
+    "color": "#AA88BB",
+    "backgroundColor": "#AA88BB",
+    "textColor": "#000000",
     "order": 15,
-    "icon": "MRHerculesPienaarspoor.svg"
+    "badgeLabel": "Hercules",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "MRPretoriaSaulsville": {
     "name": "Pretoria – Saulsville",
-    "color": "#880E4F",
-    "backgroundColor": "#880E4F",
-    "textColor": "#FFFFFF",
+    "color": "#FF7777",
+    "backgroundColor": "#FF7777",
+    "textColor": "#000000",
     "order": 16,
-    "icon": "MRPretoriaSaulsville.svg"
+    "badgeLabel": "Saulsville",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.44
   },
   "MRPienaarspoortPretori": {
     "name": "Pienaarspoort – Pretoria",
-    "color": "#33691E",
-    "backgroundColor": "#33691E",
+    "color": "#005577",
+    "backgroundColor": "#005577",
     "textColor": "#FFFFFF",
     "order": 17,
-    "icon": "MRPienaarspoortPretori.svg"
+    "badgeLabel": "Pienaarspoort",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.12
   },
   "MRBelleOmbreMabopane": {
     "name": "Belle Ombre – Mabopane",
-    "color": "#3E2723",
-    "backgroundColor": "#3E2723",
-    "textColor": "#FFFFFF",
+    "color": "#99BB88",
+    "backgroundColor": "#99BB88",
+    "textColor": "#000000",
     "order": 18,
-    "icon": "MRBelleOmbreMabopane.svg"
+    "badgeLabel": "Belle Ombre",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4
   },
   "MRMabopanePretoria": {
     "name": "Mabopane – Pretoria",
-    "color": "#263238",
-    "backgroundColor": "#263238",
+    "color": "#550077",
+    "backgroundColor": "#550077",
     "textColor": "#FFFFFF",
     "order": 19,
-    "icon": "MRMabopanePretoria.svg"
+    "badgeLabel": "Mabopane",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   },
   "MRJohannesburgOberholz": {
     "name": "Johannesburg – Oberholzer",
-    "color": "#E4002B",
-    "backgroundColor": "#E4002B",
+    "color": "#007700",
+    "backgroundColor": "#007700",
     "textColor": "#FFFFFF",
     "order": 20,
-    "icon": "MRJohannesburgOberholz.svg"
+    "badgeLabel": "Oberholzer",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.01
   },
   "MRGeorgeGochVereenigin": {
     "name": "George Goch – Vereeniging",
-    "color": "#0072CE",
-    "backgroundColor": "#0072CE",
-    "textColor": "#FFFFFF",
+    "color": "#8866FF",
+    "backgroundColor": "#8866FF",
+    "textColor": "#000000",
     "order": 21,
-    "icon": "MRGeorgeGochVereenigin.svg"
+    "badgeLabel": "Goch–Vereen.",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.75
   },
   "MRJohannesburgSprings": {
     "name": "Johannesburg – Springs",
-    "color": "#00A651",
-    "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "color": "#3399AA",
+    "backgroundColor": "#3399AA",
+    "textColor": "#000000",
     "order": 22,
-    "icon": "MRJohannesburgSprings.svg"
+    "badgeLabel": "JHB–Springs",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MRNigelSprings": {
     "name": "Nigel – Springs",
-    "color": "#F7A800",
-    "backgroundColor": "#F7A800",
-    "textColor": "#222222",
+    "color": "#AA0055",
+    "backgroundColor": "#AA0055",
+    "textColor": "#FFFFFF",
     "order": 23,
-    "icon": "MRNigelSprings.svg"
+    "badgeLabel": "Nigel–Springs",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.74
   },
   "MRJohannesburgRandfont": {
     "name": "Johannesburg – Randfontein",
-    "color": "#7D3F98",
-    "backgroundColor": "#7D3F98",
-    "textColor": "#FFFFFF",
+    "color": "#4499FF",
+    "backgroundColor": "#4499FF",
+    "textColor": "#000000",
     "order": 24,
-    "icon": "MRJohannesburgRandfont.svg"
+    "badgeLabel": "Randfontein",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MREersteFabriekeKoedoe": {
     "name": "Eerste Fabrieke – Koedoespoort",
-    "color": "#00A7B5",
-    "backgroundColor": "#00A7B5",
+    "color": "#BB00AA",
+    "backgroundColor": "#BB00AA",
     "textColor": "#FFFFFF",
     "order": 25,
-    "icon": "MREersteFabriekeKoedoe.svg"
+    "badgeLabel": "Koedoespoort",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.94
   },
   "MRDeWildtPretoria": {
     "name": "De Wildt – Pretoria",
-    "color": "#D4006A",
-    "backgroundColor": "#D4006A",
-    "textColor": "#FFFFFF",
+    "color": "#DDAABB",
+    "backgroundColor": "#DDAABB",
+    "textColor": "#000000",
     "order": 26,
-    "icon": "MRDeWildtPretoria.svg"
+    "badgeLabel": "De Wildt",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.07
   },
   "MRSouthCoastLine": {
     "name": "South Coast Line",
-    "color": "#8C6E4A",
-    "backgroundColor": "#8C6E4A",
+    "color": "#664400",
+    "backgroundColor": "#664400",
     "textColor": "#FFFFFF",
     "order": 27,
-    "icon": "MRSouthCoastLine.svg"
+    "badgeLabel": "South Coast",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MROldMainLine": {
     "name": "Old Main Line",
-    "color": "#5C6670",
-    "backgroundColor": "#5C6670",
+    "color": "#0000FF",
+    "backgroundColor": "#0000FF",
     "textColor": "#FFFFFF",
     "order": 28,
-    "icon": "MROldMainLine.svg"
+    "badgeLabel": "Old Main",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.07
   },
   "MRkwaMashuLine": {
     "name": "kwaMashu Line",
-    "color": "#F26522",
-    "backgroundColor": "#F26522",
-    "textColor": "#FFFFFF",
+    "color": "#BB8800",
+    "backgroundColor": "#BB8800",
+    "textColor": "#000000",
     "order": 29,
-    "icon": "MRkwaMashuLine.svg"
+    "badgeLabel": "kwaMashu",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   },
   "MRChatsworthBluff": {
     "name": "Chatsworth – Bluff",
-    "color": "#1B5E20",
-    "backgroundColor": "#1B5E20",
-    "textColor": "#FFFFFF",
+    "color": "#BB5588",
+    "backgroundColor": "#BB5588",
+    "textColor": "#000000",
     "order": 30,
-    "icon": "MRChatsworthBluff.svg"
+    "badgeLabel": "Bluff",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.16
   },
   "MRWestLine": {
     "name": "West Line",
-    "color": "#B71C1C",
-    "backgroundColor": "#B71C1C",
+    "color": "#AA3300",
+    "backgroundColor": "#AA3300",
     "textColor": "#FFFFFF",
     "order": 31,
-    "icon": "MRWestLine.svg"
+    "badgeLabel": "West",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.16
   },
   "MRUmlaziLine": {
     "name": "Umlazi Line",
-    "color": "#0D47A1",
-    "backgroundColor": "#0D47A1",
-    "textColor": "#FFFFFF",
+    "color": "#00DD99",
+    "backgroundColor": "#00DD99",
+    "textColor": "#000000",
     "order": 32,
-    "icon": "MRUmlaziLine.svg"
+    "badgeLabel": "Umlazi",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "MRCrossmoorLine": {
     "name": "Crossmoor Line",
-    "color": "#4A148C",
-    "backgroundColor": "#4A148C",
+    "color": "#337766",
+    "backgroundColor": "#337766",
     "textColor": "#FFFFFF",
     "order": 33,
-    "icon": "MRCrossmoorLine.svg"
+    "badgeLabel": "Crossmoor",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.83
   },
   "MRNewMainLine": {
     "name": "New Main Line",
-    "color": "#E65100",
-    "backgroundColor": "#E65100",
-    "textColor": "#FFFFFF",
+    "color": "#AAAAFF",
+    "backgroundColor": "#AAAAFF",
+    "textColor": "#000000",
     "order": 34,
-    "icon": "MRNewMainLine.svg"
+    "badgeLabel": "New Main",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.26
   },
   "MRNorthCoastLine": {
     "name": "North Coast Line",
-    "color": "#006064",
-    "backgroundColor": "#006064",
+    "color": "#3344BB",
+    "backgroundColor": "#3344BB",
     "textColor": "#FFFFFF",
     "order": 35,
-    "icon": "MRNorthCoastLine.svg"
+    "badgeLabel": "North Coast",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 4.38
   },
   "MRBerlinLine": {
     "name": "Berlin Line",
-    "color": "#880E4F",
-    "backgroundColor": "#880E4F",
-    "textColor": "#FFFFFF",
+    "color": "#CC66DD",
+    "backgroundColor": "#CC66DD",
+    "textColor": "#000000",
     "order": 36,
-    "icon": "MRBerlinLine.svg"
+    "badgeLabel": "Berlin",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "MRKariegaLine": {
     "name": "Kariega Line",
-    "color": "#33691E",
-    "backgroundColor": "#33691E",
+    "color": "#443355",
+    "backgroundColor": "#443355",
     "textColor": "#FFFFFF",
     "order": 37,
-    "icon": "MRKariegaLine.svg"
+    "badgeLabel": "Kariega",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   }
 }

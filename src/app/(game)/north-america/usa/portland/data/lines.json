@@ -6,7 +6,10 @@
     "progressOutlineColor": "#4FB6FF",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "north-america/usa/portland/MAXBlue.svg"
+    "badgeLabel": "Blue",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.79
   },
   "MAXRed": {
     "name": "MAX Red Line",
@@ -15,16 +18,22 @@
     "progressOutlineColor": "#FF628E",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "north-america/usa/portland/MAXRed.svg"
+    "badgeLabel": "Red",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "MAXYellow": {
     "name": "MAX Yellow Line",
     "color": "#FFD800",
     "backgroundColor": "#A68000",
     "progressOutlineColor": "#786A00",
-    "textColor": "#1F1F1F",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "north-america/usa/portland/MAXYellow.svg"
+    "badgeLabel": "Yellow",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.34
   },
   "MAXGreen": {
     "name": "MAX Green Line",
@@ -32,7 +41,11 @@
     "backgroundColor": "#00522F",
     "progressOutlineColor": "#3DD797",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "Green",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "MAXOrange": {
     "name": "MAX Orange Line",
@@ -40,7 +53,11 @@
     "backgroundColor": "#8B3D05",
     "progressOutlineColor": "#FF9A50",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "Orange",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.72
   },
   "PortlandA": {
     "name": "Portland Streetcar A Loop",

@@ -5,7 +5,9 @@
     "backgroundColor": "#0026FF",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "MASH1.svg"
+    "badgeLabel": "۱",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MASH2": {
     "name": "Line 2",
@@ -13,14 +15,18 @@
     "backgroundColor": "#66CC00",
     "textColor": "#222222",
     "order": 1,
-    "icon": "MASH2.svg"
+    "badgeLabel": "۲",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "MASH3": {
     "name": "Line 3",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 2,
-    "icon": "MASH3.svg"
+    "badgeLabel": "۳",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }

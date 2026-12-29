@@ -3,56 +3,88 @@
     "name": "Airport Line",
     "color": "#008C95",
     "backgroundColor": "#008C95",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "Airport",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.9
   },
   "PARM": {
     "name": "Armadale Line",
     "color": "#F2A900",
     "backgroundColor": "#F2A900",
-    "textColor": "#FFFFFF",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "Armadale",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "PELL": {
     "name": "Ellenbrook Line",
     "color": "#D32737",
     "backgroundColor": "#D32737",
     "textColor": "#FFFFFF",
-    "order": 2
+    "order": 2,
+    "badgeLabel": "Ellenbrook",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "PFRE": {
     "name": "Fremantle Line",
     "color": "#002F6C",
     "backgroundColor": "#002F6C",
     "textColor": "#FFFFFF",
-    "order": 3
+    "order": 3,
+    "badgeLabel": "Fremantle",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   },
   "PMAN": {
     "name": "Mandurah Line",
     "color": "#CB6015",
     "backgroundColor": "#CB6015",
-    "textColor": "#FFFFFF",
-    "order": 4
+    "textColor": "#000000",
+    "order": 4,
+    "badgeLabel": "Mandurah",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.64
   },
   "PMID": {
     "name": "Midland Line",
     "color": "#910048",
     "backgroundColor": "#910048",
     "textColor": "#FFFFFF",
-    "order": 5
+    "order": 5,
+    "badgeLabel": "Midland",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.89
   },
   "PTHC": {
     "name": "Thornlie–Cockburn Line",
     "color": "#AB72C2",
     "backgroundColor": "#AB72C2",
-    "textColor": "#FFFFFF",
-    "order": 6
+    "textColor": "#000000",
+    "order": 6,
+    "badgeLabel": "Thornlie",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.08
   },
   "PYAN": {
     "name": "Yanchep Line",
     "color": "#949300",
     "backgroundColor": "#949300",
-    "textColor": "#FFFFFF",
-    "order": 7
+    "textColor": "#000000",
+    "order": 7,
+    "badgeLabel": "Yanchep",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.09
   }
 }

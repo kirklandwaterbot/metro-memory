@@ -3,7 +3,11 @@
     "name": "Line 4",
     "color": "#75BD43",
     "backgroundColor": "#75BD43",
-    "textColor": "#ffffff",
-    "order": 1
+    "textColor": "#000000",
+    "order": 1,
+    "badgeLabel": "4号线",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.03
   }
 }

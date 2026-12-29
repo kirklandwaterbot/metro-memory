@@ -5,7 +5,11 @@
     "backgroundColor": "#29AB4D",
     "textColor": "#FFFFFF",
     "order": 0,
-    "icon": "AMST50.svg"
+    "badgeLabel": "M50",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/amsterdam/commons-AMST50.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.083
   },
   "AMST51": {
     "name": "Line 51",
@@ -13,7 +17,11 @@
     "backgroundColor": "#F69931",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "AMST51.svg"
+    "badgeLabel": "M51",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/amsterdam/commons-AMST51.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.083
   },
   "AMST52": {
     "name": "Line 52",
@@ -21,7 +29,11 @@
     "backgroundColor": "#00ADEF",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "AMST52.svg"
+    "badgeLabel": "M52",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/amsterdam/commons-AMST52.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.083
   },
   "AMST53": {
     "name": "Line 53",
@@ -29,7 +41,11 @@
     "backgroundColor": "#FF0000",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "AMST53.svg"
+    "badgeLabel": "M53",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/amsterdam/commons-AMST53.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.083
   },
   "AMST54": {
     "name": "Line 54",
@@ -37,6 +53,10 @@
     "backgroundColor": "#FCFB05",
     "textColor": "#222222",
     "order": 4,
-    "icon": "AMST54.svg"
+    "badgeLabel": "M54",
+    "badgeFit": "contain",
+    "icon": "europe/netherlands/amsterdam/commons-AMST54.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.083
   }
 }

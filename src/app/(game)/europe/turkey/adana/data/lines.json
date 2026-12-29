@@ -3,8 +3,11 @@
     "name": "Line M1",
     "color": "#F7941D",
     "backgroundColor": "#F7941D",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "ADANM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

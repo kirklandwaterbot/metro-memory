@@ -3,16 +3,22 @@
     "name": "Line M1",
     "color": "#FF6319",
     "backgroundColor": "#FF6319",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 0,
-    "icon": "HELSM1.svg"
+    "badgeLabel": "M1",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   },
   "HELSM2": {
     "name": "Line M2",
     "color": "#FF6319",
     "backgroundColor": "#FF6319",
-    "textColor": "#FFFFFF",
+    "textColor": "#000000",
     "order": 1,
-    "icon": "HELSM2.svg"
+    "badgeLabel": "M2",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.42
   }
 }

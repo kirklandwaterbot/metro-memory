@@ -3,21 +3,33 @@
     "name": "East West Line",
     "color": "#97C93D",
     "backgroundColor": "#97C93D",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "East West",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "AKSC": {
     "name": "South City Line",
     "color": "#C43B2F",
     "backgroundColor": "#C43B2F",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "South City",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.82
   },
   "AKON": {
     "name": "Onehunga West Line",
     "color": "#00AEEF",
     "backgroundColor": "#00AEEF",
-    "textColor": "#FFFFFF",
-    "order": 2
+    "textColor": "#000000",
+    "order": 2,
+    "badgeLabel": "Onehunga West",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.3
   }
 }

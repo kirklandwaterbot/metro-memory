@@ -3,49 +3,77 @@
     "name": "DART",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "DART",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.98
   },
   "LUR": {
     "name": "Luas Red Line",
     "color": "#E4002B",
     "backgroundColor": "#E4002B",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "Red",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.61
   },
   "LUG": {
     "name": "Luas Green Line",
     "color": "#00A651",
     "backgroundColor": "#00A651",
-    "textColor": "#FFFFFF",
-    "order": 2
+    "textColor": "#000000",
+    "order": 2,
+    "badgeLabel": "Green",
+    "badgeFit": "contain",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 2.35
   },
   "DNOR": {
     "name": "Northern Commuter",
     "color": "#F7A800",
     "backgroundColor": "#F7A800",
-    "textColor": "#FFFFFF",
-    "order": 3
+    "textColor": "#000000",
+    "order": 3,
+    "badgeLabel": "Northern",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.46
   },
   "DWES": {
     "name": "Western Commuter",
     "color": "#7D3F98",
     "backgroundColor": "#7D3F98",
     "textColor": "#FFFFFF",
-    "order": 4
+    "order": 4,
+    "badgeLabel": "Western",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 3.27
   },
   "DKIL": {
     "name": "South Western Commuter",
     "color": "#00A7B5",
     "backgroundColor": "#00A7B5",
-    "textColor": "#FFFFFF",
-    "order": 5
+    "textColor": "#000000",
+    "order": 5,
+    "badgeLabel": "South Western",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.3
   },
   "DSEA": {
     "name": "South Eastern Commuter",
     "color": "#D4006A",
     "backgroundColor": "#D4006A",
     "textColor": "#FFFFFF",
-    "order": 6
+    "order": 6,
+    "badgeLabel": "South Eastern",
+    "badgeFit": "contain",
+    "badgeShape": "wide",
+    "badgeAspectRatio": 5.12
   }
 }

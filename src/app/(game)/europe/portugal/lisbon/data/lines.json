@@ -5,7 +5,10 @@
     "backgroundColor": "#F4BC18",
     "textColor": "#222222",
     "order": 0,
-    "icon": "LISBAMARELA.svg"
+    "badgeLabel": "Amarela",
+    "badgeFit": "contain",
+    "icon": "europe/portugal/lisbon/commons-LISBAMARELA.png",
+    "badgeShape": "square"
   },
   "LISBAZUL": {
     "name": "Blue Line",
@@ -13,7 +16,11 @@
     "backgroundColor": "#4E84C4",
     "textColor": "#FFFFFF",
     "order": 1,
-    "icon": "LISBAZUL.svg"
+    "badgeLabel": "Azul",
+    "badgeFit": "contain",
+    "icon": "europe/portugal/lisbon/commons-LISBAZUL.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.701
   },
   "LISBVERDE": {
     "name": "Green Line",
@@ -21,7 +28,10 @@
     "backgroundColor": "#00AAA6",
     "textColor": "#FFFFFF",
     "order": 2,
-    "icon": "LISBVERDE.svg"
+    "badgeLabel": "Verde",
+    "badgeFit": "contain",
+    "icon": "europe/portugal/lisbon/commons-LISBVERDE.png",
+    "badgeShape": "square"
   },
   "LISBVERMELHA": {
     "name": "Red Line",
@@ -29,6 +39,10 @@
     "backgroundColor": "#DF096F",
     "textColor": "#FFFFFF",
     "order": 3,
-    "icon": "LISBVERMELHA.svg"
+    "badgeLabel": "Vermelha",
+    "badgeFit": "contain",
+    "icon": "europe/portugal/lisbon/commons-LISBVERMELHA.png",
+    "badgeShape": "capsule",
+    "badgeAspectRatio": 1.352
   }
 }

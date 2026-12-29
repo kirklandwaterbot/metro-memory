@@ -69,6 +69,45 @@ def sha12(path):
     return hashlib.sha256(open(path, 'rb').read()).hexdigest()[:12]
 
 
+def fetch_route_badges(badges, credits):
+    """Keep original Commons PNGs intact, including wide route wordmarks."""
+    import time
+    from pathlib import Path
+    root = Path(ROOT, 'public', 'images')
+    for path, title in badges.items():
+        out = (root / path).resolve()
+        if not out.is_relative_to(root) or out.suffix != '.png':
+            raise ValueError(path)
+        if out.exists() and not FORCE:
+            continue
+        filename = title.replace(' ', '_')
+        # Commons stores original files under the first two MD5 prefixes.
+        key = hashlib.md5(filename.encode('utf-8'), usedforsecurity=False).hexdigest()
+        quoted = urllib.parse.quote(filename, safe='')
+        url = f'https://upload.wikimedia.org/wikipedia/commons/{key[0]}/{key[:2]}/{quoted}'
+        for delay in (1, 5, 15):
+            time.sleep(delay)
+            try:
+                raw = get(url)
+                break
+            except OSError as exc:
+                print(title, exc)
+        else:
+            print('Skipped unavailable badge:', title)
+            continue
+        with Image.open(io.BytesIO(raw)) as image:
+            if image.format != 'PNG' or min(image.size) < 32:
+                raise ValueError(title)
+            image.verify()
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(raw)
+        page = 'https://commons.wikimedia.org/wiki/File:' + quoted
+        credits = '\n'.join(l for l in credits.split('\n') if f"`{path}`" not in l)
+        credits = credits.rstrip() + f'\n- `{path}` — [{title}]({page}) — see source for author and license\n'
+        print('saved', path)
+    return credits
+
+
 def main():
     spec = json.load(open(os.path.join(ROOT, 'data-sources', 'city-images.json')))
     manifest_path = os.path.join(ROOT, 'src', 'lib', 'cityAssetManifest.json')
@@ -96,6 +135,7 @@ def main():
             entry.update({'openGraphExtension': 'jpg', 'openGraphVersion': sha12(card)})
     manifest = dict(sorted(manifest.items()))
     open(manifest_path, 'w').write(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
+    credits = fetch_route_badges(spec.get('routeBadges', {}), credits)
     open(credits_path, 'w').write(credits)
 
 

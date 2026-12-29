@@ -3,14 +3,20 @@
     "name": "Linha 1",
     "color": "#FF7400",
     "backgroundColor": "#FF7400",
-    "textColor": "#FFFFFF",
-    "order": 0
+    "textColor": "#000000",
+    "order": 0,
+    "badgeLabel": "1",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   },
   "BH2": {
     "name": "Linha 2",
     "color": "#2F1F85",
     "backgroundColor": "#2F1F85",
     "textColor": "#FFFFFF",
-    "order": 1
+    "order": 1,
+    "badgeLabel": "2",
+    "badgeFit": "contain",
+    "badgeShape": "circle"
   }
 }
