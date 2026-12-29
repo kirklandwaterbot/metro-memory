@@ -90,7 +90,6 @@ export const LINE_GROUPS: LineGroup[] = [
           'NewYorkSubwayW',
           'NewYorkSubwayFS',
           'NewYorkSubwayH',
-          'NewYorkSubwayZ',
         ],
       },
       {

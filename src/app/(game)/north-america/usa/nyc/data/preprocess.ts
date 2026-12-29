@@ -21,7 +21,7 @@ const main = async () => {
   // --- STATIONS ---
   const data = Bun.file(path.join(__dirname, './source.json'))
 
-  const { routes, stops } = (await data.json()) as any
+  const { routes: sourceRoutes, stops } = (await data.json()) as any
 
   const normalizeLine = (line: string) => {
     if (line.startsWith('NewYorkSubway')) {
@@ -30,6 +30,11 @@ const main = async () => {
       return `NewYorkSubway${line}`
     }
   }
+
+  // The legacy source includes the retired skip-stop service.
+  const routes = sourceRoutes.filter(
+    (route: any) => normalizeLine(route.live_line_code) !== 'NewYorkSubwayZ',
+  )
 
   const featuresRoutes = routes.flatMap((route: any, i: number) => {
     return route.patterns.map((pattern: any) => {

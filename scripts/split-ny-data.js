@@ -44,7 +44,6 @@ const NYCTA_B = [
   'NewYorkSubwayW',
   'NewYorkSubwayFS',
   'NewYorkSubwayH',
-  'NewYorkSubwayZ',
 ]
 
 const NYCTA_EXTRA = ['IBX', 'NewYorkSubwaySI', 'NewYorkSubwaySIExpress']

@@ -96,3 +96,34 @@ These PNGs are original files or Wikimedia raster previews. Each source page lin
 - `north-america/usa/amtrak/commons-LSL.png` — [Amtrak Lake Shore Limited icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Lake_Shore_Limited_icon.png) — Peter Fitzgerald — [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 - `north-america/usa/amtrak/commons-CST.png` — [Amtrak Coast Starlight icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Coast_Starlight_icon.png) — Mx. Granger — Public domain
 - `north-america/usa/amtrak/commons-PSL.png` — [Amtrak Pacific Surfliner Icon.png](https://commons.wikimedia.org/wiki/File:Amtrak_Pacific_Surfliner_Icon.png) — Peter Fitzgerald — Public domain
+
+## New York regional rail and light rail
+
+Original route icons by AndreCarrotflower are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The remaining logos are Wikimedia PNG previews marked public domain on their file pages. Trademarks remain with their owners.
+
+- `north-america/usa/nyc/commons-LIRRAtlantic.png` — [LIRR Atlantic icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Atlantic_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRBabylon.png` — [LIRR Babylon icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Babylon_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRFarRockaway.png` — [LIRR Far Rockaway icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Far_Rockaway_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRHempstead.png` — [LIRR Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Hempstead_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRLongBeach.png` — [LIRR Long Beach icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Long_Beach_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRMontauk.png` — [LIRR Montauk icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Montauk_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRROysterBay.png` — [LIRR Oyster Bay icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Oyster_Bay_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRPortJefferson.png` — [LIRR Port Jefferson icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Jefferson_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRPortWashington.png` — [LIRR Port Washington icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Port_Washington_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRRonkonkoma.png` — [LIRR Ronkonkoma icon.png](https://commons.wikimedia.org/wiki/File:LIRR_Ronkonkoma_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-LIRRWestHempstead.png` — [LIRR West Hempstead icon.png](https://commons.wikimedia.org/wiki/File:LIRR_West_Hempstead_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRHarlem.png` — [Metro-North Harlem icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Harlem_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRHudson.png` — [Metro-North Hudson icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Hudson_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRNewHaven.png` — [Metro-North New Haven icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Haven_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTPortJervis.png` — [Metro-North Port Jervis icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Port_Jervis_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLR8thStHoboken.png` — [HBLR Blue.png](https://commons.wikimedia.org/wiki/File:HBLR_Blue.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRHobokenTonnelle.png` — [HBLR Green.png](https://commons.wikimedia.org/wiki/File:HBLR_Green.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRWestSideTonnelle.png` — [HBLR Yellow.png](https://commons.wikimedia.org/wiki/File:HBLR_Yellow.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-NJTLRRiverLine.png` — [River Line icon.png](https://commons.wikimedia.org/wiki/File:River_Line_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRDanbury.png` — [Metro-North Danbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Danbury_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRNewCanaan.png` — [Metro-North New Canaan icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_New_Canaan_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-MNRRWaterbury.png` — [Metro-North Waterbury icon.png](https://commons.wikimedia.org/wiki/File:Metro-North_Waterbury_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-CTRailShoreLineEast.png` — [Shore Line East icon.png](https://commons.wikimedia.org/wiki/File:Shore_Line_East_icon.png) — AndreCarrotflower
+- `north-america/usa/nyc/commons-Amtrak.png` — [Amtrak logo 2.svg](https://commons.wikimedia.org/wiki/File:Amtrak_logo_2.svg) — Amtrak, artist unknown
+- `north-america/usa/nyc/commons-CTRailHartfordLine.png` — [Hartford Line logo.svg](https://commons.wikimedia.org/wiki/File:Hartford_Line_logo.svg) — Connecticut Department of Transportation
+- `north-america/usa/nyc/commons-NJTLRGlassboroCamden.png` — [Logo Glassboro–Camden Line.png](https://commons.wikimedia.org/wiki/File:Logo_Glassboro%E2%80%93Camden_Line.png) — Glassboro–Camden Line / NJ Transit

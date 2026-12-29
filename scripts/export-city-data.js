@@ -76,6 +76,12 @@ async function buildCityPayload(baseDir) {
   ])
 
   const routes = JSON.parse(routesRaw)
+  // The archived NYC geometry also contains retired services.
+  const nycData = path.join(SOURCE_ROOT, 'north-america', 'usa', 'nyc', 'data')
+  if (baseDir === nycData || baseDir === path.join(nycData, 'full')) {
+    const lines = JSON.parse(await fs.readFile(path.join(nycData, 'lines.json'), 'utf8'))
+    routes.features = routes.features.filter(route => Object.hasOwn(lines, route.properties.line))
+  }
   await syncRailColors(baseDir, routes)
   return {
     features: JSON.parse(featuresRaw),
