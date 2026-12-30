@@ -1,0 +1,51 @@
+{
+  "city": "changsha",
+  "entries": [
+    {
+      "id": "osm:node/14162042752",
+      "refs": [
+        "osm:node/14162042752",
+        "osm:way/1279896001"
+      ],
+      "name": "长沙西",
+      "alternateNames": [],
+      "coordinates": [
+        112.819417,
+        28.265396
+      ],
+      "line": "changsha2",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changsha2",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14162042752"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1279896001"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

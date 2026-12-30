@@ -16,7 +16,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -1254,11 +1254,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -1458,7 +1470,7 @@
       "refs": [
         "wd:Q110897257"
       ],
-      "name": "Cangbian Lu",
+      "name": "Cangbian Road",
       "alternateNames": [],
       "coordinates": [
         113.26748,
@@ -2602,8 +2614,8 @@
       "name": "Jianggao",
       "alternateNames": [],
       "coordinates": [
-        113.219013,
-        23.280145
+        113.217791,
+        23.279204
       ],
       "line": null,
       "lineOverride": null,
@@ -2611,23 +2623,11 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "unknown",
+      "wikidataState": "construction",
       "osmOpening": null,
-      "wikidataOpening": {
-        "raw": "2026-01-28",
-        "source": "wikidata",
-        "date": "2026-01-28",
-        "latest": "2026-01-28",
-        "precision": "day"
-      },
+      "wikidataOpening": null,
       "webAnnounced": null,
-      "expected": {
-        "raw": "2026-01-28",
-        "source": "wikidata",
-        "date": "2026-01-28",
-        "latest": "2026-01-28",
-        "precision": "day"
-      },
+      "expected": null,
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -4475,7 +4475,7 @@
       "refs": [
         "wd:Q141467432"
       ],
-      "name": "Wenpu Rd",
+      "name": "Wenpu Road",
       "alternateNames": [],
       "coordinates": [
         117.894699,
@@ -5373,7 +5373,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "subway",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -5409,7 +5409,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -6803,7 +6803,7 @@
       "refs": [
         "wd:Q127626270"
       ],
-      "name": "Meidong Lu",
+      "name": "Meidong Road",
       "alternateNames": [],
       "coordinates": [
         113.30115,
@@ -12489,7 +12489,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -18081,7 +18081,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "unknown",
       "osmOpening": null,
@@ -18129,7 +18129,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "light_rail",
+      "kind": "tram",
       "osmState": null,
       "wikidataState": "unknown",
       "osmOpening": null,
@@ -20651,11 +20651,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -20807,11 +20819,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21215,11 +21239,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21251,11 +21287,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21287,11 +21335,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21455,11 +21515,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21491,11 +21563,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21527,11 +21611,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -21563,11 +21659,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -22859,7 +22967,7 @@
       "refs": [
         "wd:Q113457314"
       ],
-      "name": "Mafang Logistics Port",
+      "name": "Mafang Logistics Hub",
       "alternateNames": [],
       "coordinates": [
         116.99401,
@@ -22871,11 +22979,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -22907,11 +23027,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -22943,11 +23075,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -23015,11 +23159,23 @@
       "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "no matching line in this city — probably a new line that needs setting up",
@@ -24793,6 +24949,5886 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139034676",
+      "refs": [
+        "wd:Q139034676"
+      ],
+      "name": "Kashigaon",
+      "alternateNames": [],
+      "coordinates": [
+        72.880222,
+        19.277696
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139034676"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141988965",
+      "refs": [
+        "wd:Q141988965"
+      ],
+      "name": "Maan",
+      "alternateNames": [],
+      "coordinates": [
+        73.688016,
+        18.579213
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141988965"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141989122",
+      "refs": [
+        "wd:Q141989122"
+      ],
+      "name": "Agriculture College",
+      "alternateNames": [],
+      "coordinates": [
+        73.841487,
+        18.533006
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141989122"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993503",
+      "refs": [
+        "wd:Q141993503"
+      ],
+      "name": "Maan MIDC Circle - Phase 2",
+      "alternateNames": [],
+      "coordinates": [
+        73.694818,
+        18.584019
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993503"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q6026569",
+      "refs": [
+        "wd:Q6026569"
+      ],
+      "name": "Indore Lokmanya Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        75.847166,
+        22.691279
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6026569"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q15278505",
+      "refs": [
+        "wd:Q15278505"
+      ],
+      "name": "Somnath Terminus",
+      "alternateNames": [],
+      "coordinates": [
+        70.408254,
+        20.896132
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "1888",
+        "source": "wikidata",
+        "date": "1888-01-01",
+        "latest": "1888-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "1888",
+        "source": "wikidata",
+        "date": "1888-01-01",
+        "latest": "1888-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15278505"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q16307650",
+      "refs": [
+        "wd:Q16307650"
+      ],
+      "name": "Siriraj",
+      "alternateNames": [],
+      "coordinates": [
+        100.485056,
+        13.760694
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16307650"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q23925684",
+      "refs": [
+        "wd:Q23925684"
+      ],
+      "name": "Krung Thep Aphiwat Central Terminal",
+      "alternateNames": [],
+      "coordinates": [
+        100.541667,
+        13.805
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-10-29",
+        "source": "wikidata",
+        "date": "2026-10-29",
+        "latest": "2026-10-29",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-10-29",
+        "source": "wikidata",
+        "date": "2026-10-29",
+        "latest": "2026-10-29",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q23925684"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q24948295",
+      "refs": [
+        "wd:Q24948295"
+      ],
+      "name": "Dhar",
+      "alternateNames": [],
+      "coordinates": [
+        75.303194,
+        22.59382
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24948295"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q24948919",
+      "refs": [
+        "wd:Q24948919"
+      ],
+      "name": "Taradgaon",
+      "alternateNames": [],
+      "coordinates": [
+        74.2377,
+        18.038
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24948919"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q24949001",
+      "refs": [
+        "wd:Q24949001"
+      ],
+      "name": "Sangawi",
+      "alternateNames": [],
+      "coordinates": [
+        74.4783,
+        18.0623
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24949001"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q29026313",
+      "refs": [
+        "wd:Q29026313"
+      ],
+      "name": "Cansaulim",
+      "alternateNames": [],
+      "coordinates": [
+        73.897226,
+        15.344532
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29026313"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q29026315",
+      "refs": [
+        "wd:Q29026315"
+      ],
+      "name": "Chandar",
+      "alternateNames": [],
+      "coordinates": [
+        74.047794,
+        15.264834
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29026315"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q29026317",
+      "refs": [
+        "wd:Q29026317"
+      ],
+      "name": "San Juje Da Areyal",
+      "alternateNames": [],
+      "coordinates": [
+        74.0108,
+        15.2657
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29026317"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30592130",
+      "refs": [
+        "wd:Q30592130"
+      ],
+      "name": "Sukrimangela",
+      "alternateNames": [],
+      "coordinates": [
+        79.834297,
+        22.90699
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30592130"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30593294",
+      "refs": [
+        "wd:Q30593294"
+      ],
+      "name": "Choral",
+      "alternateNames": [],
+      "coordinates": [
+        75.944135,
+        22.450677
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30593294"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30593299",
+      "refs": [
+        "wd:Q30593299"
+      ],
+      "name": "Kotla Kheri",
+      "alternateNames": [],
+      "coordinates": [
+        76.173654,
+        22.078204
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30593299"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30593323",
+      "refs": [
+        "wd:Q30593323"
+      ],
+      "name": "Madhavnagar Road",
+      "alternateNames": [],
+      "coordinates": [
+        80.3944,
+        23.7872
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30593323"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q31296270",
+      "refs": [
+        "wd:Q31296270"
+      ],
+      "name": "Harpalpur",
+      "alternateNames": [],
+      "coordinates": [
+        79.335461,
+        25.290501
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31296270"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q43401113",
+      "refs": [
+        "wd:Q43401113"
+      ],
+      "name": "Atarra",
+      "alternateNames": [],
+      "coordinates": [
+        80.576491,
+        25.291367
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q43401113"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q61367849",
+      "refs": [
+        "wd:Q61367849"
+      ],
+      "name": "Eco Park",
+      "alternateNames": [],
+      "coordinates": [
+        79.040875,
+        21.030622
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61367849"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q61367854",
+      "refs": [
+        "wd:Q61367854"
+      ],
+      "name": "Metro City",
+      "alternateNames": [],
+      "coordinates": [
+        79.039014,
+        21.025015
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61367854"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q84554969",
+      "refs": [
+        "wd:Q84554969"
+      ],
+      "name": "Falaknuma",
+      "alternateNames": [],
+      "coordinates": [
+        78.4752,
+        17.33264
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q84554969"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q110324121",
+      "refs": [
+        "wd:Q110324121"
+      ],
+      "name": "Madhavaram Depot",
+      "alternateNames": [],
+      "coordinates": [
+        80.2374,
+        13.1568
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110324121"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q121139922",
+      "refs": [
+        "wd:Q121139922"
+      ],
+      "name": "Shivaji Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        73.848724,
+        18.530387
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2023-08-01",
+        "source": "wikidata",
+        "date": "2023-08-01",
+        "latest": "2023-08-01",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121139922"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123717338",
+      "refs": [
+        "wd:Q123717338"
+      ],
+      "name": "KIAL Terminals",
+      "alternateNames": [],
+      "coordinates": [
+        77.71245,
+        13.19809
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123717338"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123965164",
+      "refs": [
+        "wd:Q123965164"
+      ],
+      "name": "Bagalur Cross",
+      "alternateNames": [],
+      "coordinates": [
+        77.61056,
+        13.12061
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965164"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123965171",
+      "refs": [
+        "wd:Q123965171"
+      ],
+      "name": "Doddajala",
+      "alternateNames": [],
+      "coordinates": [
+        77.64487,
+        13.1886
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965171"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q123965185",
+      "refs": [
+        "wd:Q123965185"
+      ],
+      "name": "Yelahanka",
+      "alternateNames": [],
+      "coordinates": [
+        77.60035,
+        13.1021
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123965185"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124097533",
+      "refs": [
+        "wd:Q124097533"
+      ],
+      "name": "Chikkajala",
+      "alternateNames": [],
+      "coordinates": [
+        77.63179,
+        13.16929
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124097533"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124613724",
+      "refs": [
+        "wd:Q124613724"
+      ],
+      "name": "Airport City",
+      "alternateNames": [],
+      "coordinates": [
+        77.68717,
+        13.19833
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124613724"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130354851",
+      "refs": [
+        "wd:Q130354851"
+      ],
+      "name": "Mahatma Mandir",
+      "alternateNames": [],
+      "coordinates": [
+        72.633855,
+        23.233902
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130354851"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130354852",
+      "refs": [
+        "wd:Q130354852"
+      ],
+      "name": "Sector-24",
+      "alternateNames": [],
+      "coordinates": [
+        72.641473,
+        23.238557
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130354852"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130354853",
+      "refs": [
+        "wd:Q130354853"
+      ],
+      "name": "Sector-16",
+      "alternateNames": [],
+      "coordinates": [
+        72.650163,
+        23.233904
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130354853"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130354854",
+      "refs": [
+        "wd:Q130354854"
+      ],
+      "name": "Juna Sachivalaya",
+      "alternateNames": [],
+      "coordinates": [
+        72.659465,
+        23.228922
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130354854"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q130354855",
+      "refs": [
+        "wd:Q130354855"
+      ],
+      "name": "Akshardham",
+      "alternateNames": [],
+      "coordinates": [
+        72.664164,
+        23.223656
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-01-11",
+        "source": "wikidata",
+        "date": "2026-01-11",
+        "latest": "2026-01-11",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130354855"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134376216",
+      "refs": [
+        "wd:Q134376216"
+      ],
+      "name": "Madhavaram Milk Colony",
+      "alternateNames": [],
+      "coordinates": [
+        80.2415,
+        13.1497
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134376216"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725699",
+      "refs": [
+        "wd:Q134725699"
+      ],
+      "name": "Super Corridor 2",
+      "alternateNames": [],
+      "coordinates": [
+        75.825748,
+        22.778175
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725699"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725700",
+      "refs": [
+        "wd:Q134725700"
+      ],
+      "name": "Super Corridor 1",
+      "alternateNames": [],
+      "coordinates": [
+        75.8371,
+        22.786631
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725700"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725701",
+      "refs": [
+        "wd:Q134725701"
+      ],
+      "name": "Bhawarshala Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.846155,
+        22.78992
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725701"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725702",
+      "refs": [
+        "wd:Q134725702"
+      ],
+      "name": "MR 10 Road",
+      "alternateNames": [],
+      "coordinates": [
+        75.854309,
+        22.782886
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725702"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725703",
+      "refs": [
+        "wd:Q134725703"
+      ],
+      "name": "ISBT/MR 10 Flyover",
+      "alternateNames": [],
+      "coordinates": [
+        75.864168,
+        22.769524
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725703"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725704",
+      "refs": [
+        "wd:Q134725704"
+      ],
+      "name": "Chandragupta Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.869876,
+        22.764823
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725704"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725705",
+      "refs": [
+        "wd:Q134725705"
+      ],
+      "name": "Hira Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        75.87568,
+        22.759668
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725705"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725706",
+      "refs": [
+        "wd:Q134725706"
+      ],
+      "name": "Bapat Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.880229,
+        22.754483
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725706"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725707",
+      "refs": [
+        "wd:Q134725707"
+      ],
+      "name": "Meghdoot Garden",
+      "alternateNames": [],
+      "coordinates": [
+        75.888448,
+        22.752683
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725707"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725708",
+      "refs": [
+        "wd:Q134725708"
+      ],
+      "name": "Vijay Nagar Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.894295,
+        22.751327
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725708"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q134725709",
+      "refs": [
+        "wd:Q134725709"
+      ],
+      "name": "Radisson Square",
+      "alternateNames": [],
+      "coordinates": [
+        75.903232,
+        22.747399
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-06",
+        "source": "wikidata",
+        "date": "2026-09-06",
+        "latest": "2026-09-06",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134725709"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139034594",
+      "refs": [
+        "wd:Q139034594"
+      ],
+      "name": "Pandurang Wadi",
+      "alternateNames": [],
+      "coordinates": [
+        72.872513,
+        19.259781
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139034594"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139034656",
+      "refs": [
+        "wd:Q139034656"
+      ],
+      "name": "Miragaon",
+      "alternateNames": [],
+      "coordinates": [
+        72.880608,
+        19.27096
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-04-08",
+        "source": "wikidata",
+        "date": "2026-04-08",
+        "latest": "2026-04-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139034656"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993574",
+      "refs": [
+        "wd:Q141993574"
+      ],
+      "name": "Maan Bus Depot",
+      "alternateNames": [],
+      "coordinates": [
+        73.702895,
+        18.588102
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993574"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993653",
+      "refs": [
+        "wd:Q141993653"
+      ],
+      "name": "Hinjawadi Phase 2 Circle 2",
+      "alternateNames": [],
+      "coordinates": [
+        73.709223,
+        18.594195
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993653"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993708",
+      "refs": [
+        "wd:Q141993708"
+      ],
+      "name": "Hinjawadi Phase 2 Circle 1",
+      "alternateNames": [],
+      "coordinates": [
+        73.717161,
+        18.59659
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993708"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993804",
+      "refs": [
+        "wd:Q141993804"
+      ],
+      "name": "Padmabhushan Chowk",
+      "alternateNames": [],
+      "coordinates": [
+        73.727826,
+        18.594487
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993804"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993897",
+      "refs": [
+        "wd:Q141993897"
+      ],
+      "name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+      "alternateNames": [],
+      "coordinates": [
+        73.737357,
+        18.592395
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993897"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141993948",
+      "refs": [
+        "wd:Q141993948"
+      ],
+      "name": "Hinjawadi Phase 1",
+      "alternateNames": [],
+      "coordinates": [
+        73.7463,
+        18.590967
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141993948"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142007073",
+      "refs": [
+        "wd:Q142007073"
+      ],
+      "name": "Wakad Chowk",
+      "alternateNames": [],
+      "coordinates": [
+        73.757559,
+        18.590299
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142007073"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142007969",
+      "refs": [
+        "wd:Q142007969"
+      ],
+      "name": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+      "alternateNames": [],
+      "coordinates": [
+        73.761542,
+        18.579709
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142007969"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142008919",
+      "refs": [
+        "wd:Q142008919"
+      ],
+      "name": "Mitcon Balewadi",
+      "alternateNames": [],
+      "coordinates": [
+        73.766062,
+        18.575034
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142008919"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142009629",
+      "refs": [
+        "wd:Q142009629"
+      ],
+      "name": "R K Laxman Museum Balewadi",
+      "alternateNames": [],
+      "coordinates": [
+        73.771849,
+        18.574343
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142009629"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142010465",
+      "refs": [
+        "wd:Q142010465"
+      ],
+      "name": "Balewadi High Street",
+      "alternateNames": [],
+      "coordinates": [
+        73.774838,
+        18.570512
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142010465"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142018889",
+      "refs": [
+        "wd:Q142018889"
+      ],
+      "name": "Balewadi Phata",
+      "alternateNames": [],
+      "coordinates": [
+        73.779767,
+        18.564186
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-25",
+        "source": "wikidata",
+        "date": "2026-11-25",
+        "latest": "2026-11-25",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018889"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142018998",
+      "refs": [
+        "wd:Q142018998"
+      ],
+      "name": "Baner Gaon",
+      "alternateNames": [],
+      "coordinates": [
+        73.790598,
+        18.559196
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142018998"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019136",
+      "refs": [
+        "wd:Q142019136"
+      ],
+      "name": "Baner Pashan Link Road",
+      "alternateNames": [],
+      "coordinates": [
+        73.797667,
+        18.554955
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019136"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019387",
+      "refs": [
+        "wd:Q142019387"
+      ],
+      "name": "Aundh",
+      "alternateNames": [],
+      "coordinates": [
+        73.808257,
+        18.550306
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019387"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019467",
+      "refs": [
+        "wd:Q142019467"
+      ],
+      "name": "Sakal Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        73.819665,
+        18.546325
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019467"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019497",
+      "refs": [
+        "wd:Q142019497"
+      ],
+      "name": "Savitribai Phule Pune University",
+      "alternateNames": [],
+      "coordinates": [
+        73.827173,
+        18.542347
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-03",
+        "source": "wikidata",
+        "date": "2026-11-03",
+        "latest": "2026-11-03",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019497"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142019589",
+      "refs": [
+        "wd:Q142019589"
+      ],
+      "name": "Bhosalenagar RBI",
+      "alternateNames": [],
+      "coordinates": [
+        73.836692,
+        18.536371
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142019589"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q25549473",
+      "refs": [
+        "wd:Q25549473"
+      ],
+      "name": "Brahmavart",
+      "alternateNames": [],
+      "coordinates": [
+        80.2727,
+        26.6035
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q25549473"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30593386",
+      "refs": [
+        "wd:Q30593386"
+      ],
+      "name": "Sitapur Cutchery",
+      "alternateNames": [],
+      "coordinates": [
+        80.687163,
+        27.564603
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30593386"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q30593528",
+      "refs": [
+        "wd:Q30593528"
+      ],
+      "name": "Kheri Town",
+      "alternateNames": [],
+      "coordinates": [
+        80.788481,
+        27.902944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30593528"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q31296566",
+      "refs": [
+        "wd:Q31296566"
+      ],
+      "name": "Hira Nagar",
+      "alternateNames": [],
+      "coordinates": [
+        75.268733,
+        32.487007
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31296566"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q124749455",
+      "refs": [
+        "wd:Q124749455"
+      ],
+      "name": "Meerut South RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.63203,
+        28.90388
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124749455"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131374961",
+      "refs": [
+        "wd:Q131374961"
+      ],
+      "name": "Shatabdi Nagar RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.67359,
+        28.94761
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131374961"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q136825319",
+      "refs": [
+        "wd:Q136825319"
+      ],
+      "name": "Meerut Central",
+      "alternateNames": [],
+      "coordinates": [
+        77.690603,
+        28.97288
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136825319"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498901",
+      "refs": [
+        "wd:Q138498901"
+      ],
+      "name": "Modipuram RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.708842,
+        29.072326
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498901"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498937",
+      "refs": [
+        "wd:Q138498937"
+      ],
+      "name": "Begumpul RRTS",
+      "alternateNames": [],
+      "coordinates": [
+        77.70571,
+        28.99672
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498937"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498988",
+      "refs": [
+        "wd:Q138498988"
+      ],
+      "name": "Bhaisali",
+      "alternateNames": [],
+      "coordinates": [
+        77.700344,
+        28.988057
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498988"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498991",
+      "refs": [
+        "wd:Q138498991"
+      ],
+      "name": "Brahmapuri",
+      "alternateNames": [],
+      "coordinates": [
+        77.684798,
+        28.960316
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498991"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498995",
+      "refs": [
+        "wd:Q138498995"
+      ],
+      "name": "Rithani",
+      "alternateNames": [],
+      "coordinates": [
+        77.66057,
+        28.93205
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498995"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138498996",
+      "refs": [
+        "wd:Q138498996"
+      ],
+      "name": "Partapur",
+      "alternateNames": [],
+      "coordinates": [
+        77.650573,
+        28.92202
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138498996"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138499043",
+      "refs": [
+        "wd:Q138499043"
+      ],
+      "name": "MES Colony",
+      "alternateNames": [],
+      "coordinates": [
+        77.70462,
+        29.015985
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138499043"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138499048",
+      "refs": [
+        "wd:Q138499048"
+      ],
+      "name": "Daurli",
+      "alternateNames": [],
+      "coordinates": [
+        77.70686,
+        29.04077
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138499048"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138499055",
+      "refs": [
+        "wd:Q138499055"
+      ],
+      "name": "Meerut North",
+      "alternateNames": [],
+      "coordinates": [
+        77.70799,
+        29.05343
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-02-22",
+        "source": "wikidata",
+        "date": "2026-02-22",
+        "latest": "2026-02-22",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138499055"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138573160",
+      "refs": [
+        "wd:Q138573160"
+      ],
+      "name": "Prashant Vihar",
+      "alternateNames": [],
+      "coordinates": [
+        77.13879,
+        28.71306
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138573160"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138573161",
+      "refs": [
+        "wd:Q138573161"
+      ],
+      "name": "Deepali Chowk",
+      "alternateNames": [],
+      "coordinates": [
+        77.11896,
+        28.69823
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138573161"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138573868",
+      "refs": [
+        "wd:Q138573868"
+      ],
+      "name": "Haiderpur Village",
+      "alternateNames": [],
+      "coordinates": [
+        77.14226,
+        28.72503
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138573868"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138605788",
+      "refs": [
+        "wd:Q138605788"
+      ],
+      "name": "Bhalaswa",
+      "alternateNames": [],
+      "coordinates": [
+        77.168076,
+        28.736967
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138605788"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646309",
+      "refs": [
+        "wd:Q138646309"
+      ],
+      "name": "Burari",
+      "alternateNames": [],
+      "coordinates": [
+        77.19955,
+        28.72996
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646309"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646313",
+      "refs": [
+        "wd:Q138646313"
+      ],
+      "name": "Jharoda Majra",
+      "alternateNames": [],
+      "coordinates": [
+        77.21372,
+        28.72497
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646313"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646322",
+      "refs": [
+        "wd:Q138646322"
+      ],
+      "name": "Jagatpur - Wazirabad",
+      "alternateNames": [],
+      "coordinates": [
+        77.224005,
+        28.721133
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646322"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646325",
+      "refs": [
+        "wd:Q138646325"
+      ],
+      "name": "Soorghat",
+      "alternateNames": [],
+      "coordinates": [
+        77.22746,
+        28.710218
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646325"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646331",
+      "refs": [
+        "wd:Q138646331"
+      ],
+      "name": "Khajuri Khas",
+      "alternateNames": [],
+      "coordinates": [
+        77.254457,
+        28.705226
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646331"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646333",
+      "refs": [
+        "wd:Q138646333"
+      ],
+      "name": "Nanaksar Sonia Vihar",
+      "alternateNames": [],
+      "coordinates": [
+        77.242494,
+        28.708722
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646333"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646338",
+      "refs": [
+        "wd:Q138646338"
+      ],
+      "name": "Bhajanpura",
+      "alternateNames": [],
+      "coordinates": [
+        77.262643,
+        28.703603
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646338"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138646341",
+      "refs": [
+        "wd:Q138646341"
+      ],
+      "name": "Yamuna Vihar",
+      "alternateNames": [],
+      "coordinates": [
+        77.277317,
+        28.702361
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-03-08",
+        "source": "wikidata",
+        "date": "2026-03-08",
+        "latest": "2026-03-08",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138646341"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q138755324",
+      "refs": [
+        "wd:Q138755324"
+      ],
+      "name": "Modipuram Depot",
+      "alternateNames": [],
+      "coordinates": [
+        77.70254,
+        29.08483
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138755324"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137921526",
+      "refs": [
+        "wd:Q137921526"
+      ],
+      "name": "The Loop",
+      "alternateNames": [],
+      "coordinates": [
+        114.0777,
+        22.5213
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137921526"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141489153",
+      "refs": [
+        "wd:Q141489153"
+      ],
+      "name": "Huacheng Square North",
+      "alternateNames": [],
+      "coordinates": [
+        113.317092,
+        23.130173
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141489153"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q48988288",
+      "refs": [
+        "wd:Q48988288"
+      ],
+      "name": "Kalkaman",
+      "alternateNames": [],
+      "coordinates": [
+        76.810571,
+        43.210005
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-11-30",
+        "source": "wikidata",
+        "date": "2026-11-30",
+        "latest": "2026-11-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-11-30",
+        "source": "wikidata",
+        "date": "2026-11-30",
+        "latest": "2026-11-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48988288"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q137551659",
+      "refs": [
+        "wd:Q137551659"
+      ],
+      "name": "Airport",
+      "alternateNames": [],
+      "coordinates": [
+        71.458617,
+        51.02813
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-05-16",
+        "source": "wikidata",
+        "date": "2026-05-16",
+        "latest": "2026-05-16",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-05-16",
+        "source": "wikidata",
+        "date": "2026-05-16",
+        "latest": "2026-05-16",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137551659"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143103897",
+      "refs": [
+        "wd:Q143103897"
+      ],
+      "name": "Dongshangze",
+      "alternateNames": [],
+      "coordinates": [
+        114.615844,
+        38.161991
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143103897"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143103908",
+      "refs": [
+        "wd:Q143103908"
+      ],
+      "name": "Dongyang",
+      "alternateNames": [],
+      "coordinates": [
+        114.628446,
+        38.181531
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143103908"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143104012",
+      "refs": [
+        "wd:Q143104012"
+      ],
+      "name": "Shangzhuang",
+      "alternateNames": [],
+      "coordinates": [
+        114.377605,
+        38.036133
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143104012"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143104020",
+      "refs": [
+        "wd:Q143104020"
+      ],
+      "name": "Huai'anxilu",
+      "alternateNames": [],
+      "coordinates": [
+        114.373266,
+        38.0243
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143104020"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4152826",
+      "refs": [
+        "wd:Q4152826"
+      ],
+      "name": "Gusinobrodskaya",
+      "alternateNames": [],
+      "coordinates": [
+        83.0022,
+        55.0361
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4152826"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4187237",
+      "refs": [
+        "wd:Q4187237"
+      ],
+      "name": "Zarechnaya",
+      "alternateNames": [],
+      "coordinates": [
+        73.329,
+        54.982
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4187237"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4241228",
+      "refs": [
+        "wd:Q4241228"
+      ],
+      "name": "Kristall",
+      "alternateNames": [],
+      "coordinates": [
+        73.3037,
+        54.9866
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4241228"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q4426068",
+      "refs": [
+        "wd:Q4426068"
+      ],
+      "name": "Sobornaya",
+      "alternateNames": [],
+      "coordinates": [
+        73.2866,
+        54.995
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4426068"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q48969011",
+      "refs": [
+        "wd:Q48969011"
+      ],
+      "name": "Zapadny Bus",
+      "alternateNames": [],
+      "coordinates": [
+        76.7972,
+        43.2142
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48969011"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417155",
+      "refs": [
+        "wd:Q131417155"
+      ],
+      "name": "Vysotnaya",
+      "alternateNames": [],
+      "coordinates": [
+        92.779,
+        56.0275
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417155"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417157",
+      "refs": [
+        "wd:Q131417157"
+      ],
+      "name": "Vokzalnaya",
+      "alternateNames": [],
+      "coordinates": [
+        92.831,
+        56.0055
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417157"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417158",
+      "refs": [
+        "wd:Q131417158"
+      ],
+      "name": "Karl Marx Street",
+      "alternateNames": [],
+      "coordinates": [
+        92.874,
+        56.0106
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417158"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417160",
+      "refs": [
+        "wd:Q131417160"
+      ],
+      "name": "Revolution Square",
+      "alternateNames": [],
+      "coordinates": [
+        92.8527,
+        56.0095
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417160"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417161",
+      "refs": [
+        "wd:Q131417161"
+      ],
+      "name": "Ulitsa Shakhterov",
+      "alternateNames": [],
+      "coordinates": [
+        92.896,
+        56.037
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417161"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q131417162",
+      "refs": [
+        "wd:Q131417162"
+      ],
+      "name": "Kopylova",
+      "alternateNames": [],
+      "coordinates": [
+        92.8,
+        56.015
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131417162"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211725",
+      "refs": [
+        "wd:Q142211725"
+      ],
+      "name": "Qixinzhuang",
+      "alternateNames": [],
+      "coordinates": [
+        116.940017,
+        39.993442
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211725"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211734",
+      "refs": [
+        "wd:Q142211734"
+      ],
+      "name": "Gaolou",
+      "alternateNames": [],
+      "coordinates": [
+        116.853997,
+        40.002042
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211734"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211746",
+      "refs": [
+        "wd:Q142211746"
+      ],
+      "name": "Chaobai Dajie",
+      "alternateNames": [],
+      "coordinates": [
+        116.805167,
+        39.990858
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211746"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211751",
+      "refs": [
+        "wd:Q142211751"
+      ],
+      "name": "Shenwei Dajie",
+      "alternateNames": [],
+      "coordinates": [
+        116.806523,
+        39.970904
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211751"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142211759",
+      "refs": [
+        "wd:Q142211759"
+      ],
+      "name": "Yanjiao",
+      "alternateNames": [],
+      "coordinates": [
+        116.810418,
+        39.931843
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142211759"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143098404",
+      "refs": [
+        "wd:Q143098404"
+      ],
+      "name": "Xiawangbu (Shandong Foreign Trade Vocational College)",
+      "alternateNames": [],
+      "coordinates": [
+        120.4287,
+        36.17648
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143098404"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099145",
+      "refs": [
+        "wd:Q143099145"
+      ],
+      "name": "Fo'erya",
+      "alternateNames": [],
+      "coordinates": [
+        120.443265,
+        36.177276
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099145"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099150",
+      "refs": [
+        "wd:Q143099150"
+      ],
+      "name": "Changjian",
+      "alternateNames": [],
+      "coordinates": [
+        120.455904,
+        36.178757
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099150"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099154",
+      "refs": [
+        "wd:Q143099154"
+      ],
+      "name": "Shangzang",
+      "alternateNames": [],
+      "coordinates": [
+        120.465206,
+        36.178592
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099154"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099158",
+      "refs": [
+        "wd:Q143099158"
+      ],
+      "name": "Lijiashangliu (East Campus of Qingdao Eighth People's Hospital)",
+      "alternateNames": [],
+      "coordinates": [
+        120.476675,
+        36.178549
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099158"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099162",
+      "refs": [
+        "wd:Q143099162"
+      ],
+      "name": "Nanwangjiashangliu",
+      "alternateNames": [],
+      "coordinates": [
+        120.484121,
+        36.1859
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099162"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143099167",
+      "refs": [
+        "wd:Q143099167"
+      ],
+      "name": "Bijiashangliu (International Horticultural Exposition Park South Gate)",
+      "alternateNames": [],
+      "coordinates": [
+        120.49426,
+        36.189304
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143099167"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860769",
+      "refs": [
+        "wd:Q142860769"
+      ],
+      "name": "Hongshi",
+      "alternateNames": [],
+      "coordinates": [
+        125.3207,
+        43.77193
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860769"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860776",
+      "refs": [
+        "wd:Q142860776"
+      ],
+      "name": "Xingchuang Lu (Guoji Bolan Zhongxin Bei)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32104,
+        43.76084
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860776"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860780",
+      "refs": [
+        "wd:Q142860780"
+      ],
+      "name": "Xingbo Lu (Guoji Bolan Zhongxin Nan)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32087,
+        43.75433
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860780"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142860790",
+      "refs": [
+        "wd:Q142860790"
+      ],
+      "name": "Xingqi Lu (Guoyi Zhongxin)",
+      "alternateNames": [],
+      "coordinates": [
+        125.32135,
+        43.74555
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860790"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143160678",
+      "refs": [
+        "wd:Q143160678"
+      ],
+      "name": "Tianze Dalu",
+      "alternateNames": [],
+      "coordinates": [
+        125.447997,
+        43.758539
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-27",
+        "source": "wikidata",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-27",
+        "source": "wikidata",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143160678"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143160729",
+      "refs": [
+        "wd:Q143160729"
+      ],
+      "name": "Wenyuan Dalu",
+      "alternateNames": [],
+      "coordinates": [
+        125.457183,
+        43.748107
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-27",
+        "source": "wikidata",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-27",
+        "source": "wikidata",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143160729"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
       "promotedOn": null,
       "featureId": null
     }

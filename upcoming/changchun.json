@@ -1173,6 +1173,274 @@
       "firstSeen": "2026-12-08",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/14523556533",
+      "refs": [
+        "osm:node/14523556533",
+        "wd:Q143160678"
+      ],
+      "name": "Tianze Dalu (天泽大路)",
+      "alternateNames": [
+        "天泽大路",
+        "Tianze Dalu"
+      ],
+      "coordinates": [
+        125.448003,
+        43.758533
+      ],
+      "line": "changchun3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun3",
+          "score": 11
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": "operational",
+      "wikidataState": "unknown",
+      "osmOpening": {
+        "raw": "2026-12-27",
+        "source": "osm:start_date",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "wikidataOpening": {
+        "raw": "2026-12-27",
+        "source": "wikidata",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-27",
+        "source": "osm:start_date",
+        "date": "2026-12-27",
+        "latest": "2026-12-27",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14523556533"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143160678"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-30",
+        "opened": true,
+        "openedOn": "2026-12-30",
+        "announcedDate": null,
+        "url": "https://www.metroman.cn/en/cities/changchun/stations/tianze-dalu",
+        "tier": 1,
+        "quote": "First/Last Train Timetable... Data version: 2026-12-30... Tianze Dalu 天泽大路. Line 3"
+      },
+      "firstSeen": "2026-12-30",
+      "promotedOn": "2026-12-30",
+      "featureId": 239,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142860776",
+      "refs": [
+        "wd:Q142860776"
+      ],
+      "name": "Xingchuang Lu (Guoji Bolan Zhongxin Bei) (兴创路（国际博览中心北）)",
+      "alternateNames": [
+        "Xingchuang Lu (Guoji Bolan Zhongxin Bei)",
+        "兴创路（国际博览中心北）"
+      ],
+      "coordinates": [
+        125.32104,
+        43.76084
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/changchun/stations/xingchuang-lu-guoji-bolan-zhongxin-bei)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860776"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-30",
+        "opened": true,
+        "openedOn": null,
+        "announcedDate": null,
+        "url": "https://www.metroman.cn/en/cities/changchun/stations/xingchuang-lu-guoji-bolan-zhongxin-bei",
+        "tier": 1,
+        "quote": "First – Last To Xingqi Lu (Guoyi Zhongxin) Service days Weekdays 06:16 – 22:41"
+      },
+      "firstSeen": "2026-12-30",
+      "promotedOn": "2026-12-30",
+      "featureId": 240,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142860780",
+      "refs": [
+        "wd:Q142860780"
+      ],
+      "name": "Xingbo Lu (Guoji Bolan Zhongxin Nan) (兴博路（国际博览中心南）)",
+      "alternateNames": [
+        "Xingbo Lu (Guoji Bolan Zhongxin Nan)",
+        "兴博路（国际博览中心南）"
+      ],
+      "coordinates": [
+        125.32087,
+        43.75433
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2017-06-30",
+        "source": "web",
+        "date": "2017-06-30",
+        "latest": "2017-06-30",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.metroman.cn/en/cities/changchun/lines/line-1)",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860780"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-30",
+        "opened": true,
+        "openedOn": "2026-12-30",
+        "announcedDate": "2017-06-30",
+        "url": "https://www.metroman.cn/en/cities/changchun/lines/line-1",
+        "tier": 1,
+        "quote": "Changchun Rail Transit Line 1 19 stations 23.2 km Opened June 30, 2017"
+      },
+      "firstSeen": "2026-12-30",
+      "promotedOn": "2026-12-30",
+      "featureId": 241,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "wd:Q142860769",
+      "refs": [
+        "wd:Q142860769"
+      ],
+      "name": "Hongshi (红石)",
+      "alternateNames": [
+        "Hongshi",
+        "红石"
+      ],
+      "coordinates": [
+        125.3207,
+        43.77193
+      ],
+      "line": "changchun1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "changchun1",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-21",
+        "source": "wikidata",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-21",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142860769"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

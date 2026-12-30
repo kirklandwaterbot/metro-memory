@@ -93,7 +93,7 @@
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [],
-      "kind": "subway",
+      "kind": "light_rail",
       "osmState": null,
       "wikidataState": "construction",
       "osmOpening": null,
@@ -406,11 +406,11 @@
       "refs": [
         "wd:Q134238773"
       ],
-      "name": "Porur",
+      "name": "Virugambakkam South",
       "alternateNames": [],
       "coordinates": [
-        80.15683,
-        13.03587
+        80.196557,
+        13.047462
       ],
       "line": "CHEN4",
       "lineOverride": null,
@@ -675,6 +675,47 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-08",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q142575652",
+      "refs": [
+        "wd:Q142575652"
+      ],
+      "name": "Saligramam",
+      "alternateNames": [],
+      "coordinates": [
+        80.205241,
+        13.04833
+      ],
+      "line": "CHEN4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "CHEN4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142575652"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
       "promotedOn": null,
       "featureId": null
     }
