@@ -1420,7 +1420,13 @@
         "latest": "2026-12-21",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2026-12-21",
+        "source": "web",
+        "date": "2026-12-21",
+        "latest": "2026-12-21",
+        "precision": "day"
+      },
       "expected": {
         "raw": "2026-12-21",
         "source": "wikidata",
@@ -1437,8 +1443,67 @@
           "url": "https://www.wikidata.org/wiki/Q142860769"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-31",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2026-12-21",
+        "url": "https://www.metroman.cn/en/cities/changchun/lines/line-1",
+        "tier": 1,
+        "quote": "Hongshi 红石."
+      },
       "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q141593834",
+      "refs": [
+        "wd:Q141593834"
+      ],
+      "name": "Yueda Lu (越达路)",
+      "alternateNames": [
+        "Yueda Lu",
+        "越达路"
+      ],
+      "coordinates": [
+        125.22998,
+        43.79885
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-09-28",
+        "source": "wikidata",
+        "date": "2026-09-28",
+        "latest": "2026-09-28",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-09-28",
+        "source": "wikidata",
+        "date": "2026-09-28",
+        "latest": "2026-09-28",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141593834"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-31",
       "promotedOn": null,
       "featureId": null
     }

@@ -147,24 +147,51 @@
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
-      "webAnnounced": null,
-      "expected": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-26",
+        "source": "web",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/downtown_line_2_and_3_extensions.html)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18395717"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-31",
+        "opened": true,
+        "openedOn": "2026-12-26",
+        "announcedDate": "2026-12-26",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/downtown_line_2_and_3_extensions.html",
+        "tier": 1,
+        "quote": "The 2.2km extension of DTL3e opened for passenger service on 26 December 2026"
+      },
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-31",
+      "featureId": 256,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q19580291",

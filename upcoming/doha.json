@@ -1,0 +1,87 @@
+{
+  "city": "doha",
+  "entries": [
+    {
+      "id": "osm:node/7045269031",
+      "refs": [
+        "osm:node/7045269031",
+        "osm:node/7045269032"
+      ],
+      "name": "Boulevard",
+      "alternateNames": [],
+      "coordinates": [
+        51.497124,
+        25.415519
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7045269031"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7045269032"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-31",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7045269025",
+      "refs": [
+        "osm:node/7045269025",
+        "osm:node/7045269026"
+      ],
+      "name": "Crescent Junction",
+      "alternateNames": [],
+      "coordinates": [
+        51.500404,
+        25.416138
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7045269025"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7045269026"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-31",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}
