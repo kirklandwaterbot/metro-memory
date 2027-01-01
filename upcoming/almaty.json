@@ -54,8 +54,8 @@
           "source": "web"
         }
       ],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-01",
+      "status": "overdue",
+      "statusReason": "expected by 2026-12-01; no confirmation it opened yet",
       "sources": [
         {
           "type": "wikidata",
