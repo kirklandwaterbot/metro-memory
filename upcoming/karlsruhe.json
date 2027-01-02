@@ -1,0 +1,89 @@
+{
+  "city": "karlsruhe",
+  "entries": [
+    {
+      "id": "osm:node/6242866774",
+      "refs": [
+        "osm:node/6242866774"
+      ],
+      "name": "Stuttgart Hauptbahnhof",
+      "alternateNames": [
+        "Stuttgart Main"
+      ],
+      "coordinates": [
+        9.182117,
+        48.784266
+      ],
+      "line": "KarlsruheS42",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "KarlsruheS42",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6242866774"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-02",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/3111091958",
+      "refs": [
+        "osm:node/3111091958"
+      ],
+      "name": "Altrheinbrücke",
+      "alternateNames": [],
+      "coordinates": [
+        8.311938,
+        49.000846
+      ],
+      "line": "Karlsruhe3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "Karlsruhe3",
+          "score": 4
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/3111091958"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-02",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -76,19 +76,19 @@
       "name": "Sungei Bedok MRT",
       "alternateNames": [],
       "coordinates": [
-        103.964722,
-        1.328889
+        103.957087,
+        1.320399
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "SingaporeDTL",
+          "line": "SingaporeTEL",
           "score": 3
         },
         {
-          "line": "SingaporeTEL",
+          "line": "SingaporeDTL",
           "score": 3
         }
       ],

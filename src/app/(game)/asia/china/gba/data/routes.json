@@ -551256,6 +551256,52 @@
         "order": 113,
         "auto_generated": "upcoming-stations"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.649399,
+            23.140337
+          ],
+          [
+            113.90601,
+            22.7495
+          ]
+        ]
+      },
+      "properties": {
+        "line": "gzline13",
+        "name": "gzline13",
+        "color": "#8E8C13",
+        "order": 44,
+        "auto_generated": "upcoming-stations"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.894543,
+            22.766965
+          ],
+          [
+            113.89792,
+            22.76885
+          ]
+        ]
+      },
+      "properties": {
+        "line": "gzline13",
+        "name": "gzline13",
+        "color": "#8E8C13",
+        "order": 44,
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }

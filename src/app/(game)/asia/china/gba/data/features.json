@@ -70632,6 +70632,69 @@
         ]
       },
       "id": 92072
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.90601,
+          22.7495
+        ]
+      },
+      "properties": {
+        "id": 92073,
+        "name": "Yueliang Road (月亮路)",
+        "line": "gzline13",
+        "order": 34,
+        "alternate_names": [
+          "Yueliang Road",
+          "月亮路"
+        ]
+      },
+      "id": 92073
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.90087,
+          22.76009
+        ]
+      },
+      "properties": {
+        "id": 92074,
+        "name": "Jiangwei (将围)",
+        "line": "gzline13",
+        "order": 35,
+        "alternate_names": [
+          "Jiangwei",
+          "将围"
+        ]
+      },
+      "id": 92074
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.89792,
+          22.76885
+        ]
+      },
+      "properties": {
+        "id": 92075,
+        "name": "Xinzhuang (新庄)",
+        "line": "gzline13",
+        "order": 36,
+        "alternate_names": [
+          "Xinzhuang",
+          "新庄"
+        ]
+      },
+      "id": 92075
     }
   ],
   "properties": {
