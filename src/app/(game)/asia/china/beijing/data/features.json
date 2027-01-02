@@ -15389,6 +15389,27 @@
         "order": 8
       },
       "id": 614
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.702417,
+          39.902722
+        ]
+      },
+      "properties": {
+        "id": 615,
+        "name": "Tongzhou",
+        "display_name": "Tongzhou",
+        "line": "beijing22",
+        "order": 20,
+        "alternate_names": [
+          "通州"
+        ]
+      },
+      "id": 615
     }
   ]
 }

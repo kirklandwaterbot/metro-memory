@@ -232823,6 +232823,29 @@
         "order": 17,
         "auto_filled": "station-extension"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -121.202581,
+            38.634004
+          ],
+          [
+            -119.986142,
+            36.937048
+          ]
+        ]
+      },
+      "properties": {
+        "line": "SacRTGold",
+        "color": "#ffba00",
+        "name": "SacRT Gold Line",
+        "order": 40,
+        "auto_generated": "upcoming-stations"
+      }
     }
   ]
 }

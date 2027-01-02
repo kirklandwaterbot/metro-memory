@@ -23,21 +23,47 @@
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
-      "webAnnounced": null,
-      "expected": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-26",
+        "source": "web",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "due",
+      "statusReason": "opening window started 2026-12-26",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18209229"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-28",
+        "opened": true,
+        "openedOn": "2026-12-26",
+        "announcedDate": "2026-12-26",
+        "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+        "tier": 3,
+        "quote": "Cheers rang out as the shutters rolled open at Bedok South MRT station at noon on Dec 26"
+      },
       "firstSeen": "2026-12-03",
       "promotedOn": null,
       "featureId": null
@@ -50,29 +76,41 @@
       "name": "Sungei Bedok MRT",
       "alternateNames": [],
       "coordinates": [
-        103.964722,
-        1.328889
+        103.957087,
+        1.320399
       ],
       "line": null,
       "lineOverride": null,
       "nameOverride": null,
       "lineCandidates": [
         {
-          "line": "SingaporeDTL",
+          "line": "SingaporeTEL",
           "score": 3
         },
         {
-          "line": "SingaporeTEL",
+          "line": "SingaporeDTL",
           "score": 3
         }
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
       "status": "needs-line",
       "statusReason": "line evidence is ambiguous",
@@ -109,24 +147,51 @@
       ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
-      "webAnnounced": null,
-      "expected": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "webAnnounced": {
+        "raw": "2026-12-26",
+        "source": "web",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/downtown_line_2_and_3_extensions.html)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18395717"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-31",
+        "opened": true,
+        "openedOn": "2026-12-26",
+        "announcedDate": "2026-12-26",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/downtown_line_2_and_3_extensions.html",
+        "tier": 1,
+        "quote": "The 2.2km extension of DTL3e opened for passenger service on 26 December 2026"
+      },
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-31",
+      "featureId": 256,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q19580291",
@@ -310,8 +375,8 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "overdue",
-      "statusReason": "expected by 2026-07-12; no confirmation it opened yet",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://landtransportguru.net/prince-edward-road-station/)",
       "sources": [
         {
           "type": "wikidata",
@@ -319,17 +384,18 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-03",
+        "checkedOn": "2026-12-28",
         "opened": true,
         "openedOn": "2026-07-12",
         "announcedDate": "2026-07-12",
-        "url": "https://www.straitstimes.com/singapore/transport/keppel-cantonment-prince-edward-road-mrt-stations-on-circle-line-to-open-on-july-12",
-        "tier": 3,
-        "quote": "Keppel, Cantonment, Prince Edward Road MRT stations on Circle Line to open on July 12"
+        "url": "https://landtransportguru.net/prince-edward-road-station/",
+        "tier": 1,
+        "quote": "Opened 12 Jul 2026"
       },
       "firstSeen": "2026-12-03",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-28",
+      "featureId": 255,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q54086765",
@@ -1440,19 +1506,19 @@
       "lineCandidates": [
         {
           "line": "SingaporeTEL",
-          "score": 2
+          "score": 10
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1461,8 +1527,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 252,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "osm:way/298087598",
@@ -1481,23 +1548,23 @@
       "lineCandidates": [
         {
           "line": "SingaporeTEL",
-          "score": 10
+          "score": 20
         },
         {
           "line": "SingaporeDTL",
-          "score": 8
+          "score": 16
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1506,8 +1573,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 253,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "osm:way/715734164",
@@ -1562,19 +1630,19 @@
       "lineCandidates": [
         {
           "line": "SingaporeDTL",
-          "score": 2
+          "score": 8
         }
       ],
       "kind": "subway",
-      "osmState": "construction",
+      "osmState": "operational",
       "wikidataState": null,
       "osmOpening": null,
       "wikidataOpening": null,
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "promoted",
+      "statusReason": "OpenStreetMap now tags it as an operating station",
       "sources": [
         {
           "type": "osm",
@@ -1583,8 +1651,9 @@
       ],
       "webCheck": null,
       "firstSeen": "2026-12-05",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-27",
+      "featureId": 254,
+      "promotionConfidence": "confirmed"
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "city": "budapest",
+  "entries": [
+    {
+      "id": "osm:node/7131880675",
+      "refs": [
+        "osm:node/7131880675"
+      ],
+      "name": "Nádorkert",
+      "alternateNames": [],
+      "coordinates": [
+        19.056337,
+        47.469087
+      ],
+      "line": "BudapestMetro1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BudapestMetro1",
+          "score": 9
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7131880675"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/7131880676",
+      "refs": [
+        "osm:node/7131880676"
+      ],
+      "name": "Közvágóhíd",
+      "alternateNames": [],
+      "coordinates": [
+        19.075061,
+        47.468303
+      ],
+      "line": "BudapestMetro1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BudapestMetro1",
+          "score": 13
+        },
+        {
+          "line": "BudapestMetro2",
+          "score": 6
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/7131880676"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

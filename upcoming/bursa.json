@@ -1,0 +1,77 @@
+{
+  "city": "bursa",
+  "entries": [
+    {
+      "id": "osm:node/12059998151",
+      "refs": [
+        "osm:node/12059998151"
+      ],
+      "name": "YHT Gar",
+      "alternateNames": [],
+      "coordinates": [
+        28.924154,
+        40.272975
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12059998151"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q98124895",
+      "refs": [
+        "wd:Q98124895"
+      ],
+      "name": "Bursa high-speed",
+      "alternateNames": [],
+      "coordinates": [
+        28.923888,
+        40.273635
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q98124895"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-29",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "city": "fenghuang",
+  "entries": [
+    {
+      "id": "osm:node/12500846358",
+      "refs": [
+        "osm:node/12500846358"
+      ],
+      "name": "Qiliangdong",
+      "alternateNames": [
+        "奇梁洞"
+      ],
+      "coordinates": [
+        109.593307,
+        27.992319
+      ],
+      "line": "fenghuangmaglev",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "fenghuangmaglev",
+          "score": 4
+        }
+      ],
+      "kind": "monorail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12500846358"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-31",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

@@ -4,13 +4,14 @@
     {
       "id": "wd:Q108937989",
       "refs": [
-        "wd:Q108937989"
+        "wd:Q108937989",
+        "osm:node/9182886267"
       ],
       "name": "Metro Las Mercedes",
       "alternateNames": [],
       "coordinates": [
-        -66.86515,
-        10.48532
+        -66.865139,
+        10.485327
       ],
       "line": "CCS4",
       "lineOverride": null,
@@ -22,7 +23,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -35,6 +36,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108937989"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9182886267"
         }
       ],
       "webCheck": null,
@@ -45,13 +50,14 @@
     {
       "id": "wd:Q108938003",
       "refs": [
-        "wd:Q108938003"
+        "wd:Q108938003",
+        "osm:node/9182886268"
       ],
       "name": "Metro Tamanaco",
       "alternateNames": [],
       "coordinates": [
-        -66.85948,
-        10.48013
+        -66.85912,
+        10.479412
       ],
       "line": "CCS4",
       "lineOverride": null,
@@ -63,7 +69,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -76,6 +82,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108938003"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9182886268"
         }
       ],
       "webCheck": null,
@@ -86,13 +96,14 @@
     {
       "id": "wd:Q108938014",
       "refs": [
-        "wd:Q108938014"
+        "wd:Q108938014",
+        "osm:node/9182886265"
       ],
       "name": "Metro Chuao",
       "alternateNames": [],
       "coordinates": [
-        -66.8532,
-        10.485
+        -66.853243,
+        10.484979
       ],
       "line": "CCS4",
       "lineOverride": null,
@@ -104,7 +115,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -117,6 +128,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108938014"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9182886265"
         }
       ],
       "webCheck": null,
@@ -127,13 +142,14 @@
     {
       "id": "wd:Q108938024",
       "refs": [
-        "wd:Q108938024"
+        "wd:Q108938024",
+        "osm:node/9182886264"
       ],
       "name": "Metro Bello Campo",
       "alternateNames": [],
       "coordinates": [
-        -66.8508,
-        10.49
+        -66.850742,
+        10.490065
       ],
       "line": "CCS4",
       "lineOverride": null,
@@ -145,7 +161,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -158,6 +174,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108938024"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9182886264"
         }
       ],
       "webCheck": null,
@@ -168,13 +188,14 @@
     {
       "id": "wd:Q108938041",
       "refs": [
-        "wd:Q108938041"
+        "wd:Q108938041",
+        "osm:node/9182886263"
       ],
       "name": "Metro Miranda II",
       "alternateNames": [],
       "coordinates": [
-        -66.8386,
-        10.4969
+        -66.838608,
+        10.496931
       ],
       "line": "CCS4",
       "lineOverride": null,
@@ -186,7 +207,7 @@
         }
       ],
       "kind": "subway",
-      "osmState": null,
+      "osmState": "construction",
       "wikidataState": "construction",
       "osmOpening": null,
       "wikidataOpening": null,
@@ -199,6 +220,10 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q108938041"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9182886263"
         }
       ],
       "webCheck": null,

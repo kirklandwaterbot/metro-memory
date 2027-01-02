@@ -1,0 +1,41 @@
+{
+  "city": "guadalajara",
+  "entries": [
+    {
+      "id": "osm:way/1409567646",
+      "refs": [
+        "osm:way/1409567646"
+      ],
+      "name": "Acueducto",
+      "alternateNames": [],
+      "coordinates": [
+        -103.346517,
+        20.588288
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1409567646"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

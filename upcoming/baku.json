@@ -82,6 +82,301 @@
       "firstSeen": "2026-12-06",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/5995369231",
+      "refs": [
+        "osm:node/5995369231"
+      ],
+      "name": "Y14",
+      "alternateNames": [],
+      "coordinates": [
+        49.889987,
+        40.378869
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5995369231"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4802437812",
+      "refs": [
+        "osm:node/4802437812"
+      ],
+      "name": "Y15",
+      "alternateNames": [],
+      "coordinates": [
+        49.910471,
+        40.377267
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4802437812"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5996343785",
+      "refs": [
+        "osm:node/5996343785"
+      ],
+      "name": "20 Sentyabr",
+      "alternateNames": [],
+      "coordinates": [
+        49.828231,
+        40.393725
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5996343785"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13857117060",
+      "refs": [
+        "osm:node/13857117060"
+      ],
+      "name": "Y99",
+      "alternateNames": [],
+      "coordinates": [
+        49.857475,
+        40.433513
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13857117060"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/6021588249",
+      "refs": [
+        "osm:node/6021588249"
+      ],
+      "name": "Y16",
+      "alternateNames": [],
+      "coordinates": [
+        49.937257,
+        40.37142
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6021588249"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4802441983",
+      "refs": [
+        "osm:node/4802441983"
+      ],
+      "name": "Məhəmməd Hadi",
+      "alternateNames": [],
+      "coordinates": [
+        49.952068,
+        40.372416
+      ],
+      "line": "BAK1",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BAK1",
+          "score": 4
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4802441983"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q16413573",
+      "refs": [
+        "wd:Q16413573"
+      ],
+      "name": "20 September (Baku Metro)",
+      "alternateNames": [],
+      "coordinates": [
+        49.828611,
+        40.3925
+      ],
+      "line": "BAK3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BAK3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026",
+        "source": "wikidata",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "webAnnounced": {
+        "raw": "2027-01",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-01-31",
+        "precision": "month"
+      },
+      "expected": {
+        "raw": "2027-01",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-01-31",
+        "precision": "month"
+      },
+      "dateHistory": [
+        {
+          "on": "2026-12-29",
+          "from": "2026",
+          "to": "2027-01",
+          "source": "web"
+        }
+      ],
+      "status": "due",
+      "statusReason": "opening window started 2027-01-01",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16413573"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-29",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027-01",
+        "url": "https://en.apa.az/infrastructure/baku-metro-plans-to-open-20-september-station-in-first-half-of-2027-539354",
+        "tier": 3,
+        "quote": "\"The 20 September station, currently under construction on the Purple Line of Baku Metro, is scheduled to open in the first half of next year\""
+      },
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

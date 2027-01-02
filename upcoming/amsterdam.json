@@ -144,6 +144,52 @@
       "firstSeen": "2026-12-06",
       "promotedOn": null,
       "featureId": null
+    },
+    {
+      "id": "osm:node/434507137",
+      "refs": [
+        "osm:node/434507137",
+        "osm:node/2674521976",
+        "osm:node/4621136127"
+      ],
+      "name": "Oostpoort",
+      "alternateNames": [],
+      "coordinates": [
+        4.927255,
+        52.357015
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/434507137"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/2674521976"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4621136127"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
     }
   ]
 }

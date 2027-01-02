@@ -1,0 +1,705 @@
+{
+  "city": "hangzhou",
+  "entries": [
+    {
+      "id": "osm:node/9860272131",
+      "refs": [
+        "osm:node/9860272131",
+        "wd:Q112311693"
+      ],
+      "name": "Chuangming Road",
+      "alternateNames": [
+        "创明路"
+      ],
+      "coordinates": [
+        119.998507,
+        30.263263
+      ],
+      "line": "hangzhou3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou3",
+          "score": 6
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9860272131"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112311693"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/9433717815",
+      "refs": [
+        "osm:node/9433717815"
+      ],
+      "name": "Ducheng Ecopark",
+      "alternateNames": [
+        "独城生态公园"
+      ],
+      "coordinates": [
+        120.157472,
+        30.359498
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/9433717815"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q109774289",
+      "refs": [
+        "wd:Q109774289"
+      ],
+      "name": "Tiaoxi",
+      "alternateNames": [
+        "苕溪"
+      ],
+      "coordinates": [
+        119.95457,
+        30.32474
+      ],
+      "line": "hangzhou19",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou19",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109774289"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135524544",
+      "refs": [
+        "wd:Q135524544"
+      ],
+      "name": "Wenyan",
+      "alternateNames": [
+        "闻堰"
+      ],
+      "coordinates": [
+        120.175137,
+        30.13201
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135524544"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135524573",
+      "refs": [
+        "wd:Q135524573"
+      ],
+      "name": "Wanda Middle Road",
+      "alternateNames": [
+        "万达中路"
+      ],
+      "coordinates": [
+        120.165244,
+        30.132914
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135524573"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135524575",
+      "refs": [
+        "wd:Q135524575"
+      ],
+      "name": "万达北路",
+      "alternateNames": [],
+      "coordinates": [
+        120.153816,
+        30.142209
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135524575"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135524579",
+      "refs": [
+        "wd:Q135524579"
+      ],
+      "name": "浦炬街",
+      "alternateNames": [],
+      "coordinates": [
+        120.150847,
+        30.150306
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135524579"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920925",
+      "refs": [
+        "wd:Q135920925"
+      ],
+      "name": "Heping Convention and Exhibition Center",
+      "alternateNames": [
+        "和平会展中心"
+      ],
+      "coordinates": [
+        120.168592,
+        30.294882
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920925"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920930",
+      "refs": [
+        "wd:Q135920930"
+      ],
+      "name": "人民大道",
+      "alternateNames": [],
+      "coordinates": [
+        120.30342,
+        30.417182
+      ],
+      "line": "hangzhou3",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou3",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920930"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920931",
+      "refs": [
+        "wd:Q135920931"
+      ],
+      "name": "西湖大学东",
+      "alternateNames": [],
+      "coordinates": [
+        120.042778,
+        30.331667
+      ],
+      "line": "hangzhou4",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou4",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920931"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q135920982",
+      "refs": [
+        "wd:Q135920982"
+      ],
+      "name": "城北体育公园",
+      "alternateNames": [],
+      "coordinates": [
+        120.156944,
+        30.3075
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135920982"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139590819",
+      "refs": [
+        "wd:Q139590819"
+      ],
+      "name": "华家池",
+      "alternateNames": [],
+      "coordinates": [
+        120.18667,
+        30.2693
+      ],
+      "line": "hangzhou18",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou18",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139590819"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139590837",
+      "refs": [
+        "wd:Q139590837"
+      ],
+      "name": "松艮路",
+      "alternateNames": [],
+      "coordinates": [
+        120.17726,
+        30.28363
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139590837"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143335309",
+      "refs": [
+        "wd:Q143335309"
+      ],
+      "name": "Geographic Information Town",
+      "alternateNames": [
+        "地信小镇"
+      ],
+      "coordinates": [
+        119.97255,
+        30.51951
+      ],
+      "line": "hangzhou10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou10",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-30",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143335309"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143336388",
+      "refs": [
+        "wd:Q143336388"
+      ],
+      "name": "Chunhui Park",
+      "alternateNames": [
+        "春晖公园"
+      ],
+      "coordinates": [
+        119.974587,
+        30.537996
+      ],
+      "line": "hangzhou10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou10",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-30",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143336388"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q143337805",
+      "refs": [
+        "wd:Q143337805"
+      ],
+      "name": "Moganshan Campus, Zhejiang University of Technology",
+      "alternateNames": [
+        "浙工大莫干山校区"
+      ],
+      "coordinates": [
+        120.032147,
+        30.551219
+      ],
+      "line": "hangzhou10",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "hangzhou10",
+          "score": 3
+        }
+      ],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "unknown",
+      "osmOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026-12-30",
+        "source": "wikidata",
+        "date": "2026-12-30",
+        "latest": "2026-12-30",
+        "precision": "day"
+      },
+      "dateHistory": [],
+      "status": "due",
+      "statusReason": "opening window started 2026-12-30",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143337805"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

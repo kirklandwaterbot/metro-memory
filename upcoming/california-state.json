@@ -1,0 +1,672 @@
+{
+  "city": "california-state",
+  "entries": [
+    {
+      "id": "osm:node/5750413544",
+      "refs": [
+        "osm:node/5750413544",
+        "osm:node/6862277629"
+      ],
+      "name": "Fairview",
+      "alternateNames": [],
+      "coordinates": [
+        -117.903969,
+        33.750999
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 3
+        }
+      ],
+      "kind": "light_rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5750413544"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6862277629"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/6862277652",
+      "refs": [
+        "osm:node/6862277652",
+        "osm:node/6862277653"
+      ],
+      "name": "Raitt",
+      "alternateNames": [],
+      "coordinates": [
+        -117.893505,
+        33.747907
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 6
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6862277652"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6862277653"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5750413535",
+      "refs": [
+        "osm:node/5750413535",
+        "osm:node/6862277657"
+      ],
+      "name": "Flower",
+      "alternateNames": [],
+      "coordinates": [
+        -117.876136,
+        33.748048
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5750413535"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/6862277657"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5750413517",
+      "refs": [
+        "osm:node/5750413517"
+      ],
+      "name": "Ross Westbound",
+      "alternateNames": [],
+      "coordinates": [
+        -117.872175,
+        33.74931
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5750413517"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5750413533",
+      "refs": [
+        "osm:node/5750413533"
+      ],
+      "name": "Ross Eastbound",
+      "alternateNames": [],
+      "coordinates": [
+        -117.87303,
+        33.747939
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 3
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5750413533"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5830456686",
+      "refs": [
+        "osm:node/5830456686"
+      ],
+      "name": "Downtown Westbound",
+      "alternateNames": [],
+      "coordinates": [
+        -117.869008,
+        33.749735
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5830456686"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5830456687",
+      "refs": [
+        "osm:node/5830456687"
+      ],
+      "name": "Downtown Eastbound",
+      "alternateNames": [],
+      "coordinates": [
+        -117.868353,
+        33.74799
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5830456687"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/5830456689",
+      "refs": [
+        "osm:node/5830456689"
+      ],
+      "name": "French Eastbound",
+      "alternateNames": [],
+      "coordinates": [
+        -117.864818,
+        33.747985
+      ],
+      "line": "OCStreetcar",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "OCStreetcar",
+          "score": 2
+        }
+      ],
+      "kind": "tram",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/5830456689"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/10674422483",
+      "refs": [
+        "osm:node/10674422483"
+      ],
+      "name": "Madera",
+      "alternateNames": [],
+      "coordinates": [
+        -119.986142,
+        36.937048
+      ],
+      "line": "SacRTGold",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "SacRTGold",
+          "score": 4
+        }
+      ],
+      "kind": "rail",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "Late 2024",
+        "source": "osm",
+        "date": "2024-09-01",
+        "latest": "2024-12-31",
+        "precision": "season"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "Late 2024",
+        "source": "osm",
+        "date": "2024-09-01",
+        "latest": "2024-12-31",
+        "precision": "season"
+      },
+      "dateHistory": [],
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://en.wikipedia.org/wiki/Madera_station_(Amtrak))",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/10674422483"
+        }
+      ],
+      "webCheck": {
+        "checkedOn": "2026-12-30",
+        "opened": true,
+        "openedOn": "2010-11-04",
+        "announcedDate": null,
+        "url": "https://en.wikipedia.org/wiki/Madera_station_(Amtrak)",
+        "tier": 2,
+        "quote": "\"opened\":{\"wt\":\"{{Start date|2010|11|4}}\"}"
+      },
+      "firstSeen": "2026-12-30",
+      "promotedOn": "2026-12-30",
+      "featureId": 1093,
+      "promotionConfidence": "confirmed"
+    },
+    {
+      "id": "osm:way/1392971899",
+      "refs": [
+        "osm:way/1392971899"
+      ],
+      "name": "TBIT, Terminals 3 & 4",
+      "alternateNames": [],
+      "coordinates": [
+        -118.407209,
+        33.943814
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "monorail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026",
+        "source": "osm",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026",
+        "source": "osm",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1392971899"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:way/1392971898",
+      "refs": [
+        "osm:way/1392971898"
+      ],
+      "name": "Ground Transportation Center",
+      "alternateNames": [],
+      "coordinates": [
+        -118.389192,
+        33.949468
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "monorail",
+      "osmState": "operational",
+      "wikidataState": null,
+      "osmOpening": {
+        "raw": "2026",
+        "source": "osm",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": {
+        "raw": "2026",
+        "source": "osm",
+        "date": "2026-01-01",
+        "latest": "2026-12-31",
+        "precision": "year"
+      },
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/way/1392971898"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q28197632",
+      "refs": [
+        "wd:Q28197632"
+      ],
+      "name": "Placentia",
+      "alternateNames": [],
+      "coordinates": [
+        -117.8726,
+        33.8684
+      ],
+      "line": "MetrolinkSB",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "MetrolinkSB",
+          "score": 3
+        }
+      ],
+      "kind": "rail",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28197632"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q54933208",
+      "refs": [
+        "wd:Q54933208"
+      ],
+      "name": "Wilshire/Rodeo",
+      "alternateNames": [],
+      "coordinates": [
+        -118.398333,
+        34.066944
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54933208"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q105560185",
+      "refs": [
+        "wd:Q105560185"
+      ],
+      "name": "Pioneer",
+      "alternateNames": [],
+      "coordinates": [
+        -118.082417,
+        33.8605
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105560185"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "wd:Q139562005",
+      "refs": [
+        "wd:Q139562005"
+      ],
+      "name": "7th & Railyards",
+      "alternateNames": [],
+      "coordinates": [
+        -121.494,
+        38.589667
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [
+        {
+          "line": "BARTGreen",
+          "score": 0.75
+        },
+        {
+          "line": "VTAGreen",
+          "score": 0.75
+        },
+        {
+          "line": "SacRTGreen",
+          "score": 0.75
+        },
+        {
+          "line": "MTSGreen",
+          "score": 0.75
+        }
+      ],
+      "kind": "tram",
+      "osmState": null,
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "line evidence is ambiguous",
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139562005"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-30",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

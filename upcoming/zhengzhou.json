@@ -1,0 +1,43 @@
+{
+  "city": "zhengzhou",
+  "entries": [
+    {
+      "id": "osm:node/12215649511",
+      "refs": [
+        "osm:node/12215649511"
+      ],
+      "name": "Xushui",
+      "alternateNames": [
+        "须水"
+      ],
+      "coordinates": [
+        113.515694,
+        34.775552
+      ],
+      "line": null,
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": null,
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "needs-line",
+      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/12215649511"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2026-12-28",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

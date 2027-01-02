@@ -14,30 +14,56 @@
         116.702417,
         39.902722
       ],
-      "line": null,
+      "line": "beijing22",
       "lineOverride": null,
       "nameOverride": null,
-      "lineCandidates": [],
+      "lineCandidates": [
+        {
+          "line": "beijing22",
+          "score": 3
+        }
+      ],
       "kind": "subway",
       "osmState": null,
-      "wikidataState": "construction",
+      "wikidataState": "unknown",
       "osmOpening": null,
-      "wikidataOpening": null,
+      "wikidataOpening": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "webAnnounced": null,
-      "expected": null,
+      "expected": {
+        "raw": "2026-12-26",
+        "source": "wikidata",
+        "date": "2026-12-26",
+        "latest": "2026-12-26",
+        "precision": "day"
+      },
       "dateHistory": [],
-      "status": "needs-line",
-      "statusReason": "no matching line in this city — probably a new line that needs setting up",
+      "status": "promoted",
+      "statusReason": "web source confirms opening (https://english.beijing.gov.cn/livinginbeijing/transportation/railway/202512/t20251231_4381067.html)",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q125400011"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-29",
+        "opened": true,
+        "openedOn": "2025-12-30",
+        "announcedDate": null,
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/railway/202512/t20251231_4381067.html",
+        "tier": 1,
+        "quote": "officially began operations on December 30"
+      },
       "firstSeen": "2026-12-06",
-      "promotedOn": null,
-      "featureId": null
+      "promotedOn": "2026-12-29",
+      "featureId": 615,
+      "promotionConfidence": "confirmed"
     },
     {
       "id": "wd:Q125400017",
@@ -214,12 +240,7 @@
       "line": "beijing1",
       "lineOverride": null,
       "nameOverride": null,
-      "lineCandidates": [
-        {
-          "line": "beijing1",
-          "score": 6
-        }
-      ],
+      "lineCandidates": [],
       "kind": "subway",
       "osmState": null,
       "wikidataState": "construction",
@@ -228,8 +249,8 @@
       "webAnnounced": null,
       "expected": null,
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "under construction, no date yet",
+      "status": "in-game",
+      "statusReason": "already in the game data on beijing1",
       "sources": [
         {
           "type": "wikidata",

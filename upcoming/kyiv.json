@@ -193,7 +193,13 @@
         "latest": "2026-12-30",
         "precision": "day"
       },
-      "webAnnounced": null,
+      "webAnnounced": {
+        "raw": "2027",
+        "source": "web",
+        "date": "2027-01-01",
+        "latest": "2027-12-31",
+        "precision": "year"
+      },
       "expected": {
         "raw": "2026-12-30",
         "source": "wikidata",
@@ -202,15 +208,23 @@
         "precision": "day"
       },
       "dateHistory": [],
-      "status": "scheduled",
-      "statusReason": "expected 2026-12-30",
+      "status": "due",
+      "statusReason": "opening window started 2026-12-30",
       "sources": [
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q54754110"
         }
       ],
-      "webCheck": null,
+      "webCheck": {
+        "checkedOn": "2026-12-30",
+        "opened": false,
+        "openedOn": null,
+        "announcedDate": "2027",
+        "url": "https://en.interfax.com.ua/news/general/1243757.html",
+        "tier": 3,
+        "quote": "stations in 2027. The main structural work on the Mostytska and Varshavska metro stations"
+      },
       "firstSeen": "2026-11-28",
       "promotedOn": null,
       "featureId": null

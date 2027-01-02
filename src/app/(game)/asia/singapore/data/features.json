@@ -5491,6 +5491,91 @@
         "order": 38
       },
       "id": 251
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.949051,
+          1.316441
+        ]
+      },
+      "properties": {
+        "id": 252,
+        "name": "Bedok South",
+        "line": "SingaporeTEL",
+        "order": 30
+      },
+      "id": 252
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.95726,
+          1.320392
+        ]
+      },
+      "properties": {
+        "id": 253,
+        "name": "Sungei Bedok",
+        "line": "SingaporeTEL",
+        "order": 31
+      },
+      "id": 253
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9649,
+          1.328656
+        ]
+      },
+      "properties": {
+        "id": 254,
+        "name": "Xilin",
+        "line": "SingaporeDTL",
+        "order": 36
+      },
+      "id": 254
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.847298,
+          1.273254
+        ]
+      },
+      "properties": {
+        "id": 255,
+        "name": "Prince Edward Road MRT",
+        "line": "SingaporeCCL",
+        "order": 39
+      },
+      "id": 255
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.964722,
+          1.328889
+        ]
+      },
+      "properties": {
+        "id": 256,
+        "name": "Xilin MRT",
+        "line": "SingaporeDTL",
+        "order": 37
+      },
+      "id": 256
     }
   ],
   "properties": {

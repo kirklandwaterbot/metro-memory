@@ -1,0 +1,158 @@
+{
+  "city": "genoa",
+  "entries": [
+    {
+      "id": "osm:node/13328812180",
+      "refs": [
+        "osm:node/13328812180",
+        "wd:Q113768823",
+        "osm:node/14516079708",
+        "osm:node/14516079717"
+      ],
+      "name": "Canepari",
+      "alternateNames": [],
+      "coordinates": [
+        8.893756,
+        44.432594
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13328812180"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113768823"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14516079708"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14516079717"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/4874519567",
+      "refs": [
+        "osm:node/4874519567",
+        "wd:Q114358437",
+        "osm:node/4874519616",
+        "osm:node/14516079730"
+      ],
+      "name": "Corvetto",
+      "alternateNames": [],
+      "coordinates": [
+        8.939665,
+        44.410012
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4874519567"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114358437"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/4874519616"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/14516079730"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    },
+    {
+      "id": "osm:node/13328812177",
+      "refs": [
+        "osm:node/13328812177",
+        "wd:Q138333293",
+        "osm:node/13328812178",
+        "osm:node/13328812179"
+      ],
+      "name": "Martinez",
+      "alternateNames": [],
+      "coordinates": [
+        8.956119,
+        44.40554
+      ],
+      "line": "GENOMETROPOL",
+      "lineOverride": null,
+      "nameOverride": null,
+      "lineCandidates": [],
+      "kind": "subway",
+      "osmState": "construction",
+      "wikidataState": "construction",
+      "osmOpening": null,
+      "wikidataOpening": null,
+      "webAnnounced": null,
+      "expected": null,
+      "dateHistory": [],
+      "status": "scheduled",
+      "statusReason": "under construction, no date yet",
+      "sources": [
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13328812177"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138333293"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13328812178"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/node/13328812179"
+        }
+      ],
+      "webCheck": null,
+      "firstSeen": "2027-01-01",
+      "promotedOn": null,
+      "featureId": null
+    }
+  ]
+}

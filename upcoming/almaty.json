@@ -54,8 +54,8 @@
           "source": "web"
         }
       ],
-      "status": "due",
-      "statusReason": "opening window started 2026-12-01",
+      "status": "overdue",
+      "statusReason": "expected by 2026-12-01; no confirmation it opened yet",
       "sources": [
         {
           "type": "wikidata",
@@ -63,13 +63,13 @@
         }
       ],
       "webCheck": {
-        "checkedOn": "2026-12-06",
+        "checkedOn": "2026-12-27",
         "opened": true,
         "openedOn": "2026-12-01",
         "announcedDate": "2026-12-01",
-        "url": "https://en.tengrinews.kz/news_overview/new-metro-station-opens-in-almaty-photo-report-275169/",
+        "url": "https://en.joylive.com/hulianwang/454.html",
         "tier": 3,
-        "quote": "The long-awaited \"Kalkaman\" metro station has finally opened in Almaty following several delays."
+        "quote": "On 1 December 2026, Kalkaman Station ... officially opened to passengers"
       },
       "firstSeen": "2026-12-06",
       "promotedOn": null,

@@ -70337,6 +70337,364 @@
         "original_city": "qy"
       },
       "id": 92058
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.219383,
+          23.147545
+        ]
+      },
+      "properties": {
+        "id": 92059,
+        "name": "Luochongwei (罗冲围)",
+        "line": "szline13",
+        "order": 30,
+        "alternate_names": [
+          "罗冲围",
+          "Luochongwei"
+        ]
+      },
+      "id": 92059
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.218045,
+          23.157597
+        ]
+      },
+      "properties": {
+        "id": 92060,
+        "name": "Songzhou (松洲)",
+        "line": "szline13",
+        "order": 31,
+        "alternate_names": [
+          "松洲",
+          "Songzhou"
+        ]
+      },
+      "id": 92060
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.219591,
+          23.176204
+        ]
+      },
+      "properties": {
+        "id": 92061,
+        "name": "Chalong (槎龙)",
+        "line": "szline13",
+        "order": 32,
+        "alternate_names": [
+          "槎龙",
+          "Chalong"
+        ]
+      },
+      "id": 92061
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.212331,
+          23.194239
+        ]
+      },
+      "properties": {
+        "id": 92062,
+        "name": "Huanggang (凰岗)",
+        "line": "szline13",
+        "order": 33,
+        "alternate_names": [
+          "凰岗",
+          "Huanggang"
+        ]
+      },
+      "id": 92062
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.209807,
+          23.208308
+        ]
+      },
+      "properties": {
+        "id": 92063,
+        "name": "Qingfeng (庆丰)",
+        "line": "szline13",
+        "order": 34,
+        "alternate_names": [
+          "庆丰",
+          "Qingfeng"
+        ]
+      },
+      "id": 92063
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.194963,
+          23.227683
+        ]
+      },
+      "properties": {
+        "id": 92064,
+        "name": "Yagang (鸦岗)",
+        "line": "szline13",
+        "order": 35,
+        "alternate_names": [
+          "鸦岗",
+          "Yagang"
+        ]
+      },
+      "id": 92064
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.219207,
+          23.279979
+        ]
+      },
+      "properties": {
+        "id": 92065,
+        "name": "Jianggao (江高)",
+        "line": "szline8",
+        "order": 12,
+        "alternate_names": [
+          "江高",
+          "Jianggao"
+        ]
+      },
+      "id": 92065
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.266697,
+          23.13371
+        ]
+      },
+      "properties": {
+        "id": 92066,
+        "name": "Cangbian Road (仓边路)",
+        "line": "szline13",
+        "order": 36,
+        "alternate_names": [
+          "仓边路",
+          "Cangbian Road"
+        ]
+      },
+      "id": 92066
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.289154,
+          23.133528
+        ]
+      },
+      "properties": {
+        "id": 92067,
+        "name": "Zhixin (执信)",
+        "line": "szline13",
+        "order": 37,
+        "alternate_names": [
+          "执信",
+          "Zhixin"
+        ]
+      },
+      "id": 92067
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.300761,
+          23.134504
+        ]
+      },
+      "properties": {
+        "id": 92068,
+        "name": "Meidong Road (梅东路)",
+        "line": "szline13",
+        "order": 38,
+        "alternate_names": [
+          "梅东路",
+          "Meidong Road"
+        ]
+      },
+      "id": 92068
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.317125,
+          23.130175
+        ]
+      },
+      "properties": {
+        "id": 92069,
+        "name": "Huacheng Square North (花城广场北)",
+        "line": "szline13",
+        "order": 39,
+        "alternate_names": [
+          "花城广场北",
+          "Huacheng Square North"
+        ],
+        "cluster_key": "tiyuxilu_complex"
+      },
+      "id": 92069
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.333253,
+          23.12912
+        ]
+      },
+      "properties": {
+        "id": 92070,
+        "name": "Shipai South (石牌南)",
+        "line": "szline13",
+        "order": 40,
+        "alternate_names": [
+          "石牌南",
+          "Shipai South"
+        ]
+      },
+      "id": 92070
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.343287,
+          23.128214
+        ]
+      },
+      "properties": {
+        "id": 92071,
+        "name": "Jinan University (暨大)",
+        "line": "szline13",
+        "order": 41,
+        "alternate_names": [
+          "暨大",
+          "Jinan University"
+        ]
+      },
+      "id": 92071
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.349897,
+          23.12702
+        ]
+      },
+      "properties": {
+        "id": 92072,
+        "name": "Yuancun Shanding (员村山顶)",
+        "line": "szline13",
+        "order": 42,
+        "alternate_names": [
+          "员村山顶",
+          "Yuancun Shanding"
+        ]
+      },
+      "id": 92072
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.90601,
+          22.7495
+        ]
+      },
+      "properties": {
+        "id": 92073,
+        "name": "Yueliang Road (月亮路)",
+        "line": "gzline13",
+        "order": 34,
+        "alternate_names": [
+          "Yueliang Road",
+          "月亮路"
+        ]
+      },
+      "id": 92073
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.90087,
+          22.76009
+        ]
+      },
+      "properties": {
+        "id": 92074,
+        "name": "Jiangwei (将围)",
+        "line": "gzline13",
+        "order": 35,
+        "alternate_names": [
+          "Jiangwei",
+          "将围"
+        ]
+      },
+      "id": 92074
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.89792,
+          22.76885
+        ]
+      },
+      "properties": {
+        "id": 92075,
+        "name": "Xinzhuang (新庄)",
+        "line": "gzline13",
+        "order": 36,
+        "alternate_names": [
+          "Xinzhuang",
+          "新庄"
+        ]
+      },
+      "id": 92075
     }
   ],
   "properties": {
